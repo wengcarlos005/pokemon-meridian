@@ -94,4 +94,61 @@ Saga_Test_Strong::
 	release
 	end
 
+@ Every active power, one legend at a time
+Saga_Test_PowersTeam::
+	givemon SPECIES_RAIKOU, 60
+	givemon SPECIES_ENTEI, 60
+	givemon SPECIES_CELEBI, 60
+	closemessage
+	release
+	end
+
+Saga_Test_JirachiDeoxys::
+	givemon SPECIES_JIRACHI, 60
+	givemon SPECIES_DEOXYS_NORMAL, 60
+	givemon SPECIES_LATIAS, 60
+	closemessage
+	release
+	end
+
+Saga_Test_WarpJanice::
+	setvar VAR_SAGA_CHAPTER, 1
+	warp MAP_ROUTE3, 16, 10
+	waitstate
+	end
+
+Saga_Test_WarpMansion::
+	warp MAP_POKEMON_MANSION_1F, 0
+	waitstate
+	end
+
+	.align 2
+
+Saga_Test_FadeWhite::
+	lockall
+	fadescreen FADE_TO_WHITE
+	delay 40
+	fadescreen FADE_FROM_WHITE
+	releaseall
+	end
+
+Saga_Test_FadeBlack::
+	lockall
+	fadescreen FADE_TO_BLACK
+	delay 40
+	fadescreen FADE_FROM_BLACK
+	releaseall
+	end
+
+	.align 2
+
+Saga_Test_CupTeam::
+	givemon SPECIES_KYOGRE, 400
+	givemon SPECIES_RAYQUAZA, 400
+	givemon SPECIES_GROUDON, 400
+	setflag FLAG_SYS_GAME_CLEAR
+	warp MAP_SS_MERIDIAN_DECK, 10, 10
+	waitstate
+	end
+
 	.align 2

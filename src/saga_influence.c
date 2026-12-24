@@ -396,10 +396,6 @@ static void PushOption(const u8 *text, u32 id)
 {
     u8 *buffer = Alloc(100);
 
-    if (MultichoiceDynamic_StackEmpty())
-        MultichoiceDynamic_InitStack(8);
-    if (MultichoiceDynamic_StackFull())
-        MultichoiceDynamic_ReallocStack(MultichoiceDynamic_StackSize() + 16);
     StringExpandPlaceholders(buffer, text);
     MultichoiceDynamic_PushElement((struct ListMenuItem){buffer, id});
 }

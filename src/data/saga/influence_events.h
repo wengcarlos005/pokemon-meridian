@@ -14,6 +14,7 @@ extern const u8 Saga_EventScript_PowerClearSkies[];
 extern const u8 Saga_EventScript_PowerWish[];
 extern const u8 Saga_EventScript_PowerAnomaly[];
 extern const u8 Saga_EventScript_MansionBeforeTheFire[];
+extern const u8 Saga_EventScript_LastDiary[];
 
 static const struct InfluencePower sPowers[] =
 {
@@ -101,6 +102,10 @@ static const struct Resonance sResonances[] =
         .species = SPECIES_JIRACHI, .level = 60,
         .text = COMPOUND_STRING("Brother and sister sing toward the\nwhite rock.\p"
                                 "A thousand years is long enough to\nsleep. Three small tags flutter.{PAUSE_UNTIL_PRESS}"),
+    },
+    [11] = {
+        AT(MAP_POKEMON_MANSION_3F), NEEDS1(MEW), .needsParty = TRUE,
+        .species = SPECIES_NONE, .script = Saga_EventScript_LastDiary,
     },
 };
 

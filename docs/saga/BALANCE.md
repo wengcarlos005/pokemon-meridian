@@ -1,0 +1,53 @@
+# Progressão, dificuldade e economia
+
+## Faixas de nível
+
+| Região | Faixa | | Região | Faixa |
+|---|---|---|---|---|
+| Kanto | 1–100 | | Kalos | 500–600 |
+| Johto | 100–200 | | Alola | 600–700 |
+| Hoenn | 200–300 | | Galar | 700–850 |
+| Sinnoh | 300–400 | | Paldea | 850–1050 |
+| Unova | 400–500 | | Pós-jogo | até 1250 |
+
+**Enquanto Johto não existe, Hoenn usa 100–200.** Basta mudar `SAGA_JOHTO_PLAYABLE` quando Johto ficar jogável.
+
+Os dados dos treinadores continuam escritos na escala 1–100; `src/saga_progression.c` converte. Os primeiros níveis de Kanto são iguais aos originais.
+
+## Experiência
+
+- Até o nível 40, curvas oficiais. Depois, o custo de cada nível cresce de forma linear, e não quadrática: subir do 700 ao 701 toma um número de batalhas parecido com o do 100 ao 101.
+- Quem está atrás do oponente alcança rápido: acima do nível 100, a diferença conta em dobro.
+- Quem está à frente ganha 4% a menos por 1% de vantagem, até um piso de 10%.
+
+Resultado de `balance_sim.py`, **sem contar Pokémon selvagens** nem rejogar batalhas (experiência média por espécie estimada):
+
+| Percurso | Campeão | Equipe ao chegar | Maior desvantagem |
+|---|---|---|---|
+| Kanto, todos os treinadores | 90 | 79 | 12% |
+| Kanto, metade deles | 90 | 73 | 19% |
+
+O simulador falha se for preciso repetir batalhas (mais de 30% abaixo) ou se não houver desafio (mais de 45% acima).
+
+## Oponentes
+
+- Treinadores acompanham 1/3 da vantagem da sua equipe, no máximo +6%. Nunca baixam de nível.
+- Dificuldade em `VAR_SAGA_DIFFICULTY`: Hard +5%, Easy −8%. **Ainda não há menu para escolher.**
+- A partir da segunda região, Pokémon de treinador que evoluem por nível aparecem evoluídos.
+- Os oito líderes de Kanto têm equipes com plano: Brock arma Stealth Rock, Erika e Blaine usam sol, Koga combina veneno com Venoshock, Sabrina usa telas e Trick Room, Giovanni usa areia.
+- Elite Four, Campeão e o rival nas fases finais usam a IA mais esperta e trocam de Pokémon.
+
+## Insígnias
+
+1. Liberam movimentos de campo (ordem própria em cada região).
+2. Definem até que nível de captura os Pokémon obedecem, na escala da região.
+3. Cada uma dá 2% de desconto nas lojas da região (16% com as oito).
+4. Permitem que certos lendários abram caminho uma insígnia antes.
+
+## Economia
+
+O dinheiro dos treinadores e a perda por derrota usam a escala 1–100, então os preços valem o mesmo em qualquer região. Usos e fontes novos: desejos de Jirachi, pesquisa de lendários e a Meridian Cup.
+
+## Pós-jogo
+
+A **Meridian Cup**, no navio, abre para o Campeão de Kanto: três batalhas sem descanso. Os rivais acompanham sua equipe e ficam 2% mais fortes a cada título, até 20%.

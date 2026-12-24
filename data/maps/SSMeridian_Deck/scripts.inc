@@ -102,11 +102,11 @@ SSMeridian_EventScript_Medic::
 	faceplayer
 	msgbox SSMeridian_Text_Medic, MSGBOX_DEFAULT
 	closemessage
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	special HealPlayerParty
 	playfanfare MUS_HEAL
 	waitfanfare
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	msgbox SSMeridian_Text_MedicDone, MSGBOX_DEFAULT
 	goto SSMeridian_EventScript_Release
 

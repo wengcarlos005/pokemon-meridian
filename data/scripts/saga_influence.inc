@@ -277,9 +277,9 @@ Saga_EventScript_MansionBeforeTheFire::
 	msgbox Saga_Text_Past1, MSGBOX_DEFAULT
 	closemessage
 	waitmoncry
-	fadescreen FADE_TO_WHITE
+	fadescreenswapbuffers FADE_TO_WHITE
 	delay 40
-	fadescreen FADE_FROM_WHITE
+	fadescreenswapbuffers FADE_FROM_WHITE
 	msgbox Saga_Text_Past2, MSGBOX_DEFAULT
 	message Saga_Text_PastQuestion
 	waitmessage
@@ -287,9 +287,9 @@ Saga_EventScript_MansionBeforeTheFire::
 	call_if_eq VAR_RESULT, 0, Saga_EventScript_PastTell
 	call_if_ne VAR_RESULT, 0, Saga_EventScript_PastSilent
 	closemessage
-	fadescreen FADE_TO_WHITE
+	fadescreenswapbuffers FADE_TO_WHITE
 	delay 40
-	fadescreen FADE_FROM_WHITE
+	fadescreenswapbuffers FADE_FROM_WHITE
 	msgbox Saga_Text_PastReturn, MSGBOX_DEFAULT
 	giveitem ITEM_BERSERK_GENE
 	goto_if_eq VAR_RESULT, FALSE, Saga_EventScript_Close
@@ -304,7 +304,32 @@ Saga_EventScript_PastSilent::
 	msgbox Saga_Text_PastKept, MSGBOX_DEFAULT
 	return
 
+@ ---------------------------------------------------------------- Mew: the last pages of the diaries
+Saga_EventScript_LastDiary::
+	copyvar VAR_0x8008, VAR_0x8004
+	playmoncry SPECIES_MEW, CRY_MODE_NORMAL
+	msgbox Saga_Text_Diary1, MSGBOX_DEFAULT
+	waitmoncry
+	msgbox Saga_Text_Diary2, MSGBOX_DEFAULT
+	giveitem ITEM_GOLD_BOTTLE_CAP
+	goto_if_eq VAR_RESULT, FALSE, Saga_EventScript_Close
+	copyvar VAR_0x8004, VAR_0x8008
+	callnative Saga_FinishResonance
+	goto Saga_EventScript_Close
+
 @ ---------------------------------------------------------------- text
+Saga_Text_Diary1:
+	.string "MEW floats up to a bookshelf and\n"
+	.string "blows on it. A page unburns itself.$"
+Saga_Text_Diary2:
+	.string "“SEPT. 2. We asked it for a child\n"
+	.string "stronger than any other.\p"
+	.string "“It gave us an eyelash, and looked at\n"
+	.string "us as if it was sorry for us.\p"
+	.string "“If MEWTWO ever reads this: you were\n"
+	.string "not made. You were given.”\p"
+	.string "Something golden was tucked between\n"
+	.string "the pages.$"
 Saga_Text_NewInfluence:
 	.string "The ANCHOR COMPASS turns on its own.\n"
 	.string "It has found a new north: {STR_VAR_1}!$"

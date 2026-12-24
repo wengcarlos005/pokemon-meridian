@@ -34,11 +34,11 @@ Saga_EventScript_VesperMtMoon::
 	closemessage
 	setflag FLAG_SAGA_VESPER_MT_MOON
 	setvar VAR_SAGA_CHAPTER, 2
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	setflag FLAG_SAGA_HIDE_VESPER_MT_MOON
 	setflag FLAG_SAGA_HIDE_LINDEN_PEWTER
 	removeobject LOCALID_ROUTE4_VESPER
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	fadedefaultbgm
 	releaseall
 	end
@@ -73,11 +73,11 @@ Saga_EventScript_VesperVermilion::
 	setflag FLAG_SAGA_VESPER_VERMILION
 	setflag FLAG_SAGA_SHIP_UNLOCKED
 	setvar VAR_SAGA_CHAPTER, 3
-	fadescreen FADE_TO_BLACK
+	fadescreenswapbuffers FADE_TO_BLACK
 	setflag FLAG_SAGA_HIDE_VESPER_VERMILION
 	removeobject LOCALID_VERMILION_VESPER
 	clearflag FLAG_SAGA_HIDE_MERIDIAN_SAILOR
-	fadescreen FADE_FROM_BLACK
+	fadescreenswapbuffers FADE_FROM_BLACK
 	fadedefaultbgm
 	msgbox Saga_Text_LindenHarbor, MSGBOX_DEFAULT
 	closemessage
