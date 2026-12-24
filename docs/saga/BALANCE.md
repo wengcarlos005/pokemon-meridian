@@ -32,7 +32,7 @@ O simulador falha se for preciso repetir batalhas (mais de 30% abaixo) ou se nã
 ## Oponentes
 
 - Treinadores acompanham 1/3 da vantagem da sua equipe, no máximo +6%. Nunca baixam de nível.
-- Dificuldade em `VAR_SAGA_DIFFICULTY`: Hard +5%, Easy −8%. **Ainda não há menu para escolher.**
+- Dificuldade na opção *Challenge* da Bússola, a qualquer momento: *Rough* +5%, *Gentle* −8%.
 - A partir da segunda região, Pokémon de treinador que evoluem por nível aparecem evoluídos.
 - Os oito líderes de Kanto têm equipes com plano: Brock arma Stealth Rock, Erika e Blaine usam sol, Koga combina veneno com Venoshock, Sabrina usa telas e Trick Room, Giovanni usa areia.
 - Elite Four, Campeão e o rival nas fases finais usam a IA mais esperta e trocam de Pokémon.

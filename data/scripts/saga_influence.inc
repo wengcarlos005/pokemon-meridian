@@ -34,11 +34,22 @@ Saga_EventScript_Compass::
 	callnative Saga_CountInfluences
 	message Saga_Text_CompassMenu
 	waitmessage
-	dynmultichoice 0, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, Saga_Text_OptListen, Saga_Text_OptPowers, Saga_Text_OptArchive, Saga_Text_OptExit
+	dynmultichoice 0, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, Saga_Text_OptListen, Saga_Text_OptPowers, Saga_Text_OptArchive, Saga_Text_OptChallenge, Saga_Text_OptExit
 	switch VAR_RESULT
 	case 0, Saga_EventScript_Listen
 	case 1, Saga_EventScript_Powers
 	case 2, Saga_EventScript_Archive
+	case 3, Saga_EventScript_Challenge
+	goto Saga_EventScript_Close
+
+Saga_EventScript_Challenge::
+	message Saga_Text_ChallengeAsk
+	waitmessage
+	dynmultichoice 0, 0, FALSE, 5, 1, DYN_MULTICHOICE_CB_NONE, Saga_Text_Easy, Saga_Text_Normal, Saga_Text_Hard
+	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, Saga_EventScript_Close
+	copyvar VAR_SAGA_DIFFICULTY, VAR_RESULT @ same order as enum DifficultyLevel
+	playse SE_PIN
+	msgbox Saga_Text_ChallengeSet, MSGBOX_DEFAULT
 	goto Saga_EventScript_Close
 
 Saga_EventScript_Listen::
@@ -354,6 +365,20 @@ Saga_Text_OptPowers:
 	.string "Powers$"
 Saga_Text_OptArchive:
 	.string "Archive$"
+Saga_Text_OptChallenge:
+	.string "Challenge$"
+Saga_Text_ChallengeAsk:
+	.string "How rough should the road be?\n"
+	.string "It changes the level of TRAINERS.$"
+Saga_Text_Easy:
+	.string "Gentle$"
+Saga_Text_Normal:
+	.string "Balanced$"
+Saga_Text_Hard:
+	.string "Rough$"
+Saga_Text_ChallengeSet:
+	.string "The needle settles. You can change\n"
+	.string "your mind at any time.$"
 Saga_Text_OptExit:
 	.string "Exit$"
 Saga_Text_NothingHere:

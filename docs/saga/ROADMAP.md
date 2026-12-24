@@ -10,7 +10,7 @@
 ## Próximo
 1. Jogar Kanto do início ao fim e corrigir o que o teste por roteiro não alcança.
 2. Tela de título e abertura próprias (ainda são as do FireRed).
-3. Menu de dificuldade ao começar o jogo.
+3. Escolha de dificuldade já ao começar o jogo (hoje fica na Bússola).
 4. Capítulos de Saffron e Cinnabar; adaptar os diálogos de Hoenn a quem chega como Campeão.
 5. Líderes de Hoenn com equipes estratégicas.
 6. Mudanças visíveis nas cidades conforme a coleção de lendários.
