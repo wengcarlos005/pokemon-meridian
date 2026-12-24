@@ -433,7 +433,7 @@
     {
       "id": "HEAL_LOCATION_JOHTO_SILVER_PATH",
       "map": "MAP_JOHTO_SILVER_PATH",
-      "x": 25,
+      "x": 23,
       "y": 12,
       "respawn_map": "MAP_JOHTO_SILVER_PATH_CENTER",
       "respawn_npc": "LOCALID_JOHTO_SILVER_PATH_NURSE"

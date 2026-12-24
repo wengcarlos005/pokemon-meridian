@@ -10,7 +10,7 @@ Johto_SilverPath_Bruno_EventScript_BRUNO::
 	setflag FLAG_SAGA_JOHTO_BEAT_BRUNO
 	msgbox Johto_SilverPath_Bruno_EventScript_BRUNO_After, MSGBOX_DEFAULT
 	closemessage
-	warp MAP_JOHTO_SILVER_PATH_KAREN, 7, 9
+	warp MAP_JOHTO_SILVER_PATH_KAREN, 6, 12
 	waitstate
 	release
 	end

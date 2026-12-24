@@ -1,38 +1,4 @@
-#!/usr/bin/env python3
-"""Pallet Town as a seaside village: lab on the lawn, two cottages, a lighthouse, a pier and a bay."""
-import sys
-from mapkit import *
-from models import *
-from build_general import GROUND
-
-OUT, R0, W0 = 1, 2, 7   # palette slots: outline, 5 roof, 5 wall, 2 glass, 2 wood
-def building_palette(roof, wall, glass=((62, 122, 170), (150, 214, 236)), wood=((110, 66, 48), (166, 106, 68))):
-    def ramp5(a, b): return [tuple(int(a[i]+(b[i]-a[i])*k/4) for i in range(3)) for k in range(5)]
-    r = ramp5(*roof)
-    return [(0, 0, 0), (40, 44, 66)] + [r[0], r[1], r[3], r[4], GROUND[14]] + ramp5(*wall) + list(glass) + list(wood)
-RAMPS = {0: [2, 2, 3, 3, 4, 4, 5], 1: [7, 8, 9, 10, 11, 11], 2: [12, 12, 13, 13], 3: [14, 14, 15, 15], 4: [7, 8, 9, 10], 5: [2, 4, 5]}
-
-def model(scene, w, h, oy, height, tiles=True):
-    m, s, c, sh = render(scene, w, h, 0, oy, height)
-    y, x = np.mgrid[0:h, 0:w]
-    lit = s
-    if tiles:  # roof tiles: a dark line under each course, joints half a tile apart
-        k = (y+2) % 5; s = np.where(m == 0, s - .13*(k == 4) + .07*(k == 0) - .10*((x + (y+2)//5 % 2*4) % 8 == 0)*(k != 4), s)
-    im = ramp(m, s, RAMPS, .2, .95)
-    if tiles: im = np.where((m == 0) & (im > 2) & (s < lit), im-1, im)
-    im = outline(im, OUT)
-    return np.where((im == 0) & (sh > .4) & (y > 40), 6, im)
-
-def door_frames(img, x, y, path, leaf_colours=(14, 15)):
-    """Door animation: the leaf slides into the wall. img[y:y+16, x:x+16] is the closed door."""
-    out = np.zeros((48, 16), 'uint8'); d = img[y:y+16, x:x+16]
-    leaf = np.isin(d, leaf_colours); cols = np.where(leaf.any(0))[0]
-    for f, k in enumerate((3, 7, 12)):
-        o = d.copy(); o[leaf] = 1; keep = max(0, len(cols)-k)
-        for i in range(keep): o[:, cols[i]] = np.where(leaf[:, cols[i]], d[:, cols[min(i+k, len(cols)-1)]], o[:, cols[i]])
-        out[f*16:f*16+16] = o
-    im = Image.fromarray(out, 'P'); im.putpalette([v for i in range(16) for v in (i*17,)*3]); im.save(os.path.join(ROOT, path), bits=4)
-
+"""Blueprints of Pallet Town and Route 1. Letters A C H L mark where buildings go."""
 PALLET = '''
 TTTTTTssTTTTTTTTTTTTTTTT
 TTTTTTssTTTTTTTTTTTTTTTT

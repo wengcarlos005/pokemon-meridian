@@ -9,7 +9,7 @@
 
 // Raise it in every release that changes the shape of a map. A save made with other maps opens at
 // the last place that healed the player, never inside a wall. Everything else in it is kept.
-#define SAGA_MAP_REVISION           1
+#define SAGA_MAP_REVISION           2
 
 // Save layout shared by every episode; checked in src/saga_episode.c.
 #define SAGA_SIZE_SAVEBLOCK1        14408

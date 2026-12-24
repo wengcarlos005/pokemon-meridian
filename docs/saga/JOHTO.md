@@ -15,10 +15,15 @@ Terceira região do episódio 1, níveis 200–300. O Capitão do S.S. Meridian 
 | `tools/saga/art/johto_data.py` | mapas, textos, equipes, encontros |
 | `tools/saga/art/kanto_data.py` | cidades de Kanto redesenhadas (hoje, Viridian) |
 | `tools/saga/art/pallet.py` | Pallet Town e Rota 1 |
-| `tools/saga/art/models.py` | prédios, rochas e pilares em 3D |
+| `tools/saga/art/original.py` | prédios, montanhas e portas, recortados dos mapas originais de FireRed e Emerald da base |
+| `tools/saga/art/halls.py` | ginásios, torres e Liga, montados com salas originais |
 
 Rode `python3 tools/saga/art/johto.py [pasta das prévias]` e depois `make`. O gerador percorre cada mapa a pé e só grava se todas as saídas, portas, pessoas e itens forem alcançáveis.
 Não edite à mão os arquivos `Johto_*`, `data/scripts/johto.inc` nem os trechos entre `Johto begin` e `Johto end`.
+
+Toda a arte dos mapas vem da própria base, sem cor nem desenho alterado; só a disposição é nossa. O escurecimento por hora do dia (`OW_ENABLE_DNS`) fica desligado para manter as cores originais.
+
+Cada conjunto de peças comporta cinco paletas de prédios: `SETS`, em `johto.py`, diz qual conjunto cada cidade usa.
 
 Um mapa visto a partir do vizinho é desenhado com o conjunto de peças do vizinho. Por isso o que fica junto a uma saída para um mapa antigo é copiado para o conjunto comum (`share()`), e nenhum prédio pode ficar ali.
 

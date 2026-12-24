@@ -419,8 +419,8 @@ const u16 gMetatileAttributes_JohtoB[] = INCBIN_U16("data/tilesets/secondary/joh
 const u16 gMetatiles_JohtoC[] = INCBIN_U16("data/tilesets/secondary/johto_c_frlg/metatiles.bin");
 const u16 gMetatileAttributes_JohtoC[] = INCBIN_U16("data/tilesets/secondary/johto_c_frlg/metatile_attributes.bin");
 
-const u16 gMetatiles_JohtoHallA[] = INCBIN_U16("data/tilesets/secondary/johto_hall_a_frlg/metatiles.bin");
-const u16 gMetatileAttributes_JohtoHallA[] = INCBIN_U16("data/tilesets/secondary/johto_hall_a_frlg/metatile_attributes.bin");
+const u16 gMetatiles_JohtoD[] = INCBIN_U16("data/tilesets/secondary/johto_d_frlg/metatiles.bin");
+const u16 gMetatileAttributes_JohtoD[] = INCBIN_U16("data/tilesets/secondary/johto_d_frlg/metatile_attributes.bin");
 
-const u16 gMetatiles_JohtoHallB[] = INCBIN_U16("data/tilesets/secondary/johto_hall_b_frlg/metatiles.bin");
-const u16 gMetatileAttributes_JohtoHallB[] = INCBIN_U16("data/tilesets/secondary/johto_hall_b_frlg/metatile_attributes.bin");
+const u16 gMetatiles_JohtoE[] = INCBIN_U16("data/tilesets/secondary/johto_e_frlg/metatiles.bin");
+const u16 gMetatileAttributes_JohtoE[] = INCBIN_U16("data/tilesets/secondary/johto_e_frlg/metatile_attributes.bin");

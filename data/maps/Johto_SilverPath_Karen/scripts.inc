@@ -10,7 +10,7 @@ Johto_SilverPath_Karen_EventScript_KAREN::
 	setflag FLAG_SAGA_JOHTO_BEAT_KAREN
 	msgbox Johto_SilverPath_Karen_EventScript_KAREN_After, MSGBOX_DEFAULT
 	closemessage
-	warp MAP_JOHTO_SILVER_PATH_LANCE, 7, 9
+	warp MAP_JOHTO_SILVER_PATH_LANCE, 6, 15
 	waitstate
 	release
 	end

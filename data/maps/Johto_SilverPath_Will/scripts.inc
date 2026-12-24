@@ -12,7 +12,7 @@ Johto_SilverPath_Will_EventScript_WILL::
 	setflag FLAG_SAGA_JOHTO_BEAT_WILL
 	msgbox Johto_SilverPath_Will_EventScript_WILL_After, MSGBOX_DEFAULT
 	closemessage
-	warp MAP_JOHTO_SILVER_PATH_KOGA, 7, 9
+	warp MAP_JOHTO_SILVER_PATH_KOGA, 7, 15
 	waitstate
 	release
 	end

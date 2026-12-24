@@ -1,33 +1,43 @@
 """Builds maps from text blueprints. Terrain borders are worked out quarter tile by quarter tile, and every new
 combination is appended to the map's secondary tileset, so existing metatile ids never move."""
-import collections, json, os, struct
+import json, os, struct, subprocess
 import numpy as np
 from PIL import Image
-from build_general import ROOT, base, read_pal, write_pal, recolour
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../../..'))
+BASE = 'expansion-1.18.0'    # branch with the untouched base project
+
+def base(path): return subprocess.check_output(['git', '-C', ROOT, 'show', f'{BASE}:{path}'])
+def write_pal(path, pal):
+    with open(os.path.join(ROOT, path), 'w', newline='') as f:
+        f.write('JASC-PAL\r\n0100\r\n16\r\n' + ''.join('%d %d %d\r\n' % tuple(c) for c in pal))
 
 NP, NT = 640, 640            # metatiles / tiles in the primary set
 BEHAVIOUR_WARP_DOOR = 0x69
 # terrain on grass or water: rows of 3 (top-left .. bottom-right), then inner corners NW NE SW SE
 SAND = dict(grass=(211, 212, 213, 219, 220, 221, 227, 228, 229), grass_in=(258, 259, 260, 261),
             water=(268, 269, 270, 276, 277, 278, 284, 285, 286), water_in=(293, 294, 301, 302))
-WATER = dict(grass=(290, 291, 292, 298, 299, 300, 298, 299, 300), grass_in=(299, 299, 299, 299))
+WATER = dict(grass=(290, 291, 292, 298, 299, 300, 298, 299, 300), grass_in=(305, 304, 299, 299))
+POND = dict(grass=(421, 422, 423, 429, 430, 431, 429, 430, 431), grass_in=(430, 430, 430, 430))
 MOWED = dict(grass=(189, 190, 191, 197, 198, 199, 205, 206, 206), grass_in=(195, 196, 203, 204))
 STONE = dict(grass=(357, 358, 359, 365, 366, 367, 373, 374, 375), grass_in=(413, 414, 405, 406))
 
 
 class Tileset:
-    def __init__(self, name):
-        self.name = name; self.dir = f'data/tilesets/secondary/{name}/'
-        import io
-        im = Image.open(io.BytesIO(base(self.dir+'tiles.png'))); a = np.array(im).astype(int)
-        self.im = im; w = a.shape[1]//8
-        self.tiles = [a[i//w*8:i//w*8+8, i % w*8:i % w*8+8] for i in range(w*(a.shape[0]//8))]
-        self.meta = [list(m) for m in struct.iter_unpack('<8H', base(self.dir+'metatiles.bin'))]
-        self.attr = list(struct.unpack(f'<{len(self.meta)}I', base(self.dir+'metatile_attributes.bin')))
-        with open(os.path.join(ROOT, 'data/tilesets/primary/general_frlg/metatiles.bin'), 'rb') as f: self.pmeta = [list(m) for m in struct.iter_unpack('<8H', f.read())]
+    """A secondary set that starts empty and grows as maps ask for metatiles. Palettes 7 to 11 are handed out on demand."""
+    def __init__(self, name, palettes):
+        self.name = name; self.dir = f'data/tilesets/secondary/{name}/'; os.makedirs(os.path.join(ROOT, self.dir, 'palettes'), exist_ok=True)
+        self.tiles = [np.zeros((8, 8), int)]; self.meta = [[0]*8]; self.attr = [0]
+        self.pmeta = [list(m) for m in struct.iter_unpack('<8H', base('data/tilesets/primary/general_frlg/metatiles.bin'))]
         self.pattr = list(struct.unpack('<640I', base('data/tilesets/primary/general_frlg/metatile_attributes.bin')))
-        self.pal = {i: [recolour(c) for c in read_pal(f'{self.dir}palettes/{i:02}.pal')] for i in range(7, 13)}
-        self.seen = {t.tobytes(): i for i, t in enumerate(self.tiles)}; self.made = {}
+        self.pal = dict(palettes); self.origin = {}; self.seen = {self.tiles[0].tobytes(): 0}; self.made = {}; self.stock = {}
+
+    def colours(self, pal, origin):
+        """Slot of a palette, added if the set does not have it yet."""
+        for i, p in self.pal.items():
+            if p == pal: self.origin.setdefault(origin, i); return i
+        i = next((i for i in range(7, 13) if i not in self.pal), None); assert i, 'no palette left'
+        self.pal[i] = pal; self.origin[origin] = i; return i
 
     def tile(self, a):
         """Tile entry (id and flips) for an 8x8 index image, reusing equal or mirrored tiles."""
@@ -37,6 +47,14 @@ class Tileset:
         assert len(self.tiles) < 384, 'secondary tileset is full'
         self.tiles.append(a.copy()); self.seen[a.tobytes()] = len(self.tiles)-1
         return len(self.tiles)-1+NT
+
+    def opaque(self, e):
+        n = e & 1023
+        if n >= NT: return bool(self.tiles[n-NT].all())
+        if not hasattr(Tileset, 'shared'):
+            import io
+            Tileset.shared = np.array(Image.open(io.BytesIO(base('data/tilesets/primary/general_frlg/tiles.png')))) & 15
+        return bool(Tileset.shared[n//16*8:n//16*8+8, n % 16*8:n % 16*8+8].all())
 
     def entry(self, n): return (self.pmeta[n], self.pattr[n]) if n < NP else (self.meta[n-NP], self.attr[n-NP])
 
@@ -49,28 +67,14 @@ class Tileset:
             assert len(self.meta) <= 384
         return self.made[k]
 
-    def picture(self, img, pal, under, attr=lambda x, y: None, top=lambda x, y: False):
-        """Cuts an index image into metatiles over the metatile `under`. top(x, y): drawn over the player."""
-        h, w = img.shape[0]//16, img.shape[1]//16; out = np.zeros((h, w), int)
-        ground, gattr = self.entry(under)
-        for y in range(h):
-            for x in range(w):
-                q = [img[y*16+j*8:y*16+j*8+8, x*16+i*8:x*16+i*8+8] for j in (0, 1) for i in (0, 1)]
-                e = [(self.tile(t) | pal << 12) if t.any() else 0 for t in q]
-                a = attr(x, y)
-                if not any(e): out[y, x] = under; continue
-                over = top(x, y)
-                out[y, x] = self.add(ground[:4]+e, (0 if over else 0x20000000) | (a or 0))
-        return out
-
     def save(self):
         n = len(self.tiles); h = (n+15)//16*8; a = np.zeros((h, 128), 'uint8')
         for i, t in enumerate(self.tiles): a[i//16*8:i//16*8+8, i % 16*8:i % 16*8+8] = t
-        im = Image.fromarray(a, 'P'); im.putpalette(self.im.getpalette() or [v for i in range(16) for v in (i*17,)*3])
+        im = Image.fromarray(a, 'P'); im.putpalette([v for i in range(16) for v in (i*17,)*3])
         d = os.path.join(ROOT, self.dir); im.save(d+'tiles.png', bits=4)
         with open(d+'metatiles.bin', 'wb') as f: f.write(b''.join(struct.pack('<8H', *m) for m in self.meta))
         with open(d+'metatile_attributes.bin', 'wb') as f: f.write(struct.pack(f'<{len(self.attr)}I', *self.attr))
-        for i, p in self.pal.items(): write_pal(f'{self.dir}palettes/{i:02}.pal', p)
+        for i in range(16): write_pal(f'{self.dir}palettes/{i:02}.pal', self.pal.get(i, [(0, 0, 0)]*16))
         print(self.name, len(self.tiles), 'tiles', len(self.meta), 'metatiles')
 
 
@@ -88,7 +92,7 @@ class Map:
 
     def blob(self, x, y, me, sets):
         """Each quarter takes its look from its own two neighbours and the diagonal between them."""
-        q = []
+        q, top = [], []
         side = lambda dx, dy: self.kind(self.at(x+dx, y+dy))
         def other(k): return k != me and (k in sets) and k
         for j, dy in ((0, -1), (1, 1)):
@@ -96,19 +100,33 @@ class Map:
                 v, h, d = other(side(0, dy)), other(side(dx, 0)), other(side(dx, dy))
                 k = v or h or d or next(iter(sets)); s = sets[k]
                 n = s[k][(j*2 if v else 1)*3 + (i*2 if h else 1)] if v or h or not d else s[k+'_in'][j*2+i]
-                q.append(self.ts.entry(n)[0][j*2+i])
-                if self.ts.entry(n)[0][4+j*2+i]: q[-1] = self.ts.entry(n)[0][j*2+i]
-        return q
+                e = self.ts.entry(n)[0]; q.append(e[j*2+i]); top.append(e[4+j*2+i])
+        return q+top
+
+    def ponds(self):
+        """Water that touches neither a beach, a pier nor the edge of the map."""
+        out, seen = set(), set()
+        for y in range(self.h):
+            for x in range(self.w):
+                if self.rows[y][x] != 'w' or (x, y) in seen: continue
+                body, todo, sea = {(x, y)}, [(x, y)], False
+                while todo:
+                    a, b = todo.pop(); sea |= a in (0, self.w-1) or b in (0, self.h-1)
+                    for c, d in ((a+1, b), (a-1, b), (a, b+1), (a, b-1)):
+                        k = self.at(c, d); sea |= k in 's='
+                        if k == 'w' and 0 <= c < self.w and 0 <= d < self.h and (c, d) not in body: body.add((c, d)); todo.append((c, d))
+                seen |= body; out |= set() if sea else body
+        return out
 
     def terrain(self):
-        ts = self.ts
+        ts = self.ts; calm = self.ponds()
         for y in range(self.h):
             for x in range(self.w):
                 c = self.at(x, y); k = self.kind(c); n, col, el = 1, 0, 3
-                if k == 'sand': n = ts.add(self.blob(x, y, 'sand', {'grass': SAND, 'water': SAND})+[0]*4, 0x21)
-                elif k == 'mowed': n = ts.add(self.blob(x, y, 'mowed', {'grass': MOWED})+[0]*4, 0)
-                elif k == 'stone': n = ts.add(self.blob(x, y, 'stone', {'grass': STONE})+[0]*4, 0)
-                elif k == 'water': n, el = ts.add(self.blob(x, y, 'water', {'grass': WATER})+[0]*4, 0x22000415 & 0xffffffff), 1
+                if k == 'sand': n = ts.add(self.blob(x, y, 'sand', {'grass': SAND, 'water': SAND}), 0x21)
+                elif k == 'mowed': n = ts.add(self.blob(x, y, 'mowed', {'grass': MOWED}), 0)
+                elif k == 'stone': n = ts.add(self.blob(x, y, 'stone', {'grass': STONE}), 0)
+                elif k == 'water': n, el = ts.add(self.blob(x, y, 'water', {'grass': POND if (x, y) in calm else WATER}), 0x22000410 if (x, y) in calm else 0x22000415), 1
                 elif k == 'pier': n = 445 if self.at(x-1, y) != '=' else 447 if self.at(x+1, y) != '=' else 446
                 elif c == 'T':  # two columns; the upper cell of the pair is the middle of the tree, the lower its foot
                     run = 0
@@ -131,7 +149,8 @@ class Map:
                 if c != 'T' and self.at(x, y+1) == 'T' and y+1 < self.h:  # the tip of the tree below reaches this cell
                     tip = ts.pmeta[14 if self.left(x, y+1) else 15][4:]
                     e, a = ts.entry(n)
-                    if not any(e[4:]): n = ts.add(e[:4]+tip, a & ~0x60000000)
+                    low = [v if t and v and ts.opaque(v) else b for b, v, t in zip(e[:4], e[4:], tip)]  # a border tile that hides its ground can be the ground
+                    n = ts.add(low+[t or v for t, v in zip(tip, e[4:])], a & ~0x60000000)
                 self.id[y, x], self.col[y, x], self.el[y, x] = n, col, el
 
     def origin(self, x, y):
@@ -173,7 +192,7 @@ class Map:
         ts = self.ts; prim = np.array(Image.open(os.path.join(ROOT, 'data/tilesets/primary/general_frlg/tiles.png'))).astype(int)
         def pal(f): 
             v = open(os.path.join(ROOT, f)).read().split()[3:]; return np.array(list(map(int, v[:48]))).reshape(16, 3)
-        P = {i: pal(f'data/tilesets/primary/general_frlg/palettes/{i:02}.pal') for i in range(7)}; P.update({i: np.array(p) for i, p in ts.pal.items()})
+        P = {i: pal(f'data/tilesets/primary/general_frlg/palettes/{i:02}.pal') for i in range(7)}; P.update({i: np.zeros((16, 3), int) for i in range(7, 13)}); P.update({i: np.array(p) for i, p in ts.pal.items()})
         o = np.zeros((self.h*16, self.w*16, 3), 'uint8')
         for y in range(self.h):
             for x in range(self.w):

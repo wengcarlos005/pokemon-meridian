@@ -4,8 +4,8 @@ Every map is walked before it is written: ports, doors, people and items must al
 import copy, json, os, re, sys
 from mapkit import *
 import mapkit
-from models import *
-from pallet import building_palette, model, door_frames
+from original import BUILDINGS, building, borrow, cliffs, size, source, door_table
+from halls import HALLS
 from johto_data import *
 from kanto_data import KANTO
 
@@ -19,48 +19,11 @@ def write(path, text):
 def read(path):
     with open(p(path), encoding='utf-8') as f: return f.read()
 
-class NewTileset(Tileset):
-    """A secondary set that starts empty."""
-    def __init__(self, name, palettes):
-        self.name = name; self.dir = f'data/tilesets/secondary/{name}/'; os.makedirs(p(self.dir, 'palettes'), exist_ok=True)
-        self.im = Image.new('P', (8, 8)); self.im.putpalette([v for i in range(16) for v in (i*17,)*3])
-        self.tiles = [np.zeros((8, 8), int)]; self.meta = [[0]*8]; self.attr = [0]
-        self.pmeta = [list(m) for m in struct.iter_unpack('<8H', base('data/tilesets/primary/general_frlg/metatiles.bin'))]  # as it was before share()
-        self.pattr = list(struct.unpack('<640I', base('data/tilesets/primary/general_frlg/metatile_attributes.bin')))
-        self.pal = palettes; self.seen = {self.tiles[0].tobytes(): 0}; self.made = {}; self.stock = {}
-        for i in list(range(7))+[13, 14, 15]: write_pal(f'{self.dir}palettes/{i:02}.pal', [(0, 0, 0)]*16)
+CLIFF_PAL = 1  # the shared palette that draws the cliffs
 
-RED, TEAL, VIOLET, BLUE, GOLD, STONEC = ((128, 44, 52), (250, 142, 104)), ((32, 86, 104), (110, 204, 196)), ((66, 60, 118), (150, 150, 224)), ((30, 60, 128), (112, 170, 244)), ((112, 72, 36), (250, 206, 110)), ((84, 66, 74), (206, 176, 148))
-IVORY, CREAM = ((120, 118, 142), (252, 246, 232)), ((132, 122, 134), (255, 244, 214))
-TOWN_PALS = {7: building_palette(RED, IVORY), 8: building_palette(TEAL, CREAM), 9: building_palette(((132, 28, 48), (246, 92, 92)), IVORY),
-             10: building_palette(((52, 96, 156), (190, 230, 252)), IVORY), 11: building_palette(GOLD, ((104, 98, 128), (240, 234, 226))), 12: building_palette(STONEC, CREAM)}
-TOWN_PALS[10][2:6] = building_palette(BLUE, IVORY)[2:6]
-KINDS = {'cottage': (cottage, 80, 80, 2, 4, 60, (14, 15)), 'center': (center, 80, 80, 2, 4, 60, (12, 13)), 'mart': (mart, 80, 80, 2, 4, 60, (12, 13)), 'gym': (gym, 112, 96, 3, 5, 62, (14, 15)),
-         'pagoda': (pagoda, 80, 144, 2, 8, 112, (14, 15)), 'tower': (tower, 80, 144, 2, 8, 116, (12, 13)), 'lab': (lab, 112, 80, 3, 4, 62, (14, 15)), 'lighthouse': (lighthouse, 48, 96, 1, 5, 84, ())}
-IMAGES = {}
-
-def cached(key, make):
-    import hashlib, tempfile
-    src = b''.join(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f), 'rb').read() for f in ('models.py', 'render3d.py', 'pallet.py'))
-    f = os.path.join(tempfile.gettempdir(), f'saga_{key}_{hashlib.sha1(src).hexdigest()[:12]}.npy')
-    if not os.path.exists(f): np.save(f, make())
-    return np.load(f)
-ONLY = dict(A=('lab', 'lighthouse'), B=('pagoda',), C=('tower',))
-def image(kind):
-    if kind not in IMAGES:
-        f, w, h, dx, dy, top, leaf = KINDS[kind]; off = 0 if kind == 'lighthouse' else h-80+7 if kind not in ('gym',) else 23
-        IMAGES[kind] = cached(kind, lambda: model(lambda q: f((q[0], q[1], q[2]-off)), w, h, 0, top+4, kind == 'cottage'))
-        if leaf:
-            import pallet
-            door_frames(IMAGES[kind], dx*16, dy*16, f'graphics/door_anims/johto_{kind}.png', leaf)
-    return IMAGES[kind]
-
-def stock(ts, kind, pal):
-    if (kind, pal) not in ts.stock:
-        _, w, h, dx, dy, _, leaf = KINDS[kind]; ids = ts.picture(image(kind), pal, 1, top=lambda i, j: j == 0)
-        if leaf: ts.attr[ids[dy, dx]-NP] = 0x20000000 | BEHAVIOUR_WARP_DOOR
-        ts.stock[kind, pal] = ids
-    return ts.stock[kind, pal]
+def stock(ts, kind):
+    if kind not in ts.stock: ts.stock[kind] = building(ts, kind)
+    return ts.stock[kind]
 
 class JMap(Map):
     def __init__(self, ts, spec, seed):
@@ -69,7 +32,10 @@ class JMap(Map):
         for r in spec['open']: rect('.', *r)
         for k, c in (('trees', 'T'), ('rocks', 'R'), ('ice', 'I')):
             for r in spec.get(k, ()): assert not any(v % 2 for v in r), r; rect(c, *r)
-        for c, *r in spec['rect']: rect(c, *r)
+        for c, *r in spec['rect']:
+            if c == 'f':  # flowers grow two by two, not in rows
+                x0, y0, x1, y1 = r; y, x = np.mgrid[y0:y1, x0:x1]; g[y0:y1, x0:x1][(x+y) % 2 == 0] = 'f'
+            else: rect(c, *r)
         self.walk = []
         for c, pts in spec['path']:
             for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
@@ -77,84 +43,33 @@ class JMap(Map):
                 if x1 >= w-1 or x0 >= w-1: e = w
                 rect(c, a, b, min(e, w), min(f, h)); self.walk.append(((x0, y0), (x1, y1)))
         self.build = [b for b in spec.get('build', ())]
-        for kind, pal, x, y, dest in self.build+[(k, pl, x, y+KINDS[k][2]//16, None) for k, pl, x, y in spec.get('prop', ())]:
-            _, iw, ih, dx, dy, *_ = KINDS[kind]; a = (g[y-ih//16:y, x-dx:x-dx+iw//16])
-            assert a.shape == (ih//16, iw//16) and (a == '.').all(), (spec['sec'], kind, x, y, a)
+        for kind, x, y, dest in self.build+[(*b, None) for b in spec.get('prop', ())]:
+            iw, ih = size(kind); dx = BUILDINGS[kind][0] or 0; a = g[y-ih:y, x-dx:x-dx+iw]
+            assert a.shape == (ih, iw) and np.isin(a, ('.', 'f')).all(), (spec['sec'], kind, x, y, a)
+            a[...] = '.'
         self.grid = g; self.rocks = np.isin(g, ('R', 'I')); rows = [''.join('.' if c in 'RI' else c for c in r) for r in g]
         super().__init__(ts, rows, seed); self.paint_rocks()
 
     def finish(self, ts):
         self.ts = ts; self.doors = {}
-        for kind, pal, x, y, dest in self.build: self.place(kind, pal, x, y, dest)
-        for kind, pal, x, y in self.spec.get('prop', ()): self.place(kind, pal, x, y+KINDS[kind][2]//16, None)
+        for b in self.build+[(*b, None) for b in self.spec.get('prop', ())]: self.place(*b)
 
-    def place(self, kind, pal, x, y, dest):
-        img = image(kind); _, w, h, dx, dy, _, leaf = KINDS[kind]; ts = self.ts
-        ids = stock(ts, kind, pal); body = lambda i, j: j > 0 and np.isin(img[j*16:j*16+16, i*16:i*16+16], (0, 6), invert=True).sum() > 30
-        self.stamp(ids, x-dx, y-h//16, solid=body)
-        if dest is not None: self.doors[dest] = (x, y-1)
+    def place(self, kind, x, y, dest):
+        """Puts a building with its door in column x; y is the first row below it."""
+        ids, col, el, _ = stock(self.ts, kind); dx, dy = BUILDINGS[kind][:2]; h, w = ids.shape; s = np.s_[y-h:y, x-(dx or 0):x-(dx or 0)+w]
+        self.id[s], self.col[s], self.el[s] = ids, col, el
+        if dest is not None: self.doors[dest] = (x, y-h+dy)
 
     def paint_rocks(self):
-        rock = cached('crag', lambda: model(crag, 32, 48, 0, 40, False)); canvas = {}
-        for y in range(self.h):
-            for x in range(0, self.w, 2):
-                c = self.grid[y, x]
-                if c in 'RI' and y % 2 == 0: 
-                    pal = 12 if c == 'R' else 10; k = canvas.setdefault(pal, np.zeros((self.h*16+32, self.w*16), int))
-                    part = k[y*16:y*16+48, x*16:x*16+32]; part[...] = np.where((rock > 0) & (rock != 6), rock, part)
-        for pal, k in canvas.items():
-            k = k[16:]
-            for y in range(self.h):
-                for x in range(self.w):
-                    cell = k[y*16:y*16+16, x*16:x*16+16]; solid = self.rocks[y, x]
-                    if not cell.any(): continue
-                    g, a = self.ts.entry(int(self.id[y, x]))
-                    if any(g[4:]): continue
-                    q = [cell[j*8:j*8+8, i*8:i*8+8] for j in (0, 1) for i in (0, 1)]
-                    e = [(self.ts.tile(t) | pal << 12) if t.any() else 0 for t in q]
-                    self.id[y, x] = self.ts.add((self.ts.entry(1)[0][:4] if solid else g[:4])+e, 0x20000000 if solid else a & ~0x60000000)
+        for y, x in zip(*np.nonzero(self.rocks)):
+            if not hasattr(self, 'cliff'): self.cliff = cliffs(self.rocks)
+            n = int(self.cliff[y, x])
+            if self.grid[y, x] == 'I':
+                e, a = self.ts.entry(n); n = self.ts.add([v & 0xFFF | ICE << 12 if v >> 12 == CLIFF_PAL else v for v in e], a)
+            self.id[y, x] = n
         self.col[self.rocks] = 1; self.el[self.rocks] = 0
-
-THEMES = {'sky': (((44, 84, 140), (158, 214, 246)), ((150, 160, 186), (246, 250, 255))), 'leaf': (((30, 84, 60), (128, 200, 108)), ((128, 140, 108), (240, 240, 206))), 'rose': (((136, 52, 92), (250, 160, 186)), ((168, 140, 158), (255, 242, 242))),
-          'dusk': (((52, 34, 92), (156, 116, 210)), ((92, 84, 124), (206, 196, 226))), 'sea': (((28, 74, 110), (96, 178, 200)), ((156, 132, 106), (250, 228, 182))), 'steel': (((62, 70, 92), (164, 178, 198)), ((118, 126, 146), (230, 236, 242))),
-          'ice': (((58, 110, 168), (196, 236, 252)), ((144, 176, 210), (244, 252, 255))), 'dragon': (((104, 30, 44), (220, 92, 72)), ((92, 84, 104), (200, 190, 196))), 'gold': (((118, 74, 30), (246, 202, 98)), ((144, 108, 84), (244, 216, 168)))}
-class Hall(Map):
-    def __init__(self, ts, plan, pal, seed=1):
-        body = plan.split('|'); assert len({len(b) for b in body}) == 1, plan
-        rows = ['#'*15, 'W'*15]+['#'+b+'#' for b in body]+['#......c......#', '#......D......#']
-        self.pal = pal; super().__init__(ts, rows, seed)
-    def tilepic(self, a): return [self.ts.tile(a[j*8:j*8+8, i*8:i*8+8]) | self.pal << 12 for j in (0, 1) for i in (0, 1)]
-    def terrain(self):
-        floor = np.full((16, 16), 10); floor[0, :] = floor[:, 0] = 11; floor[15, :] = floor[:, 15] = 9; floor[2:4, 2:4] = 11
-        shade = floor.copy(); shade[:5] = np.where(shade[:5] > 8, shade[:5]-1, 8)
-        cap = np.full((16, 16), 4); cap[0, :] = 5; cap[14:, :] = 3; face = np.full((16, 16), 3); face[0:2] = 1; face[2:4] = 5; face[11:14] = 2; face[14:] = 1; face[5:10, 7:9] = 4
-        def carpet(l, r):
-            a = np.full((16, 16), 4)
-            if l: a[:, 0] = 1; a[:, 1:3] = 5
-            if r: a[:, 15] = 1; a[:, 13:15] = 5
-            return a
-        mat = floor.copy(); mat[2:14, 1:15] = 3; mat[3:13, 2:14] = 5
-        for k in range(5): mat[5+k, 3+k:13-k] = 2
-        obj = {c: cached(f.__name__, lambda: model(f, 16, 32, 0, 30, False)) for c, f in (('P', pillar), ('C', crystal), ('O', orb))}
-        under = np.zeros((self.h, self.w), object); ts = self.ts
-        for y in range(self.h):
-            for x in range(self.w):
-                c = self.rows[y][x]; self.el[y, x] = 3
-                if c == '#': pic = cap
-                elif c == 'W': pic = face if 0 < x < 14 else cap
-                elif c == 'D': pic = mat
-                elif c == 'c': pic = carpet(self.at(x-1, y) != 'c', self.at(x+1, y) != 'c')
-                else: pic = shade if self.rows[y-1][x] == 'W' else floor
-                self.col[y, x] = c in '#WPCO'
-                if self.col[y, x]: self.el[y, x] = 0
-                over = [0]*4; attr = 0
-                here = obj.get(c); below = obj.get(self.rows[y+1][x]) if y+1 < self.h else None
-                canvas = np.zeros((16, 16), int)
-                if here is not None: canvas = here[16:].copy(); attr = 0x20000000
-                if below is not None: up = below[:16]; canvas = np.where((up > 0) & (up != 6), up, canvas)
-                if canvas.any(): over = [(v if canvas[(i//2)*8:(i//2)*8+8, (i % 2)*8:(i % 2)*8+8].any() else 0) for i, v in enumerate(self.tilepic(canvas))]
-                if c == 'D': attr = 0x65
-                self.id[y, x] = ts.add(self.tilepic(pic)+over, attr)
+ICE = 12
+ICE_COLOURS = [(238, 238, 246), (205, 230, 238), (180, 205, 238), (123, 180, 230), (90, 156, 197), (74, 115, 172)]  # Seafoam Islands
 
 # ---------------------------------------------------------------- writing the game's files
 def obj(gfx, x, y, script, flag='0', move='MOVEMENT_TYPE_FACE_DOWN', sight=0, local=None):
@@ -197,10 +112,10 @@ def interior(key, layout, exits, town, sec, music, people):
     d = header(key, layout, sec, music, 'INDOOR'); i = [k for k in done[town].doors].index(key.split('_', 1)[1])
     d['warp_events'] = [warp(x, y, CONST(town), i, 3) for x, y in exits]; d['object_events'] = people; maps[key] = d
 
-def redraw(kanto, town, preview):
+def redraw(kanto, preview):
     """New shapes for existing maps: moves their events to the places listed in kanto_data.py."""
     for k, m in kanto.items():
-        v = KANTO[k]; m.set = 'A'; m.finish(town); f = f'data/maps/{k}/map.json'; d = json.loads(read(f))
+        v = KANTO[k]; f = f'data/maps/{k}/map.json'; d = json.loads(read(f))
         for n, (x, y) in m.doors.items(): d['warp_events'][n].update(x=int(x), y=int(y))
         for kind in ('object_events', 'coord_events', 'bg_events'):
             assert len(d[kind]) == len(v[kind]), (k, kind)
@@ -220,7 +135,7 @@ emit_redraw = []
 
 def edge(m, s): return m.id[dict(N=np.s_[:7], S=np.s_[-7:], W=np.s_[:, :8], E=np.s_[:, -8:])[s]]
 
-def share(maps, ts):
+def share(maps):
     """A map seen from a neighbour is drawn with the neighbour's secondary set, so what lies near such an edge moves to free places
     of the primary set, which both load."""
     G = 'data/tilesets/primary/general_frlg/'; meta = [list(m) for m in struct.iter_unpack('<8H', base(G+'metatiles.bin'))]; attr = list(struct.unpack('<640I', base(G+'metatile_attributes.bin')))
@@ -239,7 +154,7 @@ def share(maps, ts):
         for s in sides: near |= dict(N=y < 7, S=y >= m.h-7, W=x < 8, E=x >= m.w-8)[s]
         for n in np.unique(m.id[near & (m.id >= NP)]):
             if n in moved: continue
-            e, a = ts.entry(int(n)); assert all((t & 1023) < 640 and t >> 12 < 7 for t in e), ('building too close to the edge', n)
+            assert n < common, ('building too close to the edge', n); e, a = m.ts.entry(int(n)); assert all((t & 1023) < 640 and t >> 12 < 7 for t in e), ('building too close to the edge', n)
             moved[int(n)] = k = free.pop(0); meta[k], attr[k] = e, a
     for m, _ in maps:
         for n, k in moved.items(): m.id[m.id == n] = k
@@ -247,34 +162,41 @@ def share(maps, ts):
     with open(p(G+'metatile_attributes.bin'), 'wb') as f: f.write(struct.pack('<640I', *attr))
     jdump(slots, sorted(moved.values())); print('shared', len(moved), 'metatiles;', len(free), 'places left')
 
-problems = []
+problems = []; common = 0
+# Five building palettes fit in a set: which set each town uses (A: Pallet, lab, lighthouse).
+SETS = dict(Violet='B', Ecruteak='B', Blackthorn='B', Goldenrod='C', Azalea='D', ViridianCity_Frlg='D', Olivine='E', SilverPath='E')
 def check(ok, *what):
     if not ok: problems.append(what)
 
 def build(preview=None):
+    global common
     # Neighbours show each other's edges, so everything common to both sets has the same number in both.
-    town = NewTileset('johto_a_frlg', TOWN_PALS); order = list(MAPS)
+    ice = list(source('PALLET_TOWN').palette(CLIFF_PAL)); ice[9:15] = ICE_COLOURS
+    town = Tileset('johto_a_frlg', {ICE: ice}); order = list(MAPS)
     for n, k in enumerate(order): done[k] = JMap(town, MAPS[k], n+11)
     kanto = {k: JMap(town, v, n+41) for n, (k, v) in enumerate(KANTO.items())}
     from pallet import PALLET, ROUTE1
     first = Map(town, [''.join('.' if c in 'LACH' else c for c in r) for r in ([r.replace('sT', 'TT') if r.endswith('sT') else r for r in PALLET])], 3), Map(town, ROUTE1, 7)
     print('terrain', len(town.tiles), len(town.meta))
-    for kind, pal in sorted({(b[0], b[1]) for v in MAPS.values() for b in v.get('build', ())}):
-        if kind not in sum(ONLY.values(), ()): stock(town, kind, pal); print(kind, pal, len(town.tiles), len(town.meta))
-    sets = {'A': town}; common = NP+len(town.meta)
-    for q in 'BC':
-        sets[q] = NewTileset(f'johto_{q.lower()}_frlg', TOWN_PALS)
-        for f in ('tiles', 'meta', 'attr', 'seen', 'made', 'stock'): setattr(sets[q], f, copy.deepcopy(getattr(town, f)))
-    for k, m in done.items():
-        special = {b[0] for b in m.build+list(MAPS[k].get('prop', ()))} & set(sum(ONLY.values(), ()))
-        m.set = next(q for q in 'ABC' if special <= set(ONLY[q])); m.finish(sets[m.set])
-    redraw(kanto, town, preview); m, r = first; m.doors = {}
-    for kind, pal, x, y in (('cottage', 7, 4, 14), ('cottage', 8, 14, 14), ('lab', 8, 16, 7), ('lighthouse', 7, 19, 18)): JMap.place(m, kind, pal, x, y, None)
+    for b in ('center', 'mart', 'gym'): stock(town, b)  # drawn with shared art: the same everywhere
+    common = NP+len(town.meta); sets = {}
+    for q in 'ABCDE':
+        sets[q] = Tileset(f'johto_{q.lower()}_frlg', town.pal)
+        for f in ('tiles', 'meta', 'attr', 'seen', 'made'): setattr(sets[q], f, copy.deepcopy(getattr(town, f)))
+    town = sets['A']; kinds = lambda spec: [b[0] for b in spec.get('build', ())]+[b[0] for b in spec.get('prop', ())]
+    for b in ('pallet', 'lab', 'lighthouse'): stock(town, b)
+    for k, m in {**done, **kanto}.items():
+        m.set = SETS.get(k, 'A')
+        for b in kinds(MAPS.get(k) or KANTO[k]): stock(sets[m.set], b)
+    print({q: (len(t.tiles), len(t.meta), sorted(t.stock), ' '.join(k for k in {**done, **kanto} if {**done, **kanto}[k].set == q)) for q, t in sets.items()})
+    for k, m in {**done, **kanto}.items(): m.finish(sets[m.set])
+    redraw(kanto, preview); m, r = first; m.doors = {}; m.set = r.set = 'A'; m.ts = town
+    for kind, x, y in (('pallet', 4, 14), ('pallet', 14, 14), ('lab', 16, 7), ('lighthouse', 19, 17)): JMap.place(m, kind, x, y, None)
     for w in ((16, 7), (14, 14), (7, 0), (9, 22)): check(w in m.reach((4, 14)), 'Pallet', w)
     for w in ((10, 0), (13, 0), (14, 15)): check(w in r.reach((6, 33)), 'Route1', w)
     emit_redraw.extend([('PalletTown_Frlg', dict(layout='LAYOUT_PALLET_TOWN', foreign='S'), m), ('Route1_Frlg', dict(layout='LAYOUT_ROUTE1', foreign=''), r)])
     if preview: m.preview(f'{preview}/k_Pallet.png', 1)
-    share([(m, v['foreign']) for _, v, m in emit_redraw], town)
+    share([(m, v['foreign']) for _, v, m in emit_redraw])
     conn = {k: [] for k in MAPS}; back = dict(N='S', S='N', E='W', W='E'); name = dict(N='up', S='down', E='right', W='left')
     for a, side, b in LINKS:
         off = MAPS[a]['port'][side]-MAPS[b]['port'][back[side]]
@@ -376,6 +298,7 @@ def legend(k, sp, x, y):
 '''+text(f'{s}_Text', f"It looks through you, listening to\\nsomething far away.\\pPerhaps with {need} JOHTO BADGES it\\nwould notice you.")
     return obj(f'SPECIES({sp})', x, y, s, f)
 
+rooms = {}
 def interiors():
     for k, m in done.items():
         for dest in m.doors:
@@ -390,34 +313,29 @@ def interiors():
             elif key in FOLK: interior(key, 'LAYOUT_HOUSE1_FRLG', [(4, 7)], k, sec, 'MUS_RG_PEWTER', [obj(FOLK[key][0], 4, 4, talk(key, 'Resident', FOLK[key][1]))])
 
 def halls(preview):
-    themes = sorted({t for t, _ in HALLS.values()}); sets = [NewTileset(f'johto_hall_{"ab"[j]}_frlg', {7+i: building_palette(*THEMES[t]) for i, t in enumerate(themes[j*6:j*6+6])}) for j in (0, 1)]
-    for s in sets:
-        for i in range(7, 13): s.pal.setdefault(i, [(0, 0, 0)]*16)
-    for key, (theme, plan) in HALLS.items():
-        j, i = divmod(themes.index(theme), 6); m = Hall(sets[j], plan, 7+i); layouts.append((key, m, f'gTileset_JohtoHall{"AB"[j]}')); k, dest = key.split('_'); n = NAME(key); scripts.setdefault(key, '')
-        door = (7, m.h-1); far = m.reach(door); spots = {c: (r.index(c), y) for y, r in enumerate(m.rows) for c in '12L' if c in r}
+    rooms.update({key: plan() for key, plan in HALLS.items()})
+    for key, m in rooms.items():
+        layouts.append((key, m)); k, dest = key.split('_'); n = NAME(key); scripts.setdefault(key, ''); far = m.reach(m.door); spots = m.spots
         for c, xy in spots.items(): check(xy in far, key, c)
         lx, ly = spots['L']; people = []; music = 'MUS_RG_GYM'
         lead = next((x for x in LEADERS if x[0] == k), None) if dest == 'Gym' else None
         for c in '12':
             if c in spots:
                 x, y = spots[c]; s, _ = simple_trainer(key, grunt(f'{k}_{dest}', int(c)-1, GYM[k][int(c)-1] if lead else RADIO[int(c)-1]))
-                people.append(obj((GYM[k] if lead else RADIO)[int(c)-1][1], x, y, s, 'FLAG_SAGA_JOHTO_RADIO_FREED' if not lead else '0', move='MOVEMENT_TYPE_FACE_'+('RIGHT' if x < 7 else 'LEFT'), sight=4))
-        if lead: people.append(obj(lead[3]['gfx'], lx, ly, leader(key, k, *lead[1:]))); interior(key, LAYOUT(key), [door], k, SEC(k), music, people)
+                people.append(obj((GYM[k] if lead else RADIO)[int(c)-1][1], x, y, s, 'FLAG_SAGA_JOHTO_RADIO_FREED' if not lead else '0', move='MOVEMENT_TYPE_FACE_'+('RIGHT' if x < m.w/2 else 'LEFT'), sight=4))
+        if lead: people.append(obj(lead[3]['gfx'], lx, ly, leader(key, k, *lead[1:]))); interior(key, LAYOUT(key), m.exits, k, SEC(k), music, people)
         elif dest == 'Radio':
             s = f'{n}_EventScript_Archer'; c = trainer(ARCHER); f = 'FLAG_SAGA_JOHTO_RADIO_FREED'; flags.append(f)
             scripts[key] += f'{s}::\n\tlock\n\tfaceplayer\n\tmsgbox {s}_Intro, MSGBOX_DEFAULT\n\ttrainerbattle_no_intro {c}, {s}_Lose\n\tmsgbox {s}_After, MSGBOX_DEFAULT\n\tclosemessage\n\tfadescreen FADE_TO_BLACK\n\tsetflag {f}\n\tremoveobject 1\n\tremoveobject 2\n\tremoveobject 3\n\tfadescreen FADE_FROM_BLACK\n\tgiveitem ITEM_MASTER_BALL\n\trelease\n\tend\n\n'+text(s+'_Intro', ARCHER['intro'])+text(s+'_Lose', ARCHER['lose'])+text(s+'_After', ARCHER['after'])
-            people.append(obj('ROCKET_M', lx, ly, s, f)); interior(key, LAYOUT(key), [door], k, SEC(k), 'MUS_RG_ROCKET_HIDEOUT', people)
-        elif dest == 'Tin': people.append(legend(key, 'HO_OH', lx, ly)); interior(key, LAYOUT(key), [door], k, SEC(k), 'MUS_RG_POKE_TOWER', people)
+            people.append(obj('ROCKET_M', lx, ly, s, f)); interior(key, LAYOUT(key), m.exits, k, SEC(k), 'MUS_RG_ROCKET_HIDEOUT', people)
+        elif dest == 'Tin': people.append(legend(key, 'HO_OH', lx, ly)); interior(key, LAYOUT(key), m.exits, k, SEC(k), 'MUS_RG_POKE_TOWER', people)
         else:
             q = LEAGUE.index(dest); t = ELITE[q]; s = f'{n}_EventScript_{t["key"]}'; c = trainer(t); flag = f'FLAG_SAGA_JOHTO_BEAT_{dest.upper()}'; flags.append(flag)
-            win = f'\tsetflag {flag}\n\tmsgbox {s}_After, MSGBOX_DEFAULT\n\tcloseme\n'.replace('closeme\n', 'closemessage\n')+(f'\twarp {CONST("SilverPath_"+LEAGUE[q+1])}, 7, {layouts_height(LEAGUE[q+1])-2}\n\twaitstate\n\trelease\n\tend\n\n' if q < 4 else '\tgoto Johto_EventScript_HallOfFame\n\n')
+            win = f'\tsetflag {flag}\n\tmsgbox {s}_After, MSGBOX_DEFAULT\n\tcloseme\n'.replace('closeme\n', 'closemessage\n')+(f'\twarp {CONST("SilverPath_"+LEAGUE[q+1])}, {rooms["SilverPath_"+LEAGUE[q+1]].door[0]}, {rooms["SilverPath_"+LEAGUE[q+1]].door[1]-1}\n\twaitstate\n\trelease\n\tend\n\n' if q < 4 else '\tgoto Johto_EventScript_HallOfFame\n\n')
             gate = '\tcallnative Saga_CountJohtoBadges\n\tgoto_if_lt VAR_RESULT, 8, Johto_EventScript_NeedBadges\n' if q == 0 else ''
             scripts[key] += f'{s}::\n\tlock\n\tfaceplayer\n{gate}\tmsgbox {s}_Intro, MSGBOX_DEFAULT\n\tcleartrainerflag {c}\n\ttrainerbattle_no_intro {c}, {s}_Lose\n{win}'+text(s+'_Intro', t['intro'])+text(s+'_Lose', t['lose'])+text(s+'_After', t['after'])
-            d = header(key, LAYOUT(key), SEC(k), 'MUS_RG_VICTORY_ROAD', 'INDOOR'); d['object_events'] = [obj(t['gfx'], lx, ly, s)]; d['warp_events'] = [warp(7, m.h-1, CONST(k), list(done[k].doors).index('Will'), 3)]; maps[key] = d
+            d = header(key, LAYOUT(key), SEC(k), 'MUS_RG_VICTORY_ROAD', 'INDOOR'); d['object_events'] = [obj(t['gfx'], lx, ly, s)]; d['warp_events'] = [warp(x, y, CONST(k), list(done[k].doors).index('Will'), 3) for x, y in m.exits]; maps[key] = d
         if preview: m.preview(f'{preview}/h_{key}.png', 1)
-    town_sets.extend(sets)
-def layouts_height(d): return len(HALLS['SilverPath_'+d][1].split('|'))+4
 
 def leader(key, k, badge, prize, t):
     s = f'{NAME(key)}_EventScript_{t["key"]}'; c = trainer(t); i = [x[0] for x in LEADERS].index(k)+1
@@ -587,18 +505,18 @@ town_sets = []
 def emit():
     for s in town_sets: s.save()
     L = json.loads(read('data/layouts/layouts.json')); L['layouts'] = [l for l in L['layouts'] if not l.get('id', '').startswith('LAYOUT_JOHTO_')]
-    for key, m, ts in [(k, m, f'gTileset_Johto{m.set}') for k, m in done.items()]+layouts:
+    for key, m in list(done.items())+layouts:
         d = f'data/layouts/{NAME(key)}'; os.makedirs(p(d), exist_ok=True)
-        fill = [28, 29, 20, 21] if 'Hall' not in ts else [int(m.id[0, 0])]*4
-        if 'Hall' not in ts and MAPS[key].get('fill') in ('R', 'I'): fill = [int(v) for v in (m.id[2, 0], m.id[2, 1], m.id[3, 0], m.id[3, 1])]
-        with open(p(d, 'border.bin'), 'wb') as f: f.write(struct.pack('<4H', *[v | 1 << 10 for v in fill]))
-        L['layouts'].append(dict(id=LAYOUT(key), name=NAME(key)+'_Layout', width=m.w, height=m.h, border_width=2, border_height=2, primary_tileset='gTileset_General_Frlg', secondary_tileset=ts, border_filepath=d+'/border.bin', blockdata_filepath=d+'/map.bin', layout_version='frlg'))
+        extra = dict(primary_tileset='gTileset_General_Frlg', secondary_tileset=f'gTileset_Johto{m.set}', layout_version='frlg') if key in done else dict(primary_tileset=m.src.primary, secondary_tileset=m.src.secondary, layout_version='frlg' if m.src.frlg else 'emerald')
+        fill = m.src.border if key not in done else [28, 29, 20, 21] if MAPS[key].get('fill') not in ('R', 'I') else [int(m.id[0, 0])]*4
+        with open(p(d, 'border.bin'), 'wb') as f: f.write(struct.pack('<4H', *[v & 1023 | 1 << 10 for v in fill]))
+        L['layouts'].append(dict(id=LAYOUT(key), name=NAME(key)+'_Layout', width=m.w, height=m.h, border_width=2, border_height=2, border_filepath=d+'/border.bin', blockdata_filepath=d+'/map.bin', **extra))
     for k, v, m in emit_redraw:
-        l = next(l for l in L['layouts'] if l.get('id') == v['layout']); l.update(secondary_tileset='gTileset_JohtoA', width=m.w, height=m.h)
+        l = next(l for l in L['layouts'] if l.get('id') == v['layout']); l.update(secondary_tileset=f'gTileset_Johto{m.set}', width=m.w, height=m.h)
         with open(p(l['border_filepath']), 'wb') as f: f.write(struct.pack('<4H', *[t | 1 << 10 for t in (28, 29, 20, 21)]))
     jdump('data/layouts/layouts.json', L)
     for k, v, m in emit_redraw: m.save(v['layout'])
-    for key, m, _ in [(k, m, 0) for k, m in done.items()]+layouts: m.save(LAYOUT(key))
+    for key, m in list(done.items())+layouts: m.save(LAYOUT(key))
     order = list(MAPS)+[k for k in maps if k not in MAPS]
     G = json.loads(read('data/maps/map_groups.json')); g = 'gMapGroup_Johto'; old = G.get(g, []); new = [NAME(k) for k in order]
     if g not in G['group_order']: G['group_order'].append(g)
@@ -631,12 +549,14 @@ def emit():
     names = [c for c, _ in trainers]; body, n = numbered('include/constants/saga_opponents.h', names, lambda i, n: f'#define {n:<43} (SAGA_TRAINERS_START + {5+i})\n')
     section('include/constants/saga_opponents.h', '// Johto begin', '// Johto end', body, '#define SAGA_TRAINERS_COUNT'); t = read('include/constants/saga_opponents.h'); write('include/constants/saga_opponents.h', re.sub(r'(#define SAGA_TRAINERS_COUNT\s+)\d+', rf'\g<1>{5+n}', t)); assert 5+n <= 128
     section('src/data/trainers_saga.party', '/* Johto begin (tools/saga/art/johto.py) */', '/* Johto end */', '\n'.join(b for _, b in trainers))
-    used = [(k, pal, ids, m.set) for m in {m.set: m for m in done.values()}.values() for (k, pal), ids in m.ts.stock.items() if KINDS[k][6]]; kinds = sorted({u[0] for u in used}); out = '// Generated by tools/saga/art/johto.py\n#ifdef SAGA_DOOR_TILES\n'
-    for k in kinds: out += f'static const u8 sDoorAnimTiles_Johto_{k}[] = INCGFX_U8("graphics/door_anims/johto_{k}.png", ".4bpp");\n'
-    for pal in sorted({q for _, q, _, _ in used}): out += f'static const u8 sDoorAnimPalettes_Johto_{pal}[] = {{{", ".join([str(pal)]*8)}}};\n'
-    out += '#else\n'
-    for k, pal, ids, st in used: out += f'    {{\n        .metatileNum = 0x{int(ids[KINDS[k][4], KINDS[k][3]]):03X},\n        .tileset = &gTileset_Johto{st},\n        .sound = DOOR_SOUND_{"SLIDING" if KINDS[k][6][0] == 12 else "NORMAL"},\n        .size = DOOR_SIZE_1x1,\n        .tiles = sDoorAnimTiles_Johto_{k},\n        .palettes = sDoorAnimPalettes_Johto_{pal}\n    }},\n'
-    write('src/data/saga_doors.h', out+'#endif\n')
+    pals, rows = {}, ''  # the originals' door animations, with their colours at this set's palette numbers
+    for t in town_sets:
+        for kind, (ids, _, _, door) in sorted(t.stock.items()):
+            if not door or (door[0].secondary, door[1]) not in door_table() : continue
+            s, n = door; snd, tiles, pal = door_table()[s.secondary, n]; dx, dy = BUILDINGS[kind][:2]
+            pal = [v if v < 7 else t.origin[s.secondary, v] for v in pal]; name = pals.setdefault(tuple(pal), f'sDoorAnimPalettes_Johto_{len(pals)}')
+            rows += f'    {{\n        .metatileNum = 0x{int(ids[dy, dx]):03X},\n        .tileset = &gTileset_Johto{t.name[6].upper()},\n        .sound = {snd},\n        .size = DOOR_SIZE_1x1,\n        .tiles = {tiles},\n        .palettes = {name}\n    }},\n'
+    write('src/data/saga_doors.h', '// Generated by tools/saga/art/johto.py\n#ifdef SAGA_DOOR_TILES\n'+''.join(f'static const u8 {n}[] = {{{", ".join(map(str, v))}}};\n' for v, n in pals.items())+'#else\n'+rows+'#endif\n')
     print(len(maps), 'maps', len(trainers), 'trainers', len(flags)+2, 'flags')
 
 if __name__ == '__main__': build(sys.argv[1] if len(sys.argv) > 1 else None)

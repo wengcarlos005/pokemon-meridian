@@ -19,10 +19,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG",
-      "x": 9,
-      "y": 6,
+      "x": 4,
+      "y": 11,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NORMAL",
@@ -33,10 +33,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG",
-      "x": 3,
-      "y": 9,
+      "x": 10,
+      "y": 7,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NORMAL",
@@ -48,7 +48,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG",
       "x": 7,
-      "y": 2,
+      "y": 4,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -62,7 +62,21 @@
   "warp_events": [
     {
       "x": 7,
-      "y": 13,
+      "y": 18,
+      "elevation": 3,
+      "dest_map": "MAP_JOHTO_AZALEA",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 6,
+      "y": 18,
+      "elevation": 3,
+      "dest_map": "MAP_JOHTO_AZALEA",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 8,
+      "y": 18,
       "elevation": 3,
       "dest_map": "MAP_JOHTO_AZALEA",
       "dest_warp_id": "0"

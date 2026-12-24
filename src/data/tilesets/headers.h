@@ -1576,24 +1576,24 @@ const struct Tileset gTileset_JohtoC =
     .callback = NULL,
 };
 
-const struct Tileset gTileset_JohtoHallA =
+const struct Tileset gTileset_JohtoD =
 {
     .isCompressed = TRUE,
     .isSecondary = TRUE,
-    .tiles = gTilesetTiles_JohtoHallA,
-    .palettes = gTilesetPalettes_JohtoHallA,
-    .metatiles = gMetatiles_JohtoHallA,
-    .metatileAttributes = gMetatileAttributes_JohtoHallA,
+    .tiles = gTilesetTiles_JohtoD,
+    .palettes = gTilesetPalettes_JohtoD,
+    .metatiles = gMetatiles_JohtoD,
+    .metatileAttributes = gMetatileAttributes_JohtoD,
     .callback = NULL,
 };
 
-const struct Tileset gTileset_JohtoHallB =
+const struct Tileset gTileset_JohtoE =
 {
     .isCompressed = TRUE,
     .isSecondary = TRUE,
-    .tiles = gTilesetTiles_JohtoHallB,
-    .palettes = gTilesetPalettes_JohtoHallB,
-    .metatiles = gMetatiles_JohtoHallB,
-    .metatileAttributes = gMetatileAttributes_JohtoHallB,
+    .tiles = gTilesetTiles_JohtoE,
+    .palettes = gTilesetPalettes_JohtoE,
+    .metatiles = gMetatiles_JohtoE,
+    .metatileAttributes = gMetatileAttributes_JohtoE,
     .callback = NULL,
 };

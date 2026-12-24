@@ -5,7 +5,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from render3d import render
 from models import lighthouse, tree
-from build_general import ROOT
+from mapkit import ROOT
 S = 4; W, H = 240*S, 160*S
 FONT = os.environ.get('SAGA_FONT', '/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf')
 def mix(a, b, t): return np.array(a)*(1-t) + np.array(b)*t

@@ -96,7 +96,7 @@ Saga_Test_J_Route45::
 	end
 
 Saga_Test_J_SilverPath::
-	warp MAP_JOHTO_SILVER_PATH, 25, 12
+	warp MAP_JOHTO_SILVER_PATH, 23, 12
 	waitstate
 	end
 
@@ -241,77 +241,77 @@ Saga_Test_J_SilverPath_Center::
 	end
 
 Saga_Test_J_Violet_Gym::
-	warp MAP_JOHTO_VIOLET_GYM, 7, 12
+	warp MAP_JOHTO_VIOLET_GYM, 7, 16
 	waitstate
 	end
 
 Saga_Test_J_Azalea_Gym::
-	warp MAP_JOHTO_AZALEA_GYM, 7, 12
+	warp MAP_JOHTO_AZALEA_GYM, 7, 17
 	waitstate
 	end
 
 Saga_Test_J_Goldenrod_Gym::
-	warp MAP_JOHTO_GOLDENROD_GYM, 7, 12
+	warp MAP_JOHTO_GOLDENROD_GYM, 5, 19
 	waitstate
 	end
 
 Saga_Test_J_Ecruteak_Gym::
-	warp MAP_JOHTO_ECRUTEAK_GYM, 7, 12
+	warp MAP_JOHTO_ECRUTEAK_GYM, 11, 17
 	waitstate
 	end
 
 Saga_Test_J_Cianwood_Gym::
-	warp MAP_JOHTO_CIANWOOD_GYM, 7, 12
+	warp MAP_JOHTO_CIANWOOD_GYM, 7, 16
 	waitstate
 	end
 
 Saga_Test_J_Olivine_Gym::
-	warp MAP_JOHTO_OLIVINE_GYM, 7, 12
+	warp MAP_JOHTO_OLIVINE_GYM, 7, 17
 	waitstate
 	end
 
 Saga_Test_J_Mahogany_Gym::
-	warp MAP_JOHTO_MAHOGANY_GYM, 7, 12
+	warp MAP_JOHTO_MAHOGANY_GYM, 6, 19
 	waitstate
 	end
 
 Saga_Test_J_Blackthorn_Gym::
-	warp MAP_JOHTO_BLACKTHORN_GYM, 7, 12
+	warp MAP_JOHTO_BLACKTHORN_GYM, 6, 19
 	waitstate
 	end
 
 Saga_Test_J_Goldenrod_Radio::
-	warp MAP_JOHTO_GOLDENROD_RADIO, 7, 12
+	warp MAP_JOHTO_GOLDENROD_RADIO, 5, 21
 	waitstate
 	end
 
 Saga_Test_J_Ecruteak_Tin::
-	warp MAP_JOHTO_ECRUTEAK_TIN, 7, 12
+	warp MAP_JOHTO_ECRUTEAK_TIN, 10, 17
 	waitstate
 	end
 
 Saga_Test_J_SilverPath_Will::
-	warp MAP_JOHTO_SILVER_PATH_WILL, 7, 9
+	warp MAP_JOHTO_SILVER_PATH_WILL, 6, 13
 	waitstate
 	end
 
 Saga_Test_J_SilverPath_Koga::
-	warp MAP_JOHTO_SILVER_PATH_KOGA, 7, 9
+	warp MAP_JOHTO_SILVER_PATH_KOGA, 7, 15
 	waitstate
 	end
 
 Saga_Test_J_SilverPath_Bruno::
-	warp MAP_JOHTO_SILVER_PATH_BRUNO, 7, 9
+	warp MAP_JOHTO_SILVER_PATH_BRUNO, 6, 15
 	waitstate
 	end
 
 Saga_Test_J_SilverPath_Karen::
-	warp MAP_JOHTO_SILVER_PATH_KAREN, 7, 9
+	warp MAP_JOHTO_SILVER_PATH_KAREN, 6, 12
 	waitstate
 	end
 
 Saga_Test_J_SilverPath_Lance::
-	warp MAP_JOHTO_SILVER_PATH_LANCE, 7, 9
+	warp MAP_JOHTO_SILVER_PATH_LANCE, 6, 15
 	waitstate
 	end
 
