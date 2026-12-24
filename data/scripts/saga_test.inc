@@ -89,7 +89,7 @@ Saga_Test_WarpShip::
 
 Saga_Test_Strong::
 	givemon SPECIES_REGICE, 1250
-	setwildbattle SPECIES_KYOGRE, 1200
+	setwildbattle SPECIES_KYOGRE, 100
 	dowildbattle
 	release
 	end

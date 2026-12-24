@@ -23,6 +23,7 @@ static void ResetInfluences(void)
 static void PutInParty(enum Species species)
 {
     CreateMon(&gParties[B_TRAINER_PLAYER][0], species, 60, 0, OTID_STRUCT_PLAYER_ID);
+    CalculateMonStats(&gParties[B_TRAINER_PLAYER][0]);
     CalculatePlayerPartyCount();
 }
 
@@ -37,6 +38,7 @@ TEST("Saga: levels, experience and stats survive up to MAX_LEVEL")
     PARAMETRIZE { level = MAX_LEVEL; }
     struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
     CreateMon(mon, SPECIES_BLISSEY, level, 0, OTID_STRUCT_PLAYER_ID);
+    CalculateMonStats(mon);
     EXPECT_EQ(GetMonData(mon, MON_DATA_LEVEL), level);
     EXPECT_EQ(GetLevelFromMonExp(mon), level);
     EXPECT_EQ(GetMonData(mon, MON_DATA_MET_LEVEL), level);
@@ -187,6 +189,7 @@ TEST("Saga: Suicune cures and Ho-Oh revives while walking")
     SagaInfluence_RegisterCaught(SPECIES_HO_OH);
     PutInParty(SPECIES_SUICUNE);
     CreateMon(mon, SPECIES_WOBBUFFET, 20, 0, OTID_STRUCT_PLAYER_ID);
+    CalculateMonStats(mon);
     SetMonData(mon, MON_DATA_STATUS, &status);
     for (i = 0; i < 32; i++)
         SagaInfluence_OnStep();
