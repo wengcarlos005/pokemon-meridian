@@ -2,7 +2,7 @@
 //   play ROM SYMFILE < script
 // Script lines:
 //   wait N | press KEYS [hold [gap]] | shot FILE.ppm | w8/w16/w32 ADDR|SYM[+off] VALUE | r16/r32/r8 ADDR|SYM[+off]
-//   load SAVE | state-save FILE | state-load FILE | log TEXT | mash KEY N
+//   load SAVE | state-save FILE | state-load FILE | log TEXT | reset | mash KEY N
 #include <mgba/core/core.h>
 #include <mgba/core/config.h>
 #include <mgba/core/log.h>
@@ -74,6 +74,7 @@ int main(int argc, char **argv) {
             if (n == 8) core->busWrite8(core, p, v); else if (n == 16) core->busWrite16(core, p, v); else core->busWrite32(core, p, v); }
         else if (sscanf(l, "r%d %299s", &n, a) == 2) { char o[300]; strcpy(o, a); uint32_t p = addr(a);
             printf("%s = %u\n", o, n == 8 ? core->busRead8(core, p) : n == 16 ? core->busRead16(core, p) : core->busRead32(core, p)); }
+        else if (!strncmp(l, "reset", 5)) core->reset(core); // keeps the cartridge save
         else if (sscanf(l, "state-save %299s", a) == 1) { struct VFile *v = VFileOpen(a, O_CREAT | O_TRUNC | O_RDWR); mCoreSaveStateNamed(core, v, SAVESTATE_ALL); v->close(v); }
         else if (sscanf(l, "state-load %299s", a) == 1) { struct VFile *v = VFileOpen(a, O_RDONLY); mCoreLoadStateNamed(core, v, SAVESTATE_ALL); v->close(v); }
         else if (!strncmp(l, "log ", 4)) fputs(l + 4, stdout);

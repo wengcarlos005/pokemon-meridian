@@ -3,6 +3,7 @@
 
 Saga_Test_BirdsTeam::
 	giveitem ITEM_ANCHOR_COMPASS
+	additem ITEM_MASTER_BALL, 20
 	givemon SPECIES_ARTICUNO, 60
 	givemon SPECIES_ZAPDOS, 60
 	givemon SPECIES_MOLTRES, 60
@@ -57,6 +58,7 @@ Saga_Test_TrainerKanto::
 	end
 
 Saga_Test_TrainerHoenn::
+	setvar VAR_LAST_TALKED, 1
 	trainerbattle_no_intro TRAINER_ROXANNE_1, Saga_Text_Resting
 	release
 	end
@@ -83,6 +85,13 @@ Saga_Test_WarpShip::
 	setflag FLAG_SYS_GAME_CLEAR
 	warp MAP_SS_MERIDIAN_DECK, 10, 9
 	waitstate
+	end
+
+Saga_Test_Strong::
+	givemon SPECIES_REGICE, 1250
+	setwildbattle SPECIES_KYOGRE, 1200
+	dowildbattle
+	release
 	end
 
 	.align 2

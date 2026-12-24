@@ -888,6 +888,11 @@ static void UpdateLvlInHealthbox(u8 healthboxSpriteId, u16 lvl)
         UpdateIndicatorLevelData(healthboxSpriteId, lvl);
         UpdateIndicatorVisibilityAndType(healthboxSpriteId, FALSE);
     }
+    else if (lvl > 999) // four digits leave no room for the Lv symbol
+    {
+        ConvertIntToDecimalStringN(text, lvl, STR_CONV_MODE_LEFT_ALIGN, 4);
+        UpdateIndicatorVisibilityAndType(healthboxSpriteId, TRUE);
+    }
     else
     {
         text[0] = CHAR_EXTRA_SYMBOL;

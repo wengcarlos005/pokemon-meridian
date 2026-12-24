@@ -107,6 +107,7 @@ Saga_EventScript_BoardMeridian::
 Saga_EventScript_StartHoenn::
 	call EventScript_ResetAllMapFlags
 	setflag FLAG_SAGA_HOENN_STARTED
+	setrespawn HEAL_LOCATION_OLDALE_TOWN
 	setflag FLAG_SYS_POKEMON_GET
 	setflag FLAG_SYS_POKEDEX_GET
 	setflag FLAG_SYS_NATIONAL_DEX

@@ -27,6 +27,8 @@
 #include "util.h"
 #include "battle_scripts.h"
 #include "random.h"
+#include "regions.h"
+#include "saga_progression.h"
 #include "text.h"
 #include "safari_zone.h"
 #include "sound.h"
@@ -5746,6 +5748,9 @@ enum Obedience GetAttackerObedienceForAction(void)
         obedienceLevel = 70;
     if (FlagGet(FLAG_BADGE07_GET)) // Mind Badge
         obedienceLevel = 80;
+
+    // SAGA: the badges of each region command Pokémon of that region's level band.
+    obedienceLevel = RegionScaleLevel(GetCurrentRegion(), obedienceLevel);
 
     if (B_OBEDIENCE_MECHANICS >= GEN_8
      && !IsOtherTrainer(gBattleMons[gBattlerAttacker].otId, gBattleMons[gBattlerAttacker].otName))
