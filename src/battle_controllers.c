@@ -23,6 +23,7 @@
 #include "party_menu.h"
 #include "pokemon_animation.h"
 #include "recorded_battle.h"
+#include "saga_progression.h"
 #include "string_util.h"
 #include "sound.h"
 #include "task.h"
@@ -165,7 +166,7 @@ void SetUpBattleVarsAndBirchZigzagoon(void)
     BattleAI_SetupFlags();
 
     if (!IN_FRLG_REGION && HasAnyBattleFlags(BATTLE_TYPE_FIRST_BATTLE))
-        CreateWildMon(SPECIES_ZIGZAGOON, 2);
+        CreateWildMon(SPECIES_ZIGZAGOON, ScaleWildLevel(2));
 }
 
 void InitBattleControllers(void)

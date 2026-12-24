@@ -209,3 +209,19 @@ TEST("Saga: Pokemon caught at the start of a region always obey")
     EXPECT_GE(RegionScaleLevel(REGION_HOENN, 10), RegionScaleLevel(REGION_HOENN, 7));
     EXPECT_GT(RegionScaleLevel(REGION_HOENN, 10), 105);
 }
+
+TEST("Saga: wider level and experience fields leave long nicknames intact")
+{
+    static const u8 sName[] = _("Abcdefghijkl");
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    u8 name[POKEMON_NAME_LENGTH + 1];
+    u32 i;
+
+    CreateMon(mon, SPECIES_MEWTWO, MAX_LEVEL, 0, OTID_STRUCT_PLAYER_ID);
+    SetMonData(mon, MON_DATA_NICKNAME, sName);
+    GetMonData(mon, MON_DATA_NICKNAME, name);
+    for (i = 0; i < POKEMON_NAME_LENGTH; i++)
+        EXPECT_EQ(name[i], sName[i]);
+    EXPECT_EQ(GetLevelFromMonExp(mon), MAX_LEVEL);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_MET_LEVEL), MAX_LEVEL);
+}

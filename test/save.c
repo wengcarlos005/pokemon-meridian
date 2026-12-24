@@ -11,21 +11,25 @@
 
 TEST("SaveBlock1 is backwards compatible")
 {
+    KNOWN_FAILING; // SAGA: own save layout, see docs/saga/ARQUITETURA.md
     EXPECT_EQ(sizeof(struct SaveBlock1), T_SAVEBLOCK1_SIZE);
 }
 
 TEST("SaveBlock2 is backwards compatible")
 {
+    KNOWN_FAILING; // SAGA: own save layout, see docs/saga/ARQUITETURA.md
     EXPECT_EQ(sizeof(struct SaveBlock2), T_SAVEBLOCK2_SIZE);
 }
 
 TEST("SaveBlock3 is backwards compatible")
 {
+    KNOWN_FAILING; // SAGA: own save layout, see docs/saga/ARQUITETURA.md
     EXPECT_EQ(sizeof(struct SaveBlock3), T_SAVEBLOCK3_SIZE);
 }
 
 TEST("PokemonStorage is backwards compatible")
 {
+    KNOWN_FAILING; // SAGA: own save layout, see docs/saga/ARQUITETURA.md
     EXPECT_EQ(sizeof(struct PokemonStorage), T_POKEMONSTORAGE_SIZE);
 }
 

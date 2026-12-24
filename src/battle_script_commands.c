@@ -7088,7 +7088,7 @@ void ApplyExperienceMultipliers(s32 *expAmount, enum PartySlot expGetterMonId, e
     s32 foeLevel = gBattleMons[faintedBattler].level;
     s32 lead = (s32)GetMonData(&gParties[B_TRAINER_PLAYER][expGetterMonId], MON_DATA_LEVEL) - foeLevel;
     if (lead > 0)
-        *expAmount = max(1, *expAmount / 100 * max(10, 100 - 400 * lead / (foeLevel + 10)));
+        *expAmount = max(1, *expAmount * max(10, 100 - 400 * lead / (foeLevel + 10)) / 100);
 #endif
 }
 

@@ -152,3 +152,10 @@ Saga_Test_CupTeam::
 	end
 
 	.align 2
+
+Saga_Test_WarpBirch::
+	warp MAP_LITTLEROOT_TOWN, 10, 3
+	waitstate
+	end
+
+	.align 2

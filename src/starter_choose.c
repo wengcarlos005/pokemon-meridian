@@ -1,4 +1,5 @@
 #include "global.h"
+#include "regions.h"
 #include "bg.h"
 #include "data.h"
 #include "decompress.h"
@@ -351,6 +352,13 @@ u16 GetStarterPokemon(u16 chosenStarterId)
 {
     if (chosenStarterId > STARTER_MON_COUNT)
         chosenStarterId = 0;
+#if IS_SAGA
+    if (GetCurrentRegion() == REGION_HOENN)
+    {
+        static const u16 sHoennStarters[STARTER_MON_COUNT] = {SPECIES_TREECKO, SPECIES_TORCHIC, SPECIES_MUDKIP};
+        return sHoennStarters[chosenStarterId];
+    }
+#endif
     return sStarterMon[chosenStarterId];
 }
 

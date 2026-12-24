@@ -16105,9 +16105,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("Anchor Compass"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "It points not north,\n"
+            "It points not north\n"
             "but to the legends\n"
-            "that hold the world."),
+            "holding the world."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
