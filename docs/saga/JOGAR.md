@@ -1,5 +1,13 @@
 # Jogar
 
+## Na página do console (sem Codespace)
+
+A página <https://claude.ai/artifact/MxGnJ4o5kxBJP8ipj3aRkp> é só o emulador. Escolha o `pokesaga.gba` na primeira vez; ele e o save ficam guardados no navegador. Para outras pessoas abrirem, o dono precisa compartilhar a página pelo menu dela.
+
+A página não inclui o jogo, e o `.gba` não deve ser publicado: cada pessoa gera a própria cópia por um dos caminhos abaixo. No Codespace, use **Baixar jogo**.
+
+O código está em `tools/saga/web/artifact/`. Para relatar um problema do teste, abra uma [issue](https://github.com/wengcarlos005/pokemon-meridian/issues/new?template=teste.yml).
+
 ## No navegador, sem instalar nada (GitHub Codespaces)
 
 1. Entre no GitHub com a sua conta e abra <https://codespaces.new/wengcarlos005/pokemon-meridian>.

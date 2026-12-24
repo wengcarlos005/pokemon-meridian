@@ -1,0 +1,31 @@
+name: "Pokémon Meridian: problema no teste"
+description: Algo travou, ficou estranho ou injusto? Conte aqui.
+title: "[Teste] "
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: O que aconteceu?
+      description: Se puder, cole um print.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Onde você estava?
+      placeholder: "Rota 4, depois de vencer a Vesper"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: O que você fez logo antes?
+  - type: input
+    id: team
+    attributes:
+      label: Equipe e níveis
+  - type: input
+    id: device
+    attributes:
+      label: Aparelho e navegador
+      placeholder: "Android, Chrome"

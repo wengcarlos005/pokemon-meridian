@@ -82,11 +82,12 @@ class Handler(http.server.BaseHTTPRequestHandler):
         pass
 
 
-if len(sys.argv) < 2 or not os.path.exists(sys.argv[1]):
-    sys.exit(__doc__)
-ROM = os.path.abspath(sys.argv[1])
-SAVE = os.path.splitext(ROM)[0] + ".sav"
-PORT = int(sys.argv[2]) if len(sys.argv) > 2 else 8000
-fetch_core()
-print(f"Pronto: http://localhost:{PORT}  (no Codespaces: aba PORTS, porta {PORT}, icone de globo)", flush=True)
-http.server.ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()
+if __name__ == "__main__":
+    if len(sys.argv) < 2 or not os.path.exists(sys.argv[1]):
+        sys.exit(__doc__)
+    ROM = os.path.abspath(sys.argv[1])
+    SAVE = os.path.splitext(ROM)[0] + ".sav"
+    PORT = int(sys.argv[2]) if len(sys.argv) > 2 else 8000
+    fetch_core()
+    print(f"Pronto: http://localhost:{PORT}  (no Codespaces: aba PORTS, porta {PORT}, icone de globo)", flush=True)
+    http.server.ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()

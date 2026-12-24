@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Pokémon Meridian</title>
+<meta name="claude:search" content="Console portátil de GBA no navegador para jogar e testar o Pokémon Meridian, projeto de fã. A pessoa abre o próprio arquivo pokesaga.gba, joga com teclado, toque ou controle, salva e retoma depois. Mostra um portátil coral sobre uma carta náutica azul. O jogo não vem incluído.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--sea:#07485b;--deep:#05303d;--line:#3d8394;--ink:#eef8f5;--soft:#b9d8d8;--coral:#ff6b4a;--coral2:#d94a2c;--dark:#1b1413}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sea);color:var(--ink);font:17px/1.5 Jost,Futura,"Trebuchet MS",sans-serif;overflow-x:clip}
+a{color:inherit}button,label.btn,.btn{font:500 16px/1.2 Jost,Futura,sans-serif;cursor:pointer}
+:focus-visible,label.btn:focus-within{outline:3px solid var(--ink);outline-offset:3px}
+input[type=file]{position:absolute;width:1px;height:1px;opacity:0}
+[hidden]{display:none!important}
+#top{position:relative;isolation:isolate;padding:20px 16px 28px}
+#chart{position:absolute;inset:0;width:100%;height:100%;z-index:-1;fill:none;stroke:var(--line);stroke-width:1.2;opacity:.6}
+header{max-width:1240px;margin:0 auto 16px;display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;justify-content:space-between}
+h1{margin:0;font-size:34px;line-height:1.05;font-weight:700}
+#status{margin:0;min-height:1.5em}
+#unit{max-width:1120px;margin:auto;padding:26px;border-radius:44px 44px 70px 70px;background:var(--coral);color:var(--dark);display:grid;grid-template-columns:170px minmax(0,1fr) 170px;gap:0 22px;align-items:center;box-shadow:inset 0 -12px 0 var(--coral2)}
+#glass{grid-column:2;position:relative;aspect-ratio:3/2;max-height:72vh;justify-self:center;width:min(100%,108vh);background:var(--deep);border:14px solid var(--dark);border-radius:18px;overflow:hidden;color:var(--ink)}
+canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
+#boot{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:12px;text-align:center;background:var(--deep)}
+#boot svg{width:min(46%,250px)}#boot p{margin:0;max-width:34ch}
+#boot .btn{background:var(--ink);color:var(--dark);border:0;border-radius:99px;padding:13px 24px;font-weight:700}
+#left{grid-area:1/1}#right{grid-area:1/3}
+.pad{touch-action:none;user-select:none;-webkit-user-select:none;display:flex;flex-direction:column;align-items:center;gap:26px}
+.pad button{border:0;background:var(--dark);color:var(--ink);touch-action:none;-webkit-tap-highlight-color:transparent}
+.pad button.on{background:var(--ink);color:var(--dark)}
+.cross{display:grid;grid-template:repeat(3,50px)/repeat(3,50px)}.cross i{grid-area:2/2;background:var(--dark)}
+.cross button:nth-child(1){grid-area:1/2;border-radius:10px 10px 0 0}.cross button:nth-child(2){grid-area:2/1;border-radius:10px 0 0 10px}
+.cross button:nth-child(3){grid-area:2/3;border-radius:0 10px 10px 0}.cross button:nth-child(4){grid-area:3/2;border-radius:0 0 10px 10px}
+.ab{display:flex;gap:12px}.ab button{width:72px;height:72px;border-radius:50%;font-size:24px;font-weight:700}.ab button:first-child{margin-top:34px}.ab button:last-child{margin-bottom:34px}
+.wide{min-width:92px;height:44px;border-radius:99px}
+#tools{max-width:1120px;margin:20px auto 0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+#tools .btn{min-height:44px;display:inline-flex;align-items:center;padding:8px 16px;border:1.5px solid var(--ink);border-radius:99px;background:var(--sea);color:var(--ink);text-decoration:none}
+#tools .btn[disabled],#tools .off{opacity:.5;cursor:default}
+#ask{max-width:520px;margin:16px auto 0;padding:16px 20px;border-radius:16px;background:var(--ink);color:var(--dark);text-align:center}#ask p{margin:0 0 12px}
+#ask button{min-height:44px;padding:8px 20px;margin:0 4px;border:0;border-radius:99px;background:var(--dark);color:var(--ink)}
+#more{background:var(--deep);padding:36px 16px 44px}
+#more>div{max-width:1120px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+h2{margin:0 0 8px;font-size:23px;line-height:1.15}#more p{margin:0 0 12px}#more ol{margin:0;padding-left:1.2em}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin:0}dt{font-weight:700}dd{margin:0}
+footer{padding:0 16px 32px;background:var(--deep);color:var(--soft);font-size:14px}footer p{max-width:1120px;margin:auto}
+@media(max-width:860px){
+ h1{font-size:32px}#top{padding:14px 10px 24px}header{padding:0 6px;margin-bottom:10px}
+ #unit{grid-template-columns:1fr 1fr;padding:14px 14px 34px;border-radius:26px 26px 54px 54px;gap:20px 10px}
+ #glass{grid-column:1/-1;grid-row:1;width:100%;border-width:9px}#left{grid-area:2/1}#right{grid-area:2/2}.pad{gap:18px}.pad .wide{order:-1}.pad .low{order:2}
+ #boot{gap:8px}#boot svg{width:26%}#boot p{font-size:15px;line-height:1.3}
+ #more>div{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:400px){.cross{grid-template:repeat(3,44px)/repeat(3,44px)}.ab{gap:6px}.ab button{width:60px;height:60px}#unit{padding-inline:10px}}
+</style>
+</head>
+<body>
+<section id="top">
+<svg id="chart" viewBox="0 0 1200 700" preserveAspectRatio="none" aria-hidden="true"></svg>
+<header><h1>Pokémon Meridian</h1><p id="status" role="status">Preparando o emulador…</p></header>
+<div id="unit">
+  <div id="glass"><canvas id="screen" width="240" height="160" aria-label="Tela do jogo"></canvas>
+    <div id="boot">
+      <svg viewBox="0 0 260 150" aria-hidden="true"><circle cx="196" cy="44" r="26" fill="#ff6b4a"/><path d="M196 8v12M196 68v12M160 44h12M220 44h12" stroke="#eef8f5" stroke-width="4"/><path d="M196 26l8 18-8 18-8-18z" fill="#eef8f5"/><path d="M84 34h12v40H84zM60 74h92l8 20H52z" fill="#b9d8d8"/><path d="M84 34h12v12H84z" fill="#ff6b4a"/><path d="M26 94h176l-22 34H46z" fill="#eef8f5"/><path d="M4 132q16-12 32 0t32 0 32 0 32 0 32 0 32 0 32 0 28-2v20H4z" fill="#3d8394"/></svg>
+      <p id="msg">Abra o arquivo <b>pokesaga.gba</b> para embarcar. Ele fica só neste navegador.</p>
+      <label class="btn" id="pick" hidden>Escolher arquivo<input type="file" id="rom"></label>
+      <button class="btn" id="play" hidden>Jogar</button>
+    </div>
+  </div>
+  <div class="pad" id="left">
+    <button class="wide" data-b="L">L</button>
+    <div class="cross"><button data-b="Up" aria-label="Cima">▲</button><button data-b="Left" aria-label="Esquerda">◀</button><button data-b="Right" aria-label="Direita">▶</button><button data-b="Down" aria-label="Baixo">▼</button><i></i></div>
+    <button class="wide low" data-b="Select">Select</button>
+  </div>
+  <div class="pad" id="right">
+    <button class="wide" data-b="R">R</button>
+    <div class="ab"><button data-b="B">B</button><button data-b="A">A</button></div>
+    <button class="wide low" data-b="Start">Start</button>
+  </div>
+</div>
+<div id="tools">
+  <button class="btn" id="fast" disabled>Velocidade 1x</button><button class="btn" id="mute" disabled>Som ligado</button><button class="btn" id="full" disabled>Tela cheia</button>
+  <button class="btn" id="down" disabled>Baixar save</button><label class="btn off" id="upl">Enviar save<input type="file" id="up" disabled></label><button class="btn" id="swap" disabled>Trocar arquivo</button>
+  <a class="btn" href="https://github.com/wengcarlos005/pokemon-meridian/issues/new?template=teste.yml" target="_blank" rel="noopener">Relatar problema</a>
+</div>
+<div id="ask" role="alertdialog" aria-labelledby="q" hidden><p id="q"></p><button id="yes">Trocar</button><button id="no">Cancelar</button></div>
+</section>
+<section id="more"><div>
+  <div><h2>A viagem</h2><p>Os lendários seguram os fios que ligam as regiões, e eles estão se soltando. A Prof. Linden espera por você na Rota 3, com uma bússola que aponta para pessoas.</p><p>Kanto e Hoenn já estão no jogo, com níveis até 1250. Os textos estão em inglês.</p></div>
+  <div><h2>Como conseguir o arquivo</h2><p>O jogo não vem nesta página. Cada pessoa gera a própria cópia a partir do código:</p><ol><li>Abra o projeto no <a href="https://codespaces.new/wengcarlos005/pokemon-meridian" target="_blank" rel="noopener">GitHub Codespaces</a> e espere aparecer “Pronto”.</li><li>Na página que abrir, toque em “Baixar jogo”.</li><li>Volte aqui e escolha o arquivo. É só na primeira vez.</li></ol></div>
+  <div><h2>Controles e save</h2><dl><dt>Setas</dt><dd>andar</dd><dt>X, Z</dt><dd>A, B</dd><dt>Enter</dt><dd>Start</dd><dt>Backspace</dt><dd>Select</dd><dt>A, S</dt><dd>L, R</dd></dl><p style="margin-top:12px">Controles USB e Bluetooth também funcionam. Salve em Start, SAVE. O save fica neste navegador, então baixe uma cópia de vez em quando.</p></div>
+</div></section>
+<footer><p>Projeto de fã, sem fins lucrativos e sem ligação com Nintendo, Game Freak ou The Pokémon Company. Emulador: <a href="https://mgba.io" target="_blank" rel="noopener">mGBA</a>, licença MPL-2.0, na <a href="https://github.com/WSeubring/pi-extension-gba" target="_blank" rel="noopener">compilação para WebAssembly do pi-extension-gba</a>.</p></footer>
+<script type="module">
+const $ = id => document.getElementById(id), say = t => { $("status").textContent = t; };
+{ // Meridians and parallels of the chart
+  let d = "";
+  for (let i = -6; i <= 6; i++) d += `M600 -260Q${600 + i * 190} 350 600 960`;
+  for (let i = 0; i < 8; i++) d += `M0 ${i * 110 - 30}Q600 ${i * 110 + 50} 1200 ${i * 110 - 30}`;
+  $("chart").innerHTML = `<path vector-effect="non-scaling-stroke" d="${d}"/>`;
+}
+
+// ---- files kept in this browser
+const db = await new Promise(ok => {
+  try { const r = indexedDB.open("meridian", 1); r.onupgradeneeded = () => r.result.createObjectStore("files"); r.onsuccess = () => ok(r.result); r.onerror = () => ok(null); }
+  catch { ok(null); }
+});
+const run = (mode, f) => db ? new Promise((ok, no) => {
+  const tx = db.transaction("files", mode), r = f(tx.objectStore("files"));
+  tx.oncomplete = () => ok(r.result); tx.onerror = tx.onabort = () => no(tx.error);
+}) : Promise.reject(new Error("sem armazenamento"));
+const read = key => run("readonly", s => s.get(key)).catch(() => null), write = (key, data) => run("readwrite", s => s.put(data, key));
+
+// ---- emulator
+const RATE = 65536, FPS = 59.7275, CHUNK = 2048;
+let emu, core, scratch, title = "", running = false, speed = 1, sound = true, audio, gain, playAt = 0, stored = "", timer;
+const titleOf = rom => String.fromCharCode(...rom.subarray(0xA0, 0xAC)).replace(/\0+$/, "");
+const saveKey = () => "save:" + title;
+const digest = a => { let h = 2166136261; for (const b of a) h = Math.imul(h ^ b, 16777619); return h + ":" + a.length; };
+const g = $("screen").getContext("2d"), frame = g.createImageData(240, 160);
+
+async function makeCore() {
+  const [{ default: mGBA }, wasm] = await Promise.all([import("./mgba.js"), fetch("./mgba.wasm").then(r => { if (!r.ok) throw new Error("emulador " + r.status); return r.arrayBuffer(); })]);
+  emu = await mGBA({ canvas: null, wasmBinary: wasm, print() {} });
+  for (const p of Object.values(emu.filePaths())) { try { emu.FS.mkdirTree(p); } catch {} }
+  scratch = emu._malloc(CHUNK * 4);
+}
+
+async function insert(rom) { // one ROM per page load; changing it reloads the page
+  title = titleOf(rom);
+  const save = await read(saveKey()), p = emu.filePaths();
+  emu.FS.writeFile(p.gamePath + "/game.gba", rom);
+  if (save) { emu.FS.writeFile(p.savePath + "/game.sav", save); stored = digest(save); }
+  $("pick").hidden = true; $("play").hidden = false; $("play").focus();
+  $("msg").textContent = save ? "Seu save está a bordo." : "Tudo pronto para zarpar.";
+  say("Arquivo carregado.");
+}
+
+function start() {
+  try { audio = new (window.AudioContext || window.webkitAudioContext)(); gain = audio.createGain(); gain.connect(audio.destination); audio.resume(); } catch { audio = null; }
+  try { emu.setCoreSettings({ autoSaveStateEnable: false, restoreAutoSaveStateOnLoad: false, rewindEnable: false, allowOpposingDirections: false }); } catch {}
+  if (!emu.loadGame(emu.filePaths().gamePath + "/game.gba")) { say("O emulador não abriu este arquivo."); return; }
+  emu.addCoreCallbacks({ saveDataUpdatedCallback: () => { clearTimeout(timer); timer = setTimeout(keep, 1200); }, coreCrashedCallback: () => { running = false; say("O jogo travou. Recarregue a página e conte onde aconteceu."); } });
+  running = true; $("boot").hidden = true;
+  for (const b of document.querySelectorAll("#tools button")) b.disabled = false;
+  $("up").disabled = false; $("upl").classList.remove("off"); $("full").hidden = !$("glass").requestFullscreen;
+  say("Boa viagem! Salve em Start, SAVE."); last = performance.now(); requestAnimationFrame(tick);
+}
+
+async function keep() { // the game writes its save in many steps; this runs once it stops
+  const data = running && emu.getSave(); if (!data?.length) return;
+  const id = digest(data); if (id === stored) return;
+  try { await write(saveKey(), data.slice()); stored = id; say("Save guardado neste navegador."); }
+  catch { say("O navegador não guardou o save. Baixe uma cópia antes de sair."); }
+}
+
+function hear() {
+  let n;
+  while ((n = emu._getAudioSamples(scratch, CHUNK)) > 0) {
+    if (audio && audio.state === "running" && speed === 1 && playAt < audio.currentTime + 0.25) {
+      const at = scratch / 2, pcm = emu.HEAP16, buf = audio.createBuffer(2, n, RATE), l = buf.getChannelData(0), r = buf.getChannelData(1);
+      for (let i = 0; i < n; i++) { l[i] = pcm[at + 2 * i] / 32768; r[i] = pcm[at + 2 * i + 1] / 32768; }
+      const s = audio.createBufferSource(); s.buffer = buf; s.connect(gain);
+      if (playAt < audio.currentTime) playAt = audio.currentTime + 0.05;
+      s.start(playAt); playAt += n / RATE;
+    }
+    if (n < CHUNK) break;
+  }
+}
+
+let last = 0, owed = 0;
+function tick(now) {
+  if (!running) return;
+  requestAnimationFrame(tick); pads();
+  owed = Math.min(owed + (now - last) / 1000 * FPS * speed, 5 * speed); last = now;
+  if (owed < 1) return;
+  const until = performance.now() + 24; // a slow phone skips time instead of freezing
+  while (owed >= 1) { emu._runFrame(); owed--; if (performance.now() > until) { owed = 0; break; } }
+  hear();
+  const px = emu.getPixelBuffer(); if (px) { frame.data.set(px.subarray(0, frame.data.length)); for (let i = 3; i < frame.data.length; i += 4) frame.data[i] = 255; g.putImageData(frame, 0, 0); }
+}
+
+// ---- input: every source holds a button on its own, so releasing one does not drop the other
+const held = {};
+function hold(source, b, on) {
+  const set = held[b] ??= new Set(), was = set.size > 0; on ? set.add(source) : set.delete(source);
+  if (set.size > 0 !== was) { document.querySelector(`[data-b=${b}]`).classList.toggle("on", on); if (running) on ? emu.buttonPress(b) : emu.buttonUnpress(b); }
+}
+const releaseAll = () => { for (const b in held) for (const s of [...held[b]]) hold(s, b, false); };
+const KEYS = { ArrowUp: "Up", ArrowDown: "Down", ArrowLeft: "Left", ArrowRight: "Right", KeyX: "A", KeyZ: "B", KeyA: "L", KeyS: "R", Enter: "Start", Backspace: "Select" };
+addEventListener("keydown", e => { const b = KEYS[e.code]; if (!b || !running || e.ctrlKey || e.metaKey || e.altKey || !$("ask").hidden) return; if (e.code === "Enter" && e.target.closest("#tools,a")) return; e.preventDefault(); hold("key", b, true); });
+addEventListener("keyup", e => { const b = KEYS[e.code]; if (b) hold("key", b, false); });
+addEventListener("blur", releaseAll);
+const touches = new Map();
+const under = e => document.elementFromPoint(e.clientX, e.clientY)?.closest?.("[data-b]")?.dataset.b;
+function move(e, b) { const old = touches.get(e.pointerId); if (old === b) return; if (old) hold(e.pointerId, old, false); touches.set(e.pointerId, b); if (b) hold(e.pointerId, b, true); }
+for (const pad of document.querySelectorAll(".pad")) {
+  pad.addEventListener("pointerdown", e => { e.preventDefault(); try { pad.setPointerCapture(e.pointerId); } catch {} move(e, under(e)); audio?.resume(); });
+  pad.addEventListener("pointermove", e => { if (touches.has(e.pointerId)) move(e, under(e)); });
+  for (const t of ["pointerup", "pointercancel"]) pad.addEventListener(t, e => { move(e, undefined); touches.delete(e.pointerId); });
+  pad.addEventListener("contextmenu", e => e.preventDefault());
+}
+const PAD = { 0: "B", 1: "A", 4: "L", 5: "R", 8: "Select", 9: "Start", 12: "Up", 13: "Down", 14: "Left", 15: "Right" };
+let padOn = {};
+function pads() {
+  let list = []; try { list = navigator.getGamepads?.() ?? []; } catch {}
+  const p = [...list].find(x => x?.connected); if (!p) return;
+  const now = {}; for (const i in PAD) if (p.buttons[i]?.pressed) now[PAD[i]] = 1;
+  if (p.axes[0] < -.5) now.Left = 1; if (p.axes[0] > .5) now.Right = 1; if (p.axes[1] < -.5) now.Up = 1; if (p.axes[1] > .5) now.Down = 1;
+  for (const b of Object.values(PAD)) if (!!now[b] !== !!padOn[b]) hold("pad", b, !!now[b]);
+  padOn = now;
+}
+
+// ---- buttons around the screen
+const on = (id, f) => { $(id).onclick = e => { e.currentTarget.blur(); f(); }; };
+on("play", start);
+on("fast", () => { speed = speed === 4 ? 1 : speed * 2; $("fast").textContent = `Velocidade ${speed}x`; });
+on("mute", () => { sound = !sound; if (gain) gain.gain.value = sound ? 1 : 0; $("mute").textContent = sound ? "Som ligado" : "Som desligado"; });
+on("full", () => $("glass").requestFullscreen?.().catch(() => say("Este navegador não abriu a tela cheia.")));
+const downloads = window.claude?.use ? claude.use("downloads").catch(() => null) : Promise.resolve(null);
+on("down", async () => {
+  const data = emu.getSave(), d = await downloads;
+  if (!data?.length) return say("Ainda não há save.");
+  if (!d) return say("Baixar o save não está disponível aqui. Ele continua guardado no navegador.");
+  try { await d.save({ filename: "pokesaga.sav", data: new Blob([data.slice()], { type: "application/octet-stream" }) }); say("Save baixado."); } catch { say("O save não foi baixado."); }
+});
+function ask(text) { $("q").textContent = text; $("ask").hidden = false; $("no").focus(); return new Promise(ok => { const end = v => () => { $("ask").hidden = true; ok(v); }; $("yes").onclick = end(true); $("no").onclick = end(false); }); }
+$("up").onchange = async e => {
+  const file = e.target.files[0]; e.target.value = ""; if (!file) return;
+  if (file.size < 131072 || file.size > 131072 + 256) return say("Este arquivo não é um save do jogo.");
+  if (!await ask("Trocar o save atual por este arquivo?")) return;
+  running = false; clearTimeout(timer);
+  try { await write(saveKey(), new Uint8Array(await file.arrayBuffer())); location.reload(); } catch { say("O navegador não guardou o save."); }
+};
+on("swap", async () => { if (await ask("Trocar o arquivo do jogo? O save continua guardado.")) { await keep(); await run("readwrite", s => s.delete("rom")).catch(() => {}); location.reload(); } });
+$("rom").onchange = async e => {
+  const file = e.target.files[0]; e.target.value = ""; if (!file) return;
+  if (file.size > 1 << 25) return say("Este arquivo não é o Pokémon Meridian.");
+  const rom = new Uint8Array(await file.arrayBuffer());
+  if (!titleOf(rom).startsWith("PKMN MERID")) return say("Este arquivo não é o Pokémon Meridian.");
+  let kept = true; try { await write("rom", rom); } catch { kept = false; }
+  await insert(rom); if (!kept) say("O navegador não guardou o arquivo. Você vai precisar escolhê-lo de novo na próxima vez.");
+};
+document.addEventListener("visibilitychange", () => { if (document.hidden) { releaseAll(); keep(); } else last = performance.now(); });
+
+try {
+  await makeCore();
+  const rom = await read("rom");
+  if (rom) await insert(rom); else { $("pick").hidden = false; say("Escolha o arquivo do jogo."); }
+} catch (e) { say("O emulador não carregou: " + e.message); }
+</script>
+</body>
+</html>

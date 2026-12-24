@@ -13,7 +13,7 @@
   #start { position: absolute; inset: 0; width: 100%; border: 0; background: #0b1219; color: inherit; font: inherit; font-size: 20px; cursor: pointer; }
   #status { min-height: 24px; margin: 8px 16px; text-align: center; }
   .bar { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 0 16px 8px; }
-  .bar button, .bar label { min-height: 44px; padding: 8px 14px; border: 1px solid #4a6274; border-radius: 6px; background: #203240; color: inherit; font: inherit; cursor: pointer; }
+  .bar button, .bar label, .bar a { text-decoration: none; min-height: 44px; padding: 8px 14px; border: 1px solid #4a6274; border-radius: 6px; background: #203240; color: inherit; font: inherit; cursor: pointer; }
   button:focus-visible, label:focus-within { outline: 3px solid #f2c14e; }
   input[type=file] { position: absolute; opacity: 0; width: 1px; height: 1px; }
   #keys { color: #a9bac6; margin: 0 16px 16px; text-align: center; }
@@ -50,6 +50,8 @@
   <button id="mute">Som ligado</button>
   <button id="down">Baixar save</button>
   <label>Enviar save<input type="file" id="up" accept=".sav"></label>
+  <a href="rom" download="pokesaga.gba">Baixar jogo</a>
+  <a href="https://github.com/wengcarlos005/pokemon-meridian/issues/new?template=teste.yml" target="_blank" rel="noopener">Relatar problema</a>
 </div>
 <p id="keys">Setas: mover · X: botão A · Z: botão B · Enter: Start · Backspace: Select · A e S: L e R</p>
 <script type="module">
