@@ -125,12 +125,12 @@ static EWRAM_DATA struct PokemonSummaryScreenData
         u8 isEgg:1; // 0x4
         u8 isShiny:1;
         u8 padding:6;
-        u8 level; // 0x5
+        u16 level; // 0x5
         u8 ribbonCount; // 0x6
         u8 ailment; // 0x7
         u8 abilityNum; // 0x8
         metloc_u8_t metLocation; // 0x9
-        u8 metLevel; // 0xA
+        u16 metLevel; // 0xA
         u8 metGame; // 0xB
         u32 pid; // 0xC
         u32 exp; // 0x10
@@ -3237,7 +3237,7 @@ static void PrintNotEggInfo(void)
     if (BXPY_SummaryScreen_ShouldHideEnemyLevel(sMonSummaryScreen->mode))
         StringCopy(gStringVar2, COMPOUND_STRING("???"));
     else
-        ConvertIntToDecimalStringN(gStringVar2, summary->level, STR_CONV_MODE_LEFT_ALIGN, 3);
+        ConvertIntToDecimalStringN(gStringVar2, summary->level, STR_CONV_MODE_LEFT_ALIGN, 4);
 
     StringAppend(gStringVar1, gStringVar2);
     PrintTextOnWindow(PSS_LABEL_WINDOW_PORTRAIT_SPECIES, gStringVar1, 24, 17, 0, 1);
@@ -3657,10 +3657,10 @@ static void BufferNatureString(void)
 
 static void GetMetLevelString(u8 *output)
 {
-    u8 level = sMonSummaryScreen->summary.metLevel;
+    u16 level = sMonSummaryScreen->summary.metLevel;
     if (level == 0)
         level = EGG_HATCH_LEVEL;
-    ConvertIntToDecimalStringN(output, level, STR_CONV_MODE_LEFT_ALIGN, 3);
+    ConvertIntToDecimalStringN(output, level, STR_CONV_MODE_LEFT_ALIGN, 4);
     DynamicPlaceholderTextUtil_SetPlaceholderPtr(3, output);
 }
 

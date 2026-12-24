@@ -2436,6 +2436,27 @@
 
 #endif
 
+#if IS_SAGA
+// One bank per region (see docs/saga/ARCHITECTURE.md). Each bank keeps the
+// original relative numbers, so BASE + id arithmetic keeps working.
+#define KANTO_FLAGS_COUNT                   0x900
+#if FLAGS_COUNT != KANTO_FLAGS_COUNT
+#error "Kanto flag bank changed size upstream: update KANTO_FLAGS_COUNT"
+#endif
+#undef FLAGS_COUNT
+#define HOENN_FLAGS_START                   KANTO_FLAGS_COUNT
+#define HOENN_FLAGS_COUNT                   0x960
+#define HOENN_TRAINER_FLAGS_START           (HOENN_FLAGS_START + 0x500)
+#define HOENN_FLAG_GAME_CLEAR               (HOENN_FLAGS_START + 0x864)
+#define HOENN_FLAG_BADGE01_GET              (HOENN_FLAGS_START + 0x867)
+#define HOENN_DAILY_FLAGS_START             (HOENN_FLAGS_START + 0x920)
+#define SAGA_BANK_FLAGS
+#include "constants/saga_hoenn_bank.h"
+#define SAGA_FLAGS_START                    (HOENN_FLAGS_START + HOENN_FLAGS_COUNT)
+#include "constants/saga_flags.h"
+#define FLAGS_COUNT                         (SAGA_FLAGS_START + SAGA_FLAGS_COUNT)
+#endif // IS_SAGA
+
 #if TESTING
 #define TESTING_FLAGS_START                     0x5000
 #define TESTING_FLAG_SLEEP_CLAUSE               (TESTING_FLAGS_START + 0x0)

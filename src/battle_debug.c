@@ -943,7 +943,7 @@ static void PutAiPartyText(struct BattleDebugMenu *data)
         if (aiMons[i].wasSentInBattle)
         {
             text[0] = CHAR_LV;
-            txtPtr = ConvertIntToDecimalStringN(text + 1, aiMons[i].level, STR_CONV_MODE_LEFT_ALIGN, 3);
+            txtPtr = ConvertIntToDecimalStringN(text + 1, aiMons[i].level, STR_CONV_MODE_LEFT_ALIGN, 4);
             *txtPtr++ = CHAR_SPACE;
             if (aiMons[i].gender == MON_MALE)
                 *txtPtr++ = CHAR_MALE;

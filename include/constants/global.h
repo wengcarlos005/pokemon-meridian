@@ -79,6 +79,18 @@ enum Language
 #endif
 #define GAME_LANGUAGE (LANGUAGE_ENGLISH)
 
+// The saga ROM is built on the FRLG-flavoured engine but contains every region.
+//  IS_FRLG        -> compile-time: Kanto data/save fields exist (TRUE in the saga)
+//  HAS_HOENN_DATA -> compile-time: Hoenn data exists
+//  IN_FRLG_REGION -> run-time: should things behave as in FRLG *right now*?
+#ifdef SAGA
+    #define IS_SAGA 1
+#else
+    #define IS_SAGA 0
+#endif
+#define HAS_HOENN_DATA (!IS_FRLG || IS_SAGA)
+#define IN_FRLG_REGION (IS_SAGA ? (GetCurrentRegion() != REGION_HOENN) : IS_FRLG)
+
 // party sizes
 #define PARTY_SIZE 6
 

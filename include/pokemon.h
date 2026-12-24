@@ -133,10 +133,9 @@ struct PokemonSubstruct0
     enum Species species:11; // 2047 species.
     enum Type teraType:5; // 30 types.
     enum Item heldItem:10; // 1023 items.
-    u16 unused_02:6;
-    u32 experience:21;
+    u16 experienceHi:6; // SAGA: bits 24-29 of the experience.
+    u32 experience:24;  // SAGA: was 21 bits, enough for level 100 only.
     u32 nickname11:8; // 11th character of nickname.
-    u32 unused_04:3;
     u8 ppBonuses;
     u8 friendship;
     u16 pokeball:6; // 63 balls.
@@ -151,7 +150,7 @@ struct PokemonSubstruct1
     enum Move move2:11; // 2047 moves.
     u16 evolutionTracker2:5;
     enum Move move3:11; // 2047 moves.
-    u16 unused_04:5;
+    u16 metLevelHi:5; // SAGA: bits 7-11 of the met level.
     enum Move move4:11; // 2047 moves.
     u16 unused_06:3;
     u16 hyperTrainedHP:1;
@@ -286,7 +285,7 @@ struct Pokemon
 {
     struct BoxPokemon box;
     u32 status;
-    u8 level;
+    u16 level; // SAGA: was u8.
     u8 mail;
     u16 hp;
     u16 maxHP;
@@ -357,7 +356,7 @@ struct BattlePokemon
     enum Type types[3];
     u8 pp[MAX_MON_MOVES];
     u16 hp;
-    u8 level;
+    u16 level;
     u8 friendship;
     u16 maxHP;
     enum Item item;
@@ -369,8 +368,8 @@ struct BattlePokemon
     u32 status1;
     struct Volatiles volatiles;
     u32 otId;
-    u8 metLevel:7;
-    u8 isShiny:1;
+    u16 metLevel:15;
+    u16 isShiny:1;
     u8 affectionHearts;
 };
 
@@ -669,8 +668,8 @@ struct FormChangeContext
     u16 maxHP;
     u32 gmaxFactor:1;
     enum Type teraType;
-    u32 level:7;
-    u32 padding:8;
+    u32 level:12;
+    u32 padding:3;
 };
 
 enum FusionExtraMoveHandling
@@ -765,15 +764,15 @@ void ZeroPlayerPartyMons(void);
 void ZeroEnemyPartyMons(void);
 u32 GetMonPersonality(enum Species species, u8 gender, u8 nature, u8 unownLetter);
 bool32 ComputePlayerShinyOdds(u32 personality, u32 value);
-void CreateMon(struct Pokemon *mon, enum Species species, u8 level, u32 personality, struct OriginalTrainerId);
-void CreateRandomMon(struct Pokemon *mon, enum Species species, u8 level);
-void CreateRandomMonWithIVs(struct Pokemon *mon, enum Species species, u8 level, u8 fixedIv);
-void CreateBoxMon(struct BoxPokemon *boxMon, enum Species species, u8 level, u32 personality, struct OriginalTrainerId);
-void CreateMonWithIVs(struct Pokemon *mon, enum Species species, u8 level, u32 personality, struct OriginalTrainerId trainerId, u8 fixedIV);
+void CreateMon(struct Pokemon *mon, enum Species species, u16 level, u32 personality, struct OriginalTrainerId);
+void CreateRandomMon(struct Pokemon *mon, enum Species species, u16 level);
+void CreateRandomMonWithIVs(struct Pokemon *mon, enum Species species, u16 level, u8 fixedIv);
+void CreateBoxMon(struct BoxPokemon *boxMon, enum Species species, u16 level, u32 personality, struct OriginalTrainerId);
+void CreateMonWithIVs(struct Pokemon *mon, enum Species species, u16 level, u32 personality, struct OriginalTrainerId trainerId, u8 fixedIV);
 void SetBoxMonIVs(struct BoxPokemon *mon, u8 fixedIV);
 void SetBoxMonPerfectIVs(struct BoxPokemon *mon, u32 numPerfect);
-void CreateMaleMon(struct Pokemon *mon, enum Species species, u8 level);
-void CreateMonWithIVsPersonality(struct Pokemon *mon, enum Species species, u8 level, u32 ivs, u32 personality);
+void CreateMaleMon(struct Pokemon *mon, enum Species species, u16 level);
+void CreateMonWithIVsPersonality(struct Pokemon *mon, enum Species species, u16 level, u32 ivs, u32 personality);
 void CreateBattleTowerMon(struct Pokemon *mon, struct BattleTowerPokemon *src);
 void CreateBattleTowerMon_HandleLevel(struct Pokemon *mon, struct BattleTowerPokemon *src, bool8 lvl50);
 void CreateApprenticeMon(struct Pokemon *mon, const struct Apprentice *src, u8 monId);
@@ -784,8 +783,10 @@ void CreateEnemyEventMon(void);
 void CalculateMonStats(struct Pokemon *mon);
 void CalculateMonStatsCont(struct Pokemon *mon, bool32 updateSpeedStat);
 void BoxMonToMon(const struct BoxPokemon *src, struct Pokemon *dest);
-u8 GetLevelFromMonExp(struct Pokemon *mon);
-u8 GetLevelFromBoxMonExp(struct BoxPokemon *boxMon);
+u32 GetLevelFromExp(enum Species species, u32 exp);
+u32 ScaleFlatHPAmount(u32 amount, u32 level);
+u16 GetLevelFromMonExp(struct Pokemon *mon);
+u16 GetLevelFromBoxMonExp(struct BoxPokemon *boxMon);
 u16 GiveMoveToMon(struct Pokemon *mon, enum Move move);
 u16 GiveMoveToBoxMon(struct BoxPokemon *boxMon, enum Move move);
 u16 GiveMoveToBattleMon(struct BattlePokemon *mon, enum Move move);

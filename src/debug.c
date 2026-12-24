@@ -1482,7 +1482,7 @@ static u32 Debug_GenerateListOutbreakMenu(const struct DebugMenuOption *items)
             GetMapName(gStringVar1, Overworld_GetMapHeaderByGroupAndId(gSaveBlock1Ptr->outbreakLocationMapGroup, gSaveBlock1Ptr->outbreakLocationMapNum)->regionMapSectionId, 0);
             break;
         case 4:
-            ConvertIntToDecimalStringN(gStringVar1, gSaveBlock1Ptr->outbreakPokemonLevel, STR_CONV_MODE_RIGHT_ALIGN, 3);
+            ConvertIntToDecimalStringN(gStringVar1, gSaveBlock1Ptr->outbreakPokemonLevel, STR_CONV_MODE_RIGHT_ALIGN, 4);
             break;
         case 6:
             ConvertIntToDecimalStringN(gStringVar1, gSaveBlock1Ptr->outbreakPokemonProbability, STR_CONV_MODE_RIGHT_ALIGN, 3);
@@ -2460,7 +2460,7 @@ static void DebugAction_Trainers_SetRematch(u8 taskId)
 
     if (rematchId == -1)
     {
-        FlagToggle(TRAINER_FLAGS_START + sDebugMenuListData->data[0]);
+        FlagToggle(GetTrainerFlagFromId(sDebugMenuListData->data[0]));
         return;
     }
 
@@ -2471,7 +2471,7 @@ static void DebugAction_Trainers_SetRematch(u8 taskId)
 
         if (!HasTrainerBeenFought(gRematchTable[rematchId].trainerIds[i]))
         {
-            FlagToggle(TRAINER_FLAGS_START + gRematchTable[rematchId].trainerIds[i]);
+            FlagToggle(GetTrainerFlagFromId(gRematchTable[rematchId].trainerIds[i]));
             return;
         }
     }
@@ -2481,7 +2481,7 @@ static void DebugAction_Trainers_SetRematch(u8 taskId)
         if (gRematchTable[rematchId].trainerIds[i] == 0)
             break;
 
-        FlagToggle(TRAINER_FLAGS_START + gRematchTable[rematchId].trainerIds[i]);
+        FlagToggle(GetTrainerFlagFromId(gRematchTable[rematchId].trainerIds[i]));
     }
 }
 
@@ -3453,7 +3453,7 @@ static bool32 DebugSelection_GiveComplexPokemon_OnComplete(u8 taskId)
     u16 *monData = (u16 *)GetWordTaskArg(taskId, STEPS_DATA_PTR_ARG);
     struct Pokemon mon;
     enum Species species = monData[0];
-    u8 level = monData[1];
+    u16 level = monData[1];
     u32 personality = GetMonPersonality(species, monData[2], monData[5] , RANDOM_UNOWN_LETTER);
     CreateMon(&mon, species, level, personality, OTID_STRUCT_PLAYER_ID);
     SetMonData(&mon, MON_DATA_IS_SHINY, &monData[3]);

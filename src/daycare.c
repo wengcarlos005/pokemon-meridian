@@ -370,7 +370,7 @@ u16 TakePokemonFromDaycare(void)
     return TakeSelectedPokemonMonFromDaycareShiftSlots(&gSaveBlock1Ptr->daycare, gSpecialVar_0x8004);
 }
 
-static u8 GetLevelAfterDaycareSteps(struct BoxPokemon *mon, u32 steps)
+static u16 GetLevelAfterDaycareSteps(struct BoxPokemon *mon, u32 steps)
 {
     struct BoxPokemon tempMon = *mon;
 
@@ -379,10 +379,10 @@ static u8 GetLevelAfterDaycareSteps(struct BoxPokemon *mon, u32 steps)
     return GetLevelFromBoxMonExp(&tempMon);
 }
 
-static u8 GetNumLevelsGainedFromSteps(struct DaycareMon *daycareMon)
+static u16 GetNumLevelsGainedFromSteps(struct DaycareMon *daycareMon)
 {
-    u8 levelBefore;
-    u8 levelAfter;
+    u16 levelBefore;
+    u16 levelAfter;
 
     levelBefore = GetLevelFromBoxMonExp(&daycareMon->mon);
     levelAfter = GetLevelAfterDaycareSteps(&daycareMon->mon, daycareMon->steps);
@@ -391,9 +391,9 @@ static u8 GetNumLevelsGainedFromSteps(struct DaycareMon *daycareMon)
     return levelAfter - levelBefore;
 }
 
-static u8 GetNumLevelsGainedForDaycareMon(struct DaycareMon *daycareMon)
+static u16 GetNumLevelsGainedForDaycareMon(struct DaycareMon *daycareMon)
 {
-    u8 numLevelsGained = GetNumLevelsGainedFromSteps(daycareMon);
+    u16 numLevelsGained = GetNumLevelsGainedFromSteps(daycareMon);
     ConvertIntToDecimalStringN(gStringVar2, numLevelsGained, STR_CONV_MODE_LEFT_ALIGN, 2);
     GetBoxMonNickname(&daycareMon->mon, gStringVar1);
     return numLevelsGained;
@@ -403,7 +403,7 @@ static u32 PrepareDaycareCostStringForSelectedMon(struct DaycareMon *daycareMon)
 {
     u32 cost;
 
-    u8 numLevelsGained = GetNumLevelsGainedFromSteps(daycareMon);
+    u16 numLevelsGained = GetNumLevelsGainedFromSteps(daycareMon);
     GetBoxMonNickname(&daycareMon->mon, gStringVar1);
     cost = 100 + 100 * numLevelsGained;
     ConvertIntToDecimalStringN(gStringVar2, cost, STR_CONV_MODE_LEFT_ALIGN, 5);
@@ -426,7 +426,7 @@ static void UNUSED Debug_AddDaycareSteps(u16 numSteps)
     gSaveBlock1Ptr->daycare.mons[1].steps += numSteps;
 }
 
-u8 GetNumLevelsGainedFromDaycare(void)
+u16 GetNumLevelsGainedFromDaycare(void)
 {
     if (GetBoxMonData(&gSaveBlock1Ptr->daycare.mons[gSpecialVar_0x8004].mon, MON_DATA_SPECIES) != 0)
         return GetNumLevelsGainedForDaycareMon(&gSaveBlock1Ptr->daycare.mons[gSpecialVar_0x8004]);
@@ -1030,7 +1030,7 @@ static void _GiveEggFromDaycare(struct DayCare *daycare)
 
 void CreateEgg(struct Pokemon *mon, enum Species species, bool8 setHotSpringsLocation)
 {
-    u8 metLevel;
+    u16 metLevel;
     enum PokeBall ball;
     enum Language language;
     metloc_u8_t metLocation;
@@ -1058,7 +1058,7 @@ void CreateEgg(struct Pokemon *mon, enum Species species, bool8 setHotSpringsLoc
 static void SetInitialEggData(struct Pokemon *mon, enum Species species, struct DayCare *daycare)
 {
     u32 personality;
-    u8 metLevel;
+    u16 metLevel;
     u8 language;
 
     personality = GetMonPersonality(species, MON_GENDER_RANDOM, GetChildNature(daycare), RANDOM_UNOWN_LETTER);
@@ -1413,14 +1413,14 @@ static void DaycarePrintMonNickname(struct DayCare *daycare, u8 windowId, u32 da
 
 static void DaycarePrintMonLvl(struct DayCare *daycare, u8 windowId, u32 daycareSlotId, u32 y)
 {
-    u8 level;
+    u16 level;
     u32 x;
     u8 lvlText[12];
     u8 intText[8];
 
     StringCopy(lvlText, gText_Lv);
     level = GetLevelAfterDaycareSteps(&daycare->mons[daycareSlotId].mon, daycare->mons[daycareSlotId].steps);
-    ConvertIntToDecimalStringN(intText, level, STR_CONV_MODE_LEFT_ALIGN, 3);
+    ConvertIntToDecimalStringN(intText, level, STR_CONV_MODE_LEFT_ALIGN, 4);
     StringAppend(lvlText, intText);
     x = GetStringRightAlignXOffset(FONT_NORMAL, lvlText, 112);
     DaycareAddTextPrinter(windowId, lvlText, x, y);
@@ -1549,7 +1549,7 @@ bool8 IsThereMonInRoute5Daycare(void)
     return FALSE;
 }
 
-u8 GetNumLevelsGainedForRoute5DaycareMon(void)
+u16 GetNumLevelsGainedForRoute5DaycareMon(void)
 {
 #if IS_FRLG
     return GetNumLevelsGainedForDaycareMon(&gSaveBlock1Ptr->route5DayCareMon);

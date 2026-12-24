@@ -752,7 +752,7 @@ UNUSED static const struct BoxPokemon sBoxPokemonConstantsFit =
     },
     .secure.substructs[3].type3 = {
         .metLocation = min(MAPSEC_COUNT, min(METLOC_SPECIAL_EGG, min(METLOC_IN_GAME_TRADE, METLOC_FATEFUL_ENCOUNTER))),
-        .metLevel = MAX_LEVEL,
+        .metLevel = min(MAX_LEVEL, 127),
         .metGame = NUM_VERSIONS, // NOTE: NUM_VERSIONS is inclusive!
         .dynamaxLevel = MAX_DYNAMAX_LEVEL,
         .otGender = GENDER_COUNT - 1,
@@ -766,7 +766,8 @@ UNUSED static const struct BoxPokemon sBoxPokemonConstantsFit =
     },
 };
 
-STATIC_ASSERT(MAX_LEVEL <= 100, PokemonSubstruct0_experience_PotentiallyTooSmall); // Maximum of ~2 million exp.
+STATIC_ASSERT(MAX_LEVEL < (1 << 12), MetLevelTooSmall); // metLevel is 7 + 5 bits, EvolutionData.level is 12 bits.
+// The experience is 24 + 6 bits; tools/saga/gen_exp_tables.py refuses to emit more than that.
 
 static u32 CompressStatus(u32 status)
 {
@@ -837,18 +838,18 @@ void ZeroEnemyPartyMons(void)
     gPartiesCount[B_TRAINER_OPPONENT_B] = 0;
 }
 
-void CreateRandomMon(struct Pokemon *mon, enum Species species, u8 level)
+void CreateRandomMon(struct Pokemon *mon, enum Species species, u16 level)
 {
     CreateRandomMonWithIVs(mon, species, level, USE_RANDOM_IVS);
 }
 
-void CreateRandomMonWithIVs(struct Pokemon *mon, enum Species species, u8 level, u8 fixedIv)
+void CreateRandomMonWithIVs(struct Pokemon *mon, enum Species species, u16 level, u8 fixedIv)
 {
     CreateMonWithIVs(mon, species, level, Random32(), OTID_STRUCT_PLAYER_ID, fixedIv);
     GiveMonInitialMoveset(mon);
 }
 
-void CreateMon(struct Pokemon *mon, enum Species species, u8 level, u32 personality, struct OriginalTrainerId trainerId)
+void CreateMon(struct Pokemon *mon, enum Species species, u16 level, u32 personality, struct OriginalTrainerId trainerId)
 {
     u32 mail;
     ZeroMonData(mon);
@@ -858,7 +859,7 @@ void CreateMon(struct Pokemon *mon, enum Species species, u8 level, u32 personal
     SetMonData(mon, MON_DATA_MAIL, &mail);
 }
 
-void CreateMonWithIVs(struct Pokemon *mon, enum Species species, u8 level, u32 personality, struct OriginalTrainerId trainerId, u8 fixedIV)
+void CreateMonWithIVs(struct Pokemon *mon, enum Species species, u16 level, u32 personality, struct OriginalTrainerId trainerId, u8 fixedIV)
 {
     CreateMon(mon, species, level, personality, trainerId);
     SetBoxMonIVs(&mon->box, fixedIV);
@@ -965,7 +966,7 @@ void SetBoxMonPerfectIVs(struct BoxPokemon *mon, u32 numPerfect)
     }
 }
 
-void CreateBoxMon(struct BoxPokemon *boxMon, enum Species species, u8 level, u32 personality, struct OriginalTrainerId trainerId)
+void CreateBoxMon(struct BoxPokemon *boxMon, enum Species species, u16 level, u32 personality, struct OriginalTrainerId trainerId)
 {
     u8 speciesName[POKEMON_NAME_LENGTH + 1];
     u32 value;
@@ -1080,14 +1081,14 @@ u32 GetMonPersonality(enum Species species, u8 gender, u8 nature, u8 unownLetter
 }
 
 // This is only used to create Wally's Ralts.
-void CreateMaleMon(struct Pokemon *mon, enum Species species, u8 level)
+void CreateMaleMon(struct Pokemon *mon, enum Species species, u16 level)
 {
     u32 personality = GetMonPersonality(species, MON_MALE, NATURE_RANDOM, RANDOM_UNOWN_LETTER);
     CreateMonWithIVs(mon, species, level, personality, OTID_STRUCT_PLAYER_ID, USE_RANDOM_IVS);
     GiveMonInitialMoveset(mon);
 }
 
-void CreateMonWithIVsPersonality(struct Pokemon *mon, enum Species species, u8 level, u32 ivs, u32 personality)
+void CreateMonWithIVsPersonality(struct Pokemon *mon, enum Species species, u16 level, u32 ivs, u32 personality)
 {
     CreateMon(mon, species, level, personality, OTID_STRUCT_PLAYER_ID);
     SetMonData(mon, MON_DATA_IVS, &ivs);
@@ -1153,7 +1154,7 @@ void CreateBattleTowerMon_HandleLevel(struct Pokemon *mon, struct BattleTowerPok
 {
     s32 i;
     u8 nickname[max(32, POKEMON_NAME_BUFFER_SIZE)];
-    u8 level;
+    u16 level;
     enum Language language;
     u8 value;
 
@@ -1277,7 +1278,7 @@ void ConvertPokemonToBattleTowerPokemon(struct Pokemon *mon, struct BattleTowerP
     GetMonData(mon, MON_DATA_NICKNAME10, dest->nickname);
 }
 
-static void CreateEventMon(struct Pokemon *mon, enum Species species, u8 level, u32 personality, struct OriginalTrainerId otId)
+static void CreateEventMon(struct Pokemon *mon, enum Species species, u16 level, u32 personality, struct OriginalTrainerId otId)
 {
     bool32 isModernFatefulEncounter = TRUE;
 
@@ -1470,28 +1471,40 @@ void BoxMonToMon(const struct BoxPokemon *src, struct Pokemon *dest)
     SetMonData(dest, MON_DATA_HP, &value);
 }
 
-u8 GetLevelFromMonExp(struct Pokemon *mon)
+// Binary search: with MAX_LEVEL in the thousands a linear scan per call is too slow.
+u32 GetLevelFromExp(enum Species species, u32 exp)
 {
-    enum Species species = GetMonData(mon, MON_DATA_SPECIES);
-    u32 exp = GetMonData(mon, MON_DATA_EXP);
-    s32 level = 1;
+    const u32 *table = gExperienceTables[gSpeciesInfo[species].growthRate];
+    u32 lo = 0, hi = MAX_LEVEL;
 
-    while (level <= MAX_LEVEL && gExperienceTables[gSpeciesInfo[species].growthRate][level] <= exp)
-        level++;
-
-    return level - 1;
+    while (lo < hi)
+    {
+        u32 mid = (lo + hi + 1) / 2;
+        if (table[mid] <= exp)
+            lo = mid;
+        else
+            hi = mid - 1;
+    }
+    return lo;
 }
 
-u8 GetLevelFromBoxMonExp(struct BoxPokemon *boxMon)
+// Flat amounts (Potion, Oran Berry, Sonic Boom...) were designed for levels up to 100.
+// Above that HP keeps growing linearly, so flat amounts grow with it.
+u32 ScaleFlatHPAmount(u32 amount, u32 level)
 {
-    enum Species species = GetBoxMonData(boxMon, MON_DATA_SPECIES);
-    u32 exp = GetBoxMonData(boxMon, MON_DATA_EXP);
-    s32 level = 1;
+    if (level <= 100)
+        return amount;
+    return amount * level / 100;
+}
 
-    while (level <= MAX_LEVEL && gExperienceTables[gSpeciesInfo[species].growthRate][level] <= exp)
-        level++;
+u16 GetLevelFromMonExp(struct Pokemon *mon)
+{
+    return GetLevelFromExp(GetMonData(mon, MON_DATA_SPECIES), GetMonData(mon, MON_DATA_EXP));
+}
 
-    return level - 1;
+u16 GetLevelFromBoxMonExp(struct BoxPokemon *boxMon)
+{
+    return GetLevelFromExp(GetBoxMonData(boxMon, MON_DATA_SPECIES), GetBoxMonData(boxMon, MON_DATA_EXP));
 }
 
 u16 GiveMoveToMon(struct Pokemon *mon, enum Move move)
@@ -2119,7 +2132,7 @@ u32 GetBoxMonData3(struct BoxPokemon *boxMon, s32 field, u8 *data)
             retVal = GetSubstruct0(boxMon)->heldItem;
             break;
         case MON_DATA_EXP:
-            retVal = GetSubstruct0(boxMon)->experience;
+            retVal = GetSubstruct0(boxMon)->experience | (GetSubstruct0(boxMon)->experienceHi << 24);
             break;
         case MON_DATA_PP_BONUSES:
             retVal = GetSubstruct0(boxMon)->ppBonuses;
@@ -2200,7 +2213,7 @@ u32 GetBoxMonData3(struct BoxPokemon *boxMon, s32 field, u8 *data)
             retVal = GetSubstruct3(boxMon)->metLocation;
             break;
         case MON_DATA_MET_LEVEL:
-            retVal = GetSubstruct3(boxMon)->metLevel;
+            retVal = GetSubstruct3(boxMon)->metLevel | (GetSubstruct1(boxMon)->metLevelHi << 7);
             break;
         case MON_DATA_MET_GAME:
             retVal = GetSubstruct3(boxMon)->metGame;
@@ -2535,7 +2548,7 @@ void SetMonData(struct Pokemon *mon, s32 field, const void *dataArg)
         SetBoxMonData(&mon->box, MON_DATA_STATUS, dataArg);
         break;
     case MON_DATA_LEVEL:
-        SET8(mon->level);
+        SET16(mon->level);
         break;
     case MON_DATA_HP:
     {
@@ -2634,7 +2647,12 @@ void SetBoxMonData(struct BoxPokemon *boxMon, s32 field, const void *dataArg)
             SET16(GetSubstruct0(boxMon)->heldItem);
             break;
         case MON_DATA_EXP:
-            SET32(GetSubstruct0(boxMon)->experience);
+        {
+            u32 exp;
+            SET32(exp);
+            GetSubstruct0(boxMon)->experience = exp;
+            GetSubstruct0(boxMon)->experienceHi = exp >> 24;
+        }
             break;
         case MON_DATA_PP_BONUSES:
             SET8(GetSubstruct0(boxMon)->ppBonuses);
@@ -2715,7 +2733,12 @@ void SetBoxMonData(struct BoxPokemon *boxMon, s32 field, const void *dataArg)
             SET8(GetSubstruct3(boxMon)->metLocation);
             break;
         case MON_DATA_MET_LEVEL:
-            SET8(GetSubstruct3(boxMon)->metLevel);
+        {
+            u32 metLevel;
+            SET16(metLevel);
+            GetSubstruct3(boxMon)->metLevel = metLevel;
+            GetSubstruct1(boxMon)->metLevelHi = metLevel >> 7;
+        }
             break;
         case MON_DATA_MET_GAME:
             SET8(GetSubstruct3(boxMon)->metGame);
@@ -3459,7 +3482,7 @@ bool8 PokemonUseItemEffects(struct Pokemon *mon, enum Item item, enum PartySlot 
     u8 effectFlags;
     s8 evChange;
     u16 evCount;
-    u8 levelBefore;
+    u16 levelBefore;
     bool8 didLevelUp = FALSE;
     bool8 isLevelUpItem;
 
@@ -3684,6 +3707,9 @@ bool8 PokemonUseItemEffects(struct Pokemon *mon, enum Item item, enum PartySlot 
                             dataUnsigned = maxHP / 4;
                             if (dataUnsigned == 0)
                                 dataUnsigned = 1;
+                            break;
+                        default:
+                            dataUnsigned = ScaleFlatHPAmount(dataUnsigned, GetMonData(mon, MON_DATA_LEVEL));
                             break;
                         }
 
@@ -4613,7 +4639,7 @@ bool8 IsMonPastEvolutionLevel(struct Pokemon *mon)
 {
     int i;
     enum Species species = GetMonData(mon, MON_DATA_SPECIES, 0);
-    u8 level = GetMonData(mon, MON_DATA_LEVEL, 0);
+    u16 level = GetMonData(mon, MON_DATA_LEVEL, 0);
     const struct Evolution *evolutions = GetSpeciesEvolutions(species);
 
     if (evolutions == NULL)
@@ -5019,7 +5045,7 @@ u16 GetMonEVCount(struct Pokemon *mon)
 bool8 TryIncrementMonLevel(struct Pokemon *mon)
 {
     enum Species species = GetMonData(mon, MON_DATA_SPECIES, 0);
-    u8 nextLevel = GetMonData(mon, MON_DATA_LEVEL, 0) + 1;
+    u16 nextLevel = GetMonData(mon, MON_DATA_LEVEL, 0) + 1;
     u32 expPoints = GetMonData(mon, MON_DATA_EXP, 0);
     if (expPoints > gExperienceTables[gSpeciesInfo[species].growthRate][MAX_LEVEL])
     {
@@ -6204,7 +6230,7 @@ bool32 DoesSpeciesHaveFormChangeMethod(enum Species species, enum FormChanges me
 u16 MonTryLearningNewMoveEvolution(struct Pokemon *mon, bool8 firstMove)
 {
     enum Species species = GetMonData(mon, MON_DATA_SPECIES);
-    u8 level = GetMonData(mon, MON_DATA_LEVEL);
+    u16 level = GetMonData(mon, MON_DATA_LEVEL);
     const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(species);
 
     // Since you can learn more than one move per level,
@@ -6968,7 +6994,7 @@ static enum Item ResolveHeldItem(u32 heldItemTemplate)
 void CreateMonFromTemplate(struct Pokemon *mon, const struct PokemonTemplate *monTemplate)
 {
     enum Species species = ResolveSpecies(monTemplate->species);
-    u8 level = ResolveLevel(monTemplate->level);
+    u16 level = ResolveLevel(monTemplate->level);
     u32 personality = ResolvePersonality(species, monTemplate->gender, monTemplate->nature, monTemplate->origin);
     CreateMon(mon, species, level, personality, OTID_STRUCT_PLAYER_ID);
 

@@ -351,7 +351,7 @@ static const u8 sDoorAnimPalettes_TrainerTowerRoofElevator[] = {11, 11, 2, 2, 2,
 
 static const struct DoorGraphics sDoorAnimGraphicsTable[] =
 {
-#if !IS_FRLG
+#if HAS_HOENN_DATA
     {
         .metatileNum = METATILE_General_Door,
         .tileset = &gTileset_General,

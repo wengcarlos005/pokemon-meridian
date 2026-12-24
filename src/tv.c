@@ -1875,7 +1875,7 @@ static void SecretBaseVisit_CalculatePartyData(TVShow *show)
     {
         enum Move move;
         enum Species species;
-        u8 level;
+        u16 level;
     } secretBaseVisitMonsTemp[PARTY_SIZE] = {0};
 
     u8 numPokemon = 0;

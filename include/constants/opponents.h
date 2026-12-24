@@ -867,7 +867,16 @@
 #define TRAINERS_COUNT_EMERALD     855
 #define MAX_TRAINERS_COUNT_EMERALD 864
 
-#if IS_FRLG
+#if IS_SAGA
+// Trainer ids: [0, 768) Kanto, [768, 1632) Hoenn, [1632, ...) saga originals.
+#define HOENN_TRAINERS_START                MAX_TRAINERS_COUNT_FRLG
+#define SAGA_BANK_OPPONENTS
+#include "constants/saga_hoenn_bank.h"
+#define SAGA_TRAINERS_START                 (HOENN_TRAINERS_START + MAX_TRAINERS_COUNT_EMERALD)
+#include "constants/saga_opponents.h"
+#define TRAINERS_COUNT                      (SAGA_TRAINERS_START + SAGA_TRAINERS_COUNT)
+#define MAX_TRAINERS_COUNT                  (SAGA_TRAINERS_START + MAX_SAGA_TRAINERS_COUNT)
+#elif IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG
 #define MAX_TRAINERS_COUNT                  MAX_TRAINERS_COUNT_FRLG
 #else

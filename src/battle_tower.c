@@ -1966,9 +1966,9 @@ struct FacilityMonGenerator GetFacilityMonGenerator(u16 trainerId)
     return generator;
 }
 
-u8 SetTentPtrsGetLevel(void)
+u16 SetTentPtrsGetLevel(void)
 {
-    u8 level = TENT_MIN_LEVEL;
+    u16 level = TENT_MIN_LEVEL;
     u32 facility = VarGet(VAR_FRONTIER_FACILITY);
 
     if (facility == FRONTIER_FACILITY_FACTORY)
@@ -2027,7 +2027,7 @@ void TrySetLinkBattleTowerEnemyPartyLevel(void)
         if (HasAnyBattleFlags(BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED_LINK))
         {
             u32 i;
-            u8 enemyLevel = SetFacilityPtrsGetLevel();
+            u16 enemyLevel = SetFacilityPtrsGetLevel();
 
             for (i = 0; i < PARTY_SIZE; i++)
             {

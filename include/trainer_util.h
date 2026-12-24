@@ -8,6 +8,7 @@ struct TrainerGenerator
     u8 isFrontier:1;
     u8 trainerClass;
     u8 padding;
+    u16 scaledTrainerId; // TRAINER_NONE: use the levels as written
     u8 name[TRAINER_NAME_LENGTH + 1];
     struct OriginalTrainerId otID;
     rng_value_t localRngState;

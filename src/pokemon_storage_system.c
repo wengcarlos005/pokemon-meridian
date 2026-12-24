@@ -486,7 +486,7 @@ struct PokemonStorageSystemData
     u16 displayUnusedVar;
     bool8 setMosaic;
     u8 displayMonMarkings;
-    u8 displayMonLevel;
+    u16 displayMonLevel;
     bool8 displayMonIsEgg;
     u8 displayMonName[POKEMON_NAME_LENGTH + 1];
     u8 displayMonNameText[36];
@@ -7124,7 +7124,7 @@ static void SetDisplayMonData(void *pokemon, u8 mode)
         *(txtPtr++) = CHAR_EXTRA_SYMBOL;
         *(txtPtr++) = CHAR_LV_2;
 
-        txtPtr = ConvertIntToDecimalStringN(txtPtr, sStorage->displayMonLevel, STR_CONV_MODE_LEFT_ALIGN, 3);
+        txtPtr = ConvertIntToDecimalStringN(txtPtr, sStorage->displayMonLevel, STR_CONV_MODE_LEFT_ALIGN, 4);
         txtPtr[0] = CHAR_SPACE;
         txtPtr[1] = EOS;
 

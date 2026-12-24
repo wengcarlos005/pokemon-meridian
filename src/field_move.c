@@ -1,4 +1,5 @@
 #include "global.h"
+#include "regions.h"
 #include "event_data.h"
 #include "field_move.h"
 #include "fldeff.h"
@@ -21,6 +22,22 @@ static bool32 IsAlwaysTrue(enum FieldMove fieldMove)
 
 static bool32 HasBadgeForFieldMove(enum FieldMove fieldMove)
 {
+#if IS_SAGA
+    // Hoenn hands out the same HMs with a different badge order.
+    static const u8 sHoennBadgeForFieldMove[FIELD_MOVES_COUNT] =
+    {
+        [FIELD_MOVE_CUT]        = 1,
+        [FIELD_MOVE_FLASH]      = 2,
+        [FIELD_MOVE_ROCK_SMASH] = 3,
+        [FIELD_MOVE_STRENGTH]   = 4,
+        [FIELD_MOVE_SURF]       = 5,
+        [FIELD_MOVE_FLY]        = 6,
+        [FIELD_MOVE_DIVE]       = 7,
+        [FIELD_MOVE_WATERFALL]  = 8,
+    };
+    if (GetCurrentRegion() == REGION_HOENN && sHoennBadgeForFieldMove[fieldMove] != 0)
+        return FlagGet(FLAG_BADGE01_GET + sHoennBadgeForFieldMove[fieldMove] - 1);
+#endif
     return FlagGet(gFieldMoveInfo[fieldMove].arg + FLAG_BADGE01_GET);
 }
 

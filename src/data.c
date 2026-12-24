@@ -228,14 +228,21 @@ const union AnimCmd *const gAnims_Trainer[] ={
 };
 
 #if !TESTING
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Woverride-init" // both files start with TRAINER_NONE
 const struct Trainer gTrainers[DIFFICULTY_COUNT][TRAINERS_COUNT] =
 {
-#if IS_FRLG
+#if IS_SAGA
+#include "data/trainers_frlg.h"
+#include "data/trainers.h"
+#include "data/trainers_saga.h"
+#elif IS_FRLG
 #include "data/trainers_frlg.h"
 #else
 #include "data/trainers.h"
 #endif
 };
+#pragma GCC diagnostic pop
 #endif
 
 #include "data/trainer_approach_music.h"

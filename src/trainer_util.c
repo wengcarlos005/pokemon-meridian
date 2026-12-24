@@ -4,7 +4,9 @@
 #include "move.h"
 #include "random.h"
 #include "string_util.h"
+#include "saga_progression.h"
 #include "trainer_util.h"
+#include "constants/opponents.h"
 #include "text.h"
 
 #include "constants/battle_ai.h"
@@ -123,6 +125,8 @@ void MakePartnerGenerator(struct TrainerGenerator *trainerGen, const struct Trai
 void GenerateMonFromTrainerMon(struct Pokemon *mon, const struct TrainerMon *trainerMon, struct TrainerGenerator *trainer)
 {
     u32 data;
+    u32 level = trainerMon->lvl;
+    enum Species species = trainerMon->species;
     u32 personality = (LocalRandom32(&trainer->localRngState) & 0xFFFFDF00) + 0x1000;
     u32 genderValue = LocalRandom32(&trainer->localRngState);
     if (trainerMon->gender == TRAINER_MON_RANDOM_GENDER)
@@ -135,7 +139,12 @@ void GenerateMonFromTrainerMon(struct Pokemon *mon, const struct TrainerMon *tra
         errorf("Unkwown trainer mon gender value %d", trainerMon->gender);
     personality |= genderValue;
     ModifyPersonalityForNature(&personality, trainerMon->nature);
-    CreateMon(mon, trainerMon->species, trainerMon->lvl, personality, trainer->otID);
+    if (trainer->scaledTrainerId != TRAINER_NONE)
+    {
+        level = ScaleTrainerLevel(trainer->scaledTrainerId, trainerMon->lvl);
+        species = GetSpeciesForScaledLevel(trainerMon->species, level);
+    }
+    CreateMon(mon, species, level, personality, trainer->otID);
     if (trainerMon->nickname != NULL)
         SetMonData(mon, MON_DATA_NICKNAME, trainerMon->nickname);
     if (trainerMon->ev) //ev in struct TrainerMon are stored in Showdown order not vanilla Emerald order
@@ -155,7 +164,7 @@ void GenerateMonFromTrainerMon(struct Pokemon *mon, const struct TrainerMon *tra
     bool32 abilitySet = FALSE;
     if (trainerMon->ability)
     {
-        abilitySet = SetCorrectAbilityNum(mon, trainerMon->species, trainerMon->ability);
+        abilitySet = SetCorrectAbilityNum(mon, species, trainerMon->ability);
     }
 
     if (!abilitySet)
@@ -164,7 +173,7 @@ void GenerateMonFromTrainerMon(struct Pokemon *mon, const struct TrainerMon *tra
         {
             do {
                 data = Random() % NUM_ABILITY_SLOTS; // includes hidden abilities
-            } while (GetAbilityBySpecies(trainerMon->species, data) == ABILITY_NONE);
+            } while (GetAbilityBySpecies(species, data) == ABILITY_NONE);
             SetMonData(mon, MON_DATA_ABILITY_NUM, &data);
         }
         else if (B_TRAINER_MON_RANDOM_ABILITY == 0)

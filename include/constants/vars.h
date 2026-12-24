@@ -318,6 +318,16 @@
 
 #endif
 
+#if IS_SAGA
+#undef VARS_END
+#define HOENN_VARS_START                    0x4100
+#define SAGA_BANK_VARS
+#include "constants/saga_hoenn_bank.h"
+#define SAGA_VARS_START                     0x4200
+#include "constants/saga_vars.h"
+#define VARS_END                            (SAGA_VARS_START + SAGA_VARS_COUNT - 1)
+#endif // IS_SAGA
+
 #define SPECIAL_VARS_START            0x8000
 // special vars
 // They are commonly used as parameters to commands, or return values from commands.

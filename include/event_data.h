@@ -1,6 +1,8 @@
 #ifndef GUARD_EVENT_DATA_H
 #define GUARD_EVENT_DATA_H
 
+#include "constants/regions.h"
+
 void InitEventData(void);
 void ClearTempFieldEventData(void);
 void ClearDailyFlags(void);
@@ -24,6 +26,8 @@ u8 FlagSet(u16 id);
 u8 FlagToggle(u16 id);
 u8 FlagClear(u16 id);
 bool8 FlagGet(u16 id);
+u32 GetTrainerFlagFromId(u32 trainerId);
+bool32 FlagGetInRegion(enum Region region, u32 id);
 
 extern u16 gSpecialVar_0x8000;
 extern u16 gSpecialVar_0x8001;

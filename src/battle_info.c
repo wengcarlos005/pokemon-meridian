@@ -1842,7 +1842,7 @@ static void Detail_RefreshHeader(void)
     s32 genderX = WindowWidthPx(windowId) - 2 - B_INFO_GENDER_W;
     u8 maxLevelText[2] = { CHAR_EXTRA_SYMBOL, CHAR_LV_2 };
 
-    ConvertIntToDecimalStringN(maxLevelText + 2, 999, STR_CONV_MODE_LEFT_ALIGN, 3);
+    ConvertIntToDecimalStringN(maxLevelText + 2, 999, STR_CONV_MODE_LEFT_ALIGN, 4);
 
     s32 levelMaxWidth = GetStringWidth(FONT_SMALL, maxLevelText, 0);
     s32 levelX = genderX - 2 - levelMaxWidth;
@@ -1898,7 +1898,7 @@ static void Detail_DisplayMonLevel(struct PrintText text, struct Pokemon *mon, s
 {
     u32 level = GetMonData(mon, MON_DATA_LEVEL);
     u8 levelText[2] = { CHAR_EXTRA_SYMBOL, CHAR_LV_2 };
-    ConvertIntToDecimalStringN(levelText + 2, level, STR_CONV_MODE_LEFT_ALIGN, 3);
+    ConvertIntToDecimalStringN(levelText + 2, level, STR_CONV_MODE_LEFT_ALIGN, 4);
 
     text.font = FONT_SMALL;
     text.left = levelX;

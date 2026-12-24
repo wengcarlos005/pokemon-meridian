@@ -182,7 +182,7 @@ string generate_map_header_text(Json map_data, Json layouts_data) {
 
     if (version == "ruby")
         text << "\t.byte " << json_to_string(map_data, "show_map_name") << "\n";
-    else if (version == "emerald" || version == "firered")
+    else if (version == "emerald" || version == "firered" || version == "saga")
     {
         text << "\tmap_header_flags "
              << "allow_cycling=" << json_to_string(map_data, "allow_cycling") << ", "
@@ -756,7 +756,7 @@ void process_groups(string groups_filepath, vector<string> &map_filepaths, strin
         if (region.empty()) {
             if (version == "emerald")
                 region = "REGION_HOENN";
-            else if (version == "firered")
+            else if (version == "firered" || version == "saga")
                 region = "REGION_KANTO";
         }
         string map_name = json_to_string(map_data, "name");
@@ -798,7 +798,7 @@ string generate_layout_headers_text(Json layouts_data) {
         if (layout_version.empty()) {
             if (version == "emerald")
                 layout_version = "emerald";
-            else if (version == "firered")
+            else if (version == "firered" || version == "saga")
                 layout_version = "frlg";
         }
         if ((version == "emerald" && layout_version != "emerald")
@@ -856,7 +856,7 @@ string generate_layouts_table_text(Json layouts_data) {
         if (layout_version.empty()) {
             if (version == "emerald")
                 layout_version = "emerald";
-            else if (version == "firered")
+            else if (version == "firered" || version == "saga")
                 layout_version = "frlg";
         }
         if ((version == "emerald" && layout_version != "emerald") || (version == "firered" && layout_version != "frlg")) {
@@ -953,7 +953,7 @@ int main(int argc, char *argv[]) {
 
     char *version_arg = argv[2];
     version = string(version_arg);
-    if (version != "emerald" && version != "ruby" && version != "firered")
+    if (version != "emerald" && version != "ruby" && version != "firered" && version != "saga")
         FATAL_ERROR("ERROR: <game-version> must be 'emerald', 'firered', or 'ruby'.\n");
 
     char *mode_arg = argv[1];

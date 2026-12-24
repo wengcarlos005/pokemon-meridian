@@ -1,0 +1,146 @@
+/*
+Trainers created for the saga. Same syntax as trainers.party (see docs/tutorials).
+Levels are written in the Kanto scale (1-100); src/saga_progression.c converts them.
+IDs: include/constants/saga_opponents.h
+*/
+
+=== TRAINER_VESPER_MT_MOON ===
+Name: VESPER
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Serious
+Items: Potion
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 11
+
+Eevee
+Level: 13
+
+=== TRAINER_VESPER_VERMILION ===
+Name: VESPER
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Serious
+Items: Super Potion / Super Potion
+Double Battle: No
+AI: Smart Trainer
+
+Golbat
+Level: 23
+
+Magnemite
+Level: 22
+
+Umbreon @ Oran Berry
+Level: 25
+- Bite
+- Confuse Ray
+- Quick Attack
+- Sand Attack
+
+=== TRAINER_MERIDIAN_CUP_1 ===
+Name: ORIN
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Pelipper @ Damp Rock
+Level: 62
+Ability: Drizzle
+- Hurricane
+- Scald
+- U Turn
+- Roost
+
+Ludicolo @ Life Orb
+Level: 62
+Ability: Swift Swim
+- Hydro Pump
+- Giga Drain
+- Ice Beam
+- Fake Out
+
+Swampert @ Leftovers
+Level: 63
+- Waterfall
+- Earthquake
+- Ice Punch
+- Stealth Rock
+
+=== TRAINER_MERIDIAN_CUP_2 ===
+Name: TAMSIN
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Ninetales @ Heat Rock
+Level: 63
+Ability: Drought
+- Flamethrower
+- Solar Beam
+- Will O Wisp
+- Nasty Plot
+
+Venusaur @ Life Orb
+Level: 63
+Ability: Chlorophyll
+- Giga Drain
+- Sludge Bomb
+- Sleep Powder
+- Growth
+
+Excadrill @ Leftovers
+Level: 64
+- Earthquake
+- Iron Head
+- Rock Slide
+- Rapid Spin
+
+=== TRAINER_MERIDIAN_CUP_3 ===
+Name: VESPER
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Serious
+Items: Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Crobat @ Black Sludge
+Level: 65
+- Brave Bird
+- Cross Poison
+- U Turn
+- Taunt
+
+Magnezone @ Leftovers
+Level: 65
+- Thunderbolt
+- Flash Cannon
+- Thunder Wave
+- Tri Attack
+
+Gengar @ Life Orb
+Level: 65
+- Shadow Ball
+- Sludge Bomb
+- Thunderbolt
+- Destiny Bond
+
+Umbreon @ Leftovers
+Level: 66
+- Foul Play
+- Toxic
+- Moonlight
+- Protect

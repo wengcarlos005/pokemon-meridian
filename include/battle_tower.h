@@ -40,7 +40,7 @@ bool32 EmeraldBattleTowerRecordToRuby(struct EmeraldBattleTowerRecord *src, stru
 void CalcApprenticeChecksum(struct Apprentice *apprentice);
 void GetBattleTowerTrainerLanguage(u8 *dst, u16 trainerId);
 struct FacilityMonGenerator GetFacilityMonGenerator(u16 trainerId);
-u8 SetTentPtrsGetLevel(void);
+u16 SetTentPtrsGetLevel(void);
 void TrySetLinkBattleTowerEnemyPartyLevel(void);
 
 

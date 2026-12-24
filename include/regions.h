@@ -13,9 +13,6 @@ static inline enum Region GetRegionForSectionId(u32 sectionId)
     return REGION_HOENN;
 }
 
-static inline enum Region GetCurrentRegion(void)
-{
-    return GetRegionForSectionId(gMapHeader.regionMapSectionId);
-}
+enum Region GetCurrentRegion(void);
 
 #endif // GUARD_REGIONS_H

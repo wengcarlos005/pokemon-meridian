@@ -1,5 +1,6 @@
 #include "global.h"
 #include "regions.h"
+#include "overworld.h"
 
 
 static const u16 sKantoSubregionMapsecs[KANTO_SUBREGION_COUNT][30] = {
@@ -69,6 +70,17 @@ static const u16 sKantoSubregionMapsecs[KANTO_SUBREGION_COUNT][30] = {
         MAPSEC_NONE
     }
 };
+
+enum Region GetCurrentRegion(void)
+{
+    // On the title/continue menus no map is loaded yet, so ask the save data.
+    if (gMapHeader.mapLayout == NULL)
+    {
+        const struct MapHeader *header = Overworld_GetMapHeaderByGroupAndId(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum);
+        return GetRegionForSectionId(header->regionMapSectionId);
+    }
+    return GetRegionForSectionId(gMapHeader.regionMapSectionId);
+}
 
 enum KantoSubRegion GetKantoSubregion(u32 mapSecId)
 {

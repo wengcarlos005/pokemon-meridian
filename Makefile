@@ -1,8 +1,19 @@
-GAME_VERSION ?= EMERALD
-TITLE        ?= POKEMON EMER
+# Default target: the multi-region saga ROM (Kanto-flavoured engine + every region).
+# `make emerald`, `make firered` and `make leafgreen` still build the untouched
+# single-region games, which is what we use to tell our bugs from upstream bugs.
+GAME_VERSION ?= FIRERED
+TITLE        ?= PKMN MERIDIA
 GAME_CODE    ?= BPEE
-BUILD_NAME   ?= emerald
-MAP_VERSION  ?= emerald
+BUILD_NAME   ?= saga
+MAP_VERSION  ?= saga
+
+ifeq (emerald, $(or $(BUILD), $(MAKECMDGOALS)))
+    GAME_VERSION    := EMERALD
+    TITLE           := POKEMON EMER
+    GAME_CODE       := BPEE
+    BUILD_NAME      := emerald
+    MAP_VERSION     := emerald
+endif
 
 ifeq (firered, $(or $(BUILD), $(MAKECMDGOALS)))
     GAME_VERSION    := FIRERED
@@ -61,6 +72,11 @@ ifneq (,$(filter release tidyrelease,$(MAKECMDGOALS)))
 endif
 
 include config.mk
+
+ifeq ($(MAP_VERSION),saga)
+  SAGA_CPP := -DSAGA=1
+  SAGA_AS  := --defsym SAGA=1
+endif
 
 # Default make rule
 all: rom
@@ -145,7 +161,7 @@ TEST_BUILDDIR = $(OBJ_DIR)/$(TEST_SUBDIR)
 SHELL := bash -o pipefail
 
 # Set flags for tools
-ASFLAGS := -mcpu=arm7tdmi -march=armv4t -meabi=5 --defsym MODERN=1 --defsym $(GAME_VERSION)=1
+ASFLAGS := -mcpu=arm7tdmi -march=armv4t -meabi=5 --defsym MODERN=1 --defsym $(GAME_VERSION)=1 $(SAGA_AS)
 
 INCLUDE_DIRS := include
 INCLUDE_CPP_ARGS := $(INCLUDE_DIRS:%=-iquote %)
@@ -156,7 +172,7 @@ O_LEVEL ?= g
 else
 O_LEVEL ?= 2
 endif
-CPPFLAGS := $(INCLUDE_CPP_ARGS) -Wno-trigraphs -DMODERN=1 -DTESTING=$(TEST) -D$(GAME_VERSION) -std=gnu17
+CPPFLAGS := $(INCLUDE_CPP_ARGS) -Wno-trigraphs -DMODERN=1 -DTESTING=$(TEST) -D$(GAME_VERSION) $(SAGA_CPP) -std=gnu17
 ifeq ($(RELEASE),1)
 	override CPPFLAGS += -DRELEASE
 	ifeq ($(USE_LTO_ON_RELEASE),1)

@@ -1,6 +1,7 @@
 #include "global.h"
 #include "event_data.h"
 #include "pokedex.h"
+#include "regions.h"
 
 #define SPECIAL_FLAGS_SIZE  (NUM_SPECIAL_FLAGS / 8)  // 8 flags per byte
 #define TEMP_FLAGS_SIZE     (NUM_TEMP_FLAGS / 8)
@@ -69,6 +70,9 @@ void ClearTempFieldEventData(void)
 void ClearDailyFlags(void)
 {
     memset(&gSaveBlock1Ptr->flags[DAILY_FLAGS_START / 8], 0, DAILY_FLAGS_SIZE);
+#if IS_SAGA
+    memset(&gSaveBlock1Ptr->flags[HOENN_DAILY_FLAGS_START / 8], 0, 0x40 / 8);
+#endif
 }
 
 void DisableNationalPokedex(void)
@@ -204,6 +208,34 @@ u16 VarGetObjectEventGraphicsId(u8 id)
     return VarGet(VAR_OBJ_GFX_ID_0 + id);
 }
 
+// Every region has its own set of badges and its own "champion" flag, but all
+// the vanilla scripts and menus use the same names for them. Those few names
+// are redirected to the bank of the given region.
+static u32 ResolveRegionFlag(enum Region region, u32 id)
+{
+#if IS_SAGA
+    if (region == REGION_HOENN)
+    {
+        if (id >= FLAG_BADGE01_GET && id <= FLAG_BADGE08_GET)
+            return HOENN_FLAG_BADGE01_GET + (id - FLAG_BADGE01_GET);
+        if (id == FLAG_SYS_GAME_CLEAR)
+            return HOENN_FLAG_GAME_CLEAR;
+    }
+#endif
+    return id;
+}
+
+u32 GetTrainerFlagFromId(u32 trainerId)
+{
+#if IS_SAGA
+    if (trainerId >= SAGA_TRAINERS_START)
+        return SAGA_TRAINER_FLAGS_START + (trainerId - SAGA_TRAINERS_START);
+    if (trainerId >= HOENN_TRAINERS_START)
+        return HOENN_TRAINER_FLAGS_START + (trainerId - HOENN_TRAINERS_START);
+#endif
+    return TRAINER_FLAGS_START + trainerId;
+}
+
 u8 *GetFlagPointer(u16 id)
 {
     if (id == 0)
@@ -220,6 +252,7 @@ u8 *GetFlagPointer(u16 id)
 
 u8 FlagSet(u16 id)
 {
+    id = ResolveRegionFlag(GetCurrentRegion(), id);
     u8 *ptr = GetFlagPointer(id);
     if (ptr)
         *ptr |= 1 << (id & 7);
@@ -228,6 +261,7 @@ u8 FlagSet(u16 id)
 
 u8 FlagToggle(u16 id)
 {
+    id = ResolveRegionFlag(GetCurrentRegion(), id);
     u8 *ptr = GetFlagPointer(id);
     if (ptr)
         *ptr ^= 1 << (id & 7);
@@ -236,6 +270,7 @@ u8 FlagToggle(u16 id)
 
 u8 FlagClear(u16 id)
 {
+    id = ResolveRegionFlag(GetCurrentRegion(), id);
     u8 *ptr = GetFlagPointer(id);
     if (ptr)
         *ptr &= ~(1 << (id & 7));
@@ -244,6 +279,13 @@ u8 FlagClear(u16 id)
 
 bool8 FlagGet(u16 id)
 {
+    return FlagGetInRegion(GetCurrentRegion(), id);
+}
+
+// Lets a script or menu ask about another region ("did you beat Kanto?").
+bool32 FlagGetInRegion(enum Region region, u32 id)
+{
+    id = ResolveRegionFlag(region, id);
     u8 *ptr = GetFlagPointer(id);
 
     if (!ptr)

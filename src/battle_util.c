@@ -5711,8 +5711,8 @@ enum Obedience GetAttackerObedienceForAction(void)
 {
     s32 rnd;
     s32 calc;
-    u8 obedienceLevel = 0;
-    u8 levelReferenced;
+    u16 obedienceLevel = 0;
+    u16 levelReferenced;
 
     if (HasAnyBattleFlags(BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED_LINK))
         return OBEYS;
@@ -7382,9 +7382,18 @@ static inline u32 CalcDefenseStat(struct DamageContext *ctx)
 }
 
 // base damage formula before adding any modifiers
+#define MAX_CALCULATED_DAMAGE 65535 // far above any max HP; keeps later 32-bit steps safe
+
 static inline s32 CalculateBaseDamage(u32 power, u32 userFinalAttack, u32 level, u32 targetFinalDefense)
 {
-    return power * userFinalAttack * (2 * level / 5 + 2) / targetFinalDefense / 50 + 2;
+    // Above level ~400 the product no longer fits 32 bits. The slow 64-bit division
+    // only happens when it is needed.
+    u32 levelFactor = 2 * level / 5 + 2;
+    u64 product = (u64)(power * userFinalAttack) * levelFactor;
+
+    if (product <= UINT32_MAX)
+        return (u32)product / targetFinalDefense / 50 + 2;
+    return (u32)min(product / targetFinalDefense / 50 + 2, MAX_CALCULATED_DAMAGE);
 }
 
 static inline uq4_12_t GetTargetDamageModifier(struct DamageContext *ctx)
@@ -7851,7 +7860,7 @@ s32 DoFixedDamageMoveCalc(struct DamageContext *ctx)
         }
         break;
     case EFFECT_FIXED_HP_DAMAGE:
-        dmg = GetMoveFixedHPDamage(ctx->move);
+        dmg = ScaleFlatHPAmount(GetMoveFixedHPDamage(ctx->move), gBattleMons[ctx->battlerAtk].level);
         break;
     case EFFECT_FIXED_PERCENT_DAMAGE:
         dmg = GetNonDynamaxHP(ctx->battlerDef) * GetMoveDamagePercentage(ctx->move) / 100;

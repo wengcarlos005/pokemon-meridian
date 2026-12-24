@@ -12,7 +12,7 @@ struct MultiPartnerMenuPokemon
     /*0x00*/ enum Species species;
     /*0x02*/ enum Item heldItem;
     /*0x04*/ u8 nickname[POKEMON_NAME_LENGTH + 1];
-    /*0x0F*/ u8 level;
+    /*0x0F*/ u16 level;
     /*0x10*/ u16 hp;
     /*0x12*/ u16 maxhp;
     /*0x14*/ u32 status;

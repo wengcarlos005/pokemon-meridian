@@ -48,7 +48,7 @@ extern const struct MapLayout *const gMapLayouts[];
 struct PyramidWildMon
 {
     enum Species species;
-    u8 lvl;
+    u16 lvl;
     u8 abilityNum;
     enum Move moves[MAX_MON_MOVES];
 };

@@ -1852,7 +1852,7 @@ static void Cmd_getexp(void)
                     PREPARE_MON_NICK_WITH_PREFIX_BUFFER(gBattleTextBuff1, 0, *expMonId);
                     // buffer 'gained' or 'gained a boosted'
                     PREPARE_STRING_BUFFER(gBattleTextBuff2, stringId);
-                    PREPARE_WORD_NUMBER_BUFFER(gBattleTextBuff3, 6, gBattleStruct->battlerExpReward);
+                    PREPARE_WORD_NUMBER_BUFFER(gBattleTextBuff3, 7, gBattleStruct->battlerExpReward);
 
                     if (wasSentOut || holdEffect == HOLD_EFFECT_EXP_SHARE)
                     {
@@ -1904,7 +1904,7 @@ static void Cmd_getexp(void)
                     HandleLowHpMusicChange(GetBattlerMon(battler), battler);
 
                 PREPARE_MON_NICK_WITH_PREFIX_BUFFER(gBattleTextBuff1, 0, *expMonId);
-                PREPARE_BYTE_NUMBER_BUFFER(gBattleTextBuff2, 3, GetMonData(&gParties[B_TRAINER_PLAYER][*expMonId], MON_DATA_LEVEL));
+                PREPARE_HWORD_NUMBER_BUFFER(gBattleTextBuff2, 4, GetMonData(&gParties[B_TRAINER_PLAYER][*expMonId], MON_DATA_LEVEL));
 
                 gLeveledUpInBattle |= 1 << *expMonId;
                 BattleScriptCall(BattleScript_LevelUp);
@@ -3594,7 +3594,7 @@ static void Cmd_getmoneyreward(void)
     CMD_ARGS();
 
     u32 money;
-    u8 sPartyLevel = 1;
+    u16 sPartyLevel = 1;
 
     if (gBattleOutcome == B_OUTCOME_WON)
     {
@@ -4106,7 +4106,7 @@ static void DrawLevelUpBannerText(void)
     *(txtPtr)++ = CHAR_LV_2;
 
     var = (u32)(txtPtr);
-    txtPtr = ConvertIntToDecimalStringN(txtPtr, monLevel, STR_CONV_MODE_LEFT_ALIGN, 3);
+    txtPtr = ConvertIntToDecimalStringN(txtPtr, monLevel, STR_CONV_MODE_LEFT_ALIGN, 4);
     var = (u32)(txtPtr) - var;
     txtPtr = StringFill(txtPtr, CHAR_SPACER, 4 - var);
 
@@ -7063,8 +7063,18 @@ void ApplyExperienceMultipliers(s32 *expAmount, enum PartySlot expGetterMonId, e
         // Note: There is an edge case where if a Pokémon receives a large amount of exp, it wouldn't be properly calculated
         //       because of multiplying by scaling factor(the value would simply be larger than an u32 can hold). Hence u64 is needed.
         u64 value = *expAmount;
-        u8 faintedLevel = gBattleMons[faintedBattler].level;
-        u8 expGetterLevel = GetMonData(&gParties[B_TRAINER_PLAYER][expGetterMonId], MON_DATA_LEVEL);
+        u16 faintedLevel = gBattleMons[faintedBattler].level;
+        u16 expGetterLevel = GetMonData(&gParties[B_TRAINER_PLAYER][expGetterMonId], MON_DATA_LEVEL);
+
+        // The table covers levels 1-100. Above that only the level *difference* matters, and it
+        // counts double: whoever is behind catches up fast, whoever is ahead stops gaining, so
+        // a team never needs to grind to follow a region's level curve.
+        if (faintedLevel > 100)
+        {
+            s32 diff = ((s32)expGetterLevel - faintedLevel) * 2;
+            expGetterLevel = max(1, min(200, 100 + diff));
+            faintedLevel = 100;
+        }
 
         value *= sExperienceScalingFactors[(faintedLevel * 2) + 10];
         value /= sExperienceScalingFactors[faintedLevel + expGetterLevel + 10];
@@ -7119,7 +7129,7 @@ void BS_ItemRestoreHP(void)
             healAmount = maxHP / 4;
             break;
         default:
-            healAmount = healParam;
+            healAmount = ScaleFlatHPAmount(healParam, GetMonData(&party[gBattleStruct->itemPartyIndex[gBattlerAttacker]], MON_DATA_LEVEL));
             break;
         }
         if (hp + healAmount > maxHP)

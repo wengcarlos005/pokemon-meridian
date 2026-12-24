@@ -48,6 +48,7 @@
 #include "rotating_tile_puzzle.h"
 #include "rtc.h"
 #include "safari_zone.h"
+#include "saga_progression.h"
 #include "script.h"
 #include "script_menu.h"
 #include "script_movement.h"
@@ -2496,12 +2497,12 @@ bool8 ScrCmd_setwildbattle(struct ScriptContext *ctx)
 
     if (species2 == SPECIES_NONE)
     {
-        CreateScriptedWildMon(species, level, item);
+        CreateScriptedWildMon(species, ScaleWildLevel(level), item);
         sIsScriptedWildDouble = FALSE;
     }
     else
     {
-        CreateScriptedDoubleWildMon(species, level, item, species2, level2, item2);
+        CreateScriptedDoubleWildMon(species, ScaleWildLevel(level), item, species2, ScaleWildLevel(level2), item2);
         sIsScriptedWildDouble = TRUE;
     }
 
