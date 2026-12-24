@@ -3068,6 +3068,7 @@ static void UpdatePokedexForReceivedMon(u8 partyIdx)
         enum NationalDexOrder dexNum = SpeciesToNationalPokedexNum(species);
         GetSetPokedexFlag(dexNum, FLAG_SET_SEEN);
         HandleSetPokedexFlag(dexNum, FLAG_SET_CAUGHT, personality);
+        SagaInfluence_RegisterCaught(species);
     }
 }
 

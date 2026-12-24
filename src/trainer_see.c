@@ -479,7 +479,7 @@ bool8 CheckForTrainersWantingBattle(void)
     u8 activeObjects[OBJECT_EVENTS_COUNT] = {0};
     u32 activeObjectsCount = 0;
 
-    if (FlagGet(OW_FLAG_NO_TRAINER_SEE))
+    if (FlagGet(OW_FLAG_NO_TRAINER_SEE) || IsInfluenceActive(INFLUENCE_LATIAS))
         return FALSE;
 
     gNoOfApproachingTrainers = 0;

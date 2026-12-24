@@ -3625,7 +3625,7 @@ static void Cmd_getmoneyreward(void)
                 if (FlagGet(gBadgeFlags[i]) == TRUE)
                     ++count;
             }
-            money = sWhiteOutBadgeMoney[count] * sPartyLevel;
+            money = sWhiteOutBadgeMoney[count] * min(sPartyLevel, 100); // SAGA: prices do not grow with levels
         }
         if (!IsEnoughMoney(&gSaveBlock1Ptr->money, money))
             money = GetMoney(&gSaveBlock1Ptr->money);
@@ -6077,6 +6077,7 @@ static void Cmd_trysetcaughtmondexflags(void)
     enum Species species = GetMonData(caughtMon, MON_DATA_SPECIES);
     u32 personality = GetMonData(caughtMon, MON_DATA_PERSONALITY);
 
+    SagaInfluence_RegisterCaught(species);
     if (GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT))
     {
         gBattlescriptCurrInstr = cmd->failInstr;

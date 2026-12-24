@@ -538,7 +538,10 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
         if (OW_STORM_DRAIN >= GEN_8 && TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_WATER, ABILITY_STORM_DRAIN, &wildMonIndex, NUM_LAND_MONS_ENCOUNTER_SLOTS))
             break;
 
-        wildMonIndex = ChooseWildMonIndex_Land();
+        if (SagaInfluence_TakeRarestEncounter())
+            wildMonIndex = NUM_LAND_MONS_ENCOUNTER_SLOTS - 1;
+        else
+            wildMonIndex = ChooseWildMonIndex_Land();
         break;
     case WILD_AREA_WATER:
         if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_STEEL, ABILITY_MAGNET_PULL, &wildMonIndex, NUM_WATER_MONS_ENCOUNTER_SLOTS))
@@ -665,6 +668,9 @@ bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior)
     u32 headerId;
     enum TimeOfDay timeOfDay;
     struct Roamer *roamer;
+
+    if (SagaInfluence_BlocksWildEncounter())
+        return FALSE;
 
     if (sWildEncountersDisabled == TRUE)
         return FALSE;

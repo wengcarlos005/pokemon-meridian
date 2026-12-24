@@ -70,7 +70,7 @@ int main(int argc, char **argv) {
             for (int i = 0; i < 240 * 160; i++) { fputc(fb[i] & 255, f); fputc(fb[i] >> 8 & 255, f); fputc(fb[i] >> 16 & 255, f); }
             fclose(f);
         }
-        else if (sscanf(l, "w%d %299s %299s", &n, a, b) == 3) { uint32_t p = addr(a), v = strtoul(b, 0, 0);
+        else if (sscanf(l, "w%d %299s %299s", &n, a, b) == 3) { uint32_t p = addr(a), v = (*b >= 48 && *b <= 57) ? strtoul(b, 0, 0) : (addr(b) | 0);
             if (n == 8) core->busWrite8(core, p, v); else if (n == 16) core->busWrite16(core, p, v); else core->busWrite32(core, p, v); }
         else if (sscanf(l, "r%d %299s", &n, a) == 2) { char o[300]; strcpy(o, a); uint32_t p = addr(a);
             printf("%s = %u\n", o, n == 8 ? core->busRead8(core, p) : n == 16 ? core->busRead16(core, p) : core->busRead32(core, p)); }

@@ -5712,6 +5712,8 @@ void HandleSetPokedexFlagFromMon(struct Pokemon *mon, u32 caseId)
     enum NationalDexOrder nationalNum = SpeciesToNationalPokedexNum(GetMonData(mon, MON_DATA_SPECIES));
 
     HandleSetPokedexFlag(nationalNum, caseId, personality);
+    if (caseId == FLAG_SET_CAUGHT)
+        SagaInfluence_RegisterCaught(GetMonData(mon, MON_DATA_SPECIES));
 }
 
 bool8 HasTwoFramesAnimation(enum Species species)

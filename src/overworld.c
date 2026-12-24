@@ -1115,6 +1115,8 @@ void SetDefaultFlashLevel(void)
 {
     if (!gMapHeader.cave)
         gSaveBlock1Ptr->flashLevel = 0;
+    else if (IsInfluenceActive(INFLUENCE_MOLTRES))
+        gSaveBlock1Ptr->flashLevel = 0;
     else if (FlagGet(FLAG_SYS_USE_FLASH))
         gSaveBlock1Ptr->flashLevel = 1;
     else
@@ -1656,8 +1658,22 @@ bool32 IsOverworldLinkActive(void)
         return FALSE;
 }
 
+#ifndef NDEBUG
+// Written by the headless test harness (tools/saga/run_checks.py)
+EWRAM_DATA const u8 *gSagaTestScript = NULL;
+#endif
+
 static void DoCB1_Overworld(u16 newKeys, u16 heldKeys)
 {
+#ifndef NDEBUG
+    if (gSagaTestScript != NULL && !ArePlayerFieldControlsLocked())
+    {
+        const u8 *script = gSagaTestScript;
+        gSagaTestScript = NULL;
+        ScriptContext_SetupScript(script);
+        return;
+    }
+#endif
     struct FieldInput inputStruct;
 
     UpdatePlayerAvatarTransitionState();

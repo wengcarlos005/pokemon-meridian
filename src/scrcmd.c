@@ -2316,7 +2316,13 @@ bool8 ScrCmd_checkfieldmove(struct ScriptContext *ctx)
 
     Script_RequestEffects(SCREFF_V1);
 
-    gSpecialVar_Result = PARTY_SIZE;
+    // SAGA: some legendaries do it without knowing the move (see saga_influence.c)
+    gSpecialVar_Result = SagaInfluence_GetFieldMoveUser(fieldMove);
+    if (gSpecialVar_Result != PARTY_SIZE)
+    {
+        gSpecialVar_0x8004 = GetMonData(&gParties[B_TRAINER_PLAYER][gSpecialVar_Result], MON_DATA_SPECIES);
+        return FALSE;
+    }
     if (doUnlockedCheck && !IsFieldMoveUnlocked(fieldMove))
         return FALSE;
 

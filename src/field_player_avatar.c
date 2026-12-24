@@ -496,6 +496,8 @@ static u8 GetForcedMovementByMetatileBehavior(void)
         {
             if (sForcedMovementTestFuncs[i](metatileBehavior))
             {
+                if (SagaInfluence_IgnoresForcedMovement(metatileBehavior))
+                    return 0;
                 gPlayerAvatar.lastSpinTile = metatileBehavior;
                 return i + 1;
             }

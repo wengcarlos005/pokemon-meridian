@@ -16099,6 +16099,22 @@ const struct ItemInfo gItemsInfo[] =
         .iconPic = gItemIcon_PokeshiDoll,
         .iconPalette = gItemIconPalette_PokeshiDoll,
     },
+
+    [ITEM_ANCHOR_COMPASS] =
+    {
+        .name = ITEM_NAME("Anchor Compass"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "It points not north,\n"
+            "but to the legends\n"
+            "that hold the world."),
+        .importance = 1,
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_FIELD,
+        .fieldUseFunc = ItemUseOutOfBattle_AnchorCompass,
+        .iconPic = gItemIcon_DevonScope,
+        .iconPalette = gItemIconPalette_DevonScope,
+    },
 };
 
 #undef ITEM_NAME

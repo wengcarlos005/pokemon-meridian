@@ -20,7 +20,8 @@ static bool32 IsAlwaysTrue(enum FieldMove fieldMove)
     return TRUE;
 }
 
-static bool32 HasBadgeForFieldMove(enum FieldMove fieldMove)
+// Number of badges after which the region lets this move be used.
+u32 GetBadgesForFieldMove(enum FieldMove fieldMove)
 {
 #if IS_SAGA
     // Hoenn hands out the same HMs with a different badge order.
@@ -36,9 +37,14 @@ static bool32 HasBadgeForFieldMove(enum FieldMove fieldMove)
         [FIELD_MOVE_WATERFALL]  = 8,
     };
     if (GetCurrentRegion() == REGION_HOENN && sHoennBadgeForFieldMove[fieldMove] != 0)
-        return FlagGet(FLAG_BADGE01_GET + sHoennBadgeForFieldMove[fieldMove] - 1);
+        return sHoennBadgeForFieldMove[fieldMove];
 #endif
-    return FlagGet(gFieldMoveInfo[fieldMove].arg + FLAG_BADGE01_GET);
+    return gFieldMoveInfo[fieldMove].arg + 1;
+}
+
+static bool32 HasBadgeForFieldMove(enum FieldMove fieldMove)
+{
+    return FlagGet(FLAG_BADGE01_GET + GetBadgesForFieldMove(fieldMove) - 1);
 }
 
 const struct FieldMoveUnlock gFieldMoveUnlocks[FIELD_MOVE_UNLOCK_COUNT] =

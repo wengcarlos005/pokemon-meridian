@@ -1584,4 +1584,26 @@ void ItemUseOutOfBattle_TownMap(u8 taskId)
     }
 }
 
+static void ItemUseOnFieldCB_AnchorCompass(u8 taskId)
+{
+    LockPlayerFieldControls();
+    ScriptContext_SetupScript(Saga_EventScript_Compass);
+    DestroyTask(taskId);
+}
+
+void ItemUseOutOfBattle_AnchorCompass(u8 taskId)
+{
+    if (!gTasks[taskId].tUsingRegisteredKeyItem)
+    {
+        sItemUseOnFieldCB = ItemUseOnFieldCB_AnchorCompass;
+        gFieldCallback = FieldCB_UseItemOnField;
+        gBagMenu->newScreenCallback = CB2_ReturnToField;
+        Task_FadeAndCloseBagMenu(taskId);
+    }
+    else
+    {
+        gTasks[taskId].func = ItemUseOnFieldCB_AnchorCompass;
+    }
+}
+
 #undef tUsingRegisteredKeyItem

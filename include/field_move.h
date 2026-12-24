@@ -37,6 +37,7 @@ static inline bool32 SetUpFieldMove(enum FieldMove fieldMove)
     return gFieldMoveInfo[fieldMove].fieldMoveFunc();
 }
 
+u32 GetBadgesForFieldMove(enum FieldMove fieldMove);
 static inline bool32 IsFieldMoveUnlocked(enum FieldMove fieldMove)
 {
     return gFieldMoveUnlocks[gFieldMoveInfo[fieldMove].unlockType].isUnlockedFunc(fieldMove);

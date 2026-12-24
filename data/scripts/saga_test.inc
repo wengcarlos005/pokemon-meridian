@@ -1,0 +1,64 @@
+@ Entry points for tools/saga/run_checks.py. Not reachable in the game: the harness writes the
+@ address of a script to gSagaTestScript (which only exists when NDEBUG is not defined).
+
+Saga_Test_BirdsTeam::
+	giveitem ITEM_ANCHOR_COMPASS
+	givemon SPECIES_ARTICUNO, 60
+	givemon SPECIES_ZAPDOS, 60
+	givemon SPECIES_MOLTRES, 60
+	setflag FLAG_SYS_POKEMON_GET
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	closemessage
+	release
+	end
+
+Saga_Test_Compass::
+	goto Saga_EventScript_Compass
+
+Saga_Test_WarpRockTunnel::
+	warp MAP_ROCK_TUNNEL_1F, 0
+	waitstate
+	end
+
+Saga_Test_WarpPowerPlant::
+	warp MAP_POWER_PLANT, 0
+	waitstate
+	end
+
+Saga_Test_WarpVermilion::
+	warp MAP_VERMILION_CITY, 0
+	waitstate
+	end
+
+Saga_Test_WarpLittleroot::
+	warp MAP_LITTLEROOT_TOWN, 9, 10
+	waitstate
+	end
+
+Saga_Test_WarpRoute101::
+	warp MAP_ROUTE101, 10, 12
+	waitstate
+	end
+
+Saga_Test_RegisSeaSky::
+	givemon SPECIES_KYOGRE, 150
+	givemon SPECIES_LATIOS, 150
+	givemon SPECIES_REGICE, 1250
+	closemessage
+	release
+	end
+
+Saga_Test_TrainerKanto::
+	trainerbattle_no_intro TRAINER_LEADER_BROCK, Saga_Text_Resting
+	release
+	end
+
+Saga_Test_TrainerHoenn::
+	trainerbattle_no_intro TRAINER_ROXANNE_1, Saga_Text_Resting
+	release
+	end
+
+	.align 2
