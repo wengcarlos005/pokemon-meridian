@@ -6,6 +6,8 @@ TITLE        ?= PKMN MERIDIA
 GAME_CODE    ?= BPEE
 BUILD_NAME   ?= saga
 MAP_VERSION  ?= saga
+# `make EPISODE=2` builds the next cartridge of the saga as pokesaga2.gba.
+EPISODE      ?= 1
 
 ifeq (emerald, $(or $(BUILD), $(MAKECMDGOALS)))
     GAME_VERSION    := EMERALD
@@ -28,6 +30,13 @@ ifeq (leafgreen, $(or $(BUILD), $(MAKECMDGOALS)))
     GAME_CODE       := BPGE
     BUILD_NAME      := leafgreen
     MAP_VERSION     := firered
+endif
+endif
+
+ifeq ($(MAP_VERSION),saga)
+ifneq ($(EPISODE),1)
+    BUILD_NAME      := saga$(EPISODE)
+    TITLE           := PKMN MERID $(EPISODE)
 endif
 endif
 
@@ -75,6 +84,9 @@ include config.mk
 
 ifeq ($(MAP_VERSION),saga)
   SAGA_CPP := -DSAGA=1
+  ifneq ($(EPISODE),1)
+    SAGA_CPP += -DSAGA_EPISODE=$(EPISODE)
+  endif
   SAGA_AS  := --defsym SAGA=1
 endif
 

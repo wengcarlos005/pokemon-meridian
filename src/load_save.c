@@ -243,6 +243,7 @@ void LoadObjectEvents(void)
 
 void CopyPartyAndObjectsToSave(void)
 {
+    SagaEpisode_StampSave(SAGA_EPISODE);
     SavePlayerParty();
     SaveObjectEvents();
 }

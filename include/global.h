@@ -281,6 +281,7 @@ struct PokeblockFeeder
 #define ITEM_FLAGS_COUNT ((ITEMS_COUNT / 8) + ((ITEMS_COUNT % 8) ? 1 : 0))
 
 #include "saga_influence.h"
+#include "saga_episode.h"
 
 struct SaveBlock3
 {
@@ -311,6 +312,7 @@ struct SaveBlock3
     struct PokeblockFeeder pokeblockFeeders[NUM_POKEBLOCK_FEEDERS];
 #endif // !OW_DISABLE_POKEFEEDERS
 #endif // OW_ALLOW_SAFARI_SAVING
+    struct SagaEpisodeSave episode;
 }; /* max size 1624 bytes */
 
 extern struct SaveBlock3 *gSaveBlock3Ptr;

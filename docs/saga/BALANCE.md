@@ -5,12 +5,12 @@
 | Região | Faixa | | Região | Faixa |
 |---|---|---|---|---|
 | Kanto | 1–100 | | Kalos | 500–600 |
-| Johto | 100–200 | | Alola | 600–700 |
-| Hoenn | 200–300 | | Galar | 700–850 |
+| Hoenn | 100–200 | | Alola | 600–700 |
+| Johto | 200–300 | | Galar | 700–850 |
 | Sinnoh | 300–400 | | Paldea | 850–1050 |
 | Unova | 400–500 | | Pós-jogo | até 1250 |
 
-**Enquanto Johto não existe, Hoenn usa 100–200.** Basta mudar `SAGA_JOHTO_PLAYABLE` quando Johto ficar jogável.
+Hoenn vem antes de Johto porque os dois primeiros destinos formam o [episódio 1](EPISODIOS.md).
 
 Os dados dos treinadores continuam escritos na escala 1–100; `src/saga_progression.c` converte. Os primeiros níveis de Kanto são iguais aos originais.
 

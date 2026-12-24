@@ -159,3 +159,33 @@ Saga_Test_WarpBirch::
 	end
 
 	.align 2
+
+@ Champion of both regions with everything the next episode must keep
+Saga_Test_FinishEpisode1::
+	givemon SPECIES_ZAPDOS, 190
+	givemon SPECIES_BLISSEY, 1250
+	additem ITEM_MASTER_BALL, 7
+	giveitem ITEM_ANCHOR_COMPASS
+	addmoney 123456
+	setflag FLAG_SYS_POKEMON_GET
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	setflag HOENN_FLAG_GAME_CLEAR
+	setflag HOENN_FLAG_BADGE01_GET
+	setflag FLAG_SAGA_MET_LINDEN
+	setvar VAR_SAGA_CHAPTER, 3
+	setvar VAR_SAGA_CUP_BEST, 4
+	closemessage
+	release
+	end
+
+Saga_Test_Save::
+	lockall
+	special SaveGame
+	waitstate
+	releaseall
+	end
+
+	.align 2

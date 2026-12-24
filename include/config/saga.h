@@ -1,9 +1,19 @@
 #ifndef GUARD_CONFIG_SAGA_H
 #define GUARD_CONFIG_SAGA_H
 
-// Regions whose maps are not in the ROM yet do not take a level band, so the bands of the
-// playable ones stay contiguous. Set to TRUE when the region becomes playable.
-#define SAGA_JOHTO_PLAYABLE         FALSE
+// Which cartridge is being built: `make` or `make EPISODE=2`. docs/saga/EPISODIOS.md
+#ifndef SAGA_EPISODE
+#define SAGA_EPISODE                1
+#endif
+#define SAGA_EPISODE_COUNT          4
+
+// Save layout shared by every episode; checked in src/saga_episode.c.
+#define SAGA_SIZE_SAVEBLOCK1        14408
+#define SAGA_SIZE_SAVEBLOCK2        3780
+#define SAGA_SIZE_SAVEBLOCK3        104
+#define SAGA_SIZE_STORAGE           34160
+#define SAGA_PINNED_FLAGS_START     0x1260
+#define SAGA_PINNED_VARS_START      0x4200
 
 // Trainers follow part of the gap between their level and the player's best Pokemon.
 #define SAGA_ADAPTIVE_DIVISOR       3   // 1/3 of the gap...

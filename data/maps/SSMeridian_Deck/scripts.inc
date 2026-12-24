@@ -58,12 +58,27 @@ SSMeridian_EventScript_Release::
 SSMeridian_EventScript_Captain::
 	lock
 	faceplayer
+#if SAGA_EPISODE > 1
+	@ The ports of past episodes are not in this cartridge.
+	msgbox SSMeridian_Text_NoPortYet, MSGBOX_DEFAULT
+	goto SSMeridian_EventScript_Release
+#endif
 	message SSMeridian_Text_WhereTo
 	waitmessage
-	dynmultichoice 0, 0, FALSE, 4, 0, DYN_MULTICHOICE_CB_NONE, SSMeridian_Text_Kanto, SSMeridian_Text_Hoenn, Saga_Text_OptExit
+	dynmultichoice 0, 0, FALSE, 4, 0, DYN_MULTICHOICE_CB_NONE, SSMeridian_Text_Kanto, SSMeridian_Text_Hoenn, SSMeridian_Text_Beyond, Saga_Text_OptExit
 	switch VAR_RESULT
+	case 2, SSMeridian_EventScript_Beyond
 	case 0, SSMeridian_EventScript_ToKanto
 	case 1, SSMeridian_EventScript_ToHoenn
+	goto SSMeridian_EventScript_Release
+
+SSMeridian_EventScript_Beyond::
+	callnative Saga_IsEpisodeFinished
+	goto_if_eq VAR_RESULT, FALSE, SSMeridian_EventScript_BeyondLocked
+	msgbox SSMeridian_Text_Beyond1, MSGBOX_DEFAULT
+	goto SSMeridian_EventScript_Release
+SSMeridian_EventScript_BeyondLocked::
+	msgbox SSMeridian_Text_BeyondLocked, MSGBOX_DEFAULT
 	goto SSMeridian_EventScript_Release
 
 SSMeridian_EventScript_ToKanto::
@@ -180,6 +195,23 @@ SSMeridian_Text_Kanto:
 	.string "VERMILION, KANTO$"
 SSMeridian_Text_Hoenn:
 	.string "LITTLEROOT, HOENN$"
+SSMeridian_Text_Beyond:
+	.string "BEYOND THE CHART$"
+SSMeridian_Text_BeyondLocked:
+	.string "CAPTAIN: Past HOENN there's nothing\n"
+	.string "but blank paper, kid.\p"
+	.string "LINDEN won't draw another line until\n"
+	.string "you're CHAMPION of both regions.$"
+SSMeridian_Text_Beyond1:
+	.string "CAPTAIN: CHAMPION of KANTO and HOENN!\n"
+	.string "The new chart leads to JOHTO.\p"
+	.string "It's a one-way course. Finish what\n"
+	.string "you want here, then save your game.\p"
+	.string "EPISODE 2 will know your file, and\n"
+	.string "your whole crew comes along!$"
+SSMeridian_Text_NoPortYet:
+	.string "CAPTAIN: JOHTO's harbor isn't on the\n"
+	.string "chart yet. Give LINDEN some time.$"
 SSMeridian_Text_WhereTo:
 	.string "CAPTAIN: The S.S. MERIDIAN goes where\n"
 	.string "the needle goes. What course?$"

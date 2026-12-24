@@ -122,6 +122,15 @@ Saga_EventScript_StartHoenn::
 	setvar VAR_LITTLEROOT_TOWN_STATE, 1
 	return
 
+@ First minutes of a later episode, with the save of the previous one already converted.
+@ The region itself sets its own flags when the player lands (see Saga_EventScript_StartHoenn).
+Saga_EventScript_StartEpisode::
+	setflag FLAG_SYS_POKEMON_GET
+	setflag FLAG_SYS_POKEDEX_GET
+	setflag FLAG_SYS_NATIONAL_DEX
+	setflag FLAG_SYS_B_DASH
+	end
+
 Saga_Text_Linden1:
 	.string "WOMAN: Wait! Don't step on the line!\p"
 	.string "…Oh. You can't see it. Nobody can.\n"

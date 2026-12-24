@@ -2,7 +2,7 @@
 //   play ROM SYMFILE < script
 // Script lines:
 //   wait N | press KEYS [hold [gap]] | shot FILE.ppm | w8/w16/w32 ADDR|SYM[+off] VALUE | r16/r32/r8 ADDR|SYM[+off]
-//   load SAVE | state-save FILE | state-load FILE | log TEXT | reset | mash KEY N
+//   load SAVE | state-save FILE | state-load FILE | sav-save FILE | log TEXT | reset | mash KEY N
 #include <mgba/core/core.h>
 #include <mgba/core/config.h>
 #include <mgba/core/log.h>
@@ -59,6 +59,7 @@ int main(int argc, char **argv) {
     if (!mCoreLoadFile(core, argv[1])) return 1;
     if (argc > 2) loadsyms(argv[2]);
     struct VFile *sav = VFileMemChunk(NULL, 0);
+    if (argc > 3) { static uint8_t m[1 << 18]; FILE *f = fopen(argv[3], "rb"); size_t z = fread(m, 1, sizeof m, f); fclose(f); sav = VFileMemChunk(m, z); }
     core->loadSave(core, sav);
     core->reset(core);
     while (fgets(l, sizeof l, stdin)) {
@@ -77,6 +78,7 @@ int main(int argc, char **argv) {
         else if (!strncmp(l, "reset", 5)) core->reset(core); // keeps the cartridge save
         else if (sscanf(l, "state-save %299s", a) == 1) { struct VFile *v = VFileOpen(a, O_CREAT | O_TRUNC | O_RDWR); mCoreSaveStateNamed(core, v, SAVESTATE_ALL); v->close(v); }
         else if (sscanf(l, "state-load %299s", a) == 1) { struct VFile *v = VFileOpen(a, O_RDONLY); mCoreLoadStateNamed(core, v, SAVESTATE_ALL); v->close(v); }
+        else if (sscanf(l, "sav-save %299s", a) == 1) { size_t z = sav->size(sav); uint8_t *m = malloc(z); sav->seek(sav, 0, SEEK_SET); sav->read(sav, m, z); FILE *f = fopen(a, "wb"); fwrite(m, 1, z, f); fclose(f); free(m); printf("sav %zu bytes\n", z); }
         else if (!strncmp(l, "log ", 4)) fputs(l + 4, stdout);
     }
     return 0;

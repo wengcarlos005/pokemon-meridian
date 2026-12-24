@@ -5,6 +5,7 @@
 - Níveis até 1250, faixas por região, experiência, obediência e telas de 4 dígitos.
 - Influência dos lendários: tabela com 97 entidades, 22 ativas, 12 eventos, Bússola, enciclopédia e recompensas.
 - Três capítulos de história, S.S. Meridian e viagem entre regiões.
+- Divisão em episódios: o save passa do 1 para o 2, com testes.
 - Líderes de Kanto refeitos, descontos por insígnia e Meridian Cup.
 
 ## Próximo
@@ -16,7 +17,7 @@
 6. Mudanças visíveis nas cidades conforme a coleção de lendários.
 
 ## Depois
-7. Decidir o formato das nove regiões (ver `ARQUITETURA.md`). **Isso precisa vir antes de Johto.**
+7. Episódio 2: o que falta está em `EPISODIOS.md`.
 8. Johto, a primeira região com mapas a desenhar do zero.
 9. Sinnoh a Paldea, na ordem das faixas de nível, com as influências de cada uma.
 

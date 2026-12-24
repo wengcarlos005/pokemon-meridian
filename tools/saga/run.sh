@@ -1,7 +1,9 @@
 #!/bin/sh
-# Compiles the headless player when needed and runs a script: run.sh OUT_DIR < script
+# Compiles the headless player when needed and runs a script: run.sh OUT_DIR [SAVE] < script
+# EPISODE=2 run.sh ... plays another cartridge.
 set -e
 root=$(cd "$(dirname "$0")/../.." && pwd); out=$1; mkdir -p "$out"
+ep=${EPISODE:-1}; [ "$ep" = 1 ] && ep=; rom=$root/pokesaga$ep; sym=sym$ep.txt
 [ "$out/play" -nt "$root/tools/saga/play.c" ] || gcc -O2 -o "$out/play" "$root/tools/saga/play.c" -lmgba
-[ "$out/sym.txt" -nt "$root/pokesaga.elf" ] || arm-none-eabi-nm "$root/pokesaga.elf" > "$out/sym.txt"
-cd "$out" && ./play "$root/pokesaga.gba" sym.txt
+[ "$out/$sym" -nt "$rom.elf" ] || arm-none-eabi-nm "$rom.elf" > "$out/$sym"
+cd "$out" && ./play "$rom.gba" "$sym" $2

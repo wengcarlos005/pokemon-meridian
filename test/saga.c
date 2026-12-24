@@ -1,17 +1,24 @@
 #include "global.h"
+#include "daycare.h"
 #include "event_data.h"
+#include "item.h"
+#include "money.h"
+#include "pokemon_storage_system.h"
 #include "field_move.h"
 #include "main.h"
 #include "metatile_behavior.h"
 #include "overworld.h"
 #include "pokemon.h"
 #include "regions.h"
+#include "saga_episode.h"
 #include "saga_influence.h"
 #include "saga_progression.h"
 #include "test/test.h"
 #include "constants/battle.h"
 #include "constants/field_move.h"
+#include "constants/items.h"
 #include "constants/metatile_behaviors.h"
+#include "constants/opponents.h"
 #include "constants/regions.h"
 
 static void ResetInfluences(void)
@@ -224,4 +231,124 @@ TEST("Saga: wider level and experience fields leave long nicknames intact")
         EXPECT_EQ(name[i], sName[i]);
     EXPECT_EQ(GetLevelFromMonExp(mon), MAX_LEVEL);
     EXPECT_EQ(GetMonData(mon, MON_DATA_MET_LEVEL), MAX_LEVEL);
+}
+
+static void MakeFinishedEpisode1(void)
+{
+    memset(gSaveBlock1Ptr->flags, 0, sizeof(gSaveBlock1Ptr->flags));
+    memset(gSaveBlock1Ptr->vars, 0, sizeof(gSaveBlock1Ptr->vars));
+    memset(&gSaveBlock3Ptr->episode, 0, sizeof(gSaveBlock3Ptr->episode));
+    ResetPokemonStorageSystem();
+    ResetInfluences();
+    // Written straight to the banks: FlagSet depends on the current map.
+    gSaveBlock1Ptr->flags[FLAG_SYS_GAME_CLEAR / 8] |= 1 << (FLAG_SYS_GAME_CLEAR % 8);
+    gSaveBlock1Ptr->flags[HOENN_FLAG_GAME_CLEAR / 8] |= 1 << (HOENN_FLAG_GAME_CLEAR % 8);
+    gSaveBlock1Ptr->flags[HOENN_FLAG_BADGE01_GET / 8] |= 1 << (HOENN_FLAG_BADGE01_GET % 8);
+}
+
+TEST("Saga: a save only opens in the episode it belongs to, or in the next one")
+{
+    MakeFinishedEpisode1();
+    EXPECT_EQ(SagaEpisode_GetSaveStatus(1), SAGA_SAVE_CURRENT);    // older save, no stamp
+    EXPECT_EQ(SagaEpisode_GetSaveStatus(2), SAGA_SAVE_UNFINISHED);
+
+    SagaEpisode_StampSave(1);
+    EXPECT_EQ(SagaEpisode_GetSaveStatus(1), SAGA_SAVE_CURRENT);
+    EXPECT_EQ(SagaEpisode_GetSaveStatus(2), SAGA_SAVE_TRANSFER);
+    EXPECT_EQ(SagaEpisode_GetSaveStatus(3), SAGA_SAVE_UNFINISHED); // no skipping
+
+    gSaveBlock3Ptr->episode.championOf &= ~(1 << REGION_HOENN);
+    EXPECT_EQ(SagaEpisode_GetSaveStatus(2), SAGA_SAVE_UNFINISHED);
+
+    SagaEpisode_StampSave(2);
+    EXPECT_EQ(SagaEpisode_GetSaveStatus(2), SAGA_SAVE_CURRENT);
+    EXPECT_EQ(SagaEpisode_GetSaveStatus(1), SAGA_SAVE_NEWER);
+    gSaveBlock3Ptr->episode.format++;
+    EXPECT_EQ(SagaEpisode_GetSaveStatus(2), SAGA_SAVE_NEWER);
+}
+
+TEST("Saga: the next episode keeps the journey and forgets the places")
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][0];
+    enum Item heldItem = ITEM_LEFTOVERS;
+    u32 trainerFlag = GetTrainerFlagFromId(TRAINER_ROXANNE_1);
+
+    MakeFinishedEpisode1();
+    PutInParty(SPECIES_ZAPDOS);
+    SetMonData(mon, MON_DATA_HELD_ITEM, &heldItem);
+    SagaInfluence_RegisterCaught(SPECIES_ZAPDOS);
+    ClearBag();
+    AddBagItem(ITEM_MASTER_BALL, 7);
+    SetMoney(&gSaveBlock1Ptr->money, 123456);
+    VarSet(VAR_SAGA_CHAPTER, 3);
+    VarSet(VAR_SAGA_DIFFICULTY, 2);
+    VarSet(VAR_MAP_SCENE_VERMILION_CITY, 3);
+    FlagSet(FLAG_SAGA_VESPER_VERMILION);
+    FlagSet(trainerFlag);
+    SagaEpisode_StampSave(1);
+
+    SagaEpisode_CarryOver(2);
+    EXPECT_EQ(SagaEpisode_GetSaveStatus(2), SAGA_SAVE_CURRENT);
+    // kept
+    EXPECT_EQ(GetMonData(mon, MON_DATA_SPECIES), SPECIES_ZAPDOS);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_LEVEL), 60);
+    EXPECT_EQ(GetMonData(mon, MON_DATA_HELD_ITEM), ITEM_LEFTOVERS);
+    EXPECT(IsInfluenceOwned(INFLUENCE_ZAPDOS));
+    EXPECT(CheckBagHasItem(ITEM_MASTER_BALL, 7));
+    EXPECT_EQ(GetMoney(&gSaveBlock1Ptr->money), 123456);
+    EXPECT_EQ(VarGet(VAR_SAGA_CHAPTER), 3);
+    EXPECT_EQ(VarGet(VAR_SAGA_DIFFICULTY), 2);
+    EXPECT(FlagGet(FLAG_SAGA_VESPER_VERMILION));
+    EXPECT(SagaEpisode_WasChampionOf(REGION_KANTO));
+    EXPECT(SagaEpisode_WasChampionOf(REGION_HOENN));
+    EXPECT_EQ(gSaveBlock3Ptr->episode.badges[REGION_HOENN], 1);
+    // forgotten
+    EXPECT(!FlagGet(trainerFlag));
+    EXPECT(!FlagGetInRegion(REGION_HOENN, FLAG_SYS_GAME_CLEAR));
+    EXPECT_EQ(CountBadgesInRegion(REGION_HOENN), 0);
+    EXPECT_EQ(VarGet(VAR_MAP_SCENE_VERMILION_CITY), 0);
+
+    // Saving in episode 2 must not erase what episode 1 wrote.
+    SagaEpisode_StampSave(2);
+    EXPECT(SagaEpisode_WasChampionOf(REGION_HOENN));
+    EXPECT_EQ(gSaveBlock3Ptr->episode.badges[REGION_HOENN], 1);
+    EXPECT(!SagaEpisode_WasChampionOf(REGION_JOHTO));
+    EXPECT_EQ(SagaEpisode_CountAllBadges(2), 1);
+}
+
+TEST("Saga: Pokemon left at a Day Care travel in the boxes")
+{
+    u32 box, pos, found = 0;
+    bool32 fullBoxes;
+    PARAMETRIZE { fullBoxes = FALSE; }
+    PARAMETRIZE { fullBoxes = TRUE; }
+
+    MakeFinishedEpisode1();
+    PutInParty(SPECIES_PIDGEY);
+    if (fullBoxes)
+    {
+        for (box = 0; box < TOTAL_BOXES_COUNT; box++)
+            for (pos = 0; pos < IN_BOX_COUNT; pos++)
+                *GetBoxedMonPtr(box, pos) = gParties[B_TRAINER_PLAYER][0].box;
+    }
+    CreateMon(&gParties[B_TRAINER_PLAYER][1], SPECIES_EEVEE, 40, 0, OTID_STRUCT_PLAYER_ID);
+    gSaveBlock1Ptr->daycare.mons[1].mon = gParties[B_TRAINER_PLAYER][1].box; // second slot only
+    CreateMon(&gParties[B_TRAINER_PLAYER][1], SPECIES_LAPRAS, 40, 0, OTID_STRUCT_PLAYER_ID);
+    gSaveBlock1Ptr->route5DayCareMon.mon = gParties[B_TRAINER_PLAYER][1].box;
+    ZeroMonData(&gParties[B_TRAINER_PLAYER][1]);
+
+    MoveDaycareMonsToPC();
+    for (box = 0; box < TOTAL_BOXES_COUNT; box++)
+    {
+        for (pos = 0; pos < IN_BOX_COUNT; pos++)
+        {
+            enum Species species = GetBoxMonData(GetBoxedMonPtr(box, pos), MON_DATA_SPECIES);
+            found += (species == SPECIES_EEVEE || species == SPECIES_LAPRAS);
+        }
+    }
+    EXPECT_EQ(found, fullBoxes ? 0 : 2);
+    EXPECT_EQ(GetBoxMonData(&gSaveBlock1Ptr->route5DayCareMon.mon, MON_DATA_SPECIES), fullBoxes ? SPECIES_LAPRAS : SPECIES_NONE);
+    EXPECT_EQ(CountPokemonInDaycare(&gSaveBlock1Ptr->daycare), fullBoxes ? 1 : 0);
+    gSaveBlock1Ptr->route5DayCareMon = (struct DaycareMon){};
+    memset(&gSaveBlock1Ptr->daycare, 0, sizeof(gSaveBlock1Ptr->daycare));
 }

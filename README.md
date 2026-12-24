@@ -5,6 +5,7 @@ ROM hack de GBA inspirada em *Pokémon Adventures: Red Chapter*, com história p
 - [Arquitetura, limites, compilação e testes](docs/saga/ARQUITETURA.md)
 - [Influência dos lendários e míticos](docs/saga/INFLUENCIAS.md)
 - [Progressão, dificuldade e economia](docs/saga/BALANCE.md)
+- [Episódios e como levar o save adiante](docs/saga/EPISODIOS.md)
 - [História](docs/saga/HISTORIA.md) · [Roteiro](docs/saga/ROADMAP.md)
 
 Projeto de fã, sem fins lucrativos. Não inclui nem distribui ROMs.

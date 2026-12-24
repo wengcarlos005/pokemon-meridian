@@ -324,25 +324,63 @@ static u32 GetExpAtLevelCap(struct Pokemon *mon)
     return gExperienceTables[gSpeciesInfo[GetMonData(mon, MON_DATA_SPECIES)].growthRate][GetCurrentLevelCap()];
 }
 
-static u16 TakeSelectedPokemonFromDaycare(struct DaycareMon *daycareMon)
+static void BuildMonFromDaycare(struct DaycareMon *daycareMon, struct Pokemon *mon)
 {
     u32 experience;
+
+    BoxMonToMon(&daycareMon->mon, mon);
+    TryFormChange(mon, FORM_CHANGE_WITHDRAW, B_TRAINER_PLAYER);
+
+    if (GetMonData(mon, MON_DATA_LEVEL) < GetCurrentLevelCap())
+    {
+        experience = GetMonData(mon, MON_DATA_EXP) + daycareMon->steps;
+        u32 maxExp = GetExpAtLevelCap(mon);
+        if (experience > maxExp)
+            experience = maxExp;
+        SetMonData(mon, MON_DATA_EXP, &experience);
+        ApplyDaycareExperience(mon);
+    }
+}
+
+// SAGA: the next episode has no way back to these Day Cares.
+static void MoveDaycareMonToPC(struct DaycareMon *daycareMon)
+{
+    struct Pokemon mon;
+
+    if (GetBoxMonData(&daycareMon->mon, MON_DATA_SPECIES) == SPECIES_NONE)
+        return;
+    BuildMonFromDaycare(daycareMon, &mon);
+    if (CopyMonToPC(&mon) != MON_GIVEN_TO_PC)
+        return; // every box is full: it stays where it is, never lost
+    if (daycareMon->mail.message.itemId)
+    {
+        AddBagItem(daycareMon->mail.message.itemId, 1);
+        ClearDaycareMonMail(&daycareMon->mail);
+    }
+    ZeroBoxMonData(&daycareMon->mon);
+    daycareMon->steps = 0;
+}
+
+void MoveDaycareMonsToPC(void)
+{
+    u32 i;
+
+    for (i = 0; i < DAYCARE_MON_COUNT; i++)
+        MoveDaycareMonToPC(&gSaveBlock1Ptr->daycare.mons[i]);
+    ShiftDaycareSlots(&gSaveBlock1Ptr->daycare);
+    gSaveBlock1Ptr->daycare.offspringPersonality = 0;
+    gSaveBlock1Ptr->daycare.stepCounter = 0;
+#if IS_FRLG
+    MoveDaycareMonToPC(&gSaveBlock1Ptr->route5DayCareMon);
+#endif
+}
+
+static u16 TakeSelectedPokemonFromDaycare(struct DaycareMon *daycareMon)
+{
     struct Pokemon pokemon;
 
     GetBoxMonNickname(&daycareMon->mon, gStringVar1);
-    BoxMonToMon(&daycareMon->mon, &pokemon);
-
-    TryFormChange(&pokemon, FORM_CHANGE_WITHDRAW, B_TRAINER_PLAYER);
-
-    if (GetMonData(&pokemon, MON_DATA_LEVEL) < GetCurrentLevelCap())
-    {
-        experience = GetMonData(&pokemon, MON_DATA_EXP) + daycareMon->steps;
-        u32 maxExp = GetExpAtLevelCap(&pokemon);
-        if (experience > maxExp)
-            experience = maxExp;
-        SetMonData(&pokemon, MON_DATA_EXP, &experience);
-        ApplyDaycareExperience(&pokemon);
-    }
+    BuildMonFromDaycare(daycareMon, &pokemon);
 
     gParties[B_TRAINER_PLAYER][PARTY_SIZE - 1] = pokemon;
     if (daycareMon->mail.message.itemId)

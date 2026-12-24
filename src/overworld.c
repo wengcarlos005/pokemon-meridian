@@ -818,7 +818,7 @@ void SetWarpDestinationToFixedHoleWarp(s16 x, s16 y)
         SetWarpDestination(sFixedHoleWarp.mapGroup, sFixedHoleWarp.mapNum, WARP_ID_NONE, x, y);
 }
 
-static void SetWarpDestinationToContinueGameWarp(void)
+void SetWarpDestinationToContinueGameWarp(void)
 {
     sWarpDestination = gSaveBlock1Ptr->continueGameWarp;
 }
@@ -2144,6 +2144,19 @@ void CB2_ContinueSavedGame(void)
     StopMapMusic();
     if (gSaveFileStatus == SAVE_STATUS_ERROR)
         ResetWinStreaks();
+
+#if IS_SAGA
+    if (SagaEpisode_GetSaveStatus(SAGA_EPISODE) == SAGA_SAVE_TRANSFER)
+    {
+        SagaEpisode_StartTransferredGame();
+        PlayTimeCounter_Start();
+        ScriptContext_Init();
+        UnlockPlayerFieldControls();
+        InitMatchCallCounters();
+        SetMainCallback2(CB2_LoadMap);
+        return;
+    }
+#endif
 
     LoadSaveblockMapHeader();
     ClearDiveAndHoleWarps();

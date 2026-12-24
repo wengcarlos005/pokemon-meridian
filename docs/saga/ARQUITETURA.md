@@ -13,11 +13,9 @@ Base: [`pokeemerald-expansion` 1.18.0](https://github.com/rh-hideout/pokeemerald
 | Flags e vars | uma lista por jogo | um banco por região | Kanto `0x000`, Hoenn `0x900`, saga depois |
 | Dados de treinador | até 855 por jogo | faixas por região | Kanto 0–767, Hoenn 768–1631, saga 1632+ |
 
-### Espaço para as nove regiões (mudança profunda)
+### Espaço para as nove regiões
 
-1. **Episódios com transferência de save (recomendado).** Um cartucho por grupo de regiões, com a mesma engine. O save leva equipe, caixas, dinheiro, lendários e escolhas. Funciona em qualquer emulador e em hardware.
-2. **Enxugar a ROM.** Os maiores blocos são sprites, animações, gritos e músicas. Retirar o que uma região não usa libera alguns MB: provavelmente uma região a mais, não sete.
-3. **Mapper (cartucho acima de 32 MB).** Exige trocar bancos na engine, e quase nenhum emulador comum o suporta.
+**Decidido: episódios com transferência de save.** Ver [`EPISODIOS.md`](EPISODIOS.md). Foram descartados enxugar a ROM (renderia cerca de uma região) e um cartucho com mapper (quase nenhum emulador roda).
 
 ## Onde fica cada sistema
 
@@ -26,6 +24,7 @@ Base: [`pokeemerald-expansion` 1.18.0](https://github.com/rh-hideout/pokeemerald
 | Faixas de nível, escala de oponentes | `src/saga_progression.c` | tabela no topo do arquivo |
 | Curvas de experiência | `src/data/pokemon/experience_tables.h` (gerado) | `tools/saga/gen_exp_tables.py` |
 | Influência dos lendários | `src/saga_influence.c`, `data/scripts/saga_influence.inc` | `src/data/saga/influences.psv`, `influence_events.h` |
+| Episódios e passagem do save | `src/saga_episode.c` | `include/config/saga.h` |
 | História | `data/scripts/saga_story.inc` | capítulo em `VAR_SAGA_CHAPTER` |
 | Navio (centro entre regiões) | `data/maps/SSMeridian_Deck/` | mapa próprio |
 | Treinadores da saga | — | `src/data/trainers_saga.party` |

@@ -181,6 +181,9 @@ static u8 sBirchSpeechMainTaskId;
 
 static u32 InitMainMenu(bool8);
 static void Task_MainMenuCheckSaveFile(u8);
+#if IS_SAGA
+static void CheckSaveEpisode(u8);
+#endif
 static void Task_MainMenuCheckBattery(u8);
 static void Task_WaitForSaveFileErrorWindow(u8);
 static void CreateMainMenuErrorWindow(const u8 *);
@@ -259,6 +262,11 @@ static const u16 sBirchSpeechBgGradientPal[] = INCGFX_U16("graphics/birch_speech
 
 static const u8 gText_SaveFileCorrupted[] = _("The save file is corrupted. The\nprevious save file will be loaded.");
 static const u8 gText_SaveFileErased[] = _("The save file has been erased\ndue to corruption or damage.");
+#if IS_SAGA
+static const u8 sText_SagaTransfer[] = _("A finished EPISODE was found. Choose\nCONTINUE to sail on with your team.");
+static const u8 sText_SagaUnfinished[] = _("Finish the previous EPISODE and save\nthere first. This file is unchanged.");
+static const u8 sText_SagaNewer[] = _("This file belongs to a later EPISODE.\nIt can't be used here.");
+#endif
 static const u8 gJPText_No1MSubCircuit[] = _("1Mサブきばんが ささっていません！");
 static const u8 gText_BatteryRunDry[] = _("The internal battery has run dry.\nThe game can be played.\pHowever, clock-based events will\nno longer occur.");
 
@@ -690,6 +698,10 @@ static void Task_MainMenuCheckSaveFile(u8 taskId)
             gTasks[taskId].func = Task_WaitForSaveFileErrorWindow;
             break;
         }
+#if IS_SAGA
+        if (gSaveFileStatus == SAVE_STATUS_OK || gSaveFileStatus == SAVE_STATUS_ERROR)
+            CheckSaveEpisode(taskId);
+#endif
         if (sCurrItemAndOptionMenuCheck & OPTION_MENU_FLAG)   // are we returning from the options menu?
         {
             switch (tMenuType)  // if so, highlight the OPTIONS item
@@ -711,6 +723,40 @@ static void Task_MainMenuCheckSaveFile(u8 taskId)
         tItemCount = tMenuType + 2;
     }
 }
+
+#if IS_SAGA
+// The file cannot be used here. Going back to the title screen keeps NEW GAME from
+// overwriting somebody's journey.
+static void Task_WaitForRefusedSaveWindow(u8 taskId)
+{
+    RunTextPrinters();
+    if (!IsTextPrinterActiveOnWindow(7) && JOY_NEW(A_BUTTON))
+        DoSoftReset();
+}
+
+static void CheckSaveEpisode(u8 taskId)
+{
+    switch (SagaEpisode_GetSaveStatus(SAGA_EPISODE))
+    {
+    case SAGA_SAVE_CURRENT:
+        break;
+    case SAGA_SAVE_TRANSFER:
+        if (gTasks[taskId].func == Task_WaitForSaveFileErrorWindow)
+            break; // the damaged file warning matters more
+        CreateMainMenuErrorWindow(sText_SagaTransfer);
+        gTasks[taskId].func = Task_WaitForSaveFileErrorWindow;
+        break;
+    case SAGA_SAVE_UNFINISHED:
+        CreateMainMenuErrorWindow(sText_SagaUnfinished);
+        gTasks[taskId].func = Task_WaitForRefusedSaveWindow;
+        break;
+    case SAGA_SAVE_NEWER:
+        CreateMainMenuErrorWindow(sText_SagaNewer);
+        gTasks[taskId].func = Task_WaitForRefusedSaveWindow;
+        break;
+    }
+}
+#endif
 
 static void Task_WaitForSaveFileErrorWindow(u8 taskId)
 {
@@ -2208,17 +2254,21 @@ static void MainMenu_FormatSavegamePokedex(void)
 static void MainMenu_FormatSavegameBadges(void)
 {
     u8 str[0x20];
-    u8 badgeCount = 0;
+#if IS_SAGA
+    u32 badgeCount = SagaEpisode_CountAllBadges(SAGA_EPISODE);
+#else
+    u32 badgeCount = 0;
     u32 i;
 
-    for (i = 0; i < NUM_BADGES * 2; i++) // both playable regions
+    for (i = 0; i < NUM_BADGES; i++)
     {
-        if (FlagGet(i))
+        if (FlagGet(FLAG_BADGE01_GET + i))
             badgeCount++;
     }
+#endif
     StringExpandPlaceholders(gStringVar4, gText_ContinueMenuBadges);
     AddTextPrinterParameterized3(2, FONT_NORMAL, 0x6C, 33, sTextColor_MenuInfo, TEXT_SKIP_DRAW, gStringVar4);
-    ConvertIntToDecimalStringN(str, badgeCount, STR_CONV_MODE_LEADING_ZEROS, 1);
+    ConvertIntToDecimalStringN(str, badgeCount, STR_CONV_MODE_LEFT_ALIGN, 3);
     AddTextPrinterParameterized3(2, FONT_NORMAL, GetStringRightAlignXOffset(FONT_NORMAL, str, 0xD0), 33, sTextColor_MenuInfo, TEXT_SKIP_DRAW, str);
 }
 
