@@ -61,4 +61,28 @@ Saga_Test_TrainerHoenn::
 	release
 	end
 
+Saga_Test_WarpRoute3::
+	warp MAP_ROUTE3, 1, 10
+	waitstate
+	end
+
+Saga_Test_WarpRoute4::
+	setvar VAR_SAGA_CHAPTER, 1
+	warp MAP_ROUTE4, 32, 6
+	waitstate
+	end
+
+Saga_Test_WarpHarbor::
+	setvar VAR_SAGA_CHAPTER, 2
+	setvar VAR_MAP_SCENE_VERMILION_CITY, 3
+	warp MAP_VERMILION_CITY, 22, 30
+	waitstate
+	end
+
+Saga_Test_WarpShip::
+	setflag FLAG_SYS_GAME_CLEAR
+	warp MAP_SS_MERIDIAN_DECK, 10, 9
+	waitstate
+	end
+
 	.align 2

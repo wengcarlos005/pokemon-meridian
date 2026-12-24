@@ -105,7 +105,17 @@ u32 GetPartyReferenceLevel(void)
 u32 ScaleTrainerLevel(u32 trainerId, u32 dataLevel)
 {
 #if IS_SAGA
-    u32 level = RegionScaleLevel(GetTrainerRegion(trainerId), dataLevel);
+    u32 level;
+
+#if IS_SAGA
+    // The Meridian Cup is the endgame: it follows the player, 2% harder with every title.
+    if (trainerId >= TRAINER_MERIDIAN_CUP_1 && trainerId <= TRAINER_MERIDIAN_CUP_3)
+    {
+        level = GetPartyReferenceLevel() * (100 + 2 * min(VarGet(VAR_SAGA_CUP_BEST), 10)) / 100;
+        return min(max(level + trainerId - TRAINER_MERIDIAN_CUP_1, dataLevel), MAX_LEVEL);
+    }
+#endif
+    level = RegionScaleLevel(GetTrainerRegion(trainerId), dataLevel);
     u32 partyLevel = GetPartyReferenceLevel();
     enum DifficultyLevel difficulty = GetCurrentDifficultyLevel();
 

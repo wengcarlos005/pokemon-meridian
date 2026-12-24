@@ -139,6 +139,50 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "VermilionCity_EventScript_OaksAide",
       "flag": "FLAG_HIDE_VERMILION_CITY_OAKS_AIDE"
+    },
+    {
+      "local_id": "LOCALID_VERMILION_VESPER",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F",
+      "x": 20,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Saga_EventScript_VesperVermilion",
+      "flag": "FLAG_SAGA_HIDE_VESPER_VERMILION"
+    },
+    {
+      "local_id": "LOCALID_VERMILION_LINDEN",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_SCIENTIST",
+      "x": 25,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Saga_EventScript_LindenVermilion",
+      "flag": "FLAG_SAGA_HIDE_LINDEN_VERMILION"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
+      "x": 18,
+      "y": 32,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Saga_EventScript_BoardMeridian",
+      "flag": "FLAG_SAGA_HIDE_MERIDIAN_SAILOR"
     }
   ],
   "warp_events": [
@@ -249,6 +293,42 @@
       "var": "VAR_TEMP_1",
       "var_value": "0",
       "script": "VermilionCity_EventScript_ExitedTicketCheck"
+    },
+    {
+      "type": "trigger",
+      "x": 22,
+      "y": 31,
+      "elevation": 0,
+      "var": "VAR_SAGA_CHAPTER",
+      "var_value": "2",
+      "script": "Saga_EventScript_VesperVermilionTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 23,
+      "y": 31,
+      "elevation": 0,
+      "var": "VAR_SAGA_CHAPTER",
+      "var_value": "2",
+      "script": "Saga_EventScript_VesperVermilionTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 21,
+      "y": 32,
+      "elevation": 0,
+      "var": "VAR_SAGA_CHAPTER",
+      "var_value": "2",
+      "script": "Saga_EventScript_VesperVermilionTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 24,
+      "y": 32,
+      "elevation": 0,
+      "var": "VAR_SAGA_CHAPTER",
+      "var_value": "2",
+      "script": "Saga_EventScript_VesperVermilionTrigger"
     }
   ],
   "bg_events": [

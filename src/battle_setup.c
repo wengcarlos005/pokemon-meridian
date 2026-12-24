@@ -33,6 +33,7 @@
 #include "palette.h"
 #include "random.h"
 #include "safari_zone.h"
+#include "saga_progression.h"
 #include "script.h"
 #include "script_pokemon_util.h"
 #include "secret_base.h"
@@ -1014,7 +1015,7 @@ static void CB2_GiveStarter(void)
 
     *GetVarPointer(VAR_STARTER_MON) = gSpecialVar_Result;
     starterMon = GetStarterPokemon(gSpecialVar_Result);
-    ScriptGiveMon(starterMon, 5, ITEM_NONE);
+    ScriptGiveMon(starterMon, ScaleWildLevel(5), ITEM_NONE);
     ResetTasks();
     PlayBattleBGM();
     SetMainCallback2(CB2_StartFirstBattle);

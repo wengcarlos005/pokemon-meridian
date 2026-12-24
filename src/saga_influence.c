@@ -475,6 +475,44 @@ void Saga_CountInfluences(void)
     ConvertIntToDecimalStringN(gStringVar2, INFLUENCE_COUNT, STR_CONV_MODE_LEFT_ALIGN, 3);
 }
 
+// Where the legends already owned would wake something up. RESULT = TRUE, STR_VAR_1 = place
+void Saga_BufferResonanceHint(void)
+{
+    u32 i;
+
+    gSpecialVar_Result = FALSE;
+    for (i = 0; i < ARRAY_COUNT(sResonances); i++)
+    {
+        const struct Resonance *r = &sResonances[i];
+
+        if (IsResonanceDone(i) || !AreNeedsMet(r->needs, FALSE)
+         || (r->species != SPECIES_NONE && IsInfluenceOwned(SpeciesToInfluence(r->species))))
+            continue;
+        GetMapName(gStringVar1, Overworld_GetMapHeaderByGroupAndId(r->mapGroup, r->mapNum)->regionMapSectionId, 0);
+        gSpecialVar_Result = TRUE;
+        return;
+    }
+}
+
+// How the world talks about the collection: 0 nothing, 1 birds, 2 tower duo, 3 weather trio
+void Saga_GetWorldMood(void)
+{
+    static const u8 sMoods[][3] =
+    {
+        {INFLUENCE_ARTICUNO, INFLUENCE_ZAPDOS, INFLUENCE_MOLTRES},
+        {INFLUENCE_LUGIA, INFLUENCE_HO_OH, INFLUENCE_NONE},
+        {INFLUENCE_GROUDON, INFLUENCE_KYOGRE, INFLUENCE_RAYQUAZA},
+    };
+    u32 i;
+
+    gSpecialVar_Result = 0;
+    for (i = 0; i < ARRAY_COUNT(sMoods); i++)
+    {
+        if (AreNeedsMet(sMoods[i], FALSE))
+            gSpecialVar_Result = i + 1;
+    }
+}
+
 // Next research reward not yet received. RESULT = item or ITEM_NONE; VAR_0x8007 = reward id
 void Saga_GetResearchReward(void)
 {

@@ -1744,6 +1744,8 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/bxpy.inc" 
 
 	.include "data/scripts/saga_influence.inc"
+	.include "data/scripts/saga_story.inc"
+	.include "data/maps/SSMeridian_Deck/scripts.inc"
 
 #ifndef NDEBUG
 	.include "data/scripts/saga_test.inc"

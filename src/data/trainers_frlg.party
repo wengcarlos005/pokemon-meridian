@@ -5030,47 +5030,51 @@ Gender: Male
 Music: Dangerous
 Items: Hyper Potion / Hyper Potion / Full Heal
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 
-Rhyhorn
+Hippowdon @ Smooth Rock
 Level: 45
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Take Down
-- Rock Blast
-- Scary Face
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+Ability: Sand Stream
+- Stealth Rock
 - Earthquake
+- Slack Off
+- Yawn
 
-Dugtrio
-Level: 42
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Slash
-- Sand Tomb
-- Mud Slap
+Dugtrio @ Focus Sash
+Level: 44
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+Ability: Arena Trap
 - Earthquake
+- Rock Slide
+- Sucker Punch
+- Toxic
 
 Nidoqueen
-Level: 44
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Body Slam
-- Double Kick
-- Poison Sting
-- Earthquake
-
-Nidoking
 Level: 45
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Thrash
-- Double Kick
-- Poison Sting
-- Earthquake
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+- Earth Power
+- Sludge Bomb
+- Ice Beam
+- Toxic Spikes
 
-Rhyhorn
+Nidoking @ Life Orb
+Level: 46
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+Ability: Sheer Force
+- Earth Power
+- Sludge Wave
+- Thunderbolt
+- Ice Beam
+
+Rhydon @ Eviolite
 Level: 50
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Take Down
-- Rock Blast
-- Scary Face
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+Ability: Solid Rock
 - Earthquake
+- Stone Edge
+- Megahorn
+- Swords Dance
 
 === TRAINER_TEAM_ROCKET_GRUNT ===
 Name: GRUNT
@@ -6838,7 +6842,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 Mugshot: Purple
 
 Dewgong
@@ -6889,7 +6893,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 Mugshot: Green
 
 Onix
@@ -6940,7 +6944,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 Mugshot: Pink
 
 Gengar
@@ -6991,7 +6995,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 Mugshot: Blue
 
 Gyarados
@@ -7041,20 +7045,24 @@ Pic: Leader Brock Frlg
 Gender: Male
 Music: Serious
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Basic Trainer
 
 Geodude
 Level: 12
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: Sturdy
 - Tackle
+- Rock Tomb
 - Defense Curl
 
-Onix
+Onix @ Oran Berry
 Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Bind
+Ability: Sturdy
 - Rock Tomb
+- Bind
+- Stealth Rock
+- Tackle
 
 === TRAINER_LEADER_MISTY ===
 Name: MISTY
@@ -7064,23 +7072,30 @@ Gender: Male
 Music: Cute
 Items: Super Potion
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer
 
 Staryu
 Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Harden
-- Recover
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Rapid Spin
+- Confuse Ray
 - Water Pulse
+- Recover
 
-Starmie
+Psyduck
+Level: 18
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Water Pulse
+- Confusion
+- Disable
+
+Starmie @ Sitrus Berry
 Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+- Water Pulse
 - Swift
 - Recover
 - Rapid Spin
-- Water Pulse
 
 === TRAINER_LEADER_LT_SURGE ===
 Name: LT. SURGE
@@ -7090,31 +7105,30 @@ Gender: Male
 Music: Serious
 Items: Super Potion / Full Heal
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer
 
 Voltorb
 Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Sonic Boom
-- Tackle
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Screech
 - Shock Wave
+- Light Screen
+- Self Destruct
 
-Pikachu
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Quick Attack
+Magnemite
+Level: 21
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Thunder Wave
-- Double Team
 - Shock Wave
+- Sonic Boom
 
-Raichu
+Raichu @ Sitrus Berry
 Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Quick Attack
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+- Fake Out
 - Thunder Wave
-- Double Team
 - Shock Wave
+- Quick Attack
 
 === TRAINER_LEADER_ERIKA ===
 Name: ERIKA
@@ -7124,31 +7138,40 @@ Gender: Male
 Music: Cute
 Items: Hyper Potion / Full Heal
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
+
+Tangela @ Leftovers
+Level: 26
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Leech Seed
+- Giga Drain
+- Stun Spore
+- Knock Off
+
+Jumpluff
+Level: 27
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+- Sunny Day
+- Sleep Powder
+- Acrobatics
+- U Turn
 
 Victreebel
 Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Stun Spore
-- Acid
-- Poison Powder
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Ability: Chlorophyll
+- Growth
 - Giga Drain
+- Sludge Bomb
+- Sucker Punch
 
-Tangela
-Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Poison Powder
-- Constrict
-- Ingrain
-- Giga Drain
-
-Vileplume
+Vileplume @ Black Sludge
 Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Sleep Powder
-- Acid
-- Stun Spore
+IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Giga Drain
+- Sludge Bomb
+- Moonlight
+- Stun Spore
 
 === TRAINER_LEADER_KOGA ===
 Name: KOGA
@@ -7158,39 +7181,39 @@ Gender: Male
 Music: Serious
 Items: Hyper Potion / Hyper Potion / Full Heal
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 
-Koffing
+Venomoth
 Level: 37
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Self Destruct
-- Sludge
-- Smokescreen
-- Toxic
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Toxic Spikes
+- Bug Buzz
+- Sleep Powder
+- Psychic
 
-Muk
+Muk @ Black Sludge
 Level: 39
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Gunk Shot
 - Minimize
-- Sludge
-- Acid Armor
-- Toxic
+- Shadow Sneak
+- Knock Off
 
-Koffing
-Level: 37
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Self Destruct
-- Sludge
-- Smokescreen
-- Toxic
+Crobat
+Level: 40
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Cross Poison
+- Venoshock
+- Confuse Ray
+- U Turn
 
-Weezing
+Weezing @ Sitrus Berry
 Level: 43
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Sludge
-- Smokescreen
-- Toxic
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Will O Wisp
+- Sludge Bomb
+- Venoshock
+- Self Destruct
 
 === TRAINER_LEADER_BLAINE ===
 Name: BLAINE
@@ -7200,39 +7223,40 @@ Gender: Male
 Music: Serious
 Items: Hyper Potion / Hyper Potion / Full Heal
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 
-Growlithe
+Ninetales @ Heat Rock
 Level: 42
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Bite
-- Roar
-- Take Down
-- Fire Blast
-
-Ponyta
-Level: 40
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Stomp
-- Bounce
-- Fire Spin
-- Fire Blast
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+Ability: Drought
+- Will O Wisp
+- Flamethrower
+- Confuse Ray
+- Solar Beam
 
 Rapidash
 Level: 42
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Stomp
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Flare Blitz
 - Bounce
-- Fire Spin
-- Fire Blast
+- Hypnosis
+- Wild Charge
 
-Arcanine
-Level: 47
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Bite
-- Roar
-- Take Down
+Magmar
+Level: 43
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Fire Blast
+- Thunder Punch
+- Confuse Ray
+- Focus Blast
+
+Arcanine @ Sitrus Berry
+Level: 47
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Flare Blitz
+- Extreme Speed
+- Wild Charge
+- Solar Beam
 
 === TRAINER_LEADER_SABRINA ===
 Name: SABRINA
@@ -7242,39 +7266,39 @@ Gender: Male
 Music: Cute
 Items: Hyper Potion / Hyper Potion / Full Heal
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 
-Kadabra
+Mr Mime @ Light Clay
 Level: 38
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Psybeam
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Reflect
-- Future Sight
-- Calm Mind
-
-Mr Mime
-Level: 37
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Barrier
-- Psybeam
-- Baton Pass
-- Calm Mind
-
-Venomoth
-Level: 38
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Psybeam
-- Gust
-- Leech Life
-- Supersonic
-
-Alakazam
-Level: 43
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Light Screen
 - Psychic
-- Recover
-- Future Sight
+- Encore
+
+Slowbro @ Leftovers
+Level: 39
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Trick Room
+- Scald
+- Psychic
+- Slack Off
+
+Espeon
+Level: 40
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Psychic
+- Shadow Ball
 - Calm Mind
+- Dazzling Gleam
+
+Alakazam @ Focus Sash
+Level: 43
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Psychic
+- Shadow Ball
+- Focus Blast
+- Recover
 
 === TRAINER_GENTLEMAN_THOMAS ===
 Name: THOMAS
@@ -7435,7 +7459,7 @@ Pic: Rival Late Frlg
 Gender: Male
 Music: Serious
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer
 
 Pidgeotto
 Level: 25
@@ -7464,7 +7488,7 @@ Pic: Rival Late Frlg
 Gender: Male
 Music: Serious
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer
 
 Pidgeotto
 Level: 25
@@ -7493,7 +7517,7 @@ Pic: Rival Late Frlg
 Gender: Male
 Music: Serious
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer
 
 Pidgeotto
 Level: 25
@@ -7522,7 +7546,7 @@ Pic: Rival Late Frlg
 Gender: Male
 Music: Serious
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer
 
 Pidgeot
 Level: 37
@@ -7551,7 +7575,7 @@ Pic: Rival Late Frlg
 Gender: Male
 Music: Serious
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer
 
 Pidgeot
 Level: 37
@@ -7580,7 +7604,7 @@ Pic: Rival Late Frlg
 Gender: Male
 Music: Serious
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer
 
 Pidgeot
 Level: 37
@@ -7609,7 +7633,7 @@ Pic: Rival Late Frlg
 Gender: Male
 Music: Serious
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer
 
 Pidgeot
 Level: 47
@@ -7666,7 +7690,7 @@ Pic: Rival Late Frlg
 Gender: Male
 Music: Serious
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer
 
 Pidgeot
 Level: 47
@@ -7723,7 +7747,7 @@ Pic: Rival Late Frlg
 Gender: Male
 Music: Serious
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer
 
 Pidgeot
 Level: 47
@@ -7781,7 +7805,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 Mugshot: Yellow
 
 Pidgeot
@@ -7840,7 +7864,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 Mugshot: Yellow
 
 Pidgeot
@@ -7899,7 +7923,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 Mugshot: Yellow
 
 Pidgeot
@@ -13398,7 +13422,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 Mugshot: Purple
 
 Dewgong
@@ -13449,7 +13473,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 Mugshot: Green
 
 Steelix
@@ -13500,7 +13524,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 Mugshot: Pink
 
 Gengar
@@ -13551,7 +13575,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 Mugshot: Blue
 
 Gyarados
@@ -13602,7 +13626,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 Mugshot: Yellow
 
 Heracross
@@ -13661,7 +13685,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 Mugshot: Yellow
 
 Heracross
@@ -13720,7 +13744,7 @@ Gender: Male
 Music: Serious
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Smart Trainer / Smart Switching
 Mugshot: Yellow
 
 Heracross

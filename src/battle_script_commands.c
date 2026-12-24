@@ -7082,6 +7082,14 @@ void ApplyExperienceMultipliers(s32 *expAmount, enum PartySlot expGetterMonId, e
 
         *expAmount = value + 1;
     }
+#if IS_SAGA
+    // Soft ceiling: 4% less for every 1% of lead over the foe, down to a tenth. Exploring and
+    // fighting everybody is never punished, but it does not make the next leader trivial.
+    s32 foeLevel = gBattleMons[faintedBattler].level;
+    s32 lead = (s32)GetMonData(&gParties[B_TRAINER_PLAYER][expGetterMonId], MON_DATA_LEVEL) - foeLevel;
+    if (lead > 0)
+        *expAmount = max(1, *expAmount / 100 * max(10, 100 - 400 * lead / (foeLevel + 10)));
+#endif
 }
 
 void BS_ItemRestoreHP(void)
