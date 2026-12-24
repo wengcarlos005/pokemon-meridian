@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Pokémon Meridian</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100dvh; background: #14202b; color: #e8eef2; font: 16px/1.5 system-ui, sans-serif;
+         display: flex; flex-direction: column; align-items: center; }
+  #screen { position: relative; width: min(100vw, 960px, calc((100dvh - 150px) * 1.5)); aspect-ratio: 3 / 2; background: #000; }
+  canvas { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+  #start { position: absolute; inset: 0; width: 100%; border: 0; background: #0b1219; color: inherit; font: inherit; font-size: 20px; cursor: pointer; }
+  #status { min-height: 24px; margin: 8px 16px; text-align: center; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 0 16px 8px; }
+  .bar button, .bar label { min-height: 44px; padding: 8px 14px; border: 1px solid #4a6274; border-radius: 6px; background: #203240; color: inherit; font: inherit; cursor: pointer; }
+  button:focus-visible, label:focus-within { outline: 3px solid #f2c14e; }
+  input[type=file] { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  #keys { color: #a9bac6; margin: 0 16px 16px; text-align: center; }
+  #pad { display: none; width: 100%; max-width: 560px; padding: 8px 16px 24px; touch-action: none; user-select: none; -webkit-user-select: none; }
+  #pad button { border: 0; border-radius: 10px; background: #2c4354; color: inherit; font: 600 18px system-ui; touch-action: none; }
+  #pad button.on { background: #f2c14e; color: #14202b; }
+  .row { display: flex; justify-content: space-between; align-items: center; }
+  .cross { display: grid; grid-template: repeat(3, 52px) / repeat(3, 52px); }
+  .ab { display: flex; gap: 14px; }
+  #pad .ab button { width: 72px; height: 72px; border-radius: 50%; }
+  #pad .small { min-width: 84px; height: 44px; font-size: 15px; }
+  @media (pointer: coarse) {
+    #pad { display: block; } #keys { display: none; }
+    #screen { width: min(100vw, calc((100dvh - 420px) * 1.5)); min-width: min(100vw, 300px); }
+  }
+</style>
+</head>
+<body>
+<div id="screen"><canvas id="canvas" width="240" height="160"></canvas><button id="start" disabled>Carregando…</button></div>
+<div id="status" role="status"></div>
+<div id="pad">
+  <div class="row" style="margin-bottom:12px"><button class="small" data-b="L">L</button><button class="small" data-b="R">R</button></div>
+  <div class="row">
+    <div class="cross">
+      <button data-b="Up" aria-label="Cima" style="grid-area:1/2">▲</button><button data-b="Left" aria-label="Esquerda" style="grid-area:2/1">◀</button>
+      <button data-b="Right" aria-label="Direita" style="grid-area:2/3">▶</button><button data-b="Down" aria-label="Baixo" style="grid-area:3/2">▼</button>
+    </div>
+    <div class="ab"><button data-b="B">B</button><button data-b="A">A</button></div>
+  </div>
+  <div class="row" style="justify-content:center;gap:16px;margin-top:12px"><button class="small" data-b="Select">Select</button><button class="small" data-b="Start">Start</button></div>
+</div>
+<div class="bar">
+  <button id="fast">Velocidade 1x</button>
+  <button id="mute">Som ligado</button>
+  <button id="down">Baixar save</button>
+  <label>Enviar save<input type="file" id="up" accept=".sav"></label>
+</div>
+<p id="keys">Setas: mover · X: botão A · Z: botão B · Enter: Start · Backspace: Select · A e S: L e R</p>
+<script type="module">
+const $ = id => document.getElementById(id);
+const say = text => { $("status").textContent = text; };
+const ROM = "pokesaga.gba", SAV = "pokesaga.sav";
+let emu, running = false, uploading = false, sent = "";
+
+const post = data => fetch("save", { method: "POST", headers: { "X-Meridian": "1" }, body: data })
+  .then(r => { if (!r.ok) throw new Error(r.status); });
+const digest = data => { let h = 2166136261; for (const b of data) h = Math.imul(h ^ b, 16777619); return h + ":" + data.length; };
+
+// The game writes the save in many small steps; wait until it stops before storing it.
+let timer;
+function saveSoon() { clearTimeout(timer); timer = setTimeout(storeSave, 1500); }
+async function storeSave() {
+  if (uploading) return;
+  const data = emu.getSave();
+  if (!data || !data.length || digest(data) === sent) return;
+  try { await post(data.slice()); sent = digest(data); say("Save guardado."); }
+  catch { say("Não consegui guardar o save. Use “Baixar save” antes de fechar."); }
+}
+
+async function init() {
+  if (!crossOriginIsolated) { $("start").textContent = "Abra esta página em uma aba própria do navegador."; return; }
+  const { default: mGBA } = await import("./mgba.wrapper.js");
+  emu = await mGBA({ canvas: $("canvas") });
+  await emu.FSInit();
+  const [rom, save] = await Promise.all([fetch("rom"), fetch("save")]);
+  if (!rom.ok) throw new Error("ROM não encontrada");
+  const paths = emu.filePaths();
+  emu.FS.writeFile(paths.gamePath + "/" + ROM, new Uint8Array(await rom.arrayBuffer()));
+  // The server's copy is the real one; whatever the browser kept is ignored.
+  try { emu.FS.unlink(paths.savePath + "/" + SAV); } catch {}
+  if (save.status === 200) {
+    const data = new Uint8Array(await save.arrayBuffer());
+    emu.FS.writeFile(paths.savePath + "/" + SAV, data);
+    sent = digest(data);
+  }
+  emu.setCoreSettings({ restoreAutoSaveStateOnLoad: false, autoSaveStateEnable: false, rewindEnable: false, allowOpposingDirections: false });
+  $("start").textContent = "Clique para jogar"; $("start").disabled = false;
+}
+
+$("start").onclick = () => {
+  if (!emu.loadGame(emu.filePaths().gamePath + "/" + ROM)) { say("O emulador não abriu o jogo."); return; }
+  for (const [key, button] of [["X", "A"], ["Z", "B"], ["A", "L"], ["S", "R"], ["Return", "Start"], ["Backspace", "Select"],
+                               ["Up", "Up"], ["Down", "Down"], ["Left", "Left"], ["Right", "Right"]]) emu.bindKey(key, button);
+  emu.addCoreCallbacks({ saveDataUpdatedCallback: saveSoon });
+  running = true; $("start").remove(); say("Salve pelo menu do jogo (Start, SAVE).");
+  document.activeElement?.blur();
+};
+
+for (const b of document.querySelectorAll("#pad button")) {
+  const set = on => e => { e.preventDefault(); b.classList.toggle("on", on); if (running) on ? emu.buttonPress(b.dataset.b) : emu.buttonUnpress(b.dataset.b); };
+  b.onpointerdown = set(true); b.onpointerup = b.onpointercancel = b.onpointerleave = set(false);
+  b.oncontextmenu = e => e.preventDefault();
+}
+let speed = 1, sound = true;
+$("fast").onclick = e => { if (!running) return; speed = speed === 4 ? 1 : speed * 2; emu.setFastForwardMultiplier(speed); e.target.textContent = `Velocidade ${speed}x`; e.target.blur(); };
+$("mute").onclick = e => { if (!running) return; sound = !sound; emu.setVolume(sound ? 1 : 0); e.target.textContent = sound ? "Som ligado" : "Som desligado"; e.target.blur(); };
+$("down").onclick = e => {
+  const data = running && emu.getSave(); e.target.blur();
+  if (!data) { say("Ainda não há save para baixar."); return; }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([data.slice()])); a.download = SAV; a.click();
+};
+$("up").onchange = async e => {
+  const file = e.target.files[0]; if (!file) return;
+  if (!confirm("Trocar o save atual por este arquivo?")) { e.target.value = ""; return; }
+  uploading = true;
+  try { await post(await file.arrayBuffer()); location.reload(); } catch { uploading = false; say("O arquivo não foi aceito."); }
+};
+init().catch(e => { $("start").textContent = "Não consegui carregar: " + e.message; });
+</script>
+</body>
+</html>

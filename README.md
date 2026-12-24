@@ -2,6 +2,7 @@
 
 ROM hack de GBA inspirada em *Pokémon Adventures: Red Chapter*, com história própria. Kanto e Hoenn já rodam na mesma ROM, com níveis até 1250 e lendários que mudam o mundo.
 
+- **[Jogar no navegador](docs/saga/JOGAR.md)**
 - [Arquitetura, limites, compilação e testes](docs/saga/ARQUITETURA.md)
 - [Influência dos lendários e míticos](docs/saga/INFLUENCIAS.md)
 - [Progressão, dificuldade e economia](docs/saga/BALANCE.md)

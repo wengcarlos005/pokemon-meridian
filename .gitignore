@@ -72,3 +72,10 @@ __pycache__
 .map_version
 memory
 src/data/trainers_saga.h
+
+# Local player (tools/saga/web)
+*.sav
+*.sav.bak
+*.sav.tmp
+/build.log
+/tools/saga/web/core/

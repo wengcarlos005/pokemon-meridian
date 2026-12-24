@@ -1,0 +1,13 @@
+{
+  "name": "Pokémon Meridian",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "onCreateCommand": "sudo apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y build-essential binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi git libpng-dev python3",
+  "postAttachCommand": "tools/saga/web/play.sh",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": {
+      "label": "Jogar",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
