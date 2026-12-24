@@ -65,9 +65,10 @@ SSMeridian_EventScript_Captain::
 #endif
 	message SSMeridian_Text_WhereTo
 	waitmessage
-	dynmultichoice 0, 0, FALSE, 4, 0, DYN_MULTICHOICE_CB_NONE, SSMeridian_Text_Kanto, SSMeridian_Text_Hoenn, SSMeridian_Text_Beyond, Saga_Text_OptExit
+	dynmultichoice 0, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, SSMeridian_Text_Kanto, SSMeridian_Text_Hoenn, SSMeridian_Text_Johto, SSMeridian_Text_Beyond, Saga_Text_OptExit
 	switch VAR_RESULT
-	case 2, SSMeridian_EventScript_Beyond
+	case 2, SSMeridian_EventScript_ToJohto
+	case 3, SSMeridian_EventScript_Beyond
 	case 0, SSMeridian_EventScript_ToKanto
 	case 1, SSMeridian_EventScript_ToHoenn
 	goto SSMeridian_EventScript_Release
@@ -99,6 +100,23 @@ SSMeridian_EventScript_SailToHoenn::
 	waitstate
 	release
 	end
+
+SSMeridian_EventScript_ToJohto::
+	goto_if_set FLAG_SAGA_JOHTO_STARTED, SSMeridian_EventScript_SailToJohto
+	setvar VAR_0x8004, REGION_HOENN
+	callnative Saga_IsChampionOf
+	goto_if_eq VAR_RESULT, FALSE, SSMeridian_EventScript_JohtoLocked
+	msgbox SSMeridian_Text_JohtoFirstTime, MSGBOX_DEFAULT
+SSMeridian_EventScript_SailToJohto::
+	call SSMeridian_EventScript_Sail
+	warp MAP_JOHTO_NEW_BARK, 20, 17
+	waitstate
+	release
+	end
+
+SSMeridian_EventScript_JohtoLocked::
+	msgbox SSMeridian_Text_JohtoLocked, MSGBOX_DEFAULT
+	goto SSMeridian_EventScript_Release
 
 SSMeridian_EventScript_HoennLocked::
 	msgbox SSMeridian_Text_HoennLocked, MSGBOX_DEFAULT
@@ -306,22 +324,33 @@ SSMeridian_Text_Kanto:
 	.string "VERMILION, KANTO$"
 SSMeridian_Text_Hoenn:
 	.string "LITTLEROOT, HOENN$"
+SSMeridian_Text_Johto:
+	.string "NEW BARK, JOHTO$"
+SSMeridian_Text_JohtoLocked:
+	.string "CAPTAIN: JOHTO keeps the old ways.\n"
+	.string "They only receive a CHAMPION of\p"
+	.string "HOENN. Win that LEAGUE first.$"
+SSMeridian_Text_JohtoFirstTime:
+	.string "CAPTAIN: Two crowns! JOHTO sent a\n"
+	.string "letter as soon as they heard.\p"
+	.string "PROF. ELM is waiting in NEW BARK.\n"
+	.string "He says the radios are singing…$"
 SSMeridian_Text_Beyond:
 	.string "BEYOND THE CHART$"
 SSMeridian_Text_BeyondLocked:
-	.string "CAPTAIN: Past HOENN there's nothing\n"
+	.string "CAPTAIN: Past JOHTO there's nothing\n"
 	.string "but blank paper, kid.\p"
 	.string "LINDEN won't draw another line until\n"
 	.string "you're CHAMPION of both regions.$"
 SSMeridian_Text_Beyond1:
-	.string "CAPTAIN: CHAMPION of KANTO and HOENN!\n"
-	.string "The new chart leads to JOHTO.\p"
+	.string "CAPTAIN: CHAMPION of three regions!\n"
+	.string "The new chart leads to SINNOH.\p"
 	.string "It's a one-way course. Finish what\n"
 	.string "you want here, then save your game.\p"
 	.string "EPISODE 2 will know your file, and\n"
 	.string "your whole crew comes along!$"
 SSMeridian_Text_NoPortYet:
-	.string "CAPTAIN: JOHTO's harbor isn't on the\n"
+	.string "CAPTAIN: SINNOH's harbor isn't on the\n"
 	.string "chart yet. Give LINDEN some time.$"
 SSMeridian_Text_WhereTo:
 	.string "CAPTAIN: The S.S. MERIDIAN goes where\n"

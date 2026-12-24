@@ -349,6 +349,94 @@
       "y": 12,
       "respawn_map": "MAP_SIX_ISLAND_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_SIX_ISLAND_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_JOHTO_NEW_BARK",
+      "map": "MAP_JOHTO_NEW_BARK",
+      "x": 21,
+      "y": 8,
+      "respawn_map": "MAP_JOHTO_NEW_BARK_CENTER",
+      "respawn_npc": "LOCALID_JOHTO_NEW_BARK_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_JOHTO_CHERRYGROVE",
+      "map": "MAP_JOHTO_CHERRYGROVE",
+      "x": 7,
+      "y": 12,
+      "respawn_map": "MAP_JOHTO_CHERRYGROVE_CENTER",
+      "respawn_npc": "LOCALID_JOHTO_CHERRYGROVE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_JOHTO_VIOLET",
+      "map": "MAP_JOHTO_VIOLET",
+      "x": 8,
+      "y": 22,
+      "respawn_map": "MAP_JOHTO_VIOLET_CENTER",
+      "respawn_npc": "LOCALID_JOHTO_VIOLET_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_JOHTO_AZALEA",
+      "map": "MAP_JOHTO_AZALEA",
+      "x": 6,
+      "y": 10,
+      "respawn_map": "MAP_JOHTO_AZALEA_CENTER",
+      "respawn_npc": "LOCALID_JOHTO_AZALEA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_JOHTO_GOLDENROD",
+      "map": "MAP_JOHTO_GOLDENROD",
+      "x": 29,
+      "y": 16,
+      "respawn_map": "MAP_JOHTO_GOLDENROD_CENTER",
+      "respawn_npc": "LOCALID_JOHTO_GOLDENROD_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_JOHTO_ECRUTEAK",
+      "map": "MAP_JOHTO_ECRUTEAK",
+      "x": 9,
+      "y": 22,
+      "respawn_map": "MAP_JOHTO_ECRUTEAK_CENTER",
+      "respawn_npc": "LOCALID_JOHTO_ECRUTEAK_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_JOHTO_OLIVINE",
+      "map": "MAP_JOHTO_OLIVINE",
+      "x": 21,
+      "y": 10,
+      "respawn_map": "MAP_JOHTO_OLIVINE_CENTER",
+      "respawn_npc": "LOCALID_JOHTO_OLIVINE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_JOHTO_CIANWOOD",
+      "map": "MAP_JOHTO_CIANWOOD",
+      "x": 17,
+      "y": 12,
+      "respawn_map": "MAP_JOHTO_CIANWOOD_CENTER",
+      "respawn_npc": "LOCALID_JOHTO_CIANWOOD_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_JOHTO_MAHOGANY",
+      "map": "MAP_JOHTO_MAHOGANY",
+      "x": 22,
+      "y": 14,
+      "respawn_map": "MAP_JOHTO_MAHOGANY_CENTER",
+      "respawn_npc": "LOCALID_JOHTO_MAHOGANY_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_JOHTO_BLACKTHORN",
+      "map": "MAP_JOHTO_BLACKTHORN",
+      "x": 8,
+      "y": 20,
+      "respawn_map": "MAP_JOHTO_BLACKTHORN_CENTER",
+      "respawn_npc": "LOCALID_JOHTO_BLACKTHORN_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_JOHTO_SILVER_PATH",
+      "map": "MAP_JOHTO_SILVER_PATH",
+      "x": 25,
+      "y": 12,
+      "respawn_map": "MAP_JOHTO_SILVER_PATH_CENTER",
+      "respawn_npc": "LOCALID_JOHTO_SILVER_PATH_NURSE"
     }
   ]
 }

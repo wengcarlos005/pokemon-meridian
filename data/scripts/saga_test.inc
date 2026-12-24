@@ -194,3 +194,45 @@ Saga_Test_WarpPallet::
 	warp MAP_PALLET_TOWN, 6, 4
 	waitstate
 	end
+
+Saga_Test_StrongTeam::
+	givemon SPECIES_MEWTWO, 600
+	setmonmove 0, 0, MOVE_ICE_BEAM
+	setmonmove 0, 1, MOVE_ICE_BEAM
+	setmonmove 0, 2, MOVE_ICE_BEAM
+	setmonmove 0, 3, MOVE_ICE_BEAM
+	setflag FLAG_SYS_POKEMON_GET
+	setflag FLAG_SYS_POKEDEX_GET
+	additem ITEM_MASTER_BALL, 20
+	closemessage
+	release
+	end
+
+@ Stands in for winning the badges on foot. Run it inside Johto.
+Saga_Test_JohtoBadges::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	release
+	end
+
+Saga_Test_Heal::
+	special HealPlayerParty
+	end
+
+Saga_Test_BeatVioletTrainers::
+	settrainerflag TRAINER_JOHTO_VIOLET_GYM_1
+	settrainerflag TRAINER_JOHTO_VIOLET_GYM_2
+	end
+
+Saga_Test_Mega::
+	givemon SPECIES_GARDEVOIR, 60, ITEM_GARDEVOIRITE
+	additem ITEM_MEGA_RING
+	setwildbattle SPECIES_BLISSEY, 60
+	dowildbattle
+	end

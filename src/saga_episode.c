@@ -32,10 +32,10 @@
 
 static const u8 sEpisodeRegions[SAGA_EPISODE_COUNT][3] =
 {
-    {REGION_KANTO, REGION_HOENN,  NO_REGION},
-    {REGION_JOHTO, REGION_SINNOH, NO_REGION},
-    {REGION_UNOVA, REGION_KALOS,  NO_REGION},
-    {REGION_ALOLA, REGION_GALAR,  REGION_PALDEA},
+    {REGION_KANTO,  REGION_HOENN,  REGION_JOHTO},
+    {REGION_SINNOH, REGION_UNOVA,  NO_REGION},
+    {REGION_KALOS,  REGION_ALOLA,  NO_REGION},
+    {REGION_GALAR,  REGION_PALDEA, NO_REGION},
 };
 
 STATIC_ASSERT(REGIONS_COUNT <= 12, SagaEpisodeBadgeSlots);
@@ -206,4 +206,15 @@ void Saga_IsEpisodeFinished(void)
 {
     SagaEpisode_StampSave(SAGA_EPISODE);
     gSpecialVar_Result = SagaEpisode_IsFinished(SAGA_EPISODE);
+}
+
+// VAR_0x8004: enum Region
+void Saga_IsChampionOf(void)
+{
+    gSpecialVar_Result = FlagGetInRegion(gSpecialVar_0x8004, FLAG_SYS_GAME_CLEAR);
+}
+
+void Saga_CountJohtoBadges(void)
+{
+    gSpecialVar_Result = CountBadgesInRegion(REGION_JOHTO);
 }

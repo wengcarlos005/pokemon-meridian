@@ -221,6 +221,13 @@ static u32 ResolveRegionFlag(enum Region region, u32 id)
         if (id == FLAG_SYS_GAME_CLEAR)
             return HOENN_FLAG_GAME_CLEAR;
     }
+    else if (region == REGION_JOHTO) // small enough to live in the saga's own bank
+    {
+        if (id >= FLAG_BADGE01_GET && id <= FLAG_BADGE08_GET)
+            return FLAG_SAGA_JOHTO_BADGE01 + (id - FLAG_BADGE01_GET);
+        if (id == FLAG_SYS_GAME_CLEAR)
+            return FLAG_SAGA_JOHTO_CHAMPION;
+    }
 #endif
     return id;
 }

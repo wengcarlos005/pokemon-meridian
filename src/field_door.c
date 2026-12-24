@@ -349,8 +349,17 @@ static const u8 sDoorAnimPalettes_TrainerTowerRoofElevator[] = {11, 11, 2, 2, 2,
 
 #endif // IS_FRLG
 
+#if IS_SAGA
+#define SAGA_DOOR_TILES
+#include "data/saga_doors.h"
+#undef SAGA_DOOR_TILES
+#endif
+
 static const struct DoorGraphics sDoorAnimGraphicsTable[] =
 {
+#if IS_SAGA
+#include "data/saga_doors.h"
+#endif
 #if HAS_HOENN_DATA
     {
         .metatileNum = METATILE_General_Door,

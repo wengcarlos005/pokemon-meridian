@@ -23,10 +23,10 @@ def model(scene, w, h, oy, height, tiles=True):
     im = outline(im, OUT)
     return np.where((im == 0) & (sh > .4) & (y > 40), 6, im)
 
-def door_frames(img, x, y, path):
+def door_frames(img, x, y, path, leaf_colours=(14, 15)):
     """Door animation: the leaf slides into the wall. img[y:y+16, x:x+16] is the closed door."""
     out = np.zeros((48, 16), 'uint8'); d = img[y:y+16, x:x+16]
-    leaf = np.isin(d, (14, 15)); cols = np.where(leaf.any(0))[0]
+    leaf = np.isin(d, leaf_colours); cols = np.where(leaf.any(0))[0]
     for f, k in enumerate((3, 7, 12)):
         o = d.copy(); o[leaf] = 1; keep = max(0, len(cols)-k)
         for i in range(keep): o[:, cols[i]] = np.where(leaf[:, cols[i]], d[:, cols[min(i+k, len(cols)-1)]], o[:, cols[i]])

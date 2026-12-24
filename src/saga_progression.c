@@ -13,8 +13,8 @@ static const struct SagaRegionProfile sRegionProfiles[REGIONS_COUNT] =
 {
     [REGION_NONE]   = {   0,  100, 63 },
     [REGION_KANTO]  = {   0,  100, 63 },
-    [REGION_HOENN]  = { 100,  200, 58 }, // episode 1 ends here
-    [REGION_JOHTO]  = { 200,  300, 50 },
+    [REGION_HOENN]  = { 100,  200, 58 },
+    [REGION_JOHTO]  = { 200,  300, 50 }, // episode 1 ends here
     [REGION_SINNOH] = { 300,  400, 66 },
     [REGION_UNOVA]  = { 400,  500, 59 },
     [REGION_KALOS]  = { 500,  600, 68 },

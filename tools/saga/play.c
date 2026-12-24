@@ -4,6 +4,7 @@
 //   wait N | press KEYS [hold [gap]] | shot FILE.ppm | w8/w16/w32 ADDR|SYM[+off] VALUE | r16/r32/r8 ADDR|SYM[+off]
 //   load SAVE | state-save FILE | state-load FILE | sav-save FILE | log TEXT | reset | mash KEY N
 #include <mgba/core/core.h>
+#include <mgba/internal/arm/arm.h>
 #include <mgba/core/config.h>
 #include <mgba/core/log.h>
 #include <mgba/core/serialize.h>
@@ -79,6 +80,16 @@ int main(int argc, char **argv) {
         else if (sscanf(l, "state-save %299s", a) == 1) { struct VFile *v = VFileOpen(a, O_CREAT | O_TRUNC | O_RDWR); mCoreSaveStateNamed(core, v, SAVESTATE_ALL); v->close(v); }
         else if (sscanf(l, "state-load %299s", a) == 1) { struct VFile *v = VFileOpen(a, O_RDONLY); mCoreLoadStateNamed(core, v, SAVESTATE_ALL); v->close(v); }
         else if (sscanf(l, "sav-save %299s", a) == 1) { size_t z = sav->size(sav); uint8_t *m = malloc(z); sav->seek(sav, 0, SEEK_SET); sav->read(sav, m, z); FILE *f = fopen(a, "wb"); fwrite(m, 1, z, f); fclose(f); free(m); printf("sav %zu bytes\n", z); }
+        else if (!strncmp(l, "where", 5)) { // which function is running, and who called it: for finding hangs
+            struct ARMCore *cpu = core->cpu; uint32_t r[2] = {cpu->gprs[15], cpu->gprs[14]};
+            for (int k = 0; k < 2; k++) { int best = -1; for (int i = 0; i < nsyms; i++) if (syms[i].addr <= r[k] && (best < 0 || syms[i].addr > syms[best].addr)) best = i;
+                printf("%s %08x %s\n", k ? "  from" : "at", r[k], best < 0 ? "?" : syms[best].name); }
+            printf("  stack %08x:", cpu->gprs[13]);
+            for (int k = 0; k < 48; k++) { uint32_t v = core->busRead32(core, cpu->gprs[13] + 4 * k); if (v >> 24 != 8 || !(v & 1)) continue;
+                int best = -1; for (int i = 0; i < nsyms; i++) if (syms[i].addr <= v && (best < 0 || syms[i].addr > syms[best].addr)) best = i;
+                printf(" %s", best < 0 ? "?" : syms[best].name); }
+            puts("");
+        }
         else if (!strncmp(l, "log ", 4)) fputs(l + 4, stdout);
     }
     return 0;

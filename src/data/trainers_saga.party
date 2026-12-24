@@ -144,3 +144,1023 @@ Level: 66
 - Toxic
 - Moonlight
 - Protect
+
+/* Johto begin (tools/saga/art/johto.py) */
+=== TRAINER_JOHTO_ROUTE29_1 ===
+Name: JOEY
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Raticate
+Level: 7
+
+=== TRAINER_JOHTO_SILVER_1 ===
+Name: SILVER
+Class: Rival Early Frlg
+Pic: Rival Early Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Croconaw
+Level: 9
+
+Gastly
+Level: 8
+
+Zubat
+Level: 8
+
+=== TRAINER_JOHTO_ROUTE31_1 ===
+Name: WADE
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Beedrill
+Level: 8
+
+Butterfree
+Level: 8
+
+=== TRAINER_JOHTO_ROUTE31_2 ===
+Name: BAILEY
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Geodude
+Level: 8
+
+Onix
+Level: 9
+
+=== TRAINER_JOHTO_ROUTE33_1 ===
+Name: RUSSELL
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Graveler
+Level: 12
+
+Quagsire
+Level: 12
+
+=== TRAINER_JOHTO_ROUTE33_2 ===
+Name: LIZ
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Basic Trainer
+
+Jumpluff
+Level: 12
+
+Nidorina
+Level: 13
+
+=== TRAINER_JOHTO_ROUTE33_3 ===
+Name: RALPH
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Goldeen
+Level: 13
+
+Poliwhirl
+Level: 13
+
+=== TRAINER_JOHTO_ROUTE35_1 ===
+Name: TODD
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Paras
+Level: 15
+
+Weepinbell
+Level: 15
+
+=== TRAINER_JOHTO_ROUTE35_2 ===
+Name: WAYNE
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Ledian
+Level: 16
+
+Ariados
+Level: 16
+
+=== TRAINER_JOHTO_ROUTE35_3 ===
+Name: GRUNT
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Golbat
+Level: 16
+
+Muk
+Level: 16
+
+=== TRAINER_JOHTO_ROUTE37_1 ===
+Name: GREG
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Hypno
+Level: 20
+
+Kadabra
+Level: 20
+
+=== TRAINER_JOHTO_ROUTE37_2 ===
+Name: ANN
+Class: Twins Frlg
+Pic: Twins Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Basic Trainer
+
+Vulpix
+Level: 20
+
+Growlithe
+Level: 20
+
+=== TRAINER_JOHTO_SILVER_2 ===
+Name: SILVER
+Class: Rival Early Frlg
+Pic: Rival Early Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Croconaw
+Level: 22
+
+Haunter
+Level: 21
+
+Golbat
+Level: 21
+
+Magneton
+Level: 21
+
+=== TRAINER_JOHTO_ROUTE38_1 ===
+Name: HARRY
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Wooper
+Level: 24
+
+Tentacruel
+Level: 25
+
+=== TRAINER_JOHTO_ROUTE38_2 ===
+Name: OLIVIA
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Basic Trainer
+
+Miltank
+Level: 25
+
+Azumarill
+Level: 25
+
+=== TRAINER_JOHTO_ROUTE38_3 ===
+Name: DANA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Basic Trainer
+
+Ampharos
+Level: 26
+
+=== TRAINER_JOHTO_ROUTE42_1 ===
+Name: BENJAMIN
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Golem
+Level: 30
+
+Sudowoodo
+Level: 30
+
+=== TRAINER_JOHTO_ROUTE42_2 ===
+Name: SHANE
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Magcargo
+Level: 31
+
+Electrode
+Level: 31
+
+=== TRAINER_JOHTO_ROUTE42_3 ===
+Name: TULLY
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Qwilfish
+Level: 31
+
+Lanturn
+Level: 32
+
+=== TRAINER_JOHTO_ROUTE44_1 ===
+Name: ZACH
+Class: Pokemaniac Frlg
+Pic: Pokemaniac Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Piloswine
+Level: 34
+
+Rhydon
+Level: 34
+
+=== TRAINER_JOHTO_ROUTE44_2 ===
+Name: CYBIL
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Basic Trainer
+
+Weavile
+Level: 35
+
+Cloyster
+Level: 35
+
+=== TRAINER_JOHTO_ROUTE44_3 ===
+Name: GRUNT
+Class: Team Rocket Frlg
+Pic: Rocket Grunt F Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Basic Trainer
+
+Houndoom
+Level: 35
+
+Weezing
+Level: 35
+
+=== TRAINER_JOHTO_ROUTE45_1 ===
+Name: ERIK
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Donphan
+Level: 37
+
+Graveler
+Level: 37
+
+=== TRAINER_JOHTO_ROUTE45_2 ===
+Name: KENJI
+Class: Black Belt Frlg
+Pic: Black Belt Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Hitmontop
+Level: 38
+
+Machamp
+Level: 38
+
+=== TRAINER_JOHTO_ROUTE45_3 ===
+Name: RYAN
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Pidgeot
+Level: 38
+
+Electivire
+Level: 39
+
+=== TRAINER_JOHTO_SILVER_3 ===
+Name: SILVER
+Class: Rival Late Frlg
+Pic: Rival Late Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Feraligatr @ Mystic Water
+Level: 44
+
+Gengar
+Level: 43
+
+Crobat
+Level: 43
+
+Magnezone
+Level: 43
+
+Weavile
+Level: 43
+
+=== TRAINER_JOHTO_SILVERPATH_1 ===
+Name: GAVEN
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Victreebel
+Level: 41
+
+Kingler
+Level: 41
+
+Flareon
+Level: 42
+
+=== TRAINER_JOHTO_SILVERPATH_2 ===
+Name: BETH
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Basic Trainer
+
+Rapidash
+Level: 42
+
+Blissey
+Level: 42
+
+=== TRAINER_JOHTO_SILVERPATH_3 ===
+Name: GILBERT
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Starmie
+Level: 42
+
+Exeggutor
+Level: 42
+
+=== TRAINER_JOHTO_VIOLET_GYM_1 ===
+Name: ABE
+Class: Bird Keeper Frlg
+Pic: Bird Keeper Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Fearow
+Level: 10
+
+Doduo
+Level: 10
+
+=== TRAINER_JOHTO_VIOLET_GYM_2 ===
+Name: ROD
+Class: Bird Keeper Frlg
+Pic: Bird Keeper Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Pidgeotto
+Level: 9
+
+Natu
+Level: 10
+
+=== TRAINER_JOHTO_FALKNER ===
+Name: FALKNER
+Class: Leader Frlg
+Pic: Bird Keeper Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Noctowl
+Level: 11
+
+Hoothoot
+Level: 11
+
+Pidgeotto @ Sharp Beak
+Level: 13
+
+=== TRAINER_JOHTO_AZALEA_GYM_1 ===
+Name: AL
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Beedrill
+Level: 14
+
+Yanma
+Level: 14
+
+=== TRAINER_JOHTO_AZALEA_GYM_2 ===
+Name: BENNY
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Venomoth
+Level: 13
+
+Pinsir
+Level: 15
+
+=== TRAINER_JOHTO_BUGSY ===
+Name: BUGSY
+Class: Leader Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Ariados
+Level: 15
+
+Butterfree
+Level: 15
+
+Heracross
+Level: 16
+
+Scizor @ Silver Powder
+Level: 17
+
+=== TRAINER_JOHTO_GOLDENROD_GYM_1 ===
+Name: CARRIE
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Basic Trainer
+
+Snubbull
+Level: 17
+
+Wigglytuff
+Level: 17
+
+=== TRAINER_JOHTO_GOLDENROD_GYM_2 ===
+Name: VICTORIA
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Basic Trainer
+
+Furret
+Level: 17
+
+Persian
+Level: 18
+
+=== TRAINER_JOHTO_WHITNEY ===
+Name: WHITNEY
+Class: Leader Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Clefable
+Level: 18
+
+Lopunny
+Level: 18
+
+Miltank @ Leftovers
+Level: 20
+
+=== TRAINER_JOHTO_ECRUTEAK_GYM_1 ===
+Name: MARTHA
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Basic Trainer
+
+Haunter
+Level: 22
+
+Misdreavus
+Level: 22
+
+=== TRAINER_JOHTO_ECRUTEAK_GYM_2 ===
+Name: GRACE
+Class: Channeler Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Basic Trainer
+
+Banette
+Level: 23
+
+Haunter
+Level: 23
+
+=== TRAINER_JOHTO_MORTY ===
+Name: MORTY
+Class: Leader Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Dusknoir
+Level: 23
+
+Mismagius
+Level: 23
+
+Drifblim
+Level: 24
+
+Gengar @ Spell Tag
+Level: 25
+
+=== TRAINER_JOHTO_CIANWOOD_GYM_1 ===
+Name: YOSHI
+Class: Black Belt Frlg
+Pic: Black Belt Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Hitmonlee
+Level: 27
+
+Hitmonchan
+Level: 27
+
+=== TRAINER_JOHTO_CIANWOOD_GYM_2 ===
+Name: LAO
+Class: Black Belt Frlg
+Pic: Black Belt Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Machamp
+Level: 28
+
+=== TRAINER_JOHTO_CHUCK ===
+Name: CHUCK
+Class: Leader Frlg
+Pic: Black Belt Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Primeape
+Level: 28
+
+Hitmontop
+Level: 29
+
+Heracross
+Level: 29
+
+Poliwrath @ Black Belt
+Level: 30
+
+=== TRAINER_JOHTO_OLIVINE_GYM_1 ===
+Name: IRWIN
+Class: Engineer Frlg
+Pic: Engineer Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Magneton
+Level: 32
+
+Forretress
+Level: 32
+
+=== TRAINER_JOHTO_OLIVINE_GYM_2 ===
+Name: PRESTON
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Aggron
+Level: 33
+
+=== TRAINER_JOHTO_JASMINE ===
+Name: JASMINE
+Class: Leader Frlg
+Pic: Lady Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Magnezone
+Level: 32
+
+Skarmory
+Level: 33
+
+Bronzong
+Level: 33
+
+Steelix @ Metal Coat
+Level: 35
+
+=== TRAINER_JOHTO_MAHOGANY_GYM_1 ===
+Name: RONALD
+Class: Pokemaniac Frlg
+Pic: Pokemaniac Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Cloyster
+Level: 33
+
+Lapras
+Level: 34
+
+=== TRAINER_JOHTO_MAHOGANY_GYM_2 ===
+Name: BRENDA
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Basic Trainer
+
+Jynx
+Level: 34
+
+Sneasel
+Level: 34
+
+=== TRAINER_JOHTO_PRYCE ===
+Name: PRYCE
+Class: Leader Frlg
+Pic: Expert M
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Dewgong
+Level: 34
+
+Mamoswine
+Level: 35
+
+Froslass
+Level: 35
+
+Glalie @ Never Melt Ice
+Level: 36
+
+=== TRAINER_JOHTO_BLACKTHORN_GYM_1 ===
+Name: PAUL
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Dragonair
+Level: 37
+
+Flygon
+Level: 37
+
+=== TRAINER_JOHTO_BLACKTHORN_GYM_2 ===
+Name: LOLA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Basic Trainer
+
+Seadra
+Level: 37
+
+Altaria
+Level: 38
+
+=== TRAINER_JOHTO_CLAIR ===
+Name: CLAIR
+Class: Leader Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Gyarados
+Level: 38
+
+Altaria
+Level: 38
+
+Dragonair
+Level: 39
+
+Kingdra @ Dragon Fang
+Level: 41
+
+=== TRAINER_JOHTO_GOLDENROD_RADIO_1 ===
+Name: GRUNT
+Class: Team Rocket Frlg
+Pic: Rocket Grunt F Frlg
+Gender: Female
+Music: Cute
+Double Battle: No
+AI: Basic Trainer
+
+Arbok
+Level: 18
+
+Golbat
+Level: 18
+
+=== TRAINER_JOHTO_GOLDENROD_RADIO_2 ===
+Name: GRUNT
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Weezing
+Level: 18
+
+Raticate
+Level: 18
+
+=== TRAINER_JOHTO_ARCHER ===
+Name: ARCHER
+Class: Team Rocket Frlg
+Pic: Rocket Grunt M Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Basic Trainer
+
+Houndoom
+Level: 21
+
+Weezing
+Level: 20
+
+Golbat
+Level: 20
+
+=== TRAINER_JOHTO_WILL ===
+Name: WILL
+Class: Elite Four Frlg
+Pic: Juggler Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Xatu
+Level: 44
+
+Jynx
+Level: 44
+
+Slowbro
+Level: 45
+
+Exeggutor
+Level: 45
+
+Gardevoir @ Twisted Spoon
+Level: 46
+
+=== TRAINER_JOHTO_KOGA ===
+Name: KOGA
+Class: Elite Four Frlg
+Pic: Leader Koga Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Ariados
+Level: 45
+
+Venomoth
+Level: 45
+
+Forretress
+Level: 46
+
+Muk
+Level: 46
+
+Crobat @ Black Sludge
+Level: 47
+
+=== TRAINER_JOHTO_BRUNO ===
+Name: BRUNO
+Class: Elite Four Frlg
+Pic: Elite Four Bruno Frlg
+Gender: Male
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Hitmontop
+Level: 46
+
+Hitmonlee
+Level: 46
+
+Hitmonchan
+Level: 46
+
+Steelix
+Level: 47
+
+Machamp @ Black Belt
+Level: 48
+
+=== TRAINER_JOHTO_KAREN ===
+Name: KAREN
+Class: Elite Four Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Serious
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Umbreon
+Level: 47
+
+Weavile
+Level: 47
+
+Absol
+Level: 48
+
+Honchkrow
+Level: 48
+
+Houndoom @ Black Glasses
+Level: 49
+
+=== TRAINER_JOHTO_LANCE_JOHTO ===
+Name: LANCE
+Class: Champion Frlg
+Pic: Elite Four Lance Frlg
+Gender: Male
+Music: Serious
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+Gyarados
+Level: 49
+
+Charizard
+Level: 50
+
+Aerodactyl
+Level: 50
+
+Dragonite
+Level: 50
+
+Salamence
+Level: 50
+
+Dragonite @ Sitrus Berry
+Level: 51
+/* Johto end */

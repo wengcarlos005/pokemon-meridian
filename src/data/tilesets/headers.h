@@ -1542,3 +1542,58 @@ const struct Tileset gTileset_HallOfFame =
 };
 
 #endif // IS_FRLG
+
+const struct Tileset gTileset_JohtoA =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_JohtoA,
+    .palettes = gTilesetPalettes_JohtoA,
+    .metatiles = gMetatiles_JohtoA,
+    .metatileAttributes = gMetatileAttributes_JohtoA,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_JohtoB =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_JohtoB,
+    .palettes = gTilesetPalettes_JohtoB,
+    .metatiles = gMetatiles_JohtoB,
+    .metatileAttributes = gMetatileAttributes_JohtoB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_JohtoC =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_JohtoC,
+    .palettes = gTilesetPalettes_JohtoC,
+    .metatiles = gMetatiles_JohtoC,
+    .metatileAttributes = gMetatileAttributes_JohtoC,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_JohtoHallA =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_JohtoHallA,
+    .palettes = gTilesetPalettes_JohtoHallA,
+    .metatiles = gMetatiles_JohtoHallA,
+    .metatileAttributes = gMetatileAttributes_JohtoHallA,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_JohtoHallB =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_JohtoHallB,
+    .palettes = gTilesetPalettes_JohtoHallB,
+    .metatiles = gMetatiles_JohtoHallB,
+    .metatileAttributes = gMetatileAttributes_JohtoHallB,
+    .callback = NULL,
+};

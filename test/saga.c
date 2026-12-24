@@ -243,6 +243,7 @@ static void MakeFinishedEpisode1(void)
     // Written straight to the banks: FlagSet depends on the current map.
     gSaveBlock1Ptr->flags[FLAG_SYS_GAME_CLEAR / 8] |= 1 << (FLAG_SYS_GAME_CLEAR % 8);
     gSaveBlock1Ptr->flags[HOENN_FLAG_GAME_CLEAR / 8] |= 1 << (HOENN_FLAG_GAME_CLEAR % 8);
+    gSaveBlock1Ptr->flags[FLAG_SAGA_JOHTO_CHAMPION / 8] |= 1 << (FLAG_SAGA_JOHTO_CHAMPION % 8);
     gSaveBlock1Ptr->flags[HOENN_FLAG_BADGE01_GET / 8] |= 1 << (HOENN_FLAG_BADGE01_GET % 8);
 }
 
@@ -312,7 +313,8 @@ TEST("Saga: the next episode keeps the journey and forgets the places")
     SagaEpisode_StampSave(2);
     EXPECT(SagaEpisode_WasChampionOf(REGION_HOENN));
     EXPECT_EQ(gSaveBlock3Ptr->episode.badges[REGION_HOENN], 1);
-    EXPECT(!SagaEpisode_WasChampionOf(REGION_JOHTO));
+    EXPECT(SagaEpisode_WasChampionOf(REGION_JOHTO));
+    EXPECT(!SagaEpisode_WasChampionOf(REGION_SINNOH));
     EXPECT_EQ(SagaEpisode_CountAllBadges(2), 1);
 }
 

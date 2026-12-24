@@ -105,10 +105,10 @@ class Map:
         for y in range(self.h):
             for x in range(self.w):
                 c = self.at(x, y); k = self.kind(c); n, col, el = 1, 0, 3
-                if k == 'sand': n = ts.add(self.blob(x, y, 'sand', {'grass': SAND, 'water': SAND})+[0]*4, 0x21000000)
+                if k == 'sand': n = ts.add(self.blob(x, y, 'sand', {'grass': SAND, 'water': SAND})+[0]*4, 0x21)
                 elif k == 'mowed': n = ts.add(self.blob(x, y, 'mowed', {'grass': MOWED})+[0]*4, 0)
                 elif k == 'stone': n = ts.add(self.blob(x, y, 'stone', {'grass': STONE})+[0]*4, 0)
-                elif k == 'water': n, el = ts.add(self.blob(x, y, 'water', {'grass': WATER})+[0]*4, 0x15040022 & 0xffffffff), 1
+                elif k == 'water': n, el = ts.add(self.blob(x, y, 'water', {'grass': WATER})+[0]*4, 0x22000415 & 0xffffffff), 1
                 elif k == 'pier': n = 445 if self.at(x-1, y) != '=' else 447 if self.at(x+1, y) != '=' else 446
                 elif c == 'T':  # two columns; the upper cell of the pair is the middle of the tree, the lower its foot
                     run = 0
