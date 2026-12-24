@@ -189,3 +189,8 @@ Saga_Test_Save::
 	end
 
 	.align 2
+
+Saga_Test_WarpPallet::
+	warp MAP_PALLET_TOWN, 6, 4
+	waitstate
+	end

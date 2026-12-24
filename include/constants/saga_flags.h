@@ -26,5 +26,6 @@
 #define FLAG_SAGA_HIDE_MERIDIAN_SAILOR      (SAGA_STORY_FLAGS_START + 0x24)
 #define FLAG_SAGA_HIDE_VESPER_SHIP          (SAGA_STORY_FLAGS_START + 0x25)
 #define FLAG_SAGA_HIDE_PILGRIM              (SAGA_STORY_FLAGS_START + 0x26)
+#define FLAG_SAGA_GOT_MEGA_RING             (SAGA_STORY_FLAGS_START + 0x27)
 
 #define SAGA_FLAGS_COUNT                    0x100 // keep a multiple of 8

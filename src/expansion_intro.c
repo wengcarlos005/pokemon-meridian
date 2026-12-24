@@ -5,6 +5,7 @@
 #include "sound.h"
 #include "sprite.h"
 #include "task.h"
+#include "title_screen.h"
 #include "gpu_regs.h"
 #include "trig.h"
 #include "main.h"
@@ -278,7 +279,7 @@ void Task_HandleExpansionIntro(u8 taskId)
             DestroyTask(taskId);
             if (IS_FRLG)
             {
-                SetMainCallback2(CB2_SetUpIntroFrlg);
+                SetMainCallback2(IS_SAGA ? CB2_InitTitleScreen : CB2_SetUpIntroFrlg);
             }
             else
             {

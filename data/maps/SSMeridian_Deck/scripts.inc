@@ -125,6 +125,117 @@ SSMeridian_EventScript_Medic::
 	msgbox SSMeridian_Text_MedicDone, MSGBOX_DEFAULT
 	goto SSMeridian_EventScript_Release
 
+SSMeridian_EventScript_StoneCutter::
+	lock
+	faceplayer
+	goto_if_set FLAG_SAGA_GOT_MEGA_RING, SSMeridian_EventScript_StoneShop
+	msgbox SSMeridian_Text_StoneCutter, MSGBOX_DEFAULT
+	giveitem ITEM_MEGA_RING
+	goto_if_eq VAR_RESULT, FALSE, SSMeridian_EventScript_Release
+	setflag FLAG_SAGA_GOT_MEGA_RING
+SSMeridian_EventScript_StoneShop::
+	message SSMeridian_Text_StoneShop
+	waitmessage
+	pokemart SSMeridian_MegaStones
+	msgbox SSMeridian_Text_StoneBye, MSGBOX_DEFAULT
+	goto SSMeridian_EventScript_Release
+
+	.align 2
+SSMeridian_MegaStones::
+	.2byte ITEM_ABOMASITE
+	.2byte ITEM_ABSOLITE
+	.2byte ITEM_ABSOLITE_Z
+	.2byte ITEM_AERODACTYLITE
+	.2byte ITEM_AGGRONITE
+	.2byte ITEM_ALAKAZITE
+	.2byte ITEM_ALTARIANITE
+	.2byte ITEM_AMPHAROSITE
+	.2byte ITEM_AUDINITE
+	.2byte ITEM_BANETTITE
+	.2byte ITEM_BARBARACITE
+	.2byte ITEM_BAXCALIBRITE
+	.2byte ITEM_BEEDRILLITE
+	.2byte ITEM_BLASTOISINITE
+	.2byte ITEM_BLAZIKENITE
+	.2byte ITEM_CAMERUPTITE
+	.2byte ITEM_CHANDELURITE
+	.2byte ITEM_CHARIZARDITE_X
+	.2byte ITEM_CHARIZARDITE_Y
+	.2byte ITEM_CHESNAUGHTITE
+	.2byte ITEM_CHIMECHITE
+	.2byte ITEM_CLEFABLITE
+	.2byte ITEM_CRABOMINITE
+	.2byte ITEM_DARKRANITE
+	.2byte ITEM_DELPHOXITE
+	.2byte ITEM_DIANCITE
+	.2byte ITEM_DRAGALGITE
+	.2byte ITEM_DRAGONINITE
+	.2byte ITEM_DRAMPANITE
+	.2byte ITEM_EELEKTROSSITE
+	.2byte ITEM_EMBOARITE
+	.2byte ITEM_EXCADRITE
+	.2byte ITEM_FALINKSITE
+	.2byte ITEM_FERALIGITE
+	.2byte ITEM_FLOETTITE
+	.2byte ITEM_FROSLASSITE
+	.2byte ITEM_GALLADITE
+	.2byte ITEM_GARCHOMPITE
+	.2byte ITEM_GARCHOMPITE_Z
+	.2byte ITEM_GARDEVOIRITE
+	.2byte ITEM_GENGARITE
+	.2byte ITEM_GLALITITE
+	.2byte ITEM_GLIMMORANITE
+	.2byte ITEM_GOLISOPITE
+	.2byte ITEM_GOLURKITE
+	.2byte ITEM_GRENINJITE
+	.2byte ITEM_GYARADOSITE
+	.2byte ITEM_HAWLUCHANITE
+	.2byte ITEM_HEATRANITE
+	.2byte ITEM_HERACRONITE
+	.2byte ITEM_HOUNDOOMINITE
+	.2byte ITEM_KANGASKHANITE
+	.2byte ITEM_LATIASITE
+	.2byte ITEM_LATIOSITE
+	.2byte ITEM_LOPUNNITE
+	.2byte ITEM_LUCARIONITE
+	.2byte ITEM_LUCARIONITE_Z
+	.2byte ITEM_MAGEARNITE
+	.2byte ITEM_MALAMARITE
+	.2byte ITEM_MANECTITE
+	.2byte ITEM_MAWILITE
+	.2byte ITEM_MEDICHAMITE
+	.2byte ITEM_MEGANIUMITE
+	.2byte ITEM_MEOWSTICITE
+	.2byte ITEM_METAGROSSITE
+	.2byte ITEM_MEWTWONITE_X
+	.2byte ITEM_MEWTWONITE_Y
+	.2byte ITEM_PIDGEOTITE
+	.2byte ITEM_PINSIRITE
+	.2byte ITEM_PYROARITE
+	.2byte ITEM_RAICHUNITE_X
+	.2byte ITEM_RAICHUNITE_Y
+	.2byte ITEM_SABLENITE
+	.2byte ITEM_SALAMENCITE
+	.2byte ITEM_SCEPTILITE
+	.2byte ITEM_SCIZORITE
+	.2byte ITEM_SCOLIPITE
+	.2byte ITEM_SCOVILLAINITE
+	.2byte ITEM_SCRAFTINITE
+	.2byte ITEM_SHARPEDONITE
+	.2byte ITEM_SKARMORITE
+	.2byte ITEM_SLOWBRONITE
+	.2byte ITEM_STARAPTITE
+	.2byte ITEM_STARMINITE
+	.2byte ITEM_STEELIXITE
+	.2byte ITEM_SWAMPERTITE
+	.2byte ITEM_TATSUGIRINITE
+	.2byte ITEM_TYRANITARITE
+	.2byte ITEM_VENUSAURITE
+	.2byte ITEM_VICTREEBELITE
+	.2byte ITEM_ZERAORITE
+	.2byte ITEM_ZYGARDITE
+	pokemartlistend
+
 SSMeridian_EventScript_Sailor::
 	msgbox SSMeridian_Text_Sailor, MSGBOX_NPC
 	end
@@ -304,6 +415,19 @@ SSMeridian_Text_CupRound3:
 SSMeridian_Text_CupLose3:
 	.string "VESPER: Good. I needed to know it\n"
 	.string "wasn't luck.$"
+SSMeridian_Text_StoneCutter:
+	.string "I cut stones that fell from the\n"
+	.string "MERIDIANS when they shook.\p"
+	.string "A POKéMON holding the right one can\n"
+	.string "MEGA EVOLVE for a single battle.\p"
+	.string "It answers to a bond, not to me.\n"
+	.string "Wear this ring.$"
+SSMeridian_Text_StoneShop:
+	.string "One stone for each partner.\n"
+	.string "Which one calls to you?$"
+SSMeridian_Text_StoneBye:
+	.string "In battle, press START before\n"
+	.string "choosing a move.$"
 SSMeridian_Text_CupWon:
 	.string "CHAMPION once more!\n"
 	.string "Titles: {STR_VAR_1}. A prize for you!$"

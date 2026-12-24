@@ -3,6 +3,8 @@
 #include "daycare.h"
 #include "event_data.h"
 #include "follower_npc.h"
+#include "heal_location.h"
+#include "load_save.h"
 #include "overworld.h"
 #include "pokemon.h"
 #include "pokemon_storage_system.h"
@@ -14,6 +16,7 @@
 #include "script_pokemon_util.h"
 #include "secret_base.h"
 #include "tv.h"
+#include "constants/heal_locations.h"
 #include "constants/maps.h"
 
 // The saga is split in cartridges that share one engine and one save layout.
@@ -58,6 +61,7 @@ void SagaEpisode_StampSave(u32 episode)
     RECORD.magic = SAGA_SAVE_MAGIC;
     RECORD.format = SAGA_SAVE_FORMAT;
     RECORD.episode = episode;
+    RECORD.mapRevision = SAGA_MAP_REVISION;
     for (i = 0; i < ARRAY_COUNT(sEpisodeRegions[0]); i++)
     {
         enum Region region = sEpisodeRegions[episode - 1][i];
@@ -146,6 +150,38 @@ void SagaEpisode_CarryOver(u32 episode)
 
     HealPlayerParty();
     RECORD.episode = episode;
+}
+
+// The save stores coordinates, which mean nothing once a map is redrawn. Called on CONTINUE.
+bool32 SagaEpisode_AreMapsOutdated(void)
+{
+    return RECORD.magic != SAGA_SAVE_MAGIC || RECORD.mapRevision != SAGA_MAP_REVISION;
+}
+
+void SagaEpisode_UpdateSavedPlaces(void)
+{
+    const struct HealLocation *heal;
+    struct WarpData warp = gSaveBlock1Ptr->lastHealLocation;
+
+    if (!SagaEpisode_AreMapsOutdated())
+        return;
+
+    if (warp.mapGroup != MAP_GROUP(MAP_SS_MERIDIAN_DECK) || warp.mapNum != MAP_NUM(MAP_SS_MERIDIAN_DECK))
+    {
+        heal = GetHealLocationByMap(warp.mapGroup, warp.mapNum);
+        if (heal == NULL)
+            heal = GetHealLocation(HEAL_LOCATION_PALLET_TOWN);
+        warp.mapGroup = heal->mapGroup;
+        warp.mapNum = heal->mapNum;
+        warp.warpId = WARP_ID_NONE;
+        warp.x = heal->x;
+        warp.y = heal->y;
+    }
+    gSaveBlock1Ptr->lastHealLocation = warp;
+    gSaveBlock1Ptr->escapeWarp = warp;
+    gSaveBlock1Ptr->dynamicWarp = warp;
+    gSaveBlock1Ptr->continueGameWarp = warp;
+    SetContinueGameWarpStatus();
 }
 
 // Every episode opens aboard the S.S. Meridian. Nothing is written until the player saves.

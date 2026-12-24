@@ -2,6 +2,7 @@
 #include "battle.h"
 #include "config/quickstart.h"
 #include "quickstart.h"
+#include "saga_title.h"
 #include "title_screen.h"
 #include "sprite.h"
 #include "gba/m4a_internal.h"
@@ -563,6 +564,11 @@ static void VBlankCB(void)
 
 void CB2_InitTitleScreen(void)
 {
+    if (IS_SAGA)
+    {
+        CB2_InitSagaTitle();
+        return;
+    }
     if (IS_FRLG)
     {
         CB2_InitTitleScreenFrlg();

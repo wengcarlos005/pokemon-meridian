@@ -2156,6 +2156,7 @@ void CB2_ContinueSavedGame(void)
         SetMainCallback2(CB2_LoadMap);
         return;
     }
+    SagaEpisode_UpdateSavedPlaces();
 #endif
 
     LoadSaveblockMapHeader();

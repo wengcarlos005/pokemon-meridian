@@ -16,7 +16,8 @@ struct SagaEpisodeSave
     u8 episode;          // cartridge that wrote the save
     u16 championOf;      // one bit per enum Region
     u8 badges[12];       // indexed by enum Region
-    u8 reserved[12];
+    u8 mapRevision;      // maps the save was made with; see SAGA_MAP_REVISION
+    u8 reserved[11];
 };
 
 enum SagaSaveStatus
@@ -27,6 +28,8 @@ enum SagaSaveStatus
     SAGA_SAVE_NEWER,      // written by a later episode or an unknown format
 };
 
+bool32 SagaEpisode_AreMapsOutdated(void);
+void SagaEpisode_UpdateSavedPlaces(void);
 void SagaEpisode_StampSave(u32 episode);
 u32 SagaEpisode_CountAllBadges(u32 episode);
 bool32 SagaEpisode_IsFinished(u32 episode);
