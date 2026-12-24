@@ -58,6 +58,8 @@ Gera `pokesaga.gba`. Dependências em `docs/INSTALL.md`. Mapas abrem no [Porymap
 | Jogar por roteiro, sem tela | `tools/saga/run.sh PASTA < roteiro` |
 | Ver um mapa em texto | `python3 tools/saga/mapinfo.py Route3_Frlg` |
 
+A suíte completa (`make check`) leva cerca de 15 minutos. Cinco testes estão marcados como falha conhecida: comparam o save e o Pokémon com o formato original, que mudou de propósito. Por isso **saves de outras ROMs não são compatíveis**.
+
 `data/scripts/saga_test.inc` contém atalhos para o teste por roteiro. Eles somem em `make release`.
 
 Não distribua a ROM compilada nem a envie ao repositório (`.gitignore` já a exclui).
