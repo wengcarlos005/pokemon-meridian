@@ -236,3 +236,35 @@ Saga_Test_Mega::
 	setwildbattle SPECIES_BLISSEY, 60
 	dowildbattle
 	end
+
+Saga_Test_Vir1::
+	warp MAP_VIRIDIAN_CITY, 20, 15
+	waitstate
+	end
+
+Saga_Test_Vir2::
+	warp MAP_VIRIDIAN_CITY, 11, 34
+	waitstate
+	end
+
+Saga_Test_Vir3::
+	warp MAP_ROUTE1, 11, 4
+	waitstate
+	end
+
+Saga_Test_Vir4::
+	warp MAP_ROUTE2, 9, 74
+	waitstate
+	end
+
+Saga_Test_Vir5::
+	warp MAP_VIRIDIAN_CITY, 4, 18
+	waitstate
+	end
+
+Saga_Test_HoennChampion::
+	setflag HOENN_FLAG_GAME_CLEAR
+	setflag FLAG_SYS_POKEDEX_GET
+	warp MAP_SS_MERIDIAN_DECK, 10, 9
+	waitstate
+	end

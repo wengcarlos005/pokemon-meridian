@@ -10,7 +10,6 @@
 
 ## Próximo
 1. Jogar Kanto do início ao fim e corrigir o que o teste por roteiro não alcança.
-2. Tela de título e abertura próprias (ainda são as do FireRed).
 3. Escolha de dificuldade já ao começar o jogo (hoje fica na Bússola).
 4. Capítulos de Saffron e Cinnabar; adaptar os diálogos de Hoenn a quem chega como Campeão.
 5. Líderes de Hoenn com equipes estratégicas.
@@ -18,7 +17,7 @@
 
 ## Depois
 7. Episódio 2: o que falta está em `EPISODIOS.md`.
-8. Johto, a primeira região com mapas a desenhar do zero.
+8. Redesenhar o resto de Kanto e depois Hoenn. Prontos: Pallet, Rota 1 e Viridian. Johto está [pronta](JOHTO.md).
 9. Sinnoh a Paldea, na ordem das faixas de nível, com as influências de cada uma.
 
-Mapas de Johto em diante não existem na base: serão feitos no Porymap.
+Mapas de Sinnoh em diante não existem na base: serão feitos com o gerador usado em Johto.

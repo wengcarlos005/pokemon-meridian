@@ -5367,7 +5367,7 @@
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General_Frlg",
-      "secondary_tileset": "gTileset_PalletTown",
+      "secondary_tileset": "gTileset_JohtoA",
       "border_filepath": "data/layouts/PalletTown_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/PalletTown_Frlg/map.bin",
       "layout_version": "frlg"
@@ -5380,7 +5380,7 @@
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General_Frlg",
-      "secondary_tileset": "gTileset_ViridianCity",
+      "secondary_tileset": "gTileset_JohtoA",
       "border_filepath": "data/layouts/ViridianCity_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/ViridianCity_Frlg/map.bin",
       "layout_version": "frlg"
@@ -5510,7 +5510,7 @@
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General_Frlg",
-      "secondary_tileset": "gTileset_PalletTown",
+      "secondary_tileset": "gTileset_JohtoA",
       "border_filepath": "data/layouts/Route1_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/Route1_Frlg/map.bin",
       "layout_version": "frlg"

@@ -62,31 +62,6 @@ TTTTwwwwwwwwwwwwwwwwTTTT
 TTTTTTwwwwwwTTTTTTTTTTTT
 '''.split()
 
-def build(ts):
-    ts.pal[9] = building_palette(((128, 44, 52), (250, 142, 104)), ((120, 118, 142), (252, 246, 232)))
-    ts.pal[10] = building_palette(((32, 86, 104), (110, 204, 196)), ((132, 122, 134), (255, 244, 214)))
-    ts.pal[12] = building_palette(((66, 60, 118), (150, 150, 224)), ((120, 118, 142), (250, 240, 226)))
-    rows = [r.replace('sT', 'TT') if r.endswith('sT') else r for r in PALLET]
-    m = Map(ts, [''.join('.' if c in 'LACH' else c for c in r) for r in rows], 3)
-    door = 0x20000000 | BEHAVIOUR_WARP_DOOR << 24 & 0xff000000
-    red = model(cottage, 80, 80, 0, 60); blue = red
-    labp = model(lab, 112, 80, 0, 62, False); light = model(lighthouse, 48, 96, 0, 84, False)
-    def place(img, pal, x, y, doorcell, slot):
-        ids = ts.picture(img, pal, 1, top=lambda i, j: j == 0)
-        m.stamp(ids, x, y, solid=lambda i, j: ((img[j*16:j*16+16, i*16:i*16+16] > 0) & (img[j*16:j*16+16, i*16:i*16+16] != 6)).sum() > 30 and j > 0)
-        if doorcell:
-            i, j = doorcell; n = ids[j, i]
-            if slot is None: ts.attr[n-NP] = ts.attr[675-NP]
-            else:  # the door keeps the metatile id its animation is tied to
-                ts.meta[slot-NP] = list(ts.meta[n-NP]); m.id[y+j, x+i] = slot
-            m.el[y+j, x+i] = 0; m.col[y+j, x+i] = 1
-    place(red, 9, 2, 9, (2, 4), 675); place(labp, 10, 13, 2, (3, 4), 720); place(light, 9, 18, 12, None, None)
-    ids = ts.picture(red, 12, 1, top=lambda i, j: j == 0)
-    m.stamp(ids, 12, 9, solid=lambda i, j: j > 0)
-    ts.attr[ids[4, 2]-NP] = ts.attr[675-NP]
-    door_frames(red, 32, 64, 'graphics/door_anims/pallet.png'); door_frames(labp, 48, 64, 'graphics/door_anims/oaks_lab.png')
-    return m
-
 ROUTE1 = """
 TTTTTTTTTTssssTTTTTTTTTTTT
 TTTTTTTTTTssssTTTTTTTTTTTT
@@ -123,14 +98,3 @@ TT....ssss...TTTTTT.....TT
 TTTTTTssTTTTTTTTTTTTTTTTTT
 TTTTTTssTTTTTTTTTTTTTTTTTT
 """.split()
-
-def route1(ts): return Map(ts, ROUTE1, 7)
-
-if __name__ == '__main__':
-    ts = Tileset('pallet_town_frlg'); m, r = build(ts), route1(ts); ts.save()
-    m.save('LAYOUT_PALLET_TOWN'); r.save('LAYOUT_ROUTE1')
-    a, b = m.reach((4, 14)), r.reach((6, 33))
-    for w in ((16, 7), (14, 14), (7, 0), (9, 22)): assert w in a, w
-    for w in ((10, 0), (13, 0), (14, 15)): assert w in b, w
-    assert (6, 33) in r.reach((10, 0))
-    if len(sys.argv) > 1: m.preview(sys.argv[1]+'/p.png'); r.preview(sys.argv[1]+'/r.png')

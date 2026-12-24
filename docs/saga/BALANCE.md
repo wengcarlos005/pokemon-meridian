@@ -10,7 +10,7 @@
 | Sinnoh | 300–400 | | Paldea | 850–1050 |
 | Unova | 400–500 | | Pós-jogo | até 1250 |
 
-Hoenn vem antes de Johto porque os dois primeiros destinos formam o [episódio 1](EPISODIOS.md).
+Hoenn vem antes de Johto porque ela já existe na base; as três primeiras regiões formam o [episódio 1](EPISODIOS.md).
 
 Os dados dos treinadores continuam escritos na escala 1–100; `src/saga_progression.c` converte. Os primeiros níveis de Kanto são iguais aos originais.
 

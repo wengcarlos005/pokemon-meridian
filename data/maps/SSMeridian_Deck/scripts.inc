@@ -84,7 +84,7 @@ SSMeridian_EventScript_BeyondLocked::
 
 SSMeridian_EventScript_ToKanto::
 	call SSMeridian_EventScript_Sail
-	warp MAP_VERMILION_CITY, 18, 31
+	warp MAP_VERMILION_CITY, 23, 31
 	waitstate
 	release
 	end

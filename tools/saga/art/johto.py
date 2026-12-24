@@ -7,6 +7,7 @@ import mapkit
 from models import *
 from pallet import building_palette, model, door_frames
 from johto_data import *
+from kanto_data import KANTO
 
 NAME = lambda k: 'Johto_'+k
 CONST = lambda k: 'MAP_JOHTO_'+re.sub(r'(?<=[a-z0-9])(?=[A-Z])', '_', k).upper().replace('__', '_')
@@ -24,7 +25,7 @@ class NewTileset(Tileset):
         self.name = name; self.dir = f'data/tilesets/secondary/{name}/'; os.makedirs(p(self.dir, 'palettes'), exist_ok=True)
         self.im = Image.new('P', (8, 8)); self.im.putpalette([v for i in range(16) for v in (i*17,)*3])
         self.tiles = [np.zeros((8, 8), int)]; self.meta = [[0]*8]; self.attr = [0]
-        with open(p('data/tilesets/primary/general_frlg/metatiles.bin'), 'rb') as f: self.pmeta = [list(m) for m in struct.iter_unpack('<8H', f.read())]
+        self.pmeta = [list(m) for m in struct.iter_unpack('<8H', base('data/tilesets/primary/general_frlg/metatiles.bin'))]  # as it was before share()
         self.pattr = list(struct.unpack('<640I', base('data/tilesets/primary/general_frlg/metatile_attributes.bin')))
         self.pal = palettes; self.seen = {self.tiles[0].tobytes(): 0}; self.made = {}; self.stock = {}
         for i in list(range(7))+[13, 14, 15]: write_pal(f'{self.dir}palettes/{i:02}.pal', [(0, 0, 0)]*16)
@@ -91,7 +92,7 @@ class JMap(Map):
         img = image(kind); _, w, h, dx, dy, _, leaf = KINDS[kind]; ts = self.ts
         ids = stock(ts, kind, pal); body = lambda i, j: j > 0 and np.isin(img[j*16:j*16+16, i*16:i*16+16], (0, 6), invert=True).sum() > 30
         self.stamp(ids, x-dx, y-h//16, solid=body)
-        if dest: self.doors[dest] = (x, y-1)
+        if dest is not None: self.doors[dest] = (x, y-1)
 
     def paint_rocks(self):
         rock = cached('crag', lambda: model(crag, 32, 48, 0, 40, False)); canvas = {}
@@ -196,6 +197,56 @@ def interior(key, layout, exits, town, sec, music, people):
     d = header(key, layout, sec, music, 'INDOOR'); i = [k for k in done[town].doors].index(key.split('_', 1)[1])
     d['warp_events'] = [warp(x, y, CONST(town), i, 3) for x, y in exits]; d['object_events'] = people; maps[key] = d
 
+def redraw(kanto, town, preview):
+    """New shapes for existing maps: moves their events to the places listed in kanto_data.py."""
+    for k, m in kanto.items():
+        v = KANTO[k]; m.set = 'A'; m.finish(town); f = f'data/maps/{k}/map.json'; d = json.loads(read(f))
+        for n, (x, y) in m.doors.items(): d['warp_events'][n].update(x=int(x), y=int(y))
+        for kind in ('object_events', 'coord_events', 'bg_events'):
+            assert len(d[kind]) == len(v[kind]), (k, kind)
+            for e, (x, y) in zip(d[kind], v[kind]): e.update(x=x, y=y)
+        for i, (x, y) in enumerate(v['bg_events']):
+            if i not in v.get('doors_with_text', ()): check(m.col[y, x] == 0 and m.grid[y, x] in '.f', k, 'sign', x, y); m.id[y, x], m.col[y, x], m.el[y, x] = 3, 1, 0
+        far = m.reach(v['start'])
+        for x, y in v['exits']+v['object_events']+v['coord_events']+[(x, y+1) for x, y in m.doors.values()]: check((x, y) in far, k, 'cell', x, y)
+        jdump(f, d); emit_redraw.append((k, v, m))
+        for other, local, x, y in v.get('clones', ()):
+            g = f'data/maps/{other}/map.json'; c = json.loads(read(g))
+            for e in c['object_events']:
+                if e.get('target_local_id') == local: e.update(x=x, y=y)
+            jdump(g, c)
+        if preview: m.preview(f'{preview}/k_{k}.png', 1)
+emit_redraw = []
+
+def edge(m, s): return m.id[dict(N=np.s_[:7], S=np.s_[-7:], W=np.s_[:, :8], E=np.s_[:, -8:])[s]]
+
+def share(maps, ts):
+    """A map seen from a neighbour is drawn with the neighbour's secondary set, so what lies near such an edge moves to free places
+    of the primary set, which both load."""
+    G = 'data/tilesets/primary/general_frlg/'; meta = [list(m) for m in struct.iter_unpack('<8H', base(G+'metatiles.bin'))]; attr = list(struct.unpack('<640I', base(G+'metatile_attributes.bin')))
+    used = set()
+    for l in json.loads(read('data/layouts/layouts.json'))['layouts']:
+        if l.get('primary_tileset') == 'gTileset_General_Frlg' and l['id'] not in [v['layout'] for _, v, _ in emit_redraw]:
+            for f in (l['blockdata_filepath'], l['border_filepath']):
+                with open(p(f), 'rb') as h: used |= {v & 1023 for v, in struct.iter_unpack('<H', h.read())}
+    used |= {int(v, 16) for v in re.findall(r'#define METATILE_General\w+\s+(0x[0-9A-F]+)', read('include/constants/metatile_labels.h'))}|set(sum((list(t) for t in (SAND, WATER, MOWED, STONE) if isinstance(t, tuple)), []))
+    for m, _ in maps: used |= {int(v) for v in np.unique(m.id) if v < NP}
+    # places taken by an earlier run are free again: only what this function writes uses them
+    slots = f'tools/saga/art/shared_metatiles.json'; old = json.loads(read(slots)) if os.path.exists(p(slots)) else []
+    free = [n for n in range(1, NP) if n not in used or n in old]; moved = {}
+    for m, sides in maps:
+        y, x = np.mgrid[0:m.h, 0:m.w]; near = np.zeros_like(m.id, bool)
+        for s in sides: near |= dict(N=y < 7, S=y >= m.h-7, W=x < 8, E=x >= m.w-8)[s]
+        for n in np.unique(m.id[near & (m.id >= NP)]):
+            if n in moved: continue
+            e, a = ts.entry(int(n)); assert all((t & 1023) < 640 and t >> 12 < 7 for t in e), ('building too close to the edge', n)
+            moved[int(n)] = k = free.pop(0); meta[k], attr[k] = e, a
+    for m, _ in maps:
+        for n, k in moved.items(): m.id[m.id == n] = k
+    with open(p(G+'metatiles.bin'), 'wb') as f: f.write(b''.join(struct.pack('<8H', *m) for m in meta))
+    with open(p(G+'metatile_attributes.bin'), 'wb') as f: f.write(struct.pack('<640I', *attr))
+    jdump(slots, sorted(moved.values())); print('shared', len(moved), 'metatiles;', len(free), 'places left')
+
 problems = []
 def check(ok, *what):
     if not ok: problems.append(what)
@@ -204,20 +255,32 @@ def build(preview=None):
     # Neighbours show each other's edges, so everything common to both sets has the same number in both.
     town = NewTileset('johto_a_frlg', TOWN_PALS); order = list(MAPS)
     for n, k in enumerate(order): done[k] = JMap(town, MAPS[k], n+11)
+    kanto = {k: JMap(town, v, n+41) for n, (k, v) in enumerate(KANTO.items())}
+    from pallet import PALLET, ROUTE1
+    first = Map(town, [''.join('.' if c in 'LACH' else c for c in r) for r in ([r.replace('sT', 'TT') if r.endswith('sT') else r for r in PALLET])], 3), Map(town, ROUTE1, 7)
     print('terrain', len(town.tiles), len(town.meta))
     for kind, pal in sorted({(b[0], b[1]) for v in MAPS.values() for b in v.get('build', ())}):
         if kind not in sum(ONLY.values(), ()): stock(town, kind, pal); print(kind, pal, len(town.tiles), len(town.meta))
-    sets = {'A': town}
+    sets = {'A': town}; common = NP+len(town.meta)
     for q in 'BC':
         sets[q] = NewTileset(f'johto_{q.lower()}_frlg', TOWN_PALS)
         for f in ('tiles', 'meta', 'attr', 'seen', 'made', 'stock'): setattr(sets[q], f, copy.deepcopy(getattr(town, f)))
     for k, m in done.items():
         special = {b[0] for b in m.build+list(MAPS[k].get('prop', ()))} & set(sum(ONLY.values(), ()))
         m.set = next(q for q in 'ABC' if special <= set(ONLY[q])); m.finish(sets[m.set])
+    redraw(kanto, town, preview); m, r = first; m.doors = {}
+    for kind, pal, x, y in (('cottage', 7, 4, 14), ('cottage', 8, 14, 14), ('lab', 8, 16, 7), ('lighthouse', 7, 19, 18)): JMap.place(m, kind, pal, x, y, None)
+    for w in ((16, 7), (14, 14), (7, 0), (9, 22)): check(w in m.reach((4, 14)), 'Pallet', w)
+    for w in ((10, 0), (13, 0), (14, 15)): check(w in r.reach((6, 33)), 'Route1', w)
+    emit_redraw.extend([('PalletTown_Frlg', dict(layout='LAYOUT_PALLET_TOWN', foreign='S'), m), ('Route1_Frlg', dict(layout='LAYOUT_ROUTE1', foreign=''), r)])
+    if preview: m.preview(f'{preview}/k_Pallet.png', 1)
+    share([(m, v['foreign']) for _, v, m in emit_redraw], town)
     conn = {k: [] for k in MAPS}; back = dict(N='S', S='N', E='W', W='E'); name = dict(N='up', S='down', E='right', W='left')
     for a, side, b in LINKS:
         off = MAPS[a]['port'][side]-MAPS[b]['port'][back[side]]
         conn[a].append(dict(map=CONST(b), offset=off, direction=name[side])); conn[b].append(dict(map=CONST(a), offset=-off, direction=name[back[side]]))
+    for a, side, b in LINKS:  # neighbours draw each other's edge with their own set
+        for k, s in ((a, side), (b, back[side])): check(done[a].set == done[b].set or (edge(done[k], s) < common).all(), k, 'landmark too close to the edge', s)
     def cell(k, side):
         v = MAPS[k]['port'][side]; m = done[k]; return dict(N=(v, 0), S=(v, m.h-1), E=(m.w-1, v), W=(0, v))[side]
     for k, m in done.items():
@@ -268,7 +331,7 @@ def build(preview=None):
             wild.append(dict(map=CONST(k), base_label='s'+NAME(k), land_mons=dict(encounter_rate=16, mons=mons)))
         if k == 'NewBark': scripts[k] += f'{NAME(k)}_OnTransition::\n\tsetflag FLAG_SAGA_JOHTO_STARTED\n\tsetrespawn HEAL_LOCATION_JOHTO_NEW_BARK\n\tend\n\n'
         if preview: m.preview(f'{preview}/j_{k}.png', 1)
-    for s in sets.values(): s.save()
+    town_sets.extend(sets.values())
     interiors(); halls(preview)
     for w in problems: print('PROBLEM', *w)
     if not problems: emit()
@@ -353,7 +416,7 @@ def halls(preview):
             scripts[key] += f'{s}::\n\tlock\n\tfaceplayer\n{gate}\tmsgbox {s}_Intro, MSGBOX_DEFAULT\n\tcleartrainerflag {c}\n\ttrainerbattle_no_intro {c}, {s}_Lose\n{win}'+text(s+'_Intro', t['intro'])+text(s+'_Lose', t['lose'])+text(s+'_After', t['after'])
             d = header(key, LAYOUT(key), SEC(k), 'MUS_RG_VICTORY_ROAD', 'INDOOR'); d['object_events'] = [obj(t['gfx'], lx, ly, s)]; d['warp_events'] = [warp(7, m.h-1, CONST(k), list(done[k].doors).index('Will'), 3)]; maps[key] = d
         if preview: m.preview(f'{preview}/h_{key}.png', 1)
-    for s in sets: s.save()
+    town_sets.extend(sets)
 def layouts_height(d): return len(HALLS['SilverPath_'+d][1].split('|'))+4
 
 def leader(key, k, badge, prize, t):
@@ -520,7 +583,9 @@ def section(path, begin, end, body, before=None):
     else: t = t.rstrip('\n')+'\n\n'+block
     write(path, t)
 
+town_sets = []
 def emit():
+    for s in town_sets: s.save()
     L = json.loads(read('data/layouts/layouts.json')); L['layouts'] = [l for l in L['layouts'] if not l.get('id', '').startswith('LAYOUT_JOHTO_')]
     for key, m, ts in [(k, m, f'gTileset_Johto{m.set}') for k, m in done.items()]+layouts:
         d = f'data/layouts/{NAME(key)}'; os.makedirs(p(d), exist_ok=True)
@@ -528,7 +593,11 @@ def emit():
         if 'Hall' not in ts and MAPS[key].get('fill') in ('R', 'I'): fill = [int(v) for v in (m.id[2, 0], m.id[2, 1], m.id[3, 0], m.id[3, 1])]
         with open(p(d, 'border.bin'), 'wb') as f: f.write(struct.pack('<4H', *[v | 1 << 10 for v in fill]))
         L['layouts'].append(dict(id=LAYOUT(key), name=NAME(key)+'_Layout', width=m.w, height=m.h, border_width=2, border_height=2, primary_tileset='gTileset_General_Frlg', secondary_tileset=ts, border_filepath=d+'/border.bin', blockdata_filepath=d+'/map.bin', layout_version='frlg'))
+    for k, v, m in emit_redraw:
+        l = next(l for l in L['layouts'] if l.get('id') == v['layout']); l.update(secondary_tileset='gTileset_JohtoA', width=m.w, height=m.h)
+        with open(p(l['border_filepath']), 'wb') as f: f.write(struct.pack('<4H', *[t | 1 << 10 for t in (28, 29, 20, 21)]))
     jdump('data/layouts/layouts.json', L)
+    for k, v, m in emit_redraw: m.save(v['layout'])
     for key, m, _ in [(k, m, 0) for k, m in done.items()]+layouts: m.save(LAYOUT(key))
     order = list(MAPS)+[k for k in maps if k not in MAPS]
     G = json.loads(read('data/maps/map_groups.json')); g = 'gMapGroup_Johto'; old = G.get(g, []); new = [NAME(k) for k in order]
@@ -548,6 +617,8 @@ def emit():
     S = json.loads(read('src/data/region_map/region_map_sections.json')); have = {s['id'] for s in S['map_sections']}
     S['map_sections'] += [dict(id=SEC(k), name=MAPS[k]['sec'], x=0, y=0, width=1, height=1) for k in MAPS if SEC(k) not in have]; jdump('src/data/region_map/region_map_sections.json', S)
     H = json.loads(read('src/data/heal_locations.json')); have = {h['id']: h for h in H['heal_locations']}
+    for _, v, _ in emit_redraw:
+        if 'heal' in v: have[v['heal']['id']].update(v['heal'])
     for h in heals: have[h['id']].update(h) if h['id'] in have else H['heal_locations'].append(h)
     jdump('src/data/heal_locations.json', H)
     W = json.loads(read('src/data/wild_encounters.json')); E = W['wild_encounter_groups'][0]; E['encounters'] = [e for e in E['encounters'] if not e['map'].startswith('MAP_JOHTO_')]+wild; jdump('src/data/wild_encounters.json', W)

@@ -15,7 +15,7 @@ static const u8 sDoorAnimPalettes_Johto_11[] = {11, 11, 11, 11, 11, 11, 11, 11};
 static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
 #else
     {
-        .metatileNum = 0x2FC,
+        .metatileNum = 0x302,
         .tileset = &gTileset_JohtoA,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x1,
@@ -23,7 +23,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_9
     },
     {
-        .metatileNum = 0x310,
+        .metatileNum = 0x316,
         .tileset = &gTileset_JohtoA,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -31,7 +31,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_7
     },
     {
-        .metatileNum = 0x324,
+        .metatileNum = 0x32A,
         .tileset = &gTileset_JohtoA,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -39,7 +39,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_8
     },
     {
-        .metatileNum = 0x338,
+        .metatileNum = 0x33E,
         .tileset = &gTileset_JohtoA,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -47,7 +47,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_12
     },
     {
-        .metatileNum = 0x34E,
+        .metatileNum = 0x354,
         .tileset = &gTileset_JohtoA,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -55,7 +55,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_10
     },
     {
-        .metatileNum = 0x365,
+        .metatileNum = 0x36B,
         .tileset = &gTileset_JohtoA,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -63,7 +63,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_11
     },
     {
-        .metatileNum = 0x37D,
+        .metatileNum = 0x383,
         .tileset = &gTileset_JohtoA,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x1,
@@ -71,7 +71,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_10
     },
     {
-        .metatileNum = 0x39D,
+        .metatileNum = 0x3A3,
         .tileset = &gTileset_JohtoA,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -79,7 +79,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_8
     },
     {
-        .metatileNum = 0x2FC,
+        .metatileNum = 0x302,
         .tileset = &gTileset_JohtoB,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x1,
@@ -87,7 +87,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_9
     },
     {
-        .metatileNum = 0x310,
+        .metatileNum = 0x316,
         .tileset = &gTileset_JohtoB,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -95,7 +95,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_7
     },
     {
-        .metatileNum = 0x324,
+        .metatileNum = 0x32A,
         .tileset = &gTileset_JohtoB,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -103,7 +103,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_8
     },
     {
-        .metatileNum = 0x338,
+        .metatileNum = 0x33E,
         .tileset = &gTileset_JohtoB,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -111,7 +111,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_12
     },
     {
-        .metatileNum = 0x34E,
+        .metatileNum = 0x354,
         .tileset = &gTileset_JohtoB,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -119,7 +119,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_10
     },
     {
-        .metatileNum = 0x365,
+        .metatileNum = 0x36B,
         .tileset = &gTileset_JohtoB,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -127,7 +127,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_11
     },
     {
-        .metatileNum = 0x37D,
+        .metatileNum = 0x383,
         .tileset = &gTileset_JohtoB,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x1,
@@ -135,7 +135,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_10
     },
     {
-        .metatileNum = 0x3A2,
+        .metatileNum = 0x3A8,
         .tileset = &gTileset_JohtoB,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -143,7 +143,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_7
     },
     {
-        .metatileNum = 0x2FC,
+        .metatileNum = 0x302,
         .tileset = &gTileset_JohtoC,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x1,
@@ -151,7 +151,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_9
     },
     {
-        .metatileNum = 0x310,
+        .metatileNum = 0x316,
         .tileset = &gTileset_JohtoC,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -159,7 +159,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_7
     },
     {
-        .metatileNum = 0x324,
+        .metatileNum = 0x32A,
         .tileset = &gTileset_JohtoC,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -167,7 +167,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_8
     },
     {
-        .metatileNum = 0x338,
+        .metatileNum = 0x33E,
         .tileset = &gTileset_JohtoC,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -175,7 +175,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_12
     },
     {
-        .metatileNum = 0x34E,
+        .metatileNum = 0x354,
         .tileset = &gTileset_JohtoC,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -183,7 +183,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_10
     },
     {
-        .metatileNum = 0x365,
+        .metatileNum = 0x36B,
         .tileset = &gTileset_JohtoC,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -191,7 +191,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_11
     },
     {
-        .metatileNum = 0x37D,
+        .metatileNum = 0x383,
         .tileset = &gTileset_JohtoC,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x1,
@@ -199,7 +199,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_10
     },
     {
-        .metatileNum = 0x37D,
+        .metatileNum = 0x383,
         .tileset = &gTileset_JohtoC,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x1,
@@ -207,7 +207,7 @@ static const u8 sDoorAnimPalettes_Johto_12[] = {12, 12, 12, 12, 12, 12, 12, 12};
         .palettes = sDoorAnimPalettes_Johto_10
     },
     {
-        .metatileNum = 0x3C6,
+        .metatileNum = 0x3CC,
         .tileset = &gTileset_JohtoC,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x1,
