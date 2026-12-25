@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_ALOLA_HEAHEA",
-      "offset": -22,
+      "offset": -16,
       "direction": "down"
     },
     {
       "map": "MAP_ALOLA_PANIOLA",
-      "offset": -12,
+      "offset": -16,
       "direction": "up"
     }
   ],

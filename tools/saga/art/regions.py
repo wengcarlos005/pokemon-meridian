@@ -58,12 +58,18 @@ def spots(layout, exits, n, rng, avoid=()):
 
 # The leaders who fight two against two.
 PAIRS = {'LUANA', 'CANDICE', 'DRAYDEN', 'OLYMPIA', 'HAPU', 'RAIHAN', 'RYME', 'KAMADO'}
+def sign_on(ts, n):
+    """The original wooden sign on another flat ground."""
+    return ts.add(ts.entry(n)[0][:4]+ts.pmeta[3][4:], ts.pattr[3])
+
 class Region:
     def __init__(self, key):
         self.key = key; self.d = importlib.import_module(key); D = self.D = self.d.REGION; self.name = key.title(); self.bank = BANK[key]; self.const = key.upper(); self.gyms = len(D['leaders']); self.champ = BAND[key][2]
         self.trainers, self.flags, self.scripts, self.maps, self.layouts, self.wild, self.heals, self.problems, self.gates = [], [], {}, {}, [], [], [], [], {}
         self.rng = np.random.default_rng(self.bank+500); self.places = D['places']; self.names = {}; self.order = list(self.places)
         self.links = [tuple(l.split()) for l in D['links'].split(';')]; self.pool = common.trainer_pool(np.random.default_rng(self.bank+70)); self.tips = list(common.TIPS); self.rng.shuffle(self.tips); self.lines = list(common.WORKERS); self.rng.shuffle(self.lines)
+    def __getstate__(self): return {k: v for k, v in self.__dict__.items() if k != 'd'}
+    def __setstate__(self, v): self.__dict__ = v; self.d = importlib.import_module(self.key)
     NAME = lambda s, k: f'{s.name}_{k}'
     CONST = lambda s, k: f'MAP_{s.const}_{snake(k)}'
     LAYOUT = lambda s, k: f'LAYOUT_{s.const}_{snake(k)}'
@@ -150,12 +156,14 @@ class Region:
         self.sets = []; kinds = lambda P: {b[0] for b in P.build+P.prop}
         def add(k, fill):
             """Puts a map in the first set where it fits, or in a new one."""
+            mood = self.mood(k)
             for s in self.sets:
+                if s.mood != mood: continue
                 t = copy.deepcopy(s)
                 try: fill(t)
                 except AssertionError: continue
                 s.__dict__ = t.__dict__; self.m[k].set = s; return
-            n = len(self.sets)+1; s = copy.deepcopy(base); s.name = f'{self.key}_{n}_frlg'; s.symbol = f'gTileset_{self.name}{n}'; s.dir = f'data/tilesets/secondary/{s.name}/'; os.makedirs(p(s.dir, 'palettes'), exist_ok=True)
+            n = len(self.sets)+1; s = copy.deepcopy(base); s.mood = mood; s.name = f'{self.key}_{n}_frlg'; s.symbol = f'gTileset_{self.name}{n}'; s.dir = f'data/tilesets/secondary/{s.name}/'; os.makedirs(p(s.dir, 'palettes'), exist_ok=True)
             while True:  # what does not fit goes, the rarest colours first
                 t = copy.deepcopy(s)
                 try: fill(t)
@@ -167,13 +175,16 @@ class Region:
             self.sets.append(s); self.m[k].set = s
         def houses(k):
             def f(t):
-                self.m[k].finish(t)
+                m = self.m[k]; m.finish(t); n = [int(i) for i, c in zip(m.id.ravel(), m.grid.ravel()) if c in 'pq' and i >= 0 and not any(t.entry(int(i))[0][4:])]
+                if len(n) > 300: sign_on(t, max(set(n), key=n.count))  # a paved town needs its signs on the pavement
             return f
         towns = [k for k in self.plan if self.places[k]['t'] == 'town']
         for k in sorted(towns, key=lambda k: -len(kinds(self.plan[k]))): add(k, houses(k))
         for k in self.plan:
             if k not in towns: add(k, self.m[k].fill)
         for k, m in self.m.items(): m.finish(m.set)
+        for s in self.sets: moods.paint(s, s.mood)
+    def mood(self, k): return self.places[k].get('mood', self.D['mood'])
     def check(self, ok, *what):
         if not ok: self.problems.append((self.key,)+what)
 
@@ -206,9 +217,13 @@ class Region:
             cs = sorted(cs); c = min(cs, key=near) if near else cs[int(self.rng.integers(0, len(cs)))]; return put(c, what)
         # signs: where the traveller comes in
         for i, s in enumerate(v.get('sign', ())):
-            c = pick([c for c in side_cells() if (c[0], c[1]+1) in far] or [c for c in far if c not in used and all((c[0]+a, c[1]+b) in far for a in (-1, 0, 1) for b in (-1, 0, 1)) and 2 < c[0] < m.w-3 and 2 < c[1] < m.h-3], 'sign', (lambda c: abs(c[0]-start[0])+abs(c[1]-start[1])) if i == 0 else None)
+            lawn = [c for c in far if int(m.id[c[1], c[0]]) in (1, 8, 9, 16, 17) and c not in used and c not in road and (c[0], c[1]+1) in far]; beside = set(side_cells())  # it is drawn on grass
+            free = lambda n: [c for c in lawn if 2 < c[0] < m.w-3 and 2 < c[1] < m.h-3 and sum((c[0]+a, c[1]+b) in far for a in (-1, 0, 1) for b in (-1, 0, 1)) >= n]
+            flat = lambda n: (tuple(m.set.entry(n)[0][:4]+m.set.pmeta[3][4:]), m.set.pattr[3]) in getattr(m.set, 'made', {}) and not any(m.set.entry(n)[0][4:])
+            paved = [c for c in far if m.grid[c[1], c[0]] in 'pq' and 9 <= c[0] < m.w-9 and 8 <= c[1] < m.h-8 and c not in used and (c[0], c[1]+1) in far and flat(int(m.id[c[1], c[0]]))]
+            c = pick([c for c in lawn if c in beside] or free(9) or free(7) or [c for c in paved if c in beside] or paved, 'sign', (lambda c: abs(c[0]-start[0])+abs(c[1]-start[1])) if i == 0 else None)
             if c:
-                m.id[c[1], c[0]], m.col[c[1], c[0]], m.el[c[1], c[0]] = 3, 1, 0; far = m.reach(start); d['bg_events'].append(dict(type='sign', x=c[0], y=c[1], elevation=0, player_facing_dir='BG_EVENT_PLAYER_FACING_ANY', script=self.talk(k, f'Sign{i+1}', s, 'MSGBOX_SIGN')))
+                m.id[c[1], c[0]] = 3 if c in lawn else sign_on(m.set, int(m.id[c[1], c[0]])); m.col[c[1], c[0]], m.el[c[1], c[0]] = 1, 0; far = m.reach(start); d['bg_events'].append(dict(type='sign', x=c[0], y=c[1], elevation=0, player_facing_dir='BG_EVENT_PLAYER_FACING_ANY', script=self.talk(k, f'Sign{i+1}', s, 'MSGBOX_SIGN')))
         # roads that open with a badge, or when the villains are gone
         for s, other in self.near[k].items():
             o = self.places[other]; g = o.get('gate')
@@ -465,7 +480,7 @@ class Region:
             for i in range(1, 9): self.scripts[k] = self.scripts[k].replace(f'\t@GATES{i}@\n', ''.join(f'\tsetflag {f}\n' for f in self.gates.get(i, ())))
         self.check(len(self.trainers) <= 128, 'too many trainers', len(self.trainers)); self.check(len(self.flags) <= 115, 'too many flags', len(self.flags))
         if preview:
-            for k, m in self.m.items(): m.preview(f'{preview}/{self.key}_{k}.png', 1)
+            for k, m in self.m.items(): m.preview(f'{preview}/{self.key}_{k}.png', 1, dict(Plain='frlg').get(self.mood(k), self.mood(k).lower()))
             for k, h in self.layouts: h.preview(f'{preview}/hall_{self.key}_{k}.png')
             self.overview(preview)
         print(' ', len(self.maps), 'maps', len(self.trainers), 'trainers', len(self.flags), 'flags')
@@ -510,17 +525,20 @@ def numbered(path, key, names, line, first=0):
     t = read(path) if os.path.exists(p(path)) else ''; a = t.find(f'// {key} begin'); old = re.findall(r'#define (\w+)', t[a:t.index(f'// {key} end')]) if a >= 0 else []
     return ''.join(line(i, n) for i, n in enumerate(old+[n for n in dict.fromkeys(names) if n not in old]))
 
+def one(a): r = Region(a[0]); r.build(a[1]); return r
 def main():
     args = sys.argv[1:]; preview = args.pop(0) if args and '/' in args[0] else None; have = [k for k in ORDER if os.path.exists(p(f'tools/saga/art/regiondata/{k}.py'))]; R = []
     if args: have = [k for k in have if k in args]
     if preview: os.makedirs(preview, exist_ok=True)
-    for k in have: r = Region(k); r.build(preview); R.append(r)
+    import multiprocessing
+    with multiprocessing.get_context('fork').Pool(min(4, os.cpu_count())) as pool: R = pool.map(one, [(k, preview) for k in have], 1)
     bad = [x for r in R for x in r.problems]
     for x in bad: print('PROBLEM', *x)
     if bad or args: sys.exit(1 if bad else 0)
     moods.make(); L = json.loads(read('data/layouts/layouts.json')); mine = tuple(f'LAYOUT_{r.const}_' for r in R); L['layouts'] = [l for l in L['layouts'] if not l.get('id', '').startswith(mine)]
     G = json.loads(read('data/maps/map_groups.json')); H = json.loads(read('src/data/heal_locations.json')); W = json.loads(read('src/data/wild_encounters.json')); E = W['wild_encounter_groups'][0]; E['encounters'] = [e for e in E['encounters'] if not e['map'].startswith(tuple(f'MAP_{r.const}_' for r in R))]
     for r in R: r.emit(L, G, H, E)
+    import original; original.save_extra()
     jdump('data/layouts/layouts.json', L); jdump('data/maps/map_groups.json', G); jdump('src/data/heal_locations.json', H); jdump('src/data/wild_encounters.json', W)
     flags = '// Generated by tools/saga/art/regions.py. Saves use these numbers: they never move.\n'; foes = flags
     for r in R:

@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_ALOLA_ROTA12",
-      "offset": -17,
+      "offset": -3,
       "direction": "up"
     },
     {
       "map": "MAP_ALOLA_ROTA17",
-      "offset": -10,
+      "offset": 2,
       "direction": "right"
     }
   ],
@@ -30,8 +30,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 22,
-      "y": 8,
+      "x": 46,
+      "y": 20,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
@@ -44,8 +44,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 22,
-      "y": 9,
+      "x": 46,
+      "y": 21,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
@@ -58,8 +58,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1",
-      "x": 13,
-      "y": 25,
+      "x": 28,
+      "y": 28,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -72,8 +72,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL_FRLG",
-      "x": 17,
-      "y": 10,
+      "x": 38,
+      "y": 31,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -86,8 +86,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(KOMALA)",
-      "x": 13,
-      "y": 9,
+      "x": 38,
+      "y": 17,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -100,29 +100,29 @@
   ],
   "warp_events": [
     {
-      "x": 9,
-      "y": 13,
+      "x": 16,
+      "y": 21,
       "elevation": 0,
       "dest_map": "MAP_ALOLA_TAPU_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 10,
-      "y": 29,
+      "x": 25,
+      "y": 19,
       "elevation": 0,
       "dest_map": "MAP_ALOLA_TAPU_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 9,
-      "y": 22,
+      "x": 18,
+      "y": 28,
       "elevation": 0,
       "dest_map": "MAP_ALOLA_TAPU_MERCADO",
       "dest_warp_id": "0"
     },
     {
-      "x": 12,
-      "y": 17,
+      "x": 35,
+      "y": 11,
       "elevation": 0,
       "dest_map": "MAP_ALOLA_TAPU_CASA",
       "dest_warp_id": "0"
@@ -132,16 +132,40 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 19,
-      "y": 9,
+      "x": 24,
+      "y": 28,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Alola_Tapu_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 29,
+      "y": 11,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Alola_Tapu_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 33,
+      "y": 28,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Alola_Tapu_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 36,
+      "y": 24,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Alola_Tapu_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 12,
-      "y": 22,
+      "x": 24,
+      "y": 5,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Alola_Tapu_EventScript_Sign2"

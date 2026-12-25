@@ -1,10 +1,6 @@
 Orange_Navel_MapScripts::
 	.byte 0
 
-Orange_Navel_EventScript_Locked::
-	msgbox Regions_Text_Locked, MSGBOX_SIGN
-	end
-
 Orange_Navel_EventScript_Sign1::
 	msgbox Orange_Navel_EventScript_Sign1_Text, MSGBOX_SIGN
 	end

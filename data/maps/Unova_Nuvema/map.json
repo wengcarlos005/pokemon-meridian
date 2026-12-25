@@ -25,7 +25,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
-      "x": 21,
+      "x": 24,
       "y": 34,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
@@ -39,8 +39,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG",
-      "x": 28,
-      "y": 20,
+      "x": 29,
+      "y": 8,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -53,8 +53,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1",
-      "x": 26,
-      "y": 7,
+      "x": 27,
+      "y": 5,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -67,8 +67,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(AUDINO)",
-      "x": 22,
-      "y": 17,
+      "x": 21,
+      "y": 10,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -81,7 +81,7 @@
   ],
   "warp_events": [
     {
-      "x": 33,
+      "x": 34,
       "y": 25,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_NUVEMA_LAB",
@@ -95,15 +95,15 @@
       "dest_warp_id": "1"
     },
     {
-      "x": 34,
-      "y": 17,
+      "x": 18,
+      "y": 23,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_NUVEMA_CASA",
       "dest_warp_id": "0"
     },
     {
-      "x": 22,
-      "y": 11,
+      "x": 25,
+      "y": 10,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_NUVEMA_MART",
       "dest_warp_id": "1"

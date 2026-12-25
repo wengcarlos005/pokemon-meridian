@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_SINNOH_JUBILIFE",
-      "offset": -12,
+      "offset": -18,
       "direction": "down"
     },
     {
       "map": "MAP_SINNOH_ETERNA",
-      "offset": -10,
+      "offset": -14,
       "direction": "up"
     }
   ],

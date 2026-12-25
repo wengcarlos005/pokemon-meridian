@@ -34,7 +34,7 @@
   "warp_events": [
     {
       "x": 6,
-      "y": 20,
+      "y": 21,
       "elevation": 3,
       "dest_map": "MAP_PALDEA_LIGA",
       "dest_warp_id": "0"

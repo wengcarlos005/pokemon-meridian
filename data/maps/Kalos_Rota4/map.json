@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_KALOS_SANTALUNE",
-      "offset": -20,
+      "offset": -4,
       "direction": "down"
     },
     {
       "map": "MAP_KALOS_LUMIOSE",
-      "offset": -28,
+      "offset": -5,
       "direction": "up"
     }
   ],
@@ -30,7 +30,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG",
-      "x": 6,
+      "x": 26,
       "y": 10,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -44,8 +44,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_RICH_BOY",
-      "x": 3,
-      "y": 12,
+      "x": 26,
+      "y": 6,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
@@ -58,8 +58,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG",
-      "x": 6,
-      "y": 14,
+      "x": 29,
+      "y": 9,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
@@ -72,10 +72,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_RUNNING_TRIATHLETE_M",
-      "x": 3,
-      "y": 14,
+      "x": 29,
+      "y": 4,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NORMAL",
@@ -86,8 +86,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 62,
-      "y": 9,
+      "x": 3,
+      "y": 3,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -100,7 +100,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 61,
+      "x": 3,
       "y": 6,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -117,8 +117,8 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 6,
-      "y": 4,
+      "x": 42,
+      "y": 3,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Kalos_Rota4_EventScript_Sign1"

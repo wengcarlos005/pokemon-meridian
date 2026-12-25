@@ -19,7 +19,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BIKER",
-      "x": 3,
+      "x": 4,
       "y": 12,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
@@ -33,7 +33,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MAN_3",
-      "x": 9,
+      "x": 10,
       "y": 8,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
@@ -47,7 +47,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_RUNNING_TRIATHLETE_M",
-      "x": 6,
+      "x": 7,
       "y": 3,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -61,14 +61,14 @@
   ],
   "warp_events": [
     {
-      "x": 6,
+      "x": 7,
       "y": 17,
       "elevation": 3,
       "dest_map": "MAP_GALAR_MOTOSTOKE",
       "dest_warp_id": "1"
     },
     {
-      "x": 7,
+      "x": 8,
       "y": 17,
       "elevation": 3,
       "dest_map": "MAP_GALAR_MOTOSTOKE",

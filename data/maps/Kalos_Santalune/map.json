@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_KALOS_ROTA3",
-      "offset": 5,
+      "offset": -7,
       "direction": "down"
     },
     {
       "map": "MAP_KALOS_ROTA4",
-      "offset": 20,
+      "offset": 4,
       "direction": "up"
     }
   ],
@@ -58,8 +58,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_CAMERAMAN",
-      "x": 35,
-      "y": 27,
+      "x": 34,
+      "y": 18,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -72,8 +72,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_RUNNING_TRIATHLETE_F",
-      "x": 33,
-      "y": 34,
+      "x": 30,
+      "y": 8,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -86,8 +86,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(LITLEO)",
-      "x": 32,
-      "y": 16,
+      "x": 26,
+      "y": 24,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -100,29 +100,29 @@
   ],
   "warp_events": [
     {
-      "x": 12,
+      "x": 10,
       "y": 32,
       "elevation": 0,
       "dest_map": "MAP_KALOS_SANTALUNE_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 25,
-      "y": 32,
+      "x": 29,
+      "y": 16,
       "elevation": 0,
       "dest_map": "MAP_KALOS_SANTALUNE_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 36,
+      "x": 23,
       "y": 31,
       "elevation": 0,
       "dest_map": "MAP_KALOS_SANTALUNE_MART",
       "dest_warp_id": "1"
     },
     {
-      "x": 27,
-      "y": 16,
+      "x": 15,
+      "y": 31,
       "elevation": 0,
       "dest_map": "MAP_KALOS_SANTALUNE_CASA",
       "dest_warp_id": "0"
@@ -132,8 +132,8 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 19,
-      "y": 32,
+      "x": 10,
+      "y": 15,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Kalos_Santalune_EventScript_Locked"
@@ -141,15 +141,15 @@
     {
       "type": "sign",
       "x": 23,
-      "y": 4,
+      "y": 5,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Kalos_Santalune_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 32,
-      "y": 28,
+      "x": 27,
+      "y": 8,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Kalos_Santalune_EventScript_Sign2"

@@ -1,6 +1,10 @@
 Unova_Icirrus_MapScripts::
 	.byte 0
 
+Unova_Icirrus_EventScript_Locked::
+	msgbox Regions_Text_Locked, MSGBOX_SIGN
+	end
+
 Unova_Icirrus_EventScript_Sign1::
 	msgbox Unova_Icirrus_EventScript_Sign1_Text, MSGBOX_SIGN
 	end

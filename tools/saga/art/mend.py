@@ -12,6 +12,7 @@ OF = {n: k for k, v in FAMILY.items() for n in v}; OF.update({14: 'lawn', 15: 'l
 CHAR = {'.': 'lawn', ',': 'tall', 's': 'sand', 'z': 'sand', 'd': 'dirt', 'k': 'cobble', 'o': 'stone', 'm': 'mowed', '(': 'ledge', ')': 'ledge'}
 MID = {28: 0, 29: 1, 30: 0, 31: 1, 250: 0, 251: 1}; FOOT = {20: 0, 21: 1, 22: 0, 23: 1, 36: 0, 37: 1, 38: 0, 39: 1}
 ALIAS = {('ROUTE14', 744): 37}  # a tree with a bush beside it
+HALF = {('ROUTE1', 698): 1, ('ROUTE1', 690): 0}  # half a tree with a fence before the other
 
 def family(R, y, x):
     c = R.new[y, x]
@@ -25,9 +26,10 @@ def put(R, y, x, n, solid=None):
 
 def trees(R, g):
     """Every tree is two cells wide and two high, with its tip on the cell above."""
-    h, w = R.h, R.w; wood = g == 'T'; part = np.full((h, w), -1); loose = set()
+    h, w = R.h, R.w; half = np.array([[HALF.get((str(s), int(n)), -1) if c == ' ' else -1 for s, n, c in zip(*q)] for q in zip(R.src, R.n, R.new)]); wood = (g == 'T') | (half >= 0); part = np.full((h, w), -1); loose = set()
     for y, x in zip(*np.nonzero(wood)):
         n = int(R.n[y, x])
+        if half[y, x] >= 0: part[y, x] = half[y, x] ^ int(R.flip[y, x]); continue
         if R.new[y, x] == ' ' and (n in MID or n in FOOT): part[y, x] = (n in FOOT)*2+((MID.get(n, FOOT.get(n))) ^ int(R.flip[y, x]))
         else: loose.add((y, x))
     old = part.copy()

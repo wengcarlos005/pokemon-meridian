@@ -22,7 +22,7 @@
     },
     {
       "map": "MAP_HISUI_CHARCO2",
-      "offset": -2,
+      "offset": -4,
       "direction": "down"
     }
   ],
@@ -30,7 +30,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 22,
+      "x": 20,
       "y": 38,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
@@ -44,7 +44,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 23,
+      "x": 21,
       "y": 38,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
@@ -58,8 +58,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BEAUTY_FRLG",
-      "x": 30,
-      "y": 5,
+      "x": 28,
+      "y": 25,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -72,8 +72,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MAN_4",
-      "x": 32,
-      "y": 17,
+      "x": 15,
+      "y": 34,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -86,8 +86,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(LEAFEON)",
-      "x": 29,
-      "y": 12,
+      "x": 26,
+      "y": 34,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -100,29 +100,29 @@
   ],
   "warp_events": [
     {
-      "x": 17,
-      "y": 32,
+      "x": 29,
+      "y": 16,
       "elevation": 0,
       "dest_map": "MAP_HISUI_SOLACEON_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 27,
-      "y": 16,
+      "x": 22,
+      "y": 31,
       "elevation": 0,
       "dest_map": "MAP_HISUI_SOLACEON_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 25,
-      "y": 5,
+      "x": 13,
+      "y": 31,
       "elevation": 0,
       "dest_map": "MAP_HISUI_SOLACEON_CASA",
       "dest_warp_id": "0"
     },
     {
-      "x": 25,
-      "y": 32,
+      "x": 19,
+      "y": 31,
       "elevation": 0,
       "dest_map": "MAP_HISUI_SOLACEON_MART",
       "dest_warp_id": "1"
@@ -132,32 +132,24 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 37,
-      "y": 31,
+      "x": 10,
+      "y": 15,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Hisui_Solaceon_EventScript_Locked"
     },
     {
       "type": "sign",
-      "x": 11,
+      "x": 27,
       "y": 32,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Hisui_Solaceon_EventScript_Locked"
-    },
-    {
-      "type": "sign",
-      "x": 29,
-      "y": 33,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Hisui_Solaceon_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 32,
-      "y": 12,
+      "x": 31,
+      "y": 20,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Hisui_Solaceon_EventScript_Sign2"

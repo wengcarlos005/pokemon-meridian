@@ -34,7 +34,7 @@
   "warp_events": [
     {
       "x": 6,
-      "y": 14,
+      "y": 18,
       "elevation": 3,
       "dest_map": "MAP_ALOLA_LIGA",
       "dest_warp_id": "0"

@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_UNOVA_PONTE_FLECHA",
-      "offset": 12,
+      "offset": 10,
       "direction": "right"
     },
     {
       "map": "MAP_UNOVA_ROTA4",
-      "offset": 20,
+      "offset": 22,
       "direction": "up"
     }
   ],
@@ -58,8 +58,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MAN_3",
-      "x": 49,
-      "y": 6,
+      "x": 48,
+      "y": 24,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -72,8 +72,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_REPORTER_M",
-      "x": 30,
-      "y": 36,
+      "x": 27,
+      "y": 32,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -86,8 +86,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(TRUBBISH)",
-      "x": 50,
-      "y": 22,
+      "x": 49,
+      "y": 31,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -100,43 +100,43 @@
   ],
   "warp_events": [
     {
-      "x": 46,
-      "y": 35,
+      "x": 32,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_CASTELIA_BASE",
       "dest_warp_id": "0"
     },
     {
-      "x": 19,
-      "y": 35,
+      "x": 20,
+      "y": 15,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_CASTELIA_TORRE",
       "dest_warp_id": "0"
     },
     {
-      "x": 29,
+      "x": 21,
       "y": 32,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_CASTELIA_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 36,
-      "y": 35,
+      "x": 21,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_CASTELIA_CASA",
       "dest_warp_id": "0"
     },
     {
-      "x": 14,
-      "y": 26,
+      "x": 45,
+      "y": 32,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_CASTELIA_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 26,
-      "y": 36,
+      "x": 46,
+      "y": 15,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_CASTELIA_MART",
       "dest_warp_id": "1"
@@ -146,16 +146,48 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 57,
-      "y": 18,
+      "x": 33,
+      "y": 32,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Unova_Castelia_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 42,
+      "y": 24,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Unova_Castelia_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 38,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Unova_Castelia_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 30,
+      "y": 13,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Unova_Castelia_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 33,
+      "y": 39,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Unova_Castelia_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 40,
-      "y": 28,
+      "x": 6,
+      "y": 20,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Unova_Castelia_EventScript_Sign2"

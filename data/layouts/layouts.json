@@ -9834,14 +9834,14 @@
     {
       "id": "LAYOUT_ORANGE_NAVEL",
       "name": "Orange_Navel_Layout",
-      "width": 60,
-      "height": 40,
+      "width": 24,
+      "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Orange_Navel/border.bin",
       "blockdata_filepath": "data/layouts/Orange_Navel/map.bin",
       "primary_tileset": "gTileset_General_Tropic",
-      "secondary_tileset": "gTileset_Orange3",
+      "secondary_tileset": "gTileset_Orange2",
       "layout_version": "frlg"
     },
     {
@@ -9893,7 +9893,7 @@
       "border_filepath": "data/layouts/Orange_Kumquat/border.bin",
       "blockdata_filepath": "data/layouts/Orange_Kumquat/map.bin",
       "primary_tileset": "gTileset_General_Tropic",
-      "secondary_tileset": "gTileset_Orange2",
+      "secondary_tileset": "gTileset_Orange1",
       "layout_version": "frlg"
     },
     {
@@ -9906,7 +9906,7 @@
       "border_filepath": "data/layouts/Orange_Pinkan/border.bin",
       "blockdata_filepath": "data/layouts/Orange_Pinkan/map.bin",
       "primary_tileset": "gTileset_General_Autumn",
-      "secondary_tileset": "gTileset_Orange1",
+      "secondary_tileset": "gTileset_Orange4",
       "layout_version": "frlg"
     },
     {
@@ -9965,7 +9965,7 @@
       "id": "LAYOUT_ORANGE_KUMQUAT_GYM",
       "name": "Orange_Kumquat_Gym_Layout",
       "width": 11,
-      "height": 19,
+      "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Orange_Kumquat_Gym/border.bin",
@@ -10016,8 +10016,8 @@
     {
       "id": "LAYOUT_SINNOH_JUBILIFE",
       "name": "Sinnoh_Jubilife_Layout",
-      "width": 48,
-      "height": 40,
+      "width": 62,
+      "height": 44,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Sinnoh_Jubilife/border.bin",
@@ -10042,14 +10042,14 @@
     {
       "id": "LAYOUT_SINNOH_OREBURGH",
       "name": "Sinnoh_Oreburgh_Layout",
-      "width": 48,
+      "width": 60,
       "height": 40,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Sinnoh_Oreburgh/border.bin",
       "blockdata_filepath": "data/layouts/Sinnoh_Oreburgh/map.bin",
       "primary_tileset": "gTileset_General_Autumn",
-      "secondary_tileset": "gTileset_Sinnoh1",
+      "secondary_tileset": "gTileset_Sinnoh2",
       "layout_version": "frlg"
     },
     {
@@ -10075,7 +10075,7 @@
       "border_filepath": "data/layouts/Sinnoh_Eterna/border.bin",
       "blockdata_filepath": "data/layouts/Sinnoh_Eterna/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Sinnoh2",
+      "secondary_tileset": "gTileset_Sinnoh3",
       "layout_version": "frlg"
     },
     {
@@ -10094,14 +10094,14 @@
     {
       "id": "LAYOUT_SINNOH_HEARTHOME",
       "name": "Sinnoh_Hearthome_Layout",
-      "width": 60,
+      "width": 48,
       "height": 40,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Sinnoh_Hearthome/border.bin",
       "blockdata_filepath": "data/layouts/Sinnoh_Hearthome/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Sinnoh2",
+      "secondary_tileset": "gTileset_Sinnoh3",
       "layout_version": "frlg"
     },
     {
@@ -10120,14 +10120,14 @@
     {
       "id": "LAYOUT_SINNOH_VEILSTONE",
       "name": "Sinnoh_Veilstone_Layout",
-      "width": 48,
-      "height": 40,
+      "width": 62,
+      "height": 44,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Sinnoh_Veilstone/border.bin",
       "blockdata_filepath": "data/layouts/Sinnoh_Veilstone/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Sinnoh3",
+      "secondary_tileset": "gTileset_Sinnoh1",
       "layout_version": "frlg"
     },
     {
@@ -10153,20 +10153,20 @@
       "border_filepath": "data/layouts/Sinnoh_Pastoria/border.bin",
       "blockdata_filepath": "data/layouts/Sinnoh_Pastoria/map.bin",
       "primary_tileset": "gTileset_General_Moss",
-      "secondary_tileset": "gTileset_Sinnoh2",
+      "secondary_tileset": "gTileset_Sinnoh5",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_SINNOH_ROTA212",
       "name": "Sinnoh_Rota212_Layout",
       "width": 14,
-      "height": 44,
+      "height": 42,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Sinnoh_Rota212/border.bin",
       "blockdata_filepath": "data/layouts/Sinnoh_Rota212/map.bin",
       "primary_tileset": "gTileset_General_Moss",
-      "secondary_tileset": "gTileset_Sinnoh1",
+      "secondary_tileset": "gTileset_Sinnoh5",
       "layout_version": "frlg"
     },
     {
@@ -10192,7 +10192,7 @@
       "border_filepath": "data/layouts/Sinnoh_Canalave/border.bin",
       "blockdata_filepath": "data/layouts/Sinnoh_Canalave/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Sinnoh3",
+      "secondary_tileset": "gTileset_Sinnoh4",
       "layout_version": "frlg"
     },
     {
@@ -10205,7 +10205,7 @@
       "border_filepath": "data/layouts/Sinnoh_Rota216/border.bin",
       "blockdata_filepath": "data/layouts/Sinnoh_Rota216/map.bin",
       "primary_tileset": "gTileset_General_Snow",
-      "secondary_tileset": "gTileset_Sinnoh5",
+      "secondary_tileset": "gTileset_Sinnoh6",
       "layout_version": "frlg"
     },
     {
@@ -10218,7 +10218,7 @@
       "border_filepath": "data/layouts/Sinnoh_Snowpoint/border.bin",
       "blockdata_filepath": "data/layouts/Sinnoh_Snowpoint/map.bin",
       "primary_tileset": "gTileset_General_Snow",
-      "secondary_tileset": "gTileset_Sinnoh5",
+      "secondary_tileset": "gTileset_Sinnoh6",
       "layout_version": "frlg"
     },
     {
@@ -10244,7 +10244,7 @@
       "border_filepath": "data/layouts/Sinnoh_Sunyshore/border.bin",
       "blockdata_filepath": "data/layouts/Sinnoh_Sunyshore/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Sinnoh4",
+      "secondary_tileset": "gTileset_Sinnoh3",
       "layout_version": "frlg"
     },
     {
@@ -10270,7 +10270,7 @@
       "border_filepath": "data/layouts/Sinnoh_Liga/border.bin",
       "blockdata_filepath": "data/layouts/Sinnoh_Liga/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Sinnoh5",
+      "secondary_tileset": "gTileset_Sinnoh7",
       "layout_version": "frlg"
     },
     {
@@ -10303,7 +10303,7 @@
       "id": "LAYOUT_SINNOH_HEARTHOME_GYM",
       "name": "Sinnoh_Hearthome_Gym_Layout",
       "width": 13,
-      "height": 15,
+      "height": 19,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Sinnoh_Hearthome_Gym/border.bin",
@@ -10368,7 +10368,7 @@
       "id": "LAYOUT_SINNOH_SNOWPOINT_GYM",
       "name": "Sinnoh_Snowpoint_Gym_Layout",
       "width": 13,
-      "height": 21,
+      "height": 22,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Sinnoh_Snowpoint_Gym/border.bin",
@@ -10419,7 +10419,7 @@
     {
       "id": "LAYOUT_SINNOH_LIGA_E3",
       "name": "Sinnoh_Liga_E3_Layout",
-      "width": 13,
+      "width": 15,
       "height": 18,
       "border_width": 2,
       "border_height": 2,
@@ -10433,7 +10433,7 @@
       "id": "LAYOUT_SINNOH_LIGA_E4",
       "name": "Sinnoh_Liga_E4_Layout",
       "width": 11,
-      "height": 19,
+      "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Sinnoh_Liga_E4/border.bin",
@@ -10465,7 +10465,7 @@
       "border_filepath": "data/layouts/Unova_Nuvema/border.bin",
       "blockdata_filepath": "data/layouts/Unova_Nuvema/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Unova4",
+      "secondary_tileset": "gTileset_Unova3",
       "layout_version": "frlg"
     },
     {
@@ -10491,13 +10491,13 @@
       "border_filepath": "data/layouts/Unova_Striaton/border.bin",
       "blockdata_filepath": "data/layouts/Unova_Striaton/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Unova1",
+      "secondary_tileset": "gTileset_Unova4",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_UNOVA_ROTA3",
       "name": "Unova_Rota3_Layout",
-      "width": 36,
+      "width": 64,
       "height": 20,
       "border_width": 2,
       "border_height": 2,
@@ -10510,7 +10510,7 @@
     {
       "id": "LAYOUT_UNOVA_NACRENE",
       "name": "Unova_Nacrene_Layout",
-      "width": 48,
+      "width": 60,
       "height": 40,
       "border_width": 2,
       "border_height": 2,
@@ -10556,13 +10556,13 @@
       "border_filepath": "data/layouts/Unova_Rota4/border.bin",
       "blockdata_filepath": "data/layouts/Unova_Rota4/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Unova2",
+      "secondary_tileset": "gTileset_Unova9",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_UNOVA_NIMBASA",
       "name": "Unova_Nimbasa_Layout",
-      "width": 60,
+      "width": 48,
       "height": 40,
       "border_width": 2,
       "border_height": 2,
@@ -10595,7 +10595,7 @@
       "border_filepath": "data/layouts/Unova_Driftveil/border.bin",
       "blockdata_filepath": "data/layouts/Unova_Driftveil/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Unova3",
+      "secondary_tileset": "gTileset_Unova2",
       "layout_version": "frlg"
     },
     {
@@ -10621,7 +10621,7 @@
       "border_filepath": "data/layouts/Unova_Mistralton/border.bin",
       "blockdata_filepath": "data/layouts/Unova_Mistralton/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Unova4",
+      "secondary_tileset": "gTileset_Unova3",
       "layout_version": "frlg"
     },
     {
@@ -10634,7 +10634,7 @@
       "border_filepath": "data/layouts/Unova_Rota7/border.bin",
       "blockdata_filepath": "data/layouts/Unova_Rota7/map.bin",
       "primary_tileset": "gTileset_General_Autumn",
-      "secondary_tileset": "gTileset_Unova2",
+      "secondary_tileset": "gTileset_Unova10",
       "layout_version": "frlg"
     },
     {
@@ -10647,20 +10647,20 @@
       "border_filepath": "data/layouts/Unova_Icirrus/border.bin",
       "blockdata_filepath": "data/layouts/Unova_Icirrus/map.bin",
       "primary_tileset": "gTileset_General_Snow",
-      "secondary_tileset": "gTileset_Unova1",
+      "secondary_tileset": "gTileset_Unova6",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_UNOVA_ROTA8",
       "name": "Unova_Rota8_Layout",
-      "width": 66,
+      "width": 60,
       "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Unova_Rota8/border.bin",
       "blockdata_filepath": "data/layouts/Unova_Rota8/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Unova1",
+      "secondary_tileset": "gTileset_Unova11",
       "layout_version": "frlg"
     },
     {
@@ -10673,7 +10673,7 @@
       "border_filepath": "data/layouts/Unova_Opelucid/border.bin",
       "blockdata_filepath": "data/layouts/Unova_Opelucid/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Unova6",
+      "secondary_tileset": "gTileset_Unova7",
       "layout_version": "frlg"
     },
     {
@@ -10686,7 +10686,7 @@
       "border_filepath": "data/layouts/Unova_Rota9/border.bin",
       "blockdata_filepath": "data/layouts/Unova_Rota9/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Unova2",
+      "secondary_tileset": "gTileset_Unova1",
       "layout_version": "frlg"
     },
     {
@@ -10712,7 +10712,7 @@
       "border_filepath": "data/layouts/Unova_Undella/border.bin",
       "blockdata_filepath": "data/layouts/Unova_Undella/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Unova7",
+      "secondary_tileset": "gTileset_Unova4",
       "layout_version": "frlg"
     },
     {
@@ -10725,27 +10725,27 @@
       "border_filepath": "data/layouts/Unova_Rota10/border.bin",
       "blockdata_filepath": "data/layouts/Unova_Rota10/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Unova2",
+      "secondary_tileset": "gTileset_Unova1",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_UNOVA_LIGA",
       "name": "Unova_Liga_Layout",
-      "width": 48,
-      "height": 40,
+      "width": 24,
+      "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Unova_Liga/border.bin",
       "blockdata_filepath": "data/layouts/Unova_Liga/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Unova5",
+      "secondary_tileset": "gTileset_Unova8",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_UNOVA_STRIATON_GYM",
       "name": "Unova_Striaton_Gym_Layout",
-      "width": 12,
-      "height": 21,
+      "width": 11,
+      "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Unova_Striaton_Gym/border.bin",
@@ -10771,7 +10771,7 @@
       "id": "LAYOUT_UNOVA_CASTELIA_BASE",
       "name": "Unova_Castelia_Base_Layout",
       "width": 13,
-      "height": 21,
+      "height": 22,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Unova_Castelia_Base/border.bin",
@@ -10836,7 +10836,7 @@
       "id": "LAYOUT_UNOVA_ICIRRUS_GYM",
       "name": "Unova_Icirrus_Gym_Layout",
       "width": 13,
-      "height": 21,
+      "height": 22,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Unova_Icirrus_Gym/border.bin",
@@ -10849,7 +10849,7 @@
       "id": "LAYOUT_UNOVA_OPELUCID_GYM",
       "name": "Unova_Opelucid_Gym_Layout",
       "width": 13,
-      "height": 21,
+      "height": 22,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Unova_Opelucid_Gym/border.bin",
@@ -10862,7 +10862,7 @@
       "id": "LAYOUT_UNOVA_LIGA_E1",
       "name": "Unova_Liga_E1_Layout",
       "width": 13,
-      "height": 15,
+      "height": 19,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Unova_Liga_E1/border.bin",
@@ -10888,7 +10888,7 @@
       "id": "LAYOUT_UNOVA_LIGA_E3",
       "name": "Unova_Liga_E3_Layout",
       "width": 11,
-      "height": 19,
+      "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Unova_Liga_E3/border.bin",
@@ -10933,13 +10933,13 @@
       "border_filepath": "data/layouts/Kalos_Aquacorde/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Aquacorde/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Kalos3",
+      "secondary_tileset": "gTileset_Kalos5",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_KALOS_ROTA3",
       "name": "Kalos_Rota3_Layout",
-      "width": 36,
+      "width": 56,
       "height": 20,
       "border_width": 2,
       "border_height": 2,
@@ -10965,7 +10965,7 @@
     {
       "id": "LAYOUT_KALOS_ROTA4",
       "name": "Kalos_Rota4_Layout",
-      "width": 66,
+      "width": 54,
       "height": 20,
       "border_width": 2,
       "border_height": 2,
@@ -10998,7 +10998,7 @@
       "border_filepath": "data/layouts/Kalos_Rota5/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Rota5/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Kalos1",
+      "secondary_tileset": "gTileset_Kalos2",
       "layout_version": "frlg"
     },
     {
@@ -11011,7 +11011,7 @@
       "border_filepath": "data/layouts/Kalos_Cyllage/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Cyllage/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Kalos4",
+      "secondary_tileset": "gTileset_Kalos6",
       "layout_version": "frlg"
     },
     {
@@ -11030,8 +11030,8 @@
     {
       "id": "LAYOUT_KALOS_SHALOUR",
       "name": "Kalos_Shalour_Layout",
-      "width": 24,
-      "height": 20,
+      "width": 48,
+      "height": 40,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Kalos_Shalour/border.bin",
@@ -11056,7 +11056,7 @@
     {
       "id": "LAYOUT_KALOS_COUMARINE",
       "name": "Kalos_Coumarine_Layout",
-      "width": 48,
+      "width": 60,
       "height": 40,
       "border_width": 2,
       "border_height": 2,
@@ -11076,7 +11076,7 @@
       "border_filepath": "data/layouts/Kalos_Rota13/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Rota13/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Kalos2",
+      "secondary_tileset": "gTileset_Kalos9",
       "layout_version": "frlg"
     },
     {
@@ -11089,7 +11089,7 @@
       "border_filepath": "data/layouts/Kalos_Laverre/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Laverre/map.bin",
       "primary_tileset": "gTileset_General_Autumn",
-      "secondary_tileset": "gTileset_Kalos2",
+      "secondary_tileset": "gTileset_Kalos3",
       "layout_version": "frlg"
     },
     {
@@ -11102,7 +11102,7 @@
       "border_filepath": "data/layouts/Kalos_Rota14/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Rota14/map.bin",
       "primary_tileset": "gTileset_General_Moss",
-      "secondary_tileset": "gTileset_Kalos2",
+      "secondary_tileset": "gTileset_Kalos10",
       "layout_version": "frlg"
     },
     {
@@ -11115,14 +11115,14 @@
       "border_filepath": "data/layouts/Kalos_Rota16/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Rota16/map.bin",
       "primary_tileset": "gTileset_General_Autumn",
-      "secondary_tileset": "gTileset_Kalos2",
+      "secondary_tileset": "gTileset_Kalos3",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_KALOS_ANISTAR",
       "name": "Kalos_Anistar_Layout",
-      "width": 60,
-      "height": 40,
+      "width": 62,
+      "height": 44,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Kalos_Anistar/border.bin",
@@ -11141,7 +11141,7 @@
       "border_filepath": "data/layouts/Kalos_Rota18/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Rota18/map.bin",
       "primary_tileset": "gTileset_General_Autumn",
-      "secondary_tileset": "gTileset_Kalos5",
+      "secondary_tileset": "gTileset_Kalos3",
       "layout_version": "frlg"
     },
     {
@@ -11154,7 +11154,7 @@
       "border_filepath": "data/layouts/Kalos_Couriway/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Couriway/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Kalos5",
+      "secondary_tileset": "gTileset_Kalos7",
       "layout_version": "frlg"
     },
     {
@@ -11167,7 +11167,7 @@
       "border_filepath": "data/layouts/Kalos_Rota19/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Rota19/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Kalos2",
+      "secondary_tileset": "gTileset_Kalos1",
       "layout_version": "frlg"
     },
     {
@@ -11180,7 +11180,7 @@
       "border_filepath": "data/layouts/Kalos_Snowbelle/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Snowbelle/map.bin",
       "primary_tileset": "gTileset_General_Snow",
-      "secondary_tileset": "gTileset_Kalos5",
+      "secondary_tileset": "gTileset_Kalos8",
       "layout_version": "frlg"
     },
     {
@@ -11206,7 +11206,7 @@
       "border_filepath": "data/layouts/Kalos_Liga/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Liga/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Kalos6",
+      "secondary_tileset": "gTileset_Kalos2",
       "layout_version": "frlg"
     },
     {
@@ -11290,8 +11290,8 @@
     {
       "id": "LAYOUT_KALOS_LAVERRE_GYM",
       "name": "Kalos_Laverre_Gym_Layout",
-      "width": 12,
-      "height": 21,
+      "width": 11,
+      "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Kalos_Laverre_Gym/border.bin",
@@ -11304,7 +11304,7 @@
       "id": "LAYOUT_KALOS_ANISTAR_GYM",
       "name": "Kalos_Anistar_Gym_Layout",
       "width": 11,
-      "height": 19,
+      "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Kalos_Anistar_Gym/border.bin",
@@ -11329,7 +11329,7 @@
     {
       "id": "LAYOUT_KALOS_LIGA_E1",
       "name": "Kalos_Liga_E1_Layout",
-      "width": 13,
+      "width": 15,
       "height": 18,
       "border_width": 2,
       "border_height": 2,
@@ -11369,7 +11369,7 @@
       "id": "LAYOUT_KALOS_LIGA_E4",
       "name": "Kalos_Liga_E4_Layout",
       "width": 13,
-      "height": 21,
+      "height": 22,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Kalos_Liga_E4/border.bin",
@@ -11401,7 +11401,7 @@
       "border_filepath": "data/layouts/Alola_Iki/border.bin",
       "blockdata_filepath": "data/layouts/Alola_Iki/map.bin",
       "primary_tileset": "gTileset_General_Tropic",
-      "secondary_tileset": "gTileset_Alola1",
+      "secondary_tileset": "gTileset_Alola2",
       "layout_version": "frlg"
     },
     {
@@ -11420,14 +11420,14 @@
     {
       "id": "LAYOUT_ALOLA_HAUOLI",
       "name": "Alola_Hauoli_Layout",
-      "width": 48,
-      "height": 40,
+      "width": 24,
+      "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Alola_Hauoli/border.bin",
       "blockdata_filepath": "data/layouts/Alola_Hauoli/map.bin",
       "primary_tileset": "gTileset_General_Tropic",
-      "secondary_tileset": "gTileset_Alola2",
+      "secondary_tileset": "gTileset_Alola3",
       "layout_version": "frlg"
     },
     {
@@ -11446,14 +11446,14 @@
     {
       "id": "LAYOUT_ALOLA_HEAHEA",
       "name": "Alola_Heahea_Layout",
-      "width": 60,
+      "width": 48,
       "height": 40,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Alola_Heahea/border.bin",
       "blockdata_filepath": "data/layouts/Alola_Heahea/map.bin",
       "primary_tileset": "gTileset_General_Tropic",
-      "secondary_tileset": "gTileset_Alola3",
+      "secondary_tileset": "gTileset_Alola2",
       "layout_version": "frlg"
     },
     {
@@ -11492,7 +11492,7 @@
       "border_filepath": "data/layouts/Alola_Rota8/border.bin",
       "blockdata_filepath": "data/layouts/Alola_Rota8/map.bin",
       "primary_tileset": "gTileset_General_Autumn",
-      "secondary_tileset": "gTileset_Alola1",
+      "secondary_tileset": "gTileset_Alola8",
       "layout_version": "frlg"
     },
     {
@@ -11518,7 +11518,7 @@
       "border_filepath": "data/layouts/Alola_Rota10/border.bin",
       "blockdata_filepath": "data/layouts/Alola_Rota10/map.bin",
       "primary_tileset": "gTileset_General_Tropic",
-      "secondary_tileset": "gTileset_Alola4",
+      "secondary_tileset": "gTileset_Alola1",
       "layout_version": "frlg"
     },
     {
@@ -11544,20 +11544,20 @@
       "border_filepath": "data/layouts/Alola_Rota12/border.bin",
       "blockdata_filepath": "data/layouts/Alola_Rota12/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Alola1",
+      "secondary_tileset": "gTileset_Alola9",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_ALOLA_TAPU",
       "name": "Alola_Tapu_Layout",
-      "width": 24,
+      "width": 48,
       "height": 40,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Alola_Tapu/border.bin",
       "blockdata_filepath": "data/layouts/Alola_Tapu/map.bin",
       "primary_tileset": "gTileset_General_Tropic",
-      "secondary_tileset": "gTileset_Alola2",
+      "secondary_tileset": "gTileset_Alola3",
       "layout_version": "frlg"
     },
     {
@@ -11570,7 +11570,7 @@
       "border_filepath": "data/layouts/Alola_Rota17/border.bin",
       "blockdata_filepath": "data/layouts/Alola_Rota17/map.bin",
       "primary_tileset": "gTileset_General_Moss",
-      "secondary_tileset": "gTileset_Alola1",
+      "secondary_tileset": "gTileset_Alola6",
       "layout_version": "frlg"
     },
     {
@@ -11583,7 +11583,7 @@
       "border_filepath": "data/layouts/Alola_Po/border.bin",
       "blockdata_filepath": "data/layouts/Alola_Po/map.bin",
       "primary_tileset": "gTileset_General_Moss",
-      "secondary_tileset": "gTileset_Alola4",
+      "secondary_tileset": "gTileset_Alola6",
       "layout_version": "frlg"
     },
     {
@@ -11609,7 +11609,7 @@
       "border_filepath": "data/layouts/Alola_Seafolk/border.bin",
       "blockdata_filepath": "data/layouts/Alola_Seafolk/map.bin",
       "primary_tileset": "gTileset_General_Tropic",
-      "secondary_tileset": "gTileset_Alola6",
+      "secondary_tileset": "gTileset_Alola1",
       "layout_version": "frlg"
     },
     {
@@ -11622,7 +11622,7 @@
       "border_filepath": "data/layouts/Alola_Canion/border.bin",
       "blockdata_filepath": "data/layouts/Alola_Canion/map.bin",
       "primary_tileset": "gTileset_General_Autumn",
-      "secondary_tileset": "gTileset_Alola1",
+      "secondary_tileset": "gTileset_Alola8",
       "layout_version": "frlg"
     },
     {
@@ -11635,7 +11635,7 @@
       "border_filepath": "data/layouts/Alola_Lanakila/border.bin",
       "blockdata_filepath": "data/layouts/Alola_Lanakila/map.bin",
       "primary_tileset": "gTileset_General_Snow",
-      "secondary_tileset": "gTileset_Alola4",
+      "secondary_tileset": "gTileset_Alola7",
       "layout_version": "frlg"
     },
     {
@@ -11648,7 +11648,7 @@
       "border_filepath": "data/layouts/Alola_Rota15/border.bin",
       "blockdata_filepath": "data/layouts/Alola_Rota15/map.bin",
       "primary_tileset": "gTileset_General_Snow",
-      "secondary_tileset": "gTileset_Alola1",
+      "secondary_tileset": "gTileset_Alola7",
       "layout_version": "frlg"
     },
     {
@@ -11661,7 +11661,7 @@
       "border_filepath": "data/layouts/Alola_Liga/border.bin",
       "blockdata_filepath": "data/layouts/Alola_Liga/map.bin",
       "primary_tileset": "gTileset_General_Snow",
-      "secondary_tileset": "gTileset_Alola4",
+      "secondary_tileset": "gTileset_Alola7",
       "layout_version": "frlg"
     },
     {
@@ -11733,7 +11733,7 @@
       "id": "LAYOUT_ALOLA_TAPU_GYM",
       "name": "Alola_Tapu_Gym_Layout",
       "width": 13,
-      "height": 15,
+      "height": 19,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Alola_Tapu_Gym/border.bin",
@@ -11759,7 +11759,7 @@
       "id": "LAYOUT_ALOLA_SEAFOLK_GYM",
       "name": "Alola_Seafolk_Gym_Layout",
       "width": 13,
-      "height": 17,
+      "height": 19,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Alola_Seafolk_Gym/border.bin",
@@ -11811,7 +11811,7 @@
       "id": "LAYOUT_ALOLA_LIGA_E3",
       "name": "Alola_Liga_E3_Layout",
       "width": 13,
-      "height": 15,
+      "height": 19,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Alola_Liga_E3/border.bin",
@@ -11869,7 +11869,7 @@
       "border_filepath": "data/layouts/Galar_Rota1/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Rota1/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Galar8",
+      "secondary_tileset": "gTileset_Galar1",
       "layout_version": "frlg"
     },
     {
@@ -11908,7 +11908,7 @@
       "border_filepath": "data/layouts/Galar_Turffield/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Turffield/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Galar3",
+      "secondary_tileset": "gTileset_Galar1",
       "layout_version": "frlg"
     },
     {
@@ -11921,7 +11921,7 @@
       "border_filepath": "data/layouts/Galar_Rota5/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Rota5/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Galar1",
+      "secondary_tileset": "gTileset_Galar4",
       "layout_version": "frlg"
     },
     {
@@ -11960,7 +11960,7 @@
       "border_filepath": "data/layouts/Galar_Hammerlocke/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Hammerlocke/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Galar2",
+      "secondary_tileset": "gTileset_Galar1",
       "layout_version": "frlg"
     },
     {
@@ -11973,7 +11973,7 @@
       "border_filepath": "data/layouts/Galar_Rota6/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Rota6/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Galar1",
+      "secondary_tileset": "gTileset_Galar7",
       "layout_version": "frlg"
     },
     {
@@ -11986,7 +11986,7 @@
       "border_filepath": "data/layouts/Galar_Stow/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Stow/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Galar6",
+      "secondary_tileset": "gTileset_Galar7",
       "layout_version": "frlg"
     },
     {
@@ -11999,7 +11999,7 @@
       "border_filepath": "data/layouts/Galar_Bosque/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Bosque/map.bin",
       "primary_tileset": "gTileset_General_Moss",
-      "secondary_tileset": "gTileset_Galar1",
+      "secondary_tileset": "gTileset_Galar3",
       "layout_version": "frlg"
     },
     {
@@ -12012,20 +12012,20 @@
       "border_filepath": "data/layouts/Galar_Ballonlea/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Ballonlea/map.bin",
       "primary_tileset": "gTileset_General_Moss",
-      "secondary_tileset": "gTileset_Galar3",
+      "secondary_tileset": "gTileset_Galar8",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_GALAR_ROTA8",
       "name": "Galar_Rota8_Layout",
-      "width": 62,
+      "width": 48,
       "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Galar_Rota8/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Rota8/map.bin",
       "primary_tileset": "gTileset_General_Snow",
-      "secondary_tileset": "gTileset_Galar1",
+      "secondary_tileset": "gTileset_Galar2",
       "layout_version": "frlg"
     },
     {
@@ -12038,7 +12038,7 @@
       "border_filepath": "data/layouts/Galar_Circhester/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Circhester/map.bin",
       "primary_tileset": "gTileset_General_Snow",
-      "secondary_tileset": "gTileset_Galar3",
+      "secondary_tileset": "gTileset_Galar2",
       "layout_version": "frlg"
     },
     {
@@ -12051,7 +12051,7 @@
       "border_filepath": "data/layouts/Galar_Rota9/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Rota9/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Galar1",
+      "secondary_tileset": "gTileset_Galar4",
       "layout_version": "frlg"
     },
     {
@@ -12064,7 +12064,7 @@
       "border_filepath": "data/layouts/Galar_Spikemuth/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Spikemuth/map.bin",
       "primary_tileset": "gTileset_General_Moss",
-      "secondary_tileset": "gTileset_Galar4",
+      "secondary_tileset": "gTileset_Galar3",
       "layout_version": "frlg"
     },
     {
@@ -12077,7 +12077,7 @@
       "border_filepath": "data/layouts/Galar_Rota10/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Rota10/map.bin",
       "primary_tileset": "gTileset_General_Snow",
-      "secondary_tileset": "gTileset_Galar8",
+      "secondary_tileset": "gTileset_Galar2",
       "layout_version": "frlg"
     },
     {
@@ -12090,13 +12090,13 @@
       "border_filepath": "data/layouts/Galar_Wyndon/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Wyndon/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Galar7",
+      "secondary_tileset": "gTileset_Galar4",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_GALAR_MOTOSTOKE_GYM",
       "name": "Galar_Motostoke_Gym_Layout",
-      "width": 13,
+      "width": 15,
       "height": 18,
       "border_width": 2,
       "border_height": 2,
@@ -12136,7 +12136,7 @@
       "id": "LAYOUT_GALAR_HAMMERLOCKE_GYM",
       "name": "Galar_Hammerlocke_Gym_Layout",
       "width": 13,
-      "height": 21,
+      "height": 22,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Galar_Hammerlocke_Gym/border.bin",
@@ -12161,8 +12161,8 @@
     {
       "id": "LAYOUT_GALAR_BALLONLEA_GYM",
       "name": "Galar_Ballonlea_Gym_Layout",
-      "width": 12,
-      "height": 21,
+      "width": 11,
+      "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Galar_Ballonlea_Gym/border.bin",
@@ -12226,8 +12226,8 @@
     {
       "id": "LAYOUT_GALAR_WYNDON_E2",
       "name": "Galar_Wyndon_E2_Layout",
-      "width": 12,
-      "height": 21,
+      "width": 11,
+      "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Galar_Wyndon_E2/border.bin",
@@ -12311,7 +12311,7 @@
       "border_filepath": "data/layouts/Paldea_Sul2/border.bin",
       "blockdata_filepath": "data/layouts/Paldea_Sul2/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Paldea1",
+      "secondary_tileset": "gTileset_Paldea2",
       "layout_version": "frlg"
     },
     {
@@ -12324,7 +12324,7 @@
       "border_filepath": "data/layouts/Paldea_Cortondo/border.bin",
       "blockdata_filepath": "data/layouts/Paldea_Cortondo/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Paldea3",
+      "secondary_tileset": "gTileset_Paldea1",
       "layout_version": "frlg"
     },
     {
@@ -12363,7 +12363,7 @@
       "border_filepath": "data/layouts/Paldea_Leste1/border.bin",
       "blockdata_filepath": "data/layouts/Paldea_Leste1/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Paldea1",
+      "secondary_tileset": "gTileset_Paldea2",
       "layout_version": "frlg"
     },
     {
@@ -12376,13 +12376,13 @@
       "border_filepath": "data/layouts/Paldea_Levincia/border.bin",
       "blockdata_filepath": "data/layouts/Paldea_Levincia/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Paldea4",
+      "secondary_tileset": "gTileset_Paldea3",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_PALDEA_OESTE1",
       "name": "Paldea_Oeste1_Layout",
-      "width": 66,
+      "width": 42,
       "height": 20,
       "border_width": 2,
       "border_height": 2,
@@ -12402,7 +12402,7 @@
       "border_filepath": "data/layouts/Paldea_Cascarrafa/border.bin",
       "blockdata_filepath": "data/layouts/Paldea_Cascarrafa/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Paldea3",
+      "secondary_tileset": "gTileset_Paldea4",
       "layout_version": "frlg"
     },
     {
@@ -12428,7 +12428,7 @@
       "border_filepath": "data/layouts/Paldea_Porto/border.bin",
       "blockdata_filepath": "data/layouts/Paldea_Porto/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Paldea5",
+      "secondary_tileset": "gTileset_Paldea4",
       "layout_version": "frlg"
     },
     {
@@ -12441,20 +12441,20 @@
       "border_filepath": "data/layouts/Paldea_Oeste3/border.bin",
       "blockdata_filepath": "data/layouts/Paldea_Oeste3/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Paldea1",
+      "secondary_tileset": "gTileset_Paldea2",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_PALDEA_MEDALI",
       "name": "Paldea_Medali_Layout",
-      "width": 24,
+      "width": 48,
       "height": 40,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Paldea_Medali/border.bin",
       "blockdata_filepath": "data/layouts/Paldea_Medali/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Paldea3",
+      "secondary_tileset": "gTileset_Paldea1",
       "layout_version": "frlg"
     },
     {
@@ -12480,7 +12480,7 @@
       "border_filepath": "data/layouts/Paldea_Montenevera/border.bin",
       "blockdata_filepath": "data/layouts/Paldea_Montenevera/map.bin",
       "primary_tileset": "gTileset_General_Snow",
-      "secondary_tileset": "gTileset_Paldea6",
+      "secondary_tileset": "gTileset_Paldea5",
       "layout_version": "frlg"
     },
     {
@@ -12493,14 +12493,14 @@
       "border_filepath": "data/layouts/Paldea_Sul6/border.bin",
       "blockdata_filepath": "data/layouts/Paldea_Sul6/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Paldea1",
+      "secondary_tileset": "gTileset_Paldea2",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_PALDEA_ALFORNADA",
       "name": "Paldea_Alfornada_Layout",
-      "width": 24,
-      "height": 20,
+      "width": 48,
+      "height": 40,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Paldea_Alfornada/border.bin",
@@ -12519,7 +12519,7 @@
       "border_filepath": "data/layouts/Paldea_Cratera/border.bin",
       "blockdata_filepath": "data/layouts/Paldea_Cratera/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Paldea2",
+      "secondary_tileset": "gTileset_Paldea7",
       "layout_version": "frlg"
     },
     {
@@ -12539,7 +12539,7 @@
       "id": "LAYOUT_PALDEA_MESAGOZA_GYM",
       "name": "Paldea_Mesagoza_Gym_Layout",
       "width": 13,
-      "height": 21,
+      "height": 22,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Paldea_Mesagoza_Gym/border.bin",
@@ -12551,8 +12551,8 @@
     {
       "id": "LAYOUT_PALDEA_CORTONDO_GYM",
       "name": "Paldea_Cortondo_Gym_Layout",
-      "width": 12,
-      "height": 21,
+      "width": 11,
+      "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Paldea_Cortondo_Gym/border.bin",
@@ -12630,7 +12630,7 @@
       "id": "LAYOUT_PALDEA_MONTENEVERA_GYM",
       "name": "Paldea_Montenevera_Gym_Layout",
       "width": 13,
-      "height": 15,
+      "height": 19,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Paldea_Montenevera_Gym/border.bin",
@@ -12643,7 +12643,7 @@
       "id": "LAYOUT_PALDEA_ALFORNADA_GYM",
       "name": "Paldea_Alfornada_Gym_Layout",
       "width": 11,
-      "height": 19,
+      "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Paldea_Alfornada_Gym/border.bin",
@@ -12695,7 +12695,7 @@
       "id": "LAYOUT_PALDEA_LIGA_E4",
       "name": "Paldea_Liga_E4_Layout",
       "width": 13,
-      "height": 21,
+      "height": 22,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Paldea_Liga_E4/border.bin",
@@ -12740,7 +12740,7 @@
       "border_filepath": "data/layouts/Hisui_Campos1/border.bin",
       "blockdata_filepath": "data/layouts/Hisui_Campos1/map.bin",
       "primary_tileset": "gTileset_General_Autumn",
-      "secondary_tileset": "gTileset_Hisui2",
+      "secondary_tileset": "gTileset_Hisui1",
       "layout_version": "frlg"
     },
     {
@@ -12753,7 +12753,7 @@
       "border_filepath": "data/layouts/Hisui_Coracao/border.bin",
       "blockdata_filepath": "data/layouts/Hisui_Coracao/map.bin",
       "primary_tileset": "gTileset_General_Autumn",
-      "secondary_tileset": "gTileset_Hisui3",
+      "secondary_tileset": "gTileset_Hisui1",
       "layout_version": "frlg"
     },
     {
@@ -12779,7 +12779,7 @@
       "border_filepath": "data/layouts/Hisui_Grande/border.bin",
       "blockdata_filepath": "data/layouts/Hisui_Grande/map.bin",
       "primary_tileset": "gTileset_General_Autumn",
-      "secondary_tileset": "gTileset_Hisui3",
+      "secondary_tileset": "gTileset_Hisui1",
       "layout_version": "frlg"
     },
     {
@@ -12792,7 +12792,7 @@
       "border_filepath": "data/layouts/Hisui_Charco1/border.bin",
       "blockdata_filepath": "data/layouts/Hisui_Charco1/map.bin",
       "primary_tileset": "gTileset_General_Moss",
-      "secondary_tileset": "gTileset_Hisui1",
+      "secondary_tileset": "gTileset_Hisui3",
       "layout_version": "frlg"
     },
     {
@@ -12818,20 +12818,20 @@
       "border_filepath": "data/layouts/Hisui_Charco2/border.bin",
       "blockdata_filepath": "data/layouts/Hisui_Charco2/map.bin",
       "primary_tileset": "gTileset_General_Moss",
-      "secondary_tileset": "gTileset_Hisui1",
+      "secondary_tileset": "gTileset_Hisui3",
       "layout_version": "frlg"
     },
     {
       "id": "LAYOUT_HISUI_LAGO",
       "name": "Hisui_Lago_Layout",
-      "width": 24,
-      "height": 20,
+      "width": 62,
+      "height": 44,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Hisui_Lago/border.bin",
       "blockdata_filepath": "data/layouts/Hisui_Lago/map.bin",
       "primary_tileset": "gTileset_General_Autumn",
-      "secondary_tileset": "gTileset_Hisui1",
+      "secondary_tileset": "gTileset_Hisui4",
       "layout_version": "frlg"
     },
     {
@@ -12850,7 +12850,7 @@
     {
       "id": "LAYOUT_HISUI_CELESTICA",
       "name": "Hisui_Celestica_Layout",
-      "width": 48,
+      "width": 60,
       "height": 40,
       "border_width": 2,
       "border_height": 2,
@@ -12863,14 +12863,14 @@
     {
       "id": "LAYOUT_HISUI_COSTA1",
       "name": "Hisui_Costa1_Layout",
-      "width": 24,
-      "height": 36,
+      "width": 61,
+      "height": 20,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Hisui_Costa1/border.bin",
       "blockdata_filepath": "data/layouts/Hisui_Costa1/map.bin",
       "primary_tileset": "gTileset_General_Autumn",
-      "secondary_tileset": "gTileset_Hisui2",
+      "secondary_tileset": "gTileset_Hisui1",
       "layout_version": "frlg"
     },
     {
@@ -12883,7 +12883,7 @@
       "border_filepath": "data/layouts/Hisui_Ginkgo/border.bin",
       "blockdata_filepath": "data/layouts/Hisui_Ginkgo/map.bin",
       "primary_tileset": "gTileset_General_Autumn",
-      "secondary_tileset": "gTileset_Hisui4",
+      "secondary_tileset": "gTileset_Hisui5",
       "layout_version": "frlg"
     },
     {
@@ -12896,7 +12896,7 @@
       "border_filepath": "data/layouts/Hisui_Gelo1/border.bin",
       "blockdata_filepath": "data/layouts/Hisui_Gelo1/map.bin",
       "primary_tileset": "gTileset_General_Snow",
-      "secondary_tileset": "gTileset_Hisui1",
+      "secondary_tileset": "gTileset_Hisui6",
       "layout_version": "frlg"
     },
     {
@@ -12909,7 +12909,7 @@
       "border_filepath": "data/layouts/Hisui_Neve/border.bin",
       "blockdata_filepath": "data/layouts/Hisui_Neve/map.bin",
       "primary_tileset": "gTileset_General_Snow",
-      "secondary_tileset": "gTileset_Hisui5",
+      "secondary_tileset": "gTileset_Hisui6",
       "layout_version": "frlg"
     },
     {
@@ -12968,7 +12968,7 @@
       "id": "LAYOUT_HISUI_GRANDE_GYM",
       "name": "Hisui_Grande_Gym_Layout",
       "width": 13,
-      "height": 17,
+      "height": 19,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Hisui_Grande_Gym/border.bin",
@@ -13032,7 +13032,7 @@
     {
       "id": "LAYOUT_HISUI_GINKGO_GYM",
       "name": "Hisui_Ginkgo_Gym_Layout",
-      "width": 13,
+      "width": 15,
       "height": 18,
       "border_width": 2,
       "border_height": 2,
@@ -13046,7 +13046,7 @@
       "id": "LAYOUT_HISUI_NEVE_GYM",
       "name": "Hisui_Neve_Gym_Layout",
       "width": 13,
-      "height": 21,
+      "height": 22,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Hisui_Neve_Gym/border.bin",
@@ -13072,7 +13072,7 @@
       "id": "LAYOUT_HISUI_TEMPLO_E2",
       "name": "Hisui_Templo_E2_Layout",
       "width": 13,
-      "height": 21,
+      "height": 22,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Hisui_Templo_E2/border.bin",
@@ -13098,7 +13098,7 @@
       "id": "LAYOUT_HISUI_TEMPLO_E4",
       "name": "Hisui_Templo_E4_Layout",
       "width": 13,
-      "height": 15,
+      "height": 19,
       "border_width": 2,
       "border_height": 2,
       "border_filepath": "data/layouts/Hisui_Templo_E4/border.bin",

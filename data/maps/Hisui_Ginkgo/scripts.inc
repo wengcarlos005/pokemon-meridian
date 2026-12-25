@@ -1,10 +1,6 @@
 Hisui_Ginkgo_MapScripts::
 	.byte 0
 
-Hisui_Ginkgo_EventScript_Locked::
-	msgbox Regions_Text_Locked, MSGBOX_SIGN
-	end
-
 Hisui_Ginkgo_EventScript_Sign1::
 	msgbox Hisui_Ginkgo_EventScript_Sign1_Text, MSGBOX_SIGN
 	end

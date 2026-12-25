@@ -10,7 +10,7 @@ Unova_Liga_E2_EventScript_Master::
 	setflag FLAG_UNOVA_BEAT_E2
 	msgbox Unova_Liga_E2_EventScript_Master_After, MSGBOX_DEFAULT
 	closemessage
-	warp MAP_UNOVA_LIGA_E3, 5, 17
+	warp MAP_UNOVA_LIGA_E3, 5, 18
 	waitstate
 	release
 	end

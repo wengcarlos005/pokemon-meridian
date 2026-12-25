@@ -1,10 +1,6 @@
 Alola_Po_MapScripts::
 	.byte 0
 
-Alola_Po_EventScript_Locked::
-	msgbox Regions_Text_Locked, MSGBOX_SIGN
-	end
-
 Alola_Po_EventScript_Sign1::
 	msgbox Alola_Po_EventScript_Sign1_Text, MSGBOX_SIGN
 	end

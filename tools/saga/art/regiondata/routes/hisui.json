@@ -27,13 +27,6 @@
 "r24'"
 ]
 ],
-"hisui.Costa1": [
-"EW",
-[
-"r23b",
-"r14"
-]
-],
 "hisui.Coronet2": [
 "NS",
 [
@@ -80,13 +73,13 @@
 "hisui.Lago": [
 "N",
 [
-"celadon"
+"saffron"
 ]
 ],
 "hisui.Celestica": [
 "ENSW",
 [
-"pewter"
+"celadon'"
 ]
 ],
 "hisui.Ginkgo": [
@@ -105,6 +98,12 @@
 "S",
 [
 "pewter'"
+]
+],
+"hisui.Costa1": [
+"EW",
+[
+"r4'"
 ]
 ]
 }

@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_SINNOH_ROTA214",
-      "offset": 4,
+      "offset": 12,
       "direction": "up"
     },
     {
       "map": "MAP_SINNOH_ROTA212",
-      "offset": -14,
+      "offset": -2,
       "direction": "left"
     },
     {
@@ -63,8 +63,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FAT_MAN_FRLG",
-      "x": 22,
-      "y": 13,
+      "x": 24,
+      "y": 31,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -77,8 +77,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_CAMPER_FRLG",
-      "x": 24,
-      "y": 30,
+      "x": 27,
+      "y": 31,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -91,8 +91,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(CROAGUNK)",
-      "x": 37,
-      "y": 24,
+      "x": 38,
+      "y": 15,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -105,28 +105,28 @@
   ],
   "warp_events": [
     {
-      "x": 15,
-      "y": 16,
+      "x": 17,
+      "y": 21,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_PASTORIA_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 11,
-      "y": 30,
+      "x": 25,
+      "y": 19,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_PASTORIA_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 17,
-      "y": 25,
+      "x": 18,
+      "y": 28,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_PASTORIA_MART",
       "dest_warp_id": "1"
     },
     {
-      "x": 34,
+      "x": 35,
       "y": 11,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_PASTORIA_CASA",
@@ -137,16 +137,40 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 38,
-      "y": 20,
+      "x": 15,
+      "y": 11,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Sinnoh_Pastoria_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 33,
+      "y": 28,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Sinnoh_Pastoria_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 28,
+      "y": 11,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Sinnoh_Pastoria_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 36,
+      "y": 24,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Sinnoh_Pastoria_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 21,
-      "y": 28,
+      "x": 24,
+      "y": 4,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Sinnoh_Pastoria_EventScript_Sign2"

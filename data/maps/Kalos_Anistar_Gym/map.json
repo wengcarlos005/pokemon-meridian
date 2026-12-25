@@ -19,8 +19,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_HEX_MANIAC",
-      "x": 8,
-      "y": 13,
+      "x": 7,
+      "y": 14,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
@@ -34,7 +34,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_PSYCHIC_M",
       "x": 2,
-      "y": 8,
+      "y": 9,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
@@ -62,21 +62,21 @@
   "warp_events": [
     {
       "x": 5,
-      "y": 18,
+      "y": 19,
       "elevation": 3,
       "dest_map": "MAP_KALOS_ANISTAR",
       "dest_warp_id": "1"
     },
     {
       "x": 4,
-      "y": 18,
+      "y": 19,
       "elevation": 3,
       "dest_map": "MAP_KALOS_ANISTAR",
       "dest_warp_id": "1"
     },
     {
       "x": 6,
-      "y": 18,
+      "y": 19,
       "elevation": 3,
       "dest_map": "MAP_KALOS_ANISTAR",
       "dest_warp_id": "1"

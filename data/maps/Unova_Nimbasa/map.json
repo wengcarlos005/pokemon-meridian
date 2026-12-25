@@ -17,17 +17,17 @@
   "connections": [
     {
       "map": "MAP_UNOVA_ROTA4",
-      "offset": 20,
+      "offset": 4,
       "direction": "down"
     },
     {
       "map": "MAP_UNOVA_ROTA5",
-      "offset": 4,
+      "offset": 12,
       "direction": "left"
     },
     {
       "map": "MAP_UNOVA_ROTA9",
-      "offset": 18,
+      "offset": 8,
       "direction": "up"
     }
   ],
@@ -36,7 +36,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
       "x": 1,
-      "y": 12,
+      "y": 20,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
@@ -50,7 +50,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
       "x": 1,
-      "y": 13,
+      "y": 21,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
@@ -63,7 +63,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 30,
+      "x": 22,
       "y": 1,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -77,7 +77,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 31,
+      "x": 23,
       "y": 1,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -91,8 +91,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_TWIN",
-      "x": 21,
-      "y": 11,
+      "x": 18,
+      "y": 28,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -105,8 +105,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_RUNNING_TRIATHLETE_M",
-      "x": 36,
-      "y": 30,
+      "x": 34,
+      "y": 18,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -119,8 +119,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(EMOLGA)",
-      "x": 29,
-      "y": 9,
+      "x": 22,
+      "y": 24,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -133,36 +133,36 @@
   ],
   "warp_events": [
     {
-      "x": 49,
-      "y": 32,
+      "x": 30,
+      "y": 21,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_NIMBASA_ESTADIO",
       "dest_warp_id": "0"
     },
     {
-      "x": 41,
-      "y": 30,
+      "x": 12,
+      "y": 11,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_NIMBASA_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 24,
-      "y": 20,
+      "x": 23,
+      "y": 19,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_NIMBASA_MUSICAL",
       "dest_warp_id": "0"
     },
     {
-      "x": 14,
-      "y": 21,
+      "x": 13,
+      "y": 28,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_NIMBASA_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 27,
-      "y": 10,
+      "x": 34,
+      "y": 28,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_NIMBASA_MART",
       "dest_warp_id": "1"
@@ -172,7 +172,7 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 29,
+      "x": 24,
       "y": 4,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -180,8 +180,8 @@
     },
     {
       "type": "sign",
-      "x": 34,
-      "y": 18,
+      "x": 26,
+      "y": 21,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Unova_Nimbasa_EventScript_Sign2"

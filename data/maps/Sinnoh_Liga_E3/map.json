@@ -19,7 +19,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MAN_3",
-      "x": 6,
+      "x": 7,
       "y": 3,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -33,14 +33,14 @@
   ],
   "warp_events": [
     {
-      "x": 6,
+      "x": 7,
       "y": 17,
       "elevation": 3,
       "dest_map": "MAP_SINNOH_LIGA",
       "dest_warp_id": "0"
     },
     {
-      "x": 7,
+      "x": 8,
       "y": 17,
       "elevation": 3,
       "dest_map": "MAP_SINNOH_LIGA",

@@ -63,8 +63,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 45,
-      "y": 23,
+      "x": 33,
+      "y": 18,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -77,8 +77,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_GIRL_3",
-      "x": 40,
-      "y": 10,
+      "x": 30,
+      "y": 7,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -92,7 +92,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(ROLYCOLY)",
       "x": 27,
-      "y": 37,
+      "y": 4,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -105,36 +105,36 @@
   ],
   "warp_events": [
     {
-      "x": 38,
-      "y": 32,
+      "x": 29,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_GALAR_MOTOSTOKE_OFICINA",
       "dest_warp_id": "0"
     },
     {
-      "x": 14,
-      "y": 32,
+      "x": 19,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_GALAR_MOTOSTOKE_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 47,
+      "x": 35,
       "y": 32,
       "elevation": 0,
       "dest_map": "MAP_GALAR_MOTOSTOKE_HOTEL",
       "dest_warp_id": "0"
     },
     {
-      "x": 20,
-      "y": 32,
+      "x": 38,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_GALAR_MOTOSTOKE_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 28,
-      "y": 32,
+      "x": 22,
+      "y": 15,
       "elevation": 0,
       "dest_map": "MAP_GALAR_MOTOSTOKE_MART",
       "dest_warp_id": "1"
@@ -144,16 +144,32 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 27,
-      "y": 4,
+      "x": 29,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Galar_Motostoke_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 18,
+      "y": 32,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Galar_Motostoke_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 50,
+      "y": 20,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Galar_Motostoke_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 33,
-      "y": 9,
+      "x": 56,
+      "y": 20,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Galar_Motostoke_EventScript_Sign2"

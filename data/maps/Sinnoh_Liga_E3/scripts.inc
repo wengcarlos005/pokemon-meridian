@@ -10,7 +10,7 @@ Sinnoh_Liga_E3_EventScript_Master::
 	setflag FLAG_SINNOH_BEAT_E3
 	msgbox Sinnoh_Liga_E3_EventScript_Master_After, MSGBOX_DEFAULT
 	closemessage
-	warp MAP_SINNOH_LIGA_E4, 5, 17
+	warp MAP_SINNOH_LIGA_E4, 5, 18
 	waitstate
 	release
 	end

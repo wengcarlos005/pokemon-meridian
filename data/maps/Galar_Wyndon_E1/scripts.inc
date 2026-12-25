@@ -12,7 +12,7 @@ Galar_Wyndon_E1_EventScript_Master::
 	setflag FLAG_GALAR_BEAT_E1
 	msgbox Galar_Wyndon_E1_EventScript_Master_After, MSGBOX_DEFAULT
 	closemessage
-	warp MAP_GALAR_WYNDON_E2, 5, 19
+	warp MAP_GALAR_WYNDON_E2, 5, 18
 	waitstate
 	release
 	end

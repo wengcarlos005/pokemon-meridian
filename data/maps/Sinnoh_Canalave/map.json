@@ -25,8 +25,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
-      "x": 26,
-      "y": 10,
+      "x": 28,
+      "y": 17,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -39,8 +39,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1",
-      "x": 32,
-      "y": 20,
+      "x": 35,
+      "y": 17,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -54,7 +54,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(PRINPLUP)",
       "x": 23,
-      "y": 7,
+      "y": 17,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -74,29 +74,29 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 32,
-      "y": 6,
+      "x": 19,
+      "y": 17,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_CANALAVE_BIBLIOTECA",
       "dest_warp_id": "0"
     },
     {
       "x": 20,
-      "y": 7,
+      "y": 8,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_CANALAVE_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 27,
-      "y": 6,
+      "x": 18,
+      "y": 23,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_CANALAVE_CASA",
       "dest_warp_id": "0"
     },
     {
-      "x": 34,
-      "y": 17,
+      "x": 28,
+      "y": 8,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_CANALAVE_MART",
       "dest_warp_id": "1"
@@ -106,24 +106,16 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 36,
-      "y": 6,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Sinnoh_Canalave_EventScript_Locked"
-    },
-    {
-      "type": "sign",
       "x": 37,
-      "y": 20,
+      "y": 22,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Sinnoh_Canalave_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 37,
-      "y": 17,
+      "x": 28,
+      "y": 24,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Sinnoh_Canalave_EventScript_Sign2"

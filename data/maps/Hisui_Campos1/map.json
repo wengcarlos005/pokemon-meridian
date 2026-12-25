@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_HISUI_JUBILEU",
-      "offset": -10,
+      "offset": -12,
       "direction": "down"
     },
     {
       "map": "MAP_HISUI_CORACAO",
-      "offset": -12,
+      "offset": -6,
       "direction": "up"
     }
   ],
@@ -44,10 +44,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_CAMPER_FRLG",
-      "x": 15,
-      "y": 24,
+      "x": 12,
+      "y": 25,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NORMAL",
@@ -58,8 +58,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_PICNICKER_FRLG",
-      "x": 14,
-      "y": 36,
+      "x": 13,
+      "y": 37,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
@@ -72,10 +72,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
-      "x": 13,
-      "y": 49,
+      "x": 16,
+      "y": 50,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NORMAL",

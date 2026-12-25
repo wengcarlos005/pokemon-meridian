@@ -17,7 +17,7 @@
   "connections": [
     {
       "map": "MAP_PALDEA_MEDALI",
-      "offset": 4,
+      "offset": -8,
       "direction": "down"
     },
     {
@@ -131,8 +131,8 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 9,
-      "y": 4,
+      "x": 11,
+      "y": 14,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Paldea_Glaseado_EventScript_Sign1"

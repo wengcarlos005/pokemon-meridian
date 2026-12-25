@@ -25,8 +25,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
-      "x": 12,
-      "y": 7,
+      "x": 9,
+      "y": 4,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -39,7 +39,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
-      "x": 17,
+      "x": 16,
       "y": 7,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -74,7 +74,7 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 3,
+      "x": 12,
       "y": 4,
       "elevation": 0,
       "dest_map": "MAP_PALDEA_PORTO_CENTER",
@@ -82,13 +82,13 @@
     },
     {
       "x": 12,
-      "y": 11,
+      "y": 10,
       "elevation": 0,
       "dest_map": "MAP_PALDEA_PORTO_BASE",
       "dest_warp_id": "0"
     },
     {
-      "x": 10,
+      "x": 5,
       "y": 4,
       "elevation": 0,
       "dest_map": "MAP_PALDEA_PORTO_MART",
@@ -99,7 +99,7 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 17,
+      "x": 16,
       "y": 10,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",

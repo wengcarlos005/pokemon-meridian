@@ -15,9 +15,12 @@ class Hall(Map):
         for (x0, y0, x1, y1, *other), places in stamps:
             o = source(other[0]) if other else s; assert (o.primary, o.secondary) == (s.primary, s.secondary)
             for x, y in places: v[y:y+y1-y0+1, x:x+x1-x0+1] = o.block[y0:y1+1, x0:x1+1]
-        self.id, self.col, self.el = v & 1023, v >> 10 & 3, v >> 12; self.rows = ['.'*self.w]*self.h
+        self.id, self.col, self.el = v & 1023, v >> 10 & 3, v >> 12; self.rows = ['.'*self.w]*self.h; self.wet()
         self.spots = {k: p for k, p in zip('L12', (L, t1, t2)) if p}; self.door = door; self.exits = [door]+[e for e in exits or () if e != door]  # the first is where the town door leads: the middle of the mat
         self.col[door[1], door[0]] = 0; self.el[door[1], door[0]] = 3
+    def wet(self):
+        """Water is only for swimmers."""
+        beh = {int(n): self.src.art(int(n))[1] & 0x1FF for n in np.unique(self.id)}; self.rows = [''.join('w' if self.el[y, x] == 1 and beh[int(self.id[y, x])] in range(0x10, 0x18) else '.' for x in range(self.w)) for y in range(self.h)]
     def preview(self, path, scale=1):
         from PIL import Image
         o = np.zeros((self.h*16, self.w*16, 3), 'uint8')

@@ -73,7 +73,7 @@ Unova_EventScript_Crowned::
 	special HealPlayerParty
 	fadescreen FADE_TO_WHITE
 	delay 60
-	warp MAP_UNOVA_NUVEMA, 33, 26
+	warp MAP_UNOVA_NUVEMA, 34, 26
 	waitstate
 	release
 	end

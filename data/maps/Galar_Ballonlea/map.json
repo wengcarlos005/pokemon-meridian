@@ -17,7 +17,7 @@
   "connections": [
     {
       "map": "MAP_GALAR_BOSQUE",
-      "offset": 12,
+      "offset": 4,
       "direction": "down"
     }
   ],
@@ -25,8 +25,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL_FRLG",
-      "x": 38,
-      "y": 16,
+      "x": 28,
+      "y": 26,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -39,8 +39,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ARTIST",
-      "x": 32,
-      "y": 35,
+      "x": 28,
+      "y": 13,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -53,8 +53,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(PONYTA_GALAR)",
-      "x": 41,
-      "y": 18,
+      "x": 28,
+      "y": 31,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -74,8 +74,8 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 13,
-      "y": 28,
+      "x": 22,
+      "y": 19,
       "elevation": 0,
       "dest_map": "MAP_GALAR_BALLONLEA_CENTER",
       "dest_warp_id": "1"
@@ -88,8 +88,8 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 40,
-      "y": 10,
+      "x": 23,
+      "y": 28,
       "elevation": 0,
       "dest_map": "MAP_GALAR_BALLONLEA_MART",
       "dest_warp_id": "1"
@@ -99,15 +99,15 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 19,
-      "y": 19,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Galar_Ballonlea_EventScript_Locked"
-    },
-    {
-      "type": "sign",
       "x": 32,
+      "y": 28,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Galar_Ballonlea_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 10,
       "y": 11,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -115,8 +115,8 @@
     },
     {
       "type": "sign",
-      "x": 9,
-      "y": 11,
+      "x": 13,
+      "y": 28,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Galar_Ballonlea_EventScript_Locked"
@@ -131,8 +131,8 @@
     },
     {
       "type": "sign",
-      "x": 18,
-      "y": 34,
+      "x": 24,
+      "y": 11,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Galar_Ballonlea_EventScript_Sign2"

@@ -1,6 +1,10 @@
 Unova_Castelia_MapScripts::
 	.byte 0
 
+Unova_Castelia_EventScript_Locked::
+	msgbox Regions_Text_Locked, MSGBOX_SIGN
+	end
+
 Unova_Castelia_EventScript_Sign1::
 	msgbox Unova_Castelia_EventScript_Sign1_Text, MSGBOX_SIGN
 	end

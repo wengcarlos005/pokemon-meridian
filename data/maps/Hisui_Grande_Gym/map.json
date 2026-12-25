@@ -20,7 +20,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_CAMPER_FRLG",
       "x": 9,
-      "y": 12,
+      "y": 14,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
@@ -62,7 +62,7 @@
   "warp_events": [
     {
       "x": 6,
-      "y": 16,
+      "y": 18,
       "elevation": 3,
       "dest_map": "MAP_HISUI_GRANDE",
       "dest_warp_id": "0"

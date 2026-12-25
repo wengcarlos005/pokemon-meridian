@@ -17,7 +17,7 @@
   "connections": [
     {
       "map": "MAP_GALAR_CIRCHESTER",
-      "offset": -19,
+      "offset": -13,
       "direction": "down"
     },
     {

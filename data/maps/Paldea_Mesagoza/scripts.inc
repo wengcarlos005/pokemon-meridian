@@ -1,6 +1,10 @@
 Paldea_Mesagoza_MapScripts::
 	.byte 0
 
+Paldea_Mesagoza_EventScript_Locked::
+	msgbox Regions_Text_Locked, MSGBOX_SIGN
+	end
+
 Paldea_Mesagoza_EventScript_Sign1::
 	msgbox Paldea_Mesagoza_EventScript_Sign1_Text, MSGBOX_SIGN
 	end

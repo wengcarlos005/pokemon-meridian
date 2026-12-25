@@ -1,7 +1,7 @@
 {
   "id": "MAP_GALAR_HULBURY_FAROL",
   "name": "Galar_Hulbury_Farol",
-  "layout": "LAYOUT_SOOTOPOLIS_CITY_HOUSE1",
+  "layout": "LAYOUT_HOUSE1",
   "music": "MUS_LITTLEROOT",
   "region": "REGION_GALAR",
   "region_map_section": "MAPSEC_SAGA_GALAR",
@@ -19,8 +19,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1",
-      "x": 0,
-      "y": 5,
+      "x": 6,
+      "y": 6,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -34,14 +34,14 @@
   "warp_events": [
     {
       "x": 3,
-      "y": 6,
+      "y": 8,
       "elevation": 3,
       "dest_map": "MAP_GALAR_HULBURY",
       "dest_warp_id": "2"
     },
     {
       "x": 4,
-      "y": 6,
+      "y": 8,
       "elevation": 3,
       "dest_map": "MAP_GALAR_HULBURY",
       "dest_warp_id": "2"

@@ -23,6 +23,22 @@ def tileset(name, frlg):
     meta = np.frombuffer(base(d+'metatiles.bin'), '<u2').reshape(-1, 8); attr = np.frombuffer(base(d+'metatile_attributes.bin'), '<u4' if frlg else '<u2')
     return a.reshape(h//8, 8, w//8, 8).swapaxes(1, 2).reshape(-1, 8, 8), pal, meta, attr
 
+EXTRA = {}  # secondary tileset: {metatile: (entries, attributes)}: what the new rooms put in places the original left empty
+def extra(src, make):
+    """Metatiles of the interior `src` that the originals never needed. make: name -> (entries, attributes). Returns name -> number."""
+    s = source(src); d = EXTRA.setdefault(s.secondary, {}); names = EXTRA_NAMES.setdefault(s.secondary, {}); blank = [n+s.np for n in range(len(s.sets[1][2])) if not s.sets[1][2][n].any()][::-1]
+    for k, v in make.items():
+        if k not in names: names[k] = blank[len(names)]; d[names[k]] = v
+    return {k: names[k] for k in make}
+EXTRA_NAMES = {}
+def save_extra():
+    import os
+    from mapkit import ROOT
+    for name, d in EXTRA.items():
+        p = tileset_dir(name); m = bytearray(base(p+'metatiles.bin')); a = bytearray(base(p+'metatile_attributes.bin'))
+        for n, (e, attr) in d.items(): k = n-640; m[k*16:k*16+16] = struct.pack('<8H', *e); a[k*4:k*4+4] = struct.pack('<I', attr)
+        open(os.path.join(ROOT, p, 'metatiles.bin'), 'wb').write(m); open(os.path.join(ROOT, p, 'metatile_attributes.bin'), 'wb').write(a)
+
 class Source:
     """One original map: ids, collision and elevation by cell, and the art behind each id."""
     def __init__(self, layout):
@@ -33,11 +49,11 @@ class Source:
         self.border = struct.unpack('<4H', base(l['border_filepath'])[:8]); self.sets = [tileset(t, self.frlg) for t in (self.primary, self.secondary)]
     def art(self, n):
         """Eight (pixels, palette number, flips, tile number) and the attributes of metatile n."""
-        s, k = self.sets[n >= self.np], n-(n >= self.np)*self.np; out = []
-        for e in s[2][k]:
+        n = int(n); s, k = self.sets[n >= self.np], n-(n >= self.np)*self.np; out = []; new = EXTRA.get(self.secondary, {}).get(n)
+        for e in new[0] if new else s[2][k]:
             t, p = int(e) & 1023, int(e) >> 12; tiles = self.sets[t >= self.np][0]; i = t-(t >= self.np)*self.np
             out.append((tiles[i] if i < len(tiles) else np.zeros((8, 8), int), p, int(e) & 0xC00, t))
-        a = int(s[3][k]); return out, a if self.frlg else (a & 0xFF) | (a >> 12 & 3) << 29
+        a = new[1] if new else int(s[3][k]); return out, a if self.frlg else (a & 0xFF) | (a >> 12 & 3) << 29
     def palette(self, p): return self.sets[p >= self.npal][1][p]
 source = functools.lru_cache(None)(Source)
 

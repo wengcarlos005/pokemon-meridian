@@ -1,6 +1,10 @@
 Sinnoh_Pastoria_MapScripts::
 	.byte 0
 
+Sinnoh_Pastoria_EventScript_Locked::
+	msgbox Regions_Text_Locked, MSGBOX_SIGN
+	end
+
 Sinnoh_Pastoria_EventScript_Sign1::
 	msgbox Sinnoh_Pastoria_EventScript_Sign1_Text, MSGBOX_SIGN
 	end

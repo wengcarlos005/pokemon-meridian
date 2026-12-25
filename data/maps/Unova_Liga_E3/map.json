@@ -34,21 +34,21 @@
   "warp_events": [
     {
       "x": 5,
-      "y": 18,
+      "y": 19,
       "elevation": 3,
       "dest_map": "MAP_UNOVA_LIGA",
       "dest_warp_id": "0"
     },
     {
       "x": 4,
-      "y": 18,
+      "y": 19,
       "elevation": 3,
       "dest_map": "MAP_UNOVA_LIGA",
       "dest_warp_id": "0"
     },
     {
       "x": 6,
-      "y": 18,
+      "y": 19,
       "elevation": 3,
       "dest_map": "MAP_UNOVA_LIGA",
       "dest_warp_id": "0"

@@ -1709,6 +1709,17 @@ const struct Tileset gTileset_Orange3 =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_Orange4 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Orange4,
+    .palettes = gTilesetPalettes_Orange4,
+    .metatiles = gMetatiles_Orange4,
+    .metatileAttributes = gMetatileAttributes_Orange4,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_Sinnoh1 =
 {
     .isCompressed = TRUE,
@@ -1761,6 +1772,28 @@ const struct Tileset gTileset_Sinnoh5 =
     .palettes = gTilesetPalettes_Sinnoh5,
     .metatiles = gMetatiles_Sinnoh5,
     .metatileAttributes = gMetatileAttributes_Sinnoh5,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Sinnoh6 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Sinnoh6,
+    .palettes = gTilesetPalettes_Sinnoh6,
+    .metatiles = gMetatiles_Sinnoh6,
+    .metatileAttributes = gMetatileAttributes_Sinnoh6,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Sinnoh7 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Sinnoh7,
+    .palettes = gTilesetPalettes_Sinnoh7,
+    .metatiles = gMetatiles_Sinnoh7,
+    .metatileAttributes = gMetatileAttributes_Sinnoh7,
     .callback = NULL,
 };
 
@@ -1841,6 +1874,50 @@ const struct Tileset gTileset_Unova7 =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_Unova8 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Unova8,
+    .palettes = gTilesetPalettes_Unova8,
+    .metatiles = gMetatiles_Unova8,
+    .metatileAttributes = gMetatileAttributes_Unova8,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Unova9 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Unova9,
+    .palettes = gTilesetPalettes_Unova9,
+    .metatiles = gMetatiles_Unova9,
+    .metatileAttributes = gMetatileAttributes_Unova9,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Unova10 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Unova10,
+    .palettes = gTilesetPalettes_Unova10,
+    .metatiles = gMetatiles_Unova10,
+    .metatileAttributes = gMetatileAttributes_Unova10,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Unova11 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Unova11,
+    .palettes = gTilesetPalettes_Unova11,
+    .metatiles = gMetatiles_Unova11,
+    .metatileAttributes = gMetatileAttributes_Unova11,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_Kalos1 =
 {
     .isCompressed = TRUE,
@@ -1907,6 +1984,50 @@ const struct Tileset gTileset_Kalos6 =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_Kalos7 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Kalos7,
+    .palettes = gTilesetPalettes_Kalos7,
+    .metatiles = gMetatiles_Kalos7,
+    .metatileAttributes = gMetatileAttributes_Kalos7,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Kalos8 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Kalos8,
+    .palettes = gTilesetPalettes_Kalos8,
+    .metatiles = gMetatiles_Kalos8,
+    .metatileAttributes = gMetatileAttributes_Kalos8,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Kalos9 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Kalos9,
+    .palettes = gTilesetPalettes_Kalos9,
+    .metatiles = gMetatiles_Kalos9,
+    .metatileAttributes = gMetatileAttributes_Kalos9,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Kalos10 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Kalos10,
+    .palettes = gTilesetPalettes_Kalos10,
+    .metatiles = gMetatiles_Kalos10,
+    .metatileAttributes = gMetatileAttributes_Kalos10,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_Alola1 =
 {
     .isCompressed = TRUE,
@@ -1970,6 +2091,39 @@ const struct Tileset gTileset_Alola6 =
     .palettes = gTilesetPalettes_Alola6,
     .metatiles = gMetatiles_Alola6,
     .metatileAttributes = gMetatileAttributes_Alola6,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Alola7 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Alola7,
+    .palettes = gTilesetPalettes_Alola7,
+    .metatiles = gMetatiles_Alola7,
+    .metatileAttributes = gMetatileAttributes_Alola7,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Alola8 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Alola8,
+    .palettes = gTilesetPalettes_Alola8,
+    .metatiles = gMetatiles_Alola8,
+    .metatileAttributes = gMetatileAttributes_Alola8,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Alola9 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Alola9,
+    .palettes = gTilesetPalettes_Alola9,
+    .metatiles = gMetatiles_Alola9,
+    .metatileAttributes = gMetatileAttributes_Alola9,
     .callback = NULL,
 };
 
@@ -2127,6 +2281,17 @@ const struct Tileset gTileset_Paldea6 =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_Paldea7 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Paldea7,
+    .palettes = gTilesetPalettes_Paldea7,
+    .metatiles = gMetatiles_Paldea7,
+    .metatileAttributes = gMetatileAttributes_Paldea7,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_Hisui1 =
 {
     .isCompressed = TRUE,
@@ -2179,6 +2344,17 @@ const struct Tileset gTileset_Hisui5 =
     .palettes = gTilesetPalettes_Hisui5,
     .metatiles = gMetatiles_Hisui5,
     .metatileAttributes = gMetatileAttributes_Hisui5,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Hisui6 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Hisui6,
+    .palettes = gTilesetPalettes_Hisui6,
+    .metatiles = gMetatiles_Hisui6,
+    .metatileAttributes = gMetatileAttributes_Hisui6,
     .callback = NULL,
 };
 // Regions end

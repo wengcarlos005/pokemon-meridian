@@ -17,7 +17,7 @@
   "connections": [
     {
       "map": "MAP_HISUI_CELESTICA",
-      "offset": 2,
+      "offset": 0,
       "direction": "left"
     },
     {
@@ -30,7 +30,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F",
-      "x": 18,
+      "x": 16,
       "y": 30,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_UP",

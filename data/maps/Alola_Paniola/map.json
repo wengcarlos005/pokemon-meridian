@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_ALOLA_ROTA5",
-      "offset": 12,
+      "offset": 16,
       "direction": "down"
     },
     {
       "map": "MAP_ALOLA_ROTA8",
-      "offset": 10,
+      "offset": 12,
       "direction": "up"
     }
   ],
@@ -30,7 +30,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 22,
+      "x": 24,
       "y": 1,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -44,7 +44,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 23,
+      "x": 25,
       "y": 1,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -58,8 +58,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_CAMPER_FRLG",
-      "x": 19,
-      "y": 11,
+      "x": 26,
+      "y": 34,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -72,8 +72,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_HIKER_FRLG",
-      "x": 23,
-      "y": 20,
+      "x": 28,
+      "y": 10,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -86,8 +86,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(MUDBRAY)",
-      "x": 16,
-      "y": 29,
+      "x": 25,
+      "y": 20,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -100,29 +100,29 @@
   ],
   "warp_events": [
     {
-      "x": 29,
+      "x": 38,
       "y": 32,
       "elevation": 0,
       "dest_map": "MAP_ALOLA_PANIOLA_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 37,
-      "y": 32,
+      "x": 18,
+      "y": 16,
       "elevation": 0,
       "dest_map": "MAP_ALOLA_PANIOLA_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 10,
+      "x": 24,
       "y": 31,
       "elevation": 0,
       "dest_map": "MAP_ALOLA_PANIOLA_RANCHO",
       "dest_warp_id": "0"
     },
     {
-      "x": 20,
-      "y": 16,
+      "x": 31,
+      "y": 31,
       "elevation": 0,
       "dest_map": "MAP_ALOLA_PANIOLA_MART",
       "dest_warp_id": "1"
@@ -132,15 +132,15 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 22,
-      "y": 32,
+      "x": 36,
+      "y": 15,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Alola_Paniola_EventScript_Locked"
     },
     {
       "type": "sign",
-      "x": 21,
+      "x": 23,
       "y": 4,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -148,8 +148,8 @@
     },
     {
       "type": "sign",
-      "x": 25,
-      "y": 18,
+      "x": 28,
+      "y": 15,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Alola_Paniola_EventScript_Sign2"

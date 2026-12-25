@@ -47,7 +47,7 @@ Captain_EventScript_ToOrange::
 	msgbox Captain_Text_FirstOrange, MSGBOX_DEFAULT
 Captain_EventScript_SailOrange::
 	call SSMeridian_EventScript_Sail
-	warp MAP_ORANGE_VALENCIA, 21, 33
+	warp MAP_ORANGE_VALENCIA, 24, 33
 	waitstate
 	release
 	end
@@ -70,7 +70,7 @@ Captain_EventScript_ToSinnoh::
 	msgbox Captain_Text_FirstSinnoh, MSGBOX_DEFAULT
 Captain_EventScript_SailSinnoh::
 	call SSMeridian_EventScript_Sail
-	warp MAP_SINNOH_SANDGEM, 25, 33
+	warp MAP_SINNOH_SANDGEM, 23, 33
 	waitstate
 	release
 	end
@@ -94,7 +94,7 @@ Captain_EventScript_ToUnova::
 	msgbox Captain_Text_FirstUnova, MSGBOX_DEFAULT
 Captain_EventScript_SailUnova::
 	call SSMeridian_EventScript_Sail
-	warp MAP_UNOVA_NUVEMA, 21, 33
+	warp MAP_UNOVA_NUVEMA, 24, 33
 	waitstate
 	release
 	end
@@ -118,7 +118,7 @@ Captain_EventScript_ToKalos::
 	msgbox Captain_Text_FirstKalos, MSGBOX_DEFAULT
 Captain_EventScript_SailKalos::
 	call SSMeridian_EventScript_Sail
-	warp MAP_KALOS_AQUACORDE, 21, 33
+	warp MAP_KALOS_AQUACORDE, 24, 33
 	waitstate
 	release
 	end
@@ -142,7 +142,7 @@ Captain_EventScript_ToAlola::
 	msgbox Captain_Text_FirstAlola, MSGBOX_DEFAULT
 Captain_EventScript_SailAlola::
 	call SSMeridian_EventScript_Sail
-	warp MAP_ALOLA_IKI, 25, 33
+	warp MAP_ALOLA_IKI, 23, 33
 	waitstate
 	release
 	end
@@ -166,7 +166,7 @@ Captain_EventScript_ToGalar::
 	msgbox Captain_Text_FirstGalar, MSGBOX_DEFAULT
 Captain_EventScript_SailGalar::
 	call SSMeridian_EventScript_Sail
-	warp MAP_GALAR_POSTWICK, 21, 33
+	warp MAP_GALAR_POSTWICK, 24, 33
 	waitstate
 	release
 	end
@@ -190,7 +190,7 @@ Captain_EventScript_ToPaldea::
 	msgbox Captain_Text_FirstPaldea, MSGBOX_DEFAULT
 Captain_EventScript_SailPaldea::
 	call SSMeridian_EventScript_Sail
-	warp MAP_PALDEA_POCO, 25, 33
+	warp MAP_PALDEA_POCO, 23, 33
 	waitstate
 	release
 	end
@@ -215,7 +215,7 @@ Captain_EventScript_ToHisui::
 	msgbox Captain_Text_FirstHisui, MSGBOX_DEFAULT
 Captain_EventScript_SailHisui::
 	call SSMeridian_EventScript_Sail
-	warp MAP_HISUI_JUBILEU, 21, 33
+	warp MAP_HISUI_JUBILEU, 24, 33
 	waitstate
 	release
 	end

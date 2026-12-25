@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_KALOS_COURIWAY",
-      "offset": 0,
+      "offset": -12,
       "direction": "left"
     },
     {
       "map": "MAP_KALOS_SNOWBELLE",
-      "offset": 4,
+      "offset": -8,
       "direction": "right"
     }
   ],

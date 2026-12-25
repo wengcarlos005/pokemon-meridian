@@ -17,7 +17,7 @@
   "connections": [
     {
       "map": "MAP_UNOVA_ROTA10",
-      "offset": 14,
+      "offset": 1,
       "direction": "down"
     }
   ],
@@ -25,8 +25,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_EXPERT_M",
-      "x": 23,
-      "y": 31,
+      "x": 9,
+      "y": 9,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -39,8 +39,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(BRAVIARY)",
-      "x": 29,
-      "y": 11,
+      "x": 13,
+      "y": 15,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -53,22 +53,22 @@
   ],
   "warp_events": [
     {
-      "x": 31,
-      "y": 32,
+      "x": 16,
+      "y": 11,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_LIGA_E1",
       "dest_warp_id": "0"
     },
     {
-      "x": 33,
-      "y": 16,
+      "x": 4,
+      "y": 6,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_LIGA_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 20,
-      "y": 18,
+      "x": 5,
+      "y": 12,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_LIGA_MART",
       "dest_warp_id": "1"
@@ -78,8 +78,8 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 23,
-      "y": 34,
+      "x": 10,
+      "y": 15,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Unova_Liga_EventScript_Sign1"

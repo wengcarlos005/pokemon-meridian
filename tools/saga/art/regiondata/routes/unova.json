@@ -10,7 +10,7 @@
 "EW",
 [
 "r8",
-"r16"
+"r7'"
 ]
 ],
 "unova.PonteFlecha": [
@@ -89,7 +89,7 @@
 "unova.Nacrene": [
 "EW",
 [
-"viridian'"
+"celadon"
 ]
 ],
 "unova.Castelia": [
@@ -101,7 +101,7 @@
 "unova.Nimbasa": [
 "NSW",
 [
-"celadon'"
+"cerulean"
 ]
 ],
 "unova.Driftveil": [
@@ -113,7 +113,7 @@
 "unova.Mistralton": [
 "NS",
 [
-"three'"
+"pewter'"
 ]
 ],
 "unova.Icirrus": [
@@ -125,7 +125,7 @@
 "unova.Opelucid": [
 "ENSW",
 [
-"cerulean"
+"saffron'"
 ]
 ],
 "unova.Undella": [
@@ -137,7 +137,7 @@
 "unova.Liga": [
 "S",
 [
-"viridian'"
+"lavender'"
 ]
 ]
 }

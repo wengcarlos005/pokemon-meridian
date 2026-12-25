@@ -42,6 +42,9 @@ def build(plan, flip, wanted, sides, rng, pier=False, fill=3, boards=False):
     """wanted: (kind, destination or None). Raises ValueError if this plan cannot hold them."""
     R, spots = cleared(plan, flip); R.town = True; R.boards = 'NSWE' if boards else ''; R.build, R.prop, R.dead = [], [], []; h, w = R.h, R.w; stood = np.zeros((h, w), bool); foot = set()
     for a, b, c, d in spots: stood[b:d, a:c] = True; foot |= {(x, d) for x in range(a, c)}
+    if plan == 'vermilion' and 'S' in sides and not pier:  # the way out to the south takes the place of the ship's gangway
+        f = np.zeros((h, w), bool); f[32:, 17:29] = (R.n[32:, 17:29] if not flip else R.n[32:, w-29:w-17][:, ::-1]) >= 640; f[34:, 21:26] = True; f = f[:, ::-1] if flip else f
+        R.n[f] = 299; R.new[f] = ' '; R.col[f] = 0; R.el[f] = 1; R.src[f] = 'PALLET_TOWN'; R.flip[f] = False; R.n[33, (w-25 if flip else 22):][:3] = 461, 462, 463; nub = np.s_[31:34, w-25 if flip else 24]; R.n[nub] = 462, 299, 299; R.src[nub] = 'PALLET_TOWN'; R.flip[nub] = False; R.col[nub] = 0; R.el[nub] = 1
     from original import source
     s = source(PLANS[plan][0]); near = np.zeros((h, w), bool)
     for q in sides: near[dict(N=np.s_[:8], S=np.s_[-8:], W=np.s_[:, :9], E=np.s_[:, -9:])[q]] = True
@@ -58,7 +61,7 @@ def build(plan, flip, wanted, sides, rng, pier=False, fill=3, boards=False):
                 over = stood[s].mean()
                 if over < least: continue
                 door = (a+(dx if dx is not None else bw//2), b)
-                if b+1 >= h or not (open_[b:b+2, door[0]]).all() or taken[b:b+2, door[0]].any() or len(set(R.el[s].ravel()) | {R.el[b, door[0]]}) > 1: continue
+                if b+1 >= h or (g[b:b+2, a:a+bw] == 'T').any() or not (open_[b:b+2, door[0]]).all() or taken[b:b+2, door[0]].any() or len(set(R.el[s].ravel()) | {R.el[b, door[0]]}) > 1: continue
                 side = taken[max(b-bh, 0):b, max(a-1, 0):a+bw+1].any(); score = over*8+2*road[b:b+3, door[0]].any()+(2.5 if (a, b) in foot or (a+bw-1, b) in foot else 0)-(1.2 if side else 0)+rng.random()*2
                 if best is None or score > best[0]: best = score, a, b, door
         if best is None: return False
@@ -70,11 +73,11 @@ def build(plan, flip, wanted, sides, rng, pier=False, fill=3, boards=False):
         return True
     def hew(kind, dest):
         """A clearing in the woods, for a building too large for what was there."""
-        bw, bh = size(kind); dx, dy = BUILDINGS[kind][:2]; best = None; wood = open_ | (g == 'T')
+        bw, bh = size(kind); dx, dy = BUILDINGS[kind][:2]; best = None; wood = (open_ | (g == 'T')) & ~np.isin(cls, list('sdok')); front = open_ | (g == 'T')
         for b in range(max(y_lo, 1)+bh, min(y_hi, h-4)+1):
             for a in range(max(x_lo, 2), min(x_hi, w-2)-bw+1):
                 s = np.s_[b-bh:b, a:a+bw]; f = np.s_[b:b+2, max(a, 0):a+bw]
-                if not wood[s].all() or not wood[f].all() or taken[s].any() or taken[f].any() or hall[s].any() or not open_[f].any(): continue
+                if not wood[s].all() or not front[f].all() or taken[s].any() or taken[f].any() or hall[s].any() or not open_[f].any(): continue
                 if len({int(e) for e, o in zip(R.el[b-bh:b+2, a:a+bw].ravel(), open_[b-bh:b+2, a:a+bw].ravel()) if o}) != 1: continue
                 k = open_[s].mean()*6+open_[f].mean()*8+rng.random()
                 if best is None or k > best[0]: best = k, a, b

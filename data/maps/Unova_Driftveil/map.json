@@ -59,7 +59,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
       "x": 5,
-      "y": 31,
+      "y": 24,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -73,7 +73,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
       "x": 43,
-      "y": 30,
+      "y": 29,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -86,8 +86,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(DRILBUR)",
-      "x": 30,
-      "y": 27,
+      "x": 26,
+      "y": 4,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -107,29 +107,29 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 18,
+      "x": 10,
       "y": 32,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_DRIFTVEIL_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 10,
+      "x": 18,
       "y": 32,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_DRIFTVEIL_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 26,
-      "y": 32,
+      "x": 25,
+      "y": 31,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_DRIFTVEIL_MART",
       "dest_warp_id": "1"
     },
     {
-      "x": 36,
-      "y": 31,
+      "x": 33,
+      "y": 33,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_DRIFTVEIL_CASA",
       "dest_warp_id": "0"
@@ -137,6 +137,14 @@
   ],
   "coord_events": [],
   "bg_events": [
+    {
+      "type": "sign",
+      "x": 10,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Unova_Driftveil_EventScript_Locked"
+    },
     {
       "type": "sign",
       "x": 43,
@@ -147,8 +155,8 @@
     },
     {
       "type": "sign",
-      "x": 41,
-      "y": 31,
+      "x": 42,
+      "y": 33,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Unova_Driftveil_EventScript_Sign2"

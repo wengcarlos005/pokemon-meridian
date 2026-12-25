@@ -1,8 +1,8 @@
 {
   "id": "MAP_ALOLA_MALIE_BIBLIOTECA",
   "name": "Alola_Malie_Biblioteca",
-  "layout": "LAYOUT_HOUSE3",
-  "music": "MUS_LITTLEROOT",
+  "layout": "LAYOUT_HOUSE1_FRLG",
+  "music": "MUS_RG_PEWTER",
   "region": "REGION_ALOLA",
   "region_map_section": "MAPSEC_SAGA_ALOLA",
   "requires_flash": false,
@@ -19,8 +19,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_GIRL_1",
-      "x": 5,
-      "y": 5,
+      "x": 4,
+      "y": 4,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -32,13 +32,6 @@
     }
   ],
   "warp_events": [
-    {
-      "x": 3,
-      "y": 7,
-      "elevation": 3,
-      "dest_map": "MAP_ALOLA_MALIE",
-      "dest_warp_id": "2"
-    },
     {
       "x": 4,
       "y": 7,

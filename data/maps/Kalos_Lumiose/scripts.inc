@@ -1,6 +1,10 @@
 Kalos_Lumiose_MapScripts::
 	.byte 0
 
+Kalos_Lumiose_EventScript_Locked::
+	msgbox Regions_Text_Locked, MSGBOX_SIGN
+	end
+
 Kalos_Lumiose_EventScript_Sign1::
 	msgbox Kalos_Lumiose_EventScript_Sign1_Text, MSGBOX_SIGN
 	end

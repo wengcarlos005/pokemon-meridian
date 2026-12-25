@@ -1,12 +1,13 @@
 """Builds maps from text blueprints. Terrain borders are worked out quarter tile by quarter tile, and every new
 combination is appended to the map's secondary tileset, so existing metatile ids never move."""
-import json, os, struct, subprocess
+import functools, json, os, struct, subprocess
 import numpy as np
 from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../../..'))
 BASE = 'expansion-1.18.0'    # branch with the untouched base project
 
+@functools.lru_cache(None)
 def base(path): return subprocess.check_output(['git', '-C', ROOT, 'show', f'{BASE}:{path}'])
 def write_pal(path, pal):
     with open(os.path.join(ROOT, path), 'w', newline='') as f:
@@ -189,19 +190,18 @@ class Map:
                 seen.add((a, b)); todo.append((a, b))
         return seen
 
-    def preview(self, path, scale=2):
-        ts = self.ts; now = list(struct.iter_unpack('<8H', open(os.path.join(ROOT, 'data/tilesets/primary/general_frlg/metatiles.bin'), 'rb').read())); prim = np.array(Image.open(os.path.join(ROOT, 'data/tilesets/primary/general_frlg/tiles.png'))).astype(int)
-        def pal(f): 
+    def preview(self, path, scale=2, mood='frlg'):
+        ts = self.ts; now = list(struct.iter_unpack('<8H', open(os.path.join(ROOT, 'data/tilesets/primary/general_frlg/metatiles.bin'), 'rb').read())); prim = np.array(Image.open(os.path.join(ROOT, 'data/tilesets/primary/general_frlg/tiles.png'))) & 15
+        def pal(f):
             v = open(os.path.join(ROOT, f)).read().split()[3:]; return np.array(list(map(int, v[:48]))).reshape(16, 3)
-        P = {i: pal(f'data/tilesets/primary/general_frlg/palettes/{i:02}.pal') for i in range(7)}; P.update({i: np.zeros((16, 3), int) for i in range(7, 13)}); P.update({i: np.array(p) for i, p in ts.pal.items()})
-        o = np.zeros((self.h*16, self.w*16, 3), 'uint8')
-        for y in range(self.h):
-            for x in range(self.w):
-                q = int(self.id[y, x]); q = ts.entry(q)[0]
-                for k, e in enumerate(q if any(q) or q is ts.meta[0] else now[int(self.id[y, x])]):
-                    n = e & 1023; a = prim[n//16*8:n//16*8+8, n % 16*8:n % 16*8+8] if n < NT else ts.tiles[n-NT] if n-NT < len(ts.tiles) else np.zeros((8, 8), int)
-                    if e & 1024: a = a[:, ::-1]
-                    if e & 2048: a = a[::-1]
-                    c = P[min(e >> 12, 12)][a]; Y, X = y*16+(k % 4)//2*8, x*16+k % 2*8
-                    m = (a > 0) | (k < 4); o[Y:Y+8, X:X+8][m] = c[m]
+        P = {i: pal(f'data/tilesets/primary/general_{mood}/palettes/{i:02}.pal') for i in range(7)}; P.update({i: np.zeros((16, 3), int) for i in range(7, 13)}); P.update({i: np.array(p) for i, p in ts.pal.items()})
+        def picture(n):
+            q = ts.entry(n)[0]; o = np.zeros((16, 16, 3), 'uint8')
+            for k, e in enumerate(q if any(q) or q is ts.meta[0] else now[n]):
+                n = e & 1023; a = prim[n//16*8:n//16*8+8, n % 16*8:n % 16*8+8] if n < NT else ts.tiles[n-NT] if n-NT < len(ts.tiles) else np.zeros((8, 8), int)
+                if e & 1024: a = a[:, ::-1]
+                if e & 2048: a = a[::-1]
+                c = P[min(e >> 12, 12)][a]; Y, X = (k % 4)//2*8, k % 2*8; m = (a > 0) | (k < 4); o[Y:Y+8, X:X+8][m] = c[m]
+            return o
+        ids, at = np.unique(self.id, return_inverse=True); o = np.array([picture(int(n)) for n in ids])[at.reshape(self.id.shape)].transpose(0, 2, 1, 3, 4).reshape(self.h*16, self.w*16, 3)
         im = Image.fromarray(o); im.resize((im.width*scale, im.height*scale), 0).save(path)

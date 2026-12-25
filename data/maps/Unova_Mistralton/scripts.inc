@@ -1,10 +1,6 @@
 Unova_Mistralton_MapScripts::
 	.byte 0
 
-Unova_Mistralton_EventScript_Locked::
-	msgbox Regions_Text_Locked, MSGBOX_SIGN
-	end
-
 Unova_Mistralton_EventScript_Sign1::
 	msgbox Unova_Mistralton_EventScript_Sign1_Text, MSGBOX_SIGN
 	end

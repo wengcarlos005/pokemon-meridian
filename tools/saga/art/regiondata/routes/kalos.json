@@ -2,8 +2,8 @@
 "kalos.Rota4": [
 "NS",
 [
-"r16'",
-"r8"
+"r11'",
+"r8'"
 ]
 ],
 "kalos.Rota11": [
@@ -103,37 +103,37 @@
 "kalos.Shalour": [
 "ES",
 [
-"cinnabar'"
+"cerulean"
 ]
 ],
 "kalos.Coumarine": [
 "EW",
 [
-"cerulean'"
+"celadon"
 ]
 ],
 "kalos.Laverre": [
 "SW",
 [
-"celadon"
+"three"
 ]
 ],
 "kalos.Anistar": [
 "SW",
 [
-"viridian"
+"saffron'"
 ]
 ],
 "kalos.Couriway": [
 "EN",
 [
-"lavender'"
+"viridian"
 ]
 ],
 "kalos.Snowbelle": [
 "NW",
 [
-"pewter"
+"pewter'"
 ]
 ],
 "kalos.Liga": [

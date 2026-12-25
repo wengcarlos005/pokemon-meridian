@@ -10,7 +10,7 @@ Hisui_Templo_E3_EventScript_Master::
 	setflag FLAG_HISUI_BEAT_E3
 	msgbox Hisui_Templo_E3_EventScript_Master_After, MSGBOX_DEFAULT
 	closemessage
-	warp MAP_HISUI_TEMPLO_E4, 6, 13
+	warp MAP_HISUI_TEMPLO_E4, 6, 17
 	waitstate
 	release
 	end

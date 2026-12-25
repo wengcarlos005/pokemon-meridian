@@ -10,7 +10,7 @@ Alola_Liga_E2_EventScript_Master::
 	setflag FLAG_ALOLA_BEAT_E2
 	msgbox Alola_Liga_E2_EventScript_Master_After, MSGBOX_DEFAULT
 	closemessage
-	warp MAP_ALOLA_LIGA_E3, 6, 13
+	warp MAP_ALOLA_LIGA_E3, 6, 17
 	waitstate
 	release
 	end

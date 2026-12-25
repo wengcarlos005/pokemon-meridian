@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_SINNOH_OREBURGH",
-      "offset": -10,
+      "offset": -12,
       "direction": "left"
     },
     {
       "map": "MAP_SINNOH_HEARTHOME",
-      "offset": -19,
+      "offset": -17,
       "direction": "right"
     }
   ],

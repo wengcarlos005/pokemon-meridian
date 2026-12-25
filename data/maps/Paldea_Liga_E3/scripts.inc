@@ -10,7 +10,7 @@ Paldea_Liga_E3_EventScript_Master::
 	setflag FLAG_PALDEA_BEAT_E3
 	msgbox Paldea_Liga_E3_EventScript_Master_After, MSGBOX_DEFAULT
 	closemessage
-	warp MAP_PALDEA_LIGA_E4, 6, 19
+	warp MAP_PALDEA_LIGA_E4, 6, 20
 	waitstate
 	release
 	end

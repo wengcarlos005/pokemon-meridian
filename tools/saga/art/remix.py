@@ -10,13 +10,13 @@ from johto import JMap
 # name: original map, window (left, top, right, bottom; right and bottom out), what to remove: (left, top, right, bottom, what grows there)
 PIECES = {
  'r1': ('ROUTE1', (0, 0, 24, 40)), 'r2s': ('ROUTE2', (0, 53, 24, 80)), 'r6': ('ROUTE6', (0, 8, 24, 40), (17, 10, 23, 16, '.')), 'r5': ('ROUTE5', (12, 0, 36, 32), (20, 20, 26, 27, '.'), (29, 27, 34, 33, '.')),
- 'r12': ('ROUTE12', (0, 26, 24, 80)), 'kindle': ('ONE_ISLAND_KINDLE_ROAD', (0, 60, 24, 118)), 'forest': ('VIRIDIAN_FOREST', (0, 11, 54, 62)), 'r23a': ('ROUTE23', (0, 16, 24, 78)), 'r23b': ('ROUTE23', (0, 118, 24, 152)),
- 'r3': ('ROUTE3', (0, 0, 84, 20)), 'r4': ('ROUTE4', (47, 0, 108, 20)), 'r8': ('ROUTE8', (8, 0, 72, 20), (11, 1, 17, 6, '.')), 'r9': ('ROUTE9', (0, 0, 72, 20)), 'r11': ('ROUTE11', (0, 0, 57, 20), (4, 3, 10, 8, '.')), 'r15': ('ROUTE15', (17, 0, 72, 20)),
- 'r7': ('ROUTE7', (0, 0, 24, 20), (14, 7, 24, 13, '.'), (5, 11, 11, 16, '.')), 'bond': ('THREE_ISLAND_BOND_BRIDGE', (12, 0, 84, 20)), 'r24': ('ROUTE24', (0, 0, 24, 40)), 'sevault': ('SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE', (0, 0, 24, 40)),
+ 'r12': ('ROUTE12', (0, 26, 24, 80)), 'kindle': ('ONE_ISLAND_KINDLE_ROAD', (0, 60, 24, 118)), 'forest': ('VIRIDIAN_FOREST', (0, 11, 54, 62), (3, 11, 8, 13, '.')), 'r23a': ('ROUTE23', (0, 16, 24, 78), (2, 16, 22, 19, '.')), 'r23b': ('ROUTE23', (0, 118, 24, 152)),
+ 'r3': ('ROUTE3', (0, 0, 84, 20)), 'r4': ('ROUTE4', (47, 0, 108, 20)), 'r8': ('ROUTE8', (8, 0, 72, 20), (12, 2, 17, 6, '.'), (12, 1, 16, 2, 121)), 'r9': ('ROUTE9', (0, 0, 72, 20)), 'r11': ('ROUTE11', (0, 0, 57, 20), (4, 3, 10, 8, '.')), 'r15': ('ROUTE15', (17, 0, 72, 20)),
+ 'r7': ('ROUTE7', (0, 0, 24, 20), (14, 7, 24, 13, '.'), (5, 11, 11, 16, '.')), 'bond': ('THREE_ISLAND_BOND_BRIDGE', (12, 0, 84, 20), (12, 4, 15, 7, 'T')), 'r24': ('ROUTE24', (0, 0, 24, 40)), 'sevault': ('SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE', (0, 0, 24, 40)),
  'r13': ('ROUTE13', (0, 0, 72, 20)), 'r16': ('ROUTE16', (0, 0, 48, 20), (20, 2, 28, 15, '.'), (9, 2, 14, 7, '.')), 'r18': ('ROUTE18', (0, 0, 60, 20), (41, 6, 49, 11, 's')), 'r14': ('ROUTE14', (0, 0, 24, 60)),
  'safn': ('SAFARI_ZONE_NORTH_FRLG', (0, 0, 57, 40), (42, 5, 47, 9, '.')), 'safw': ('SAFARI_ZONE_WEST', (0, 0, 48, 36), (10, 2, 16, 7, '.'), (18, 15, 23, 19, '.')), 'safc': ('SAFARI_ZONE_CENTER', (0, 0, 51, 36), (28, 22, 33, 27, '.'), (22, 30, 30, 36, 's')),
  'ruin': ('SIX_ISLAND_RUIN_VALLEY', (0, 0, 48, 40)), 'brink': ('TWO_ISLAND_CAPE_BRINK', (0, 0, 24, 40), (10, 13, 17, 17, '.')), 'meadow': ('FIVE_ISLAND_MEADOW', (0, 0, 24, 40), (8, 17, 15, 22, '.'), (0, 6, 2, 10, '.')), 'safe': ('SAFARI_ZONE_EAST', (0, 0, 54, 35), (39, 11, 44, 16, '.')),
- 'berry': ('THREE_ISLAND_BERRY_FOREST', (0, 0, 57, 47)), 'r25': ('ROUTE25', (0, 0, 72, 20), (48, 1, 55, 5, '.')), 'canyon': ('SEVEN_ISLAND_SEVAULT_CANYON', (0, 0, 24, 58)), 'r2n': ('ROUTE2', (10, 0, 24, 44)),
+ 'berry': ('THREE_ISLAND_BERRY_FOREST', (0, 0, 57, 47)), 'r25': ('ROUTE25', (0, 0, 72, 20), (48, 1, 55, 5, '.')), 'canyon': ('SEVEN_ISLAND_SEVAULT_CANYON', (0, 0, 24, 58)), 'r2n': ('ROUTE2', (10, 0, 24, 42), (16, 39, 22, 42, '.')),
 }
 TREE = set(range(20, 24)) | set(range(28, 32)) | set(range(36, 40)) | {250, 251}; LEFT = {20, 22, 28, 30, 36, 38, 250}; TOP = set(range(28, 32)) | {250, 251}; MB_SWAP = {0x38: 0x39, 0x39: 0x38}
 LEDGE = {0x3B: (0, 1), 0x38: (1, 0), 0x39: (-1, 0), 0x3A: (0, -1)}; WATER = {0x10, 0x11, 0x12, 0x13, 0x14, 0x15, 0x19, 0x1A, 0x1B, 0x50, 0x51, 0x52, 0x53}; HOLES = {0x60, 0x61, 0x62, 0x63, 0x64, 0x65, 0x66, 0x67, 0x69, 0x6A, 0x6B, 0x6C, 0x6D, 0x6E, 0x6F, 0x71}
@@ -25,8 +25,11 @@ class Remix:
     """Cells of an original map: which metatile of which source, mirrored or not, and characters for what was redrawn."""
     def __init__(self, piece, flip=False):
         name, (x0, y0, x1, y1), *gone = PIECES[piece]; s = source(name); cut = np.s_[y0:y1, x0:x1]; self.n = s.id[cut].copy(); self.col = s.col[cut].copy(); self.el = s.el[cut].copy(); self.src = np.full(self.n.shape, name, object); self.new = np.full(self.n.shape, ' '); self.yard = np.zeros(self.n.shape, bool)
+        if piece == 'r11':  # the road to the south, without the tops of the trees around the map
+            for n, k in ((666, 217), (667, 217), (668, 218), (665, 216)): q = self.n == n; self.n[q] = k; self.src[q] = 'PALLET_TOWN'
         for a, b, c, d, what in gone:
-            self.new[b-y0:d-y0, a-x0:c-x0] = what; self.yard[b-y0:d-y0, a-x0:c-x0] = what == '.'; self.col[b-y0:d-y0, a-x0:c-x0] = 0; self.el[b-y0:d-y0, a-x0:c-x0] = 3
+            if isinstance(what, int): q = np.s_[b-y0:d-y0, a-x0:c-x0]; self.n[q] = what; self.src[q] = 'PALLET_TOWN'; self.col[q] = 1; self.el[q] = 0; continue  # an original shared metatile
+            self.new[b-y0:d-y0, a-x0:c-x0] = what; self.yard[b-y0:d-y0, a-x0:c-x0] = what == '.'; self.col[b-y0:d-y0, a-x0:c-x0] = what == 'T'; self.el[b-y0:d-y0, a-x0:c-x0] = 0 if what == 'T' else 3
         self.flip = np.full(self.n.shape, flip)
         if flip:
             for k in ('n', 'col', 'el', 'src', 'new', 'yard'): setattr(self, k, getattr(self, k)[:, ::-1])
@@ -111,9 +114,12 @@ def heal(R, at, axis):
 class Route:
     """A finished route for regions.py: a Remix with its ports, and the grid that places people."""
     pass
+def fits(names, sides): return not (names[0].startswith('r23b') and 'N' not in sides)
 def compose(names, sides, rng, limit=(36, 66), dead=False):
     """names: one piece, or two to join. A trailing ' mirrors the piece."""
-    parts = [Remix(n.rstrip("'"), n.endswith("'")) for n in names]
+    parts = [Remix(n.rstrip("'"), n.endswith("'")) for n in names]; last = parts[-1]
+    if not fits(names, sides): raise ValueError('a gate without its way out')
+    if names[-1].startswith('r12') and 'S' not in sides: s = np.s_[46:]; pier = np.isin(last.n[s], (755, 757, 764)); last.n[s][pier] = 299; last.col[s][pier] = 0; last.el[s][pier] = 1  # the jetty ends at the crossing
     options = [parts[0]] if len(parts) == 1 else []
     if len(parts) == 2:
         A, B = parts; axis = int(A.h == B.h and (A.w != B.w or bool(set(sides) & {'E', 'W'}))); best = [q for q in seams(A, B, axis, *limit) if q[0] <= 3][:10]
@@ -141,10 +147,15 @@ def finish(R, sides, rng, stops=()):
     ports[order[0]] = first[1]
     if len(order) > 1 and first[0][0] < len(order)-1:  # climb some ledge or cut a way
         pass
+    def deep(s, v):  # how far the way in goes straight on
+        for d in range(8):
+            if any({'N': (i, d), 'S': (i, R.h-1-d), 'W': (d, i), 'E': (R.w-1-d, i)}[s] not in first[2] for i in (v, v+1)): return d
+        return 8
     for s in order[1:]:
-        rs = [r for r in runs[s] if any(cell(s, v) in first[2] for v in r)] or runs[s]; ports[s] = max(rs, key=len)
+        rs = [r for r in runs[s] if any(cell(s, v) in first[2] for v in r)] or runs[s]; ports[s] = max(rs, key=lambda r: (max(deep(s, v) for v in r[:-1]), len(r)))
     def choose(s, run):
-        p = parity(R, s); c = [v for v in run[:-1] if v % 2 == p] or run[:-1]; return min(c, key=lambda v: abs(v+.5-(run[0]+run[-1])/2))
+        p = parity(R, s); c = [v for v in run[:-1] if v % 2 == p] or run[:-1]
+        return min(c, key=lambda v: (-deep(s, v), abs(v+.5-(run[0]+run[-1])/2)))
     R.port = {s: choose(s, r) for s, r in ports.items()}
     ends = [cell(s, R.port[s]) for s in order]+list(stops)
     if len(ends) == 1: ends = ends*1
@@ -154,9 +165,12 @@ def finish(R, sides, rng, stops=()):
         if not gap(R, *bad, g, beh): raise ValueError('no way between the exits')
         beh = R.behaviour(); g = R.chars()
     else: raise ValueError('too many ledges')
-    road = set()
+    road = set(); inner = g.copy()  # nobody strolls along the edge of the map
+    for s in sides:
+        L = R.w if s in 'NS' else R.h; line = [v for v in range(L) if not R.port[s] <= v <= R.port[s]+1]
+        for d in (0, 1): inner[dict(N=(d, line), S=(R.h-1-d, line), W=(line, d), E=(line, R.w-1-d))[s]] = '#'
     for a in ends:
-        prev = walk(R, a, g, beh)
+        prev = walk(R, a, inner, beh); prev = prev if all(e in prev for e in ends) else walk(R, a, g, beh)
         for b in ends:
             if a == b: continue
             c = b
@@ -251,6 +265,8 @@ def close(R, sides, g, road=()):
             thin = dict(N=(slice(0, 1), slice(v, v+2)), S=(slice(R.h-1, R.h), slice(v, v+2)), W=(slice(v, v+2), slice(0, 1)), E=(slice(v, v+2), slice(R.w-1, R.w)))[s]
             if hit(thin): continue
             q = np.s_[max(v-2, 0):v+4]; shore = g[dict(N=(0, q), S=(-1, q), W=(q, 0), E=(q, -1))[s]]
+            beach = np.isin(G.classes(R)[line], ('s', 'z')).any() and (shore == 'w').any()
+            if beach: continue  # the neighbour's woods end the beach
             if (shore == 'w').any() and getattr(R, 'town', 0): R.col[line] = 1; R.el[line] = 0; continue
             if np.isin(g[box], list(G.OPEN+'^#')).all() and not hit(box): R.new[box] = 'T'; R.col[box] = 1; R.el[box] = 0
             elif not (g[line] == 'H').any(): R.new[line] = 'B'; R.col[line] = 1; R.el[line] = 0
@@ -310,7 +326,7 @@ class RMap(Map):
     def fill(self, ts, edge=False):
         """edge: only what the neighbours see."""
         mix = getattr(self.R, 'mix', {}); tips = getattr(self.R, 'tip', None)
-        m = Map.__new__(Map); m.ts, m.rows, m.w, m.h, m.rng = ts, self.rows, self.w, self.h, np.random.default_rng(self.seed); m.cells = np.array([list(r) for r in self.rows]); R = self.R; m.part = getattr(R, 'part', {}); cache = {}; plain = frozenset() if self.exact else self.plain()
+        m = Map.__new__(Map); m.ts, m.rows, m.w, m.h, m.seed = ts, self.rows, self.w, self.h, self.seed; m.cells = np.array([list(r) for r in self.rows]); R = self.R; m.part = getattr(R, 'part', {}); cache = {}; plain = frozenset() if self.exact else self.plain()
         for y in range(self.h):
             for x in range(self.w):
                 near = any((s == 'N' and y < 8 or s == 'S' and y >= self.h-8 or s == 'W' and x < 9 or s == 'E' and x >= self.w-9) for s in R.port)
@@ -362,7 +378,7 @@ def redraw(m, ts, x, y, c, edge=False):
         e = [ts.entry(n)[0] for n in q]; return ts.add([e[i][i] for i in range(4)]+[e[i][4+i] for i in range(4)], G.ATTR.get(c, 0))
     if c == 'w': e = [ts.entry(n)[0] for n in [{(1, 1): (290, 292), (1, 0): (291, 291), (0, 1): (298, 300), (0, 0): (299, 299)}[int(i < 2 and m.at(x, y-1) not in 'w='), int(m.at(x+(-1, 1)[i % 2], y) not in 'w=')][i % 2] for i in range(4)]]; return ts.add([e[i][i] for i in range(4)]+[e[i][4+i] for i in range(4)], ts.pattr[299])
     if c == '.' and y and m.at(x, y-1) == 'w': return 306 if m.at(x-1, y) == 'w' else 308 if m.at(x+1, y) == 'w' else 307
-    return {',': 13, 'f': 4, 'B': 5, '(': 176, ')': 177}.get(c) or int(m.rng.choice([1, 1, 1, 8, 9, 17, 16]))
+    return {',': 13, 'f': 4, 'B': 5, '(': 176, ')': 177}.get(c) or (1, 1, 1, 8, 9, 17, 16)[(x*7919+y*104729+(x*y+m.seed)*31+(x ^ y)*17) % 97 % 7]  # by its place, so that it is the same in every pass
 
 @functools.lru_cache(None)
 def hues(name, n):
@@ -466,7 +482,7 @@ def choose(sides, biome, used, rng):
     fit = SUIT[biome].split(); c = []
     for seam, n in joins()[''.join(sorted(sides))]:
         k = [x.rstrip("'") for x in n]; m = sum(x in fit for x in k)
-        if m: c.append((sum(used.get(x, 0) for x in k)*12/len(k)+used.get(' '.join(k), 0)*30+(0 if m == len(k) else 9)+seam+rng.random()*5-(2 if len(k) > 1 else 0), n))
+        if m and fits(n, sides): c.append((sum(used.get(x, 0) for x in k)*12/len(k)+used.get(' '.join(k), 0)*30+(0 if m == len(k) else 9)+seam+rng.random()*5-(2 if len(k) > 1 else 0), n))
     return [n for _, n in sorted(c)]
 if __name__ == '__main__':
     import os; from mapkit import ROOT

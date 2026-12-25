@@ -1,7 +1,7 @@
 {
   "id": "MAP_HISUI_CELESTICA_CASA",
   "name": "Hisui_Celestica_Casa",
-  "layout": "LAYOUT_PACIFIDLOG_TOWN_HOUSE1",
+  "layout": "LAYOUT_HOUSE4",
   "music": "MUS_LITTLEROOT",
   "region": "REGION_HISUI",
   "region_map_section": "MAPSEC_SAGA_HISUI",
@@ -19,8 +19,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SCIENTIST_1",
-      "x": 7,
-      "y": 6,
+      "x": 3,
+      "y": 5,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -33,14 +33,14 @@
   ],
   "warp_events": [
     {
-      "x": 4,
+      "x": 3,
       "y": 8,
       "elevation": 3,
       "dest_map": "MAP_HISUI_CELESTICA",
       "dest_warp_id": "4"
     },
     {
-      "x": 5,
+      "x": 4,
       "y": 8,
       "elevation": 3,
       "dest_map": "MAP_HISUI_CELESTICA",

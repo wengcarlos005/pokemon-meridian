@@ -74,7 +74,7 @@ Hisui_EventScript_Crowned::
 	special HealPlayerParty
 	fadescreen FADE_TO_WHITE
 	delay 60
-	warp MAP_HISUI_JUBILEU, 21, 17
+	warp MAP_HISUI_JUBILEU, 33, 26
 	waitstate
 	release
 	end

@@ -22,7 +22,7 @@
     },
     {
       "map": "MAP_UNOVA_ROTA11",
-      "offset": -3,
+      "offset": 1,
       "direction": "right"
     },
     {
@@ -96,8 +96,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_EXPERT_M",
-      "x": 22,
-      "y": 29,
+      "x": 26,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -110,8 +110,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_GIRL_3",
-      "x": 33,
-      "y": 5,
+      "x": 36,
+      "y": 6,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -124,8 +124,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(AXEW)",
-      "x": 4,
-      "y": 18,
+      "x": 6,
+      "y": 21,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -138,36 +138,36 @@
   ],
   "warp_events": [
     {
-      "x": 37,
-      "y": 36,
+      "x": 29,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_OPELUCID_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 18,
+      "x": 33,
       "y": 32,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_OPELUCID_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 45,
-      "y": 32,
+      "x": 42,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_OPELUCID_CASA",
       "dest_warp_id": "0"
     },
     {
-      "x": 12,
+      "x": 20,
       "y": 32,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_OPELUCID_CASA2",
       "dest_warp_id": "0"
     },
     {
-      "x": 31,
-      "y": 32,
+      "x": 19,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_OPELUCID_MART",
       "dest_warp_id": "1"
@@ -175,6 +175,22 @@
   ],
   "coord_events": [],
   "bg_events": [
+    {
+      "type": "sign",
+      "x": 39,
+      "y": 32,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Unova_Opelucid_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 35,
+      "y": 24,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Unova_Opelucid_EventScript_Locked"
+    },
     {
       "type": "sign",
       "x": 26,
@@ -185,24 +201,64 @@
     },
     {
       "type": "sign",
-      "x": 22,
-      "y": 35,
+      "x": 15,
+      "y": 32,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Unova_Opelucid_EventScript_Locked"
     },
     {
       "type": "sign",
-      "x": 57,
-      "y": 18,
+      "x": 43,
+      "y": 32,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Unova_Opelucid_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 23,
+      "y": 24,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Unova_Opelucid_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 35,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Unova_Opelucid_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 21,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Unova_Opelucid_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 15,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Unova_Opelucid_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 47,
+      "y": 19,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Unova_Opelucid_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 46,
-      "y": 35,
+      "x": 41,
+      "y": 18,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Unova_Opelucid_EventScript_Sign2"

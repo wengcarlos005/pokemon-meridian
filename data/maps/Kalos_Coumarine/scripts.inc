@@ -1,6 +1,10 @@
 Kalos_Coumarine_MapScripts::
 	.byte 0
 
+Kalos_Coumarine_EventScript_Locked::
+	msgbox Regions_Text_Locked, MSGBOX_SIGN
+	end
+
 Kalos_Coumarine_EventScript_Sign1::
 	msgbox Kalos_Coumarine_EventScript_Sign1_Text, MSGBOX_SIGN
 	end

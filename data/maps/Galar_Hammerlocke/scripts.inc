@@ -1,6 +1,10 @@
 Galar_Hammerlocke_MapScripts::
 	.byte 0
 
+Galar_Hammerlocke_EventScript_Locked::
+	msgbox Regions_Text_Locked, MSGBOX_SIGN
+	end
+
 Galar_Hammerlocke_EventScript_Sign1::
 	msgbox Galar_Hammerlocke_EventScript_Sign1_Text, MSGBOX_SIGN
 	end

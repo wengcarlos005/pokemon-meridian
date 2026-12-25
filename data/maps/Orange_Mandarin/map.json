@@ -17,7 +17,7 @@
   "connections": [
     {
       "map": "MAP_ORANGE_NAVEL",
-      "offset": -15,
+      "offset": -3,
       "direction": "left"
     },
     {

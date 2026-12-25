@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_SINNOH_HEARTHOME",
-      "offset": -3,
+      "offset": 1,
       "direction": "left"
     },
     {
       "map": "MAP_SINNOH_VEILSTONE",
-      "offset": 38,
+      "offset": 30,
       "direction": "up"
     }
   ],

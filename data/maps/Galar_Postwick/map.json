@@ -17,7 +17,7 @@
   "connections": [
     {
       "map": "MAP_GALAR_ROTA1",
-      "offset": 16,
+      "offset": 18,
       "direction": "up"
     }
   ],
@@ -25,7 +25,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
-      "x": 21,
+      "x": 24,
       "y": 34,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
@@ -39,7 +39,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MOM_FRLG",
-      "x": 31,
+      "x": 29,
       "y": 20,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -53,8 +53,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BOY_1",
-      "x": 22,
-      "y": 13,
+      "x": 21,
+      "y": 8,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -68,7 +68,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(WOOLOO)",
       "x": 26,
-      "y": 4,
+      "y": 5,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -95,14 +95,14 @@
       "dest_warp_id": "1"
     },
     {
-      "x": 34,
-      "y": 17,
+      "x": 18,
+      "y": 23,
       "elevation": 0,
       "dest_map": "MAP_GALAR_POSTWICK_CASA",
       "dest_warp_id": "0"
     },
     {
-      "x": 20,
+      "x": 25,
       "y": 10,
       "elevation": 0,
       "dest_map": "MAP_GALAR_POSTWICK_MART",

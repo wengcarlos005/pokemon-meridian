@@ -1,10 +1,6 @@
 Orange_Kumquat_MapScripts::
 	.byte 0
 
-Orange_Kumquat_EventScript_Locked::
-	msgbox Regions_Text_Locked, MSGBOX_SIGN
-	end
-
 Orange_Kumquat_EventScript_Sign1::
 	msgbox Orange_Kumquat_EventScript_Sign1_Text, MSGBOX_SIGN
 	end

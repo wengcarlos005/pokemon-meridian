@@ -17,7 +17,7 @@
   "connections": [
     {
       "map": "MAP_KALOS_LUMIOSE",
-      "offset": -5,
+      "offset": -9,
       "direction": "right"
     },
     {
@@ -103,8 +103,8 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 31,
-      "y": 10,
+      "x": 28,
+      "y": 13,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Kalos_Rota5_EventScript_Sign1"

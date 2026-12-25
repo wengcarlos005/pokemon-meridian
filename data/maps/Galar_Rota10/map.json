@@ -159,8 +159,8 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 14,
-      "y": 4,
+      "x": 13,
+      "y": 14,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Galar_Rota10_EventScript_Sign1"

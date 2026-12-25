@@ -20,7 +20,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_RUNNING_TRIATHLETE_F",
       "x": 3,
-      "y": 15,
+      "y": 16,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
@@ -62,7 +62,7 @@
   "warp_events": [
     {
       "x": 6,
-      "y": 20,
+      "y": 21,
       "elevation": 3,
       "dest_map": "MAP_UNOVA_ICIRRUS",
       "dest_warp_id": "0"

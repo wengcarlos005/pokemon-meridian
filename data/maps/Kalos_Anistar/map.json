@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_KALOS_ROTA16",
-      "offset": -35,
+      "offset": -38,
       "direction": "left"
     },
     {
       "map": "MAP_KALOS_ROTA18",
-      "offset": 18,
+      "offset": 16,
       "direction": "down"
     }
   ],
@@ -30,8 +30,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 30,
-      "y": 38,
+      "x": 28,
+      "y": 42,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 1,
@@ -44,8 +44,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 31,
-      "y": 38,
+      "x": 29,
+      "y": 42,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 1,
@@ -58,8 +58,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_WOMAN_FRLG",
-      "x": 43,
-      "y": 9,
+      "x": 29,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -72,8 +72,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MAN_3",
-      "x": 43,
-      "y": 20,
+      "x": 32,
+      "y": 35,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -86,8 +86,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(ESPURR)",
-      "x": 39,
-      "y": 26,
+      "x": 25,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -100,29 +100,29 @@
   ],
   "warp_events": [
     {
-      "x": 50,
-      "y": 9,
+      "x": 33,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_KALOS_ANISTAR_RELOGIO",
       "dest_warp_id": "0"
     },
     {
-      "x": 17,
-      "y": 30,
+      "x": 37,
+      "y": 32,
       "elevation": 0,
       "dest_map": "MAP_KALOS_ANISTAR_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 33,
-      "y": 21,
+      "x": 20,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_KALOS_ANISTAR_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 34,
-      "y": 10,
+      "x": 30,
+      "y": 32,
       "elevation": 0,
       "dest_map": "MAP_KALOS_ANISTAR_MART",
       "dest_warp_id": "1"
@@ -132,16 +132,88 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 22,
-      "y": 35,
+      "x": 15,
+      "y": 32,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Kalos_Anistar_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 20,
+      "y": 32,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Kalos_Anistar_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 26,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Kalos_Anistar_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 43,
+      "y": 32,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Kalos_Anistar_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 41,
+      "y": 24,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Kalos_Anistar_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 24,
+      "y": 24,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Kalos_Anistar_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 19,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Kalos_Anistar_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 38,
+      "y": 8,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Kalos_Anistar_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 39,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Kalos_Anistar_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 50,
+      "y": 21,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Kalos_Anistar_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 45,
-      "y": 12,
+      "x": 58,
+      "y": 21,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Kalos_Anistar_EventScript_Sign2"

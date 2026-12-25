@@ -1,7 +1,7 @@
 {
   "id": "MAP_GALAR_MOTOSTOKE_OFICINA",
   "name": "Galar_Motostoke_Oficina",
-  "layout": "LAYOUT_SOOTOPOLIS_CITY_HOUSE2",
+  "layout": "LAYOUT_HOUSE2",
   "music": "MUS_LITTLEROOT",
   "region": "REGION_GALAR",
   "region_map_section": "MAPSEC_SAGA_GALAR",
@@ -19,8 +19,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN_FRLG",
-      "x": 0,
-      "y": 4,
+      "x": 1,
+      "y": 5,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -34,14 +34,14 @@
   "warp_events": [
     {
       "x": 3,
-      "y": 6,
+      "y": 7,
       "elevation": 3,
       "dest_map": "MAP_GALAR_MOTOSTOKE",
       "dest_warp_id": "0"
     },
     {
       "x": 4,
-      "y": 6,
+      "y": 7,
       "elevation": 3,
       "dest_map": "MAP_GALAR_MOTOSTOKE",
       "dest_warp_id": "0"

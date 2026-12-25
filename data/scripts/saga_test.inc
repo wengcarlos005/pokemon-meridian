@@ -445,6 +445,6 @@ Saga_Test_RivalHoenn::
 
 Saga_Test_OaksLab::
 	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 1
-	warp MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB_FRLG, 6, 12
+	warp MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB, 6, 12
 	waitstate
 	end

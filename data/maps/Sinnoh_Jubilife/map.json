@@ -17,22 +17,22 @@
   "connections": [
     {
       "map": "MAP_SINNOH_ROTA202",
-      "offset": 12,
+      "offset": 18,
       "direction": "down"
     },
     {
       "map": "MAP_SINNOH_ROTA203",
-      "offset": 4,
+      "offset": 3,
       "direction": "right"
     },
     {
       "map": "MAP_SINNOH_ROTA204",
-      "offset": 12,
+      "offset": 18,
       "direction": "up"
     },
     {
       "map": "MAP_SINNOH_ROTA218",
-      "offset": 11,
+      "offset": 12,
       "direction": "left"
     }
   ],
@@ -40,7 +40,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 22,
+      "x": 28,
       "y": 1,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -54,7 +54,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 23,
+      "x": 29,
       "y": 1,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -64,20 +64,6 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Sinnoh_Jubilife_EventScript_GateN",
       "flag": "FLAG_SINNOH_GATE_ROTA204"
-    },
-    {
-      "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 1,
-      "y": 18,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
-      "movement_range_x": 1,
-      "movement_range_y": 1,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Sinnoh_Jubilife_EventScript_GateW",
-      "flag": "FLAG_SINNOH_GATE_ROTA218"
     },
     {
       "type": "object",
@@ -95,9 +81,23 @@
     },
     {
       "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
+      "x": 1,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Sinnoh_Jubilife_EventScript_GateW",
+      "flag": "FLAG_SINNOH_GATE_ROTA218"
+    },
+    {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_REPORTER_F",
-      "x": 30,
-      "y": 34,
+      "x": 42,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -110,8 +110,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN_FRLG",
-      "x": 35,
-      "y": 33,
+      "x": 47,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -124,8 +124,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(SHINX)",
-      "x": 38,
-      "y": 33,
+      "x": 49,
+      "y": 21,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -138,36 +138,36 @@
   ],
   "warp_events": [
     {
-      "x": 24,
-      "y": 29,
+      "x": 30,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_JUBILIFE_TV",
       "dest_warp_id": "0"
     },
     {
-      "x": 27,
-      "y": 18,
+      "x": 19,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_JUBILIFE_ESCOLA",
       "dest_warp_id": "0"
     },
     {
-      "x": 16,
-      "y": 21,
+      "x": 41,
+      "y": 32,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_JUBILIFE_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 34,
-      "y": 28,
+      "x": 27,
+      "y": 32,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_JUBILIFE_CASA",
       "dest_warp_id": "0"
     },
     {
-      "x": 35,
-      "y": 11,
+      "x": 25,
+      "y": 15,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_JUBILIFE_MART",
       "dest_warp_id": "1"
@@ -177,16 +177,64 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 36,
-      "y": 22,
+      "x": 40,
+      "y": 24,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Sinnoh_Jubilife_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 20,
+      "y": 32,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Sinnoh_Jubilife_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 34,
+      "y": 32,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Sinnoh_Jubilife_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 39,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Sinnoh_Jubilife_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 45,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Sinnoh_Jubilife_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 19,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Sinnoh_Jubilife_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 47,
+      "y": 19,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Sinnoh_Jubilife_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 27,
-      "y": 7,
+      "x": 38,
+      "y": 35,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Sinnoh_Jubilife_EventScript_Sign2"

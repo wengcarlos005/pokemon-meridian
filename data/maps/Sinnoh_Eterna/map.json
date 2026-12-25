@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_SINNOH_ROTA204",
-      "offset": 10,
+      "offset": 14,
       "direction": "down"
     },
     {
       "map": "MAP_SINNOH_ROTA216",
-      "offset": 14,
+      "offset": 18,
       "direction": "up"
     }
   ],
@@ -30,7 +30,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 22,
+      "x": 24,
       "y": 1,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -44,7 +44,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 23,
+      "x": 25,
       "y": 1,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -58,8 +58,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_WOMAN_FRLG",
-      "x": 19,
-      "y": 8,
+      "x": 25,
+      "y": 16,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -72,8 +72,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG",
-      "x": 13,
-      "y": 27,
+      "x": 14,
+      "y": 12,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -86,8 +86,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(ROSERADE)",
-      "x": 16,
-      "y": 30,
+      "x": 23,
+      "y": 11,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -100,36 +100,36 @@
   ],
   "warp_events": [
     {
-      "x": 25,
+      "x": 36,
       "y": 32,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_ETERNA_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 32,
-      "y": 32,
+      "x": 17,
+      "y": 16,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_ETERNA_BICICLETAS",
       "dest_warp_id": "0"
     },
     {
-      "x": 18,
-      "y": 16,
+      "x": 27,
+      "y": 32,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_ETERNA_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 11,
+      "x": 21,
       "y": 31,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_ETERNA_CASA",
       "dest_warp_id": "0"
     },
     {
-      "x": 40,
-      "y": 32,
+      "x": 37,
+      "y": 15,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_ETERNA_MART",
       "dest_warp_id": "1"
@@ -139,7 +139,7 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 21,
+      "x": 23,
       "y": 4,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -147,8 +147,8 @@
     },
     {
       "type": "sign",
-      "x": 13,
-      "y": 24,
+      "x": 18,
+      "y": 8,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Sinnoh_Eterna_EventScript_Sign2"

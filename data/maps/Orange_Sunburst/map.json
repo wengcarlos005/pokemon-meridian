@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_ORANGE_TROVITA",
-      "offset": 24,
+      "offset": 26,
       "direction": "up"
     },
     {
       "map": "MAP_ORANGE_KUMQUAT",
-      "offset": -4,
+      "offset": -6,
       "direction": "down"
     }
   ],
