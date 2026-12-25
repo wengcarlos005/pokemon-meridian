@@ -25,7 +25,7 @@ STRING = re.compile(r'\.string[ \t]+"((?:[^"\\]|\\.)*)"')
 SOURCE = re.compile(r'((?:\[(\w+)\][^=\n]*|\b(\w+)(?:\[[^\]\n]*\])+[^=\n]*)=\s*(?:COMPOUND_STRING|_)\()((?:\s*"(?:[^"\\]|\\.)*")+)(\s*\))')
 FILES = {"inc": [*ROOT.glob("data/maps/*/*.inc"), *ROOT.glob("data/scripts/*.inc"), *ROOT.glob("data/text/*.inc")],
          "c": [ROOT / f for f in ("src/strings.c", "src/battle_message.c", "src/start_menu.c", "src/party_menu.c", "src/data/party_menu.h",
-                                  "src/main_menu.c", "src/option_menu.c", "src/oak_speech.c", "src/saga_compass.c", "src/data/saga/influences.h")]}
+                                  "src/main_menu.c", "src/option_menu.c", "src/oak_speech.c", "src/battle_controller_oak_old_man.c", "src/saga_compass.c", "src/data/saga/influences.h")]}
 
 
 def widths():

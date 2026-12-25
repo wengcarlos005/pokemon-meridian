@@ -1,6 +1,4 @@
 tools/scaninc/scaninc -M build/saga-release/data/event_scripts.d -g build/assets -I include -I "" data/event_scripts.s
-tools/scaninc/scaninc -M build/saga-release/src/saga_anim.d -g build/assets -I include -I tools/agbcc/include src/saga_anim.c
-/usr/lib/gcc/arm-none-eabi/13.2.1/cc1 -quiet <flags> -o build/saga-release/src/saga_anim.o src/saga_anim.c
 tools/preproc/preproc -s data/event_scripts.s charmap.txt | arm-none-eabi-cpp -iquote include -Wno-trigraphs -DMODERN=1 -DTESTING=0 -DFIRERED -DSAGA=1 -std=gnu17 -DRELEASE -I include - | tools/preproc/preproc -ie data/event_scripts.s charmap.txt | arm-none-eabi-as -mcpu=arm7tdmi -march=armv4t -meabi=5 --defsym MODERN=1 --defsym FIRERED=1 --defsym SAGA=1 -o build/saga-release/data/event_scripts.o
 asm/macros/event.inc: Assembler messages:
 asm/macros/event.inc:322: Warning: explicit waitstate follows implicit waitstate, ignoring
@@ -19,5 +17,15 @@ cd build/saga-release && arm-none-eabi-gcc -march=armv4t -mabi=apcs-gnu -mcpu=ar
 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/bin/ld: /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/nofp//libc.a(libc_a-readr.o): note: the message above does not take linker garbage collection into account
 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/bin/ld: /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/nofp//libc.a(libc_a-writer.o): in function `_write_r':
 /build/newlib-38V0JC/newlib-4.4.0.20231231/build/arm-none-eabi/thumb/nofp/newlib/../../../../../newlib/libc/reent/writer.c:49:(.text+0x10): warning: _write is not implemented and will always fail
-make: *** Deleting file 'pokesaga-release.elf'
-make: *** [Makefile:626: pokesaga-release.elf] Terminated
+../../src/mystery_gift_client.c: In function 'Client_Init':
+../../src/mystery_gift_client.c:102: warning: 'memcpy' reading 1024 bytes from a region of size 16 [-Wstringop-overread]
+../../src/mystery_gift_scripts.c:13: note: source object 'gMysteryGiftClientScript_Init' of size 16
+/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/bin/ld: /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/nofp//libc.a(libc_a-writer.o): note: the message above does not take linker garbage collection into account
+Memory region         Used Size  Region Size  %age Used
+           EWRAM:      225746 B       256 KB     86.12%
+           IWRAM:       28120 B        32 KB     85.82%
+             ROM:    31563508 B        32 MB     94.07%
+tools/gbafix/gbafix pokesaga-release.elf -t"PKMN MERIDIA" -cBPEE -m01 -r0 --silent
+arm-none-eabi-objcopy -O binary pokesaga-release.elf pokesaga-release.gba
+tools/gbafix/gbafix pokesaga-release.gba -p --silent
+exit 0

@@ -1,0 +1,11 @@
+# Explicações do Oak na primeira batalha e do velho de Viridian (texto de C: as quebras são escritas aqui)
+sText_ForPetesSake: OAK: Ora, tenha paciência…\nSempre tão afobado.\p{B_PLAYER_NAME}.\pVocê nunca participou de uma\nbatalha POKéMON, não é?\pEm uma batalha, os TREINADORES\ncolocam os seus POKéMON para\llutar uns contra os outros.\p
+sText_HowDissapointing: OAK: Hum…\nQue pena…\pQuem vence recebe um prêmio em\ndinheiro, e os seus POKéMON crescem.\pMas quem perde, {B_PLAYER_NAME},\ntem que pagar…\pComo você não sabia de nada,\ndesta vez eu pago.\pMas, lá fora, não vai ser assim.\pPor isso, fortaleça os seus POKéMON\nlutando contra os selvagens.\p
+sText_InflictingDamageIsKey: OAK: Causar dano ao adversário\né a chave de qualquer batalha.\p
+sText_KeepAnEyeOnHP: OAK: Fique de olho no HP\ndo seu POKéMON.\pSe o HP chegar a “0”,\nele desmaia.\p
+sText_LoweringStats: OAK: Reduzir os atributos do\nadversário deixa você em vantagem.\p
+sText_OakNoRunningFromATrainer: OAK: Não! Não dá para fugir de uma\nbatalha contra um TREINADOR!\p
+sText_TheTrainerThat: Vence o TREINADOR que levar a “0”\no HP dos POKéMON do outro.\p
+sText_TryBattling: Mas chega de conversa:\né lutando que se aprende.\pTente e veja como é.\p
+sText_WinEarnsPrizeMoney: OAK: Hum! Excelente!\pQuem vence recebe um prêmio em\ndinheiro, e os seus POKéMON crescem!\pLute contra outros TREINADORES e\nfortaleça os seus POKéMON!\p
+gText_WhatWillOldManDo: O que o\nvelho vai fazer?
