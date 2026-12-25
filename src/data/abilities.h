@@ -110,9 +110,6 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Oblivious"),
         .description = COMPOUND_STRING(
             "Bloqueia Attract e Taunt."),
-        #else
-            "Prevents attraction."),
-        #endif
         .aiRating = 2,
         .breakable = TRUE,
     },
@@ -277,9 +274,6 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Lightning Rod"),
         .description = COMPOUND_STRING(
             "Atrai Elétrico, sobe Atq. Esp."),
-        #else
-            "Draws Electric moves."),
-        #endif
         .aiRating = 7,
         .breakable = TRUE,
     },
@@ -361,9 +355,6 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Magma Armor"),
         .description = COMPOUND_STRING(
             "Impede o congelamento."),
-        #else
-            "Prevents freezing."),
-        #endif
         .aiRating = 1,
         .breakable = TRUE,
     },
@@ -717,11 +708,6 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Snow Cloak"),
         .description = COMPOUND_STRING(
             "Evasão sobe em granizo ou neve."),
-        #elif B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
-            "Boosts evasion in snow."),
-        #else
-            "Ups evasion in hail or snow."),
-        #endif
         .aiRating = 3,
         .breakable = TRUE,
     },
@@ -993,9 +979,6 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Storm Drain"),
         .description = COMPOUND_STRING(
             "Atrai Água, sobe Atq. Esp."),
-        #else
-            "Draws Water-type moves."),
-        #endif
         .aiRating = 7,
         .breakable = TRUE,
     },
@@ -1005,11 +988,6 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Ice Body"),
         .description = COMPOUND_STRING(
             "Granizo ou neve recupera HP."),
-        #elif B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
-            "Slight HP recovery in snow."),
-        #else
-            "HP recovery in hail or snow."),
-        #endif
         .aiRating = 3,
     },
 
@@ -1247,9 +1225,6 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Overcoat"),
         .description = COMPOUND_STRING(
             "Imune a clima e pós."),
-        #else
-            "Prevents weather damage."),
-        #endif
         .aiRating = 5,
         .breakable = TRUE,
     },
@@ -1768,11 +1743,6 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Slush Rush"),
         .description = COMPOUND_STRING(
             "Granizo ou neve: Veloc. sobe."),
-        #elif B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
-            "Boosts Speed in snow."),
-        #else
-            "Ups Speed in hail or snow."),
-        #endif
         .aiRating = 5,
     },
 
@@ -2072,9 +2042,6 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Intrepid Sword"),
         .description = COMPOUND_STRING(
             "Ao entrar, sobe o Ataque 1 vez."),
-        #else
-            "Raises Attack on entry."),
-        #endif
         .aiRating = 3,
     },
 
@@ -2083,9 +2050,6 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Dauntless Shield"),
         .description = COMPOUND_STRING(
             "Ao entrar, sobe a Defesa 1 vez."),
-        #else
-            "Raises Defense on entry."),
-        #endif
         .aiRating = 3,
     },
 
@@ -2198,11 +2162,6 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Ice Face"),
         .description = COMPOUND_STRING(
             "Granizo e neve refazem a face."),
-        #elif B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
-            "Snow renews one free hit."),
-        #else
-            "Hail & snow renew free hit."),
-        #endif
         .aiRating = 4,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,

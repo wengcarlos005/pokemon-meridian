@@ -182,9 +182,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Funciona melhor com\n"
             "Pokémon na água."),
-        #else
-            "on the ocean floor."),
-        #endif
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -382,11 +379,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Funciona melhor com\n"
             "Pokémon dormindo."),
-        #else
-            "A special Ball that\n"
-            "appears in the\n"
-            "Entree Forest."),
-        #endif
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -501,9 +493,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Recupera 60 de HP de\n"
             "um Pokémon."),
-        #else
-            "50 points."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -523,9 +512,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Recupera 120 de HP\n"
             "de um Pokémon."),
-        #else
-            "200 points."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -619,9 +605,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Água mineral que\n"
             "recupera 30 de HP."),
-        #else
-            "by 50 points."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -641,9 +624,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Refrigerante que\n"
             "recupera 50 de HP."),
-        #else
-            "by 60 points."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -663,9 +643,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Bebida bem doce que\n"
             "recupera 70 de HP."),
-        #else
-            "by 80 points."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -703,9 +680,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Pó amargo que\n"
             "recupera 60 de HP."),
-        #else
-            "by 50 points."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -724,9 +698,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Raiz amarga que\n"
             "recupera 120 de HP."),
-        #else
-            "by 200 points."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -848,10 +819,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Descongela um\n"
             "Pokémon."),
-        #else
-            "Defrosts a frozen\n"
-            "Pokémon."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -2261,11 +2228,6 @@ const struct ItemInfo gItemsInfo[] =
             "Aumenta muito o\n"
             "Ataque numa\n"
             "batalha."),
-        #else
-            "Raises the stat\n"
-            "Attack during one\n"
-            "battle."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -2286,11 +2248,6 @@ const struct ItemInfo gItemsInfo[] =
             "Aumenta muito a\n"
             "Defesa numa\n"
             "batalha."),
-        #else
-            "Raises the stat\n"
-            "Defense during one\n"
-            "battle."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -2310,11 +2267,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Aumenta muito o Atq.\n"
             "Esp. numa batalha."),
-        #else
-            "Raises the stat\n"
-            "Sp. Atk during one\n"
-            "battle."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -2334,11 +2286,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Aumenta muito a Def.\n"
             "Esp. numa batalha."),
-        #else
-            "Raises the stat\n"
-            "Sp. Def during one\n"
-            "battle."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -2359,11 +2306,6 @@ const struct ItemInfo gItemsInfo[] =
             "Aumenta muito a\n"
             "Velocidade numa\n"
             "batalha."),
-        #else
-            "Raises the stat\n"
-            "Speed during one\n"
-            "battle."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -2385,11 +2327,6 @@ const struct ItemInfo gItemsInfo[] =
             "Aumenta muito a\n"
             "precisão numa\n"
             "batalha."),
-        #else
-            "Raises accuracy\n"
-            "of moves\n"
-            "during one battle."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -7989,10 +7926,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Aumenta o Ataque e o\n"
             "Atq. Esp. de Pikachu."),
-        #else
-            "boosts the Sp. Atk\n"
-            "of Pikachu."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8011,11 +7944,6 @@ const struct ItemInfo gItemsInfo[] =
             "Mais críticos para\n"
             "Farfetch'd e\n"
             "Sirfetch'd."),
-        #else
-            "A held item that\n"
-            "raises Farfetch'd's\n"
-            "critical-hit ratio."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8141,11 +8069,6 @@ const struct ItemInfo gItemsInfo[] =
             "Latios e Latias:\n"
             "Psíquico e Dragão\n"
             "mais fortes."),
-        #else
-            "Held item: boosts\n"
-            "Sp. Atk & Sp. Def of\n"
-            "Latios & Latias."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9525,11 +9448,6 @@ const struct ItemInfo gItemsInfo[] =
             "Livra uma vez de\n"
             "efeitos que prendem\n"
             "golpes."),
-        #else
-            "A held item that\n"
-            "snaps Pokémon out\n"
-            "of attraction once."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -11996,11 +11914,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Fere todos, menos\n"
             "Gelo, por 5 turnos."),
-        #else
-            "Damages all\n"
-            "types except Ice\n"
-            "for 5 turns."),
-        #endif
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12068,11 +11981,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "O rival só pode\n"
             "atacar por 3 turnos."),
-        #elif B_TAUNT_TURNS == GEN_4
-            "for 2 to 4 turns."),
-        #else
-            "for 2 turns."),
-        #endif
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12086,9 +11994,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Raio gelado que pode\n"
             "congelar o rival."),
-        #else
-            "freeze the foe."),
-        #endif
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12103,11 +12008,6 @@ const struct ItemInfo gItemsInfo[] =
             "Nevasca brutal que\n"
             "pode congelar o\n"
             "rival."),
-        #else
-            "A brutal snow-and-\n"
-            "wind attack that\n"
-            "may freeze the foe."),
-        #endif
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12122,11 +12022,6 @@ const struct ItemInfo gItemsInfo[] =
             "Muito forte, mas\n"
             "exige um turno de\n"
             "descanso."),
-        #else
-            "Needs recharging if\n"
-            "it doesn't knock\n"
-            "out the target."),
-        #endif
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13239,9 +13134,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Cria uma onda enorme\n"
             "que cai sobre todos."),
-        #else
-            "it down on foes."),
-        #endif
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13297,11 +13189,6 @@ const struct ItemInfo gItemsInfo[] =
             "Força de subir\n"
             "cachoeira. Pode\n"
             "fazer hesitar."),
-        #else
-            "Attacks the foe\n"
-            "with enough power\n"
-            "to climb waterfalls."),
-        #endif
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -15428,9 +15315,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Pó amargo que\n"
             "recupera 60 de HP."),
-        #else
-            "by 50 points."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -15450,9 +15334,6 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING(
             "Pó amargo que\n"
             "recupera 120 de HP."),
-        #else
-            "by 200 points."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -15473,10 +15354,6 @@ const struct ItemInfo gItemsInfo[] =
             "Aumenta muito a\n"
             "evasão numa\n"
             "batalha."),
-        #else
-            "Raises evasiveness\n"
-            "during one battle."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_AUX_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15495,11 +15372,6 @@ const struct ItemInfo gItemsInfo[] =
             "Aumenta muito as\n"
             "defesas numa\n"
             "batalha."),
-        #else
-            "Raises Defense\n"
-            "and Sp. Def\n"
-            "during one battle."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_AUX_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15518,11 +15390,6 @@ const struct ItemInfo gItemsInfo[] =
             "Aumenta muito os\n"
             "ataques numa\n"
             "batalha."),
-        #else
-            "Raises Attack\n"
-            "and Sp. Atk\n"
-            "during one battle."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_AUX_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15541,11 +15408,6 @@ const struct ItemInfo gItemsInfo[] =
             "Aumenta muito\n"
             "ataques e defesas\n"
             "na batalha."),
-        #else
-            "Raises offenses\n"
-            "and defenses\n"
-            "during one battle."),
-        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_AUX_ITEM,
         .type = ITEM_USE_BAG_MENU,

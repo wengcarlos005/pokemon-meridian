@@ -30,7 +30,8 @@ FILES = {"inc": [*ROOT.glob("data/maps/*/*.inc"), *ROOT.glob("data/scripts/*.inc
 # descriptions inside the big tables: file, lines and pixels of their window
 BLOCKS = {"src/data/items.h": (3, 108), "src/data/moves_info.h": (2, 154), "src/data/abilities.h": (1, 999)}
 BLOCK = re.compile(r"(\n    \[(\w+)\]\s*=\s*\{\n)(.*?)(\n(?:    )?\},)", re.S)
-DESCRIPTION = re.compile(r"(\.description\s*=\s*)(.*?)(,(?:\s*//[^\n]*)?(?=\n\s*(?:\.\w+(?:\[[^\n]*?\])?\s*=|#)|\s*\Z))", re.S)
+STRINGS = r'(?:\s*BINDING_TURNS|\s*"(?:[^"\\]|\\.)*"|\s*//[^\n]*)*\s*\)'
+DESCRIPTION = re.compile(r'(\.description\s*=\s*COMPOUND_STRING\()(?:(?=(' + STRINGS + r'))\2|(?:\s*(?:"(?:[^"\\]|\\.)*"|\)?,?\s*#(?:if|elif|else)[^\n]*))*' + STRINGS + r'(?:,\s*#endif)?|(?:\s*"(?:[^"\\]|\\.)*"|\s*#[^\n]*)*\s*\))')
 
 
 def widths():
@@ -188,7 +189,7 @@ def apply():
             if len(lines) > most:
                 print(f"{f}: {m[2]} takes {len(lines)} lines")
             text = "\n".join(f'            "{l}"' for l in lines)
-            body, n = DESCRIPTION.subn(lambda d: f"{d[1]}COMPOUND_STRING(\n{text}){d[3]}", m[3])
+            body, n = DESCRIPTION.subn(lambda d: f"{d[1]}\n{text})" + ("," if d[0].endswith("#endif") else ""), m[3])
             if not n:
                 print(f"{f}: {m[2]} has no description")
             return m[1] + body + m[4]
