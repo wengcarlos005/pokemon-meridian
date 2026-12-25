@@ -26,14 +26,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Turtwig"),
         .cryId = CRY_TURTWIG,
         .natDexNum = NATIONAL_DEX_TURTWIG,
-        .categoryName = _("Tiny Leaf"),
+        .categoryName = _("Folhinha"),
         .height = 4,
         .weight = 102,
-        .description = COMPOUND_STRING(
-            "The shell on its back is made of soil. \n"
-            "On a very healthy Turtwig, the shell \n"
-            "should feel moist. The leaf on its head\n"
-            "wilts if it is thirsty."),
+        .description = COMPOUND_STRING("A casca é feita de terra e, se ele está bem\nsaudável, fica úmida. A folha da cabeça\nmurcha quando tem sede."),
         .pokemonScale = 491,
         .pokemonOffset = 20,
         .trainerScale = 256,
@@ -96,14 +92,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Grotle"),
         .cryId = CRY_GROTLE,
         .natDexNum = NATIONAL_DEX_GROTLE,
-        .categoryName = _("Grove"),
+        .categoryName = _("Bosque"),
         .height = 11,
         .weight = 970,
-        .description = COMPOUND_STRING(
-            "A Grotle that lives in the forest is said\n"
-            "to have its own secret springwater well. \n"
-            "It carries fellow Pokémon there on \n"
-            "its back."),
+        .description = COMPOUND_STRING("Dizem que os que vivem na floresta têm uma\nfonte secreta de água pura e levam os\namigos até lá nas costas."),
         .pokemonScale = 320,
         .pokemonOffset = 9,
         .trainerScale = 256,
@@ -172,14 +164,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Torterra"),
         .cryId = CRY_TORTERRA,
         .natDexNum = NATIONAL_DEX_TORTERRA,
-        .categoryName = _("Continent"),
+        .categoryName = _("Continente"),
         .height = 22,
         .weight = 3100,
-        .description = COMPOUND_STRING(
-            "Some Pokémon are born on a Torterra's\n"
-            "back and spend their entire life there.\n"
-            "Ancient people imagined that beneath \n"
-            "the ground, a gigantic Torterra dwelled."),
+        .description = COMPOUND_STRING("Há Pokémon que nascem e passam a vida\ntoda nas suas costas. Os antigos\nimaginavam um Torterra gigante sob a\nterra."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 348,
@@ -241,14 +229,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Chimchar"),
         .cryId = CRY_CHIMCHAR,
         .natDexNum = NATIONAL_DEX_CHIMCHAR,
-        .categoryName = _("Chimp"),
+        .categoryName = _("Chimpanzé"),
         .height = 5,
         .weight = 62,
-        .description = COMPOUND_STRING(
-            "Its fiery rear end is fueled by gas made\n"
-            "in its belly. Before going to sleep,\n"
-            "Chimchar extinguish the flame on their\n"
-            "tails to prevent fires."),
+        .description = COMPOUND_STRING("O fogo do traseiro vem do gás da barriga.\nAntes de dormir, apaga a chama para não\ncausar incêndio."),
         .pokemonScale = 432,
         .pokemonOffset = 15,
         .trainerScale = 256,
@@ -315,14 +299,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Monferno"),
         .cryId = CRY_MONFERNO,
         .natDexNum = NATIONAL_DEX_MONFERNO,
-        .categoryName = _("Playful"),
+        .categoryName = _("Brincalhão"),
         .height = 9,
         .weight = 220,
-        .description = COMPOUND_STRING(
-            "It carefully controls the intensity of\n"
-            "the flame on its tail, so as to keep its\n"
-            "foes at an adequate distance.\n"
-            "Its fiery tail is but one weapon."),
+        .description = COMPOUND_STRING("Controla bem a força da chama da cauda\npara manter os inimigos longe. E ela é só\numa das suas armas."),
         .pokemonScale = 338,
         .pokemonOffset = 9,
         .trainerScale = 256,
@@ -393,14 +373,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Infernape"),
         .cryId = CRY_INFERNAPE,
         .natDexNum = NATIONAL_DEX_INFERNAPE,
-        .categoryName = _("Flame"),
+        .categoryName = _("Chama"),
         .height = 12,
         .weight = 550,
-        .description = COMPOUND_STRING(
-            "Its crown of fire is indicative of its\n"
-            "fiery nature. It uses a special kind of\n"
-            "martial arts involving all of its limbs to\n"
-            "take on any opponent."),
+        .description = COMPOUND_STRING("A coroa de fogo mostra seu gênio ardente.\nUsa uma arte marcial com todos os membros\ne enfrenta qualquer um."),
         .pokemonScale = 282,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -466,14 +442,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Piplup"),
         .cryId = CRY_PIPLUP,
         .natDexNum = NATIONAL_DEX_PIPLUP,
-        .categoryName = _("Penguin"),
+        .categoryName = _("Pinguim"),
         .height = 4,
         .weight = 52,
-        .description = COMPOUND_STRING(
-            "A poor walker, it often falls down. However,\n"
-            "its strong pride makes it puff up its chest\n"
-            "without a care. It's difficult to bond with\n"
-            "since it won't listen to its Trainer."),
+        .description = COMPOUND_STRING("Anda mal e cai muito, mas é orgulhoso e\nestufa o peito. É difícil criar laços com\nele, pois não ouve o Treinador."),
         .pokemonScale = 491,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -539,14 +511,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Prinplup"),
         .cryId = CRY_PRINPLUP,
         .natDexNum = NATIONAL_DEX_PRINPLUP,
-        .categoryName = _("Penguin"),
+        .categoryName = _("Pinguim"),
         .height = 8,
         .weight = 230,
-        .description = COMPOUND_STRING(
-            "Because every Prinplup considers itself\n"
-            "to be the most important, they can never\n"
-            "form a group. It searches for prey in\n"
-            "icy seas."),
+        .description = COMPOUND_STRING("Cada um se acha o mais importante, e por\nisso nunca formam grupo. Procura presas\nnos mares gelados."),
         .pokemonScale = 366,
         .pokemonOffset = 10,
         .trainerScale = 257,
@@ -623,14 +591,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Empoleon"),
         .cryId = CRY_EMPOLEON,
         .natDexNum = NATIONAL_DEX_EMPOLEON,
-        .categoryName = _("Emperor"),
+        .categoryName = _("Imperador"),
         .height = 17,
         .weight = 845,
-        .description = COMPOUND_STRING(
-            "The three horns that extend from its\n"
-            "beak attest to its power. It avoids\n"
-            "unnecessary disputes, but it will decimate\n"
-            "anything that threatens its pride."),
+        .description = COMPOUND_STRING("Os três chifres do bico mostram seu poder.\nEvita brigas inúteis, mas acaba com quem\nferir seu orgulho."),
         .pokemonScale = 259,
         .pokemonOffset = 0,
         .trainerScale = 290,
@@ -696,14 +660,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Starly"),
         .cryId = CRY_STARLY,
         .natDexNum = NATIONAL_DEX_STARLY,
-        .categoryName = _("Starling"),
+        .categoryName = _("Estorninho"),
         .height = 3,
         .weight = 20,
-        .description = COMPOUND_STRING(
-            "They flock around mountains and fields,\n"
-            "chasing after bug Pokémon. However,\n"
-            "they bicker if the group grows too big.\n"
-            "Their singing is noisy and annoying."),
+        .description = COMPOUND_STRING("Andam em bando por montanhas e campos\natrás de insetos. Brigam se o grupo cresce\ndemais. Seu canto é irritante."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -781,14 +741,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Staravia"),
         .cryId = CRY_STARAVIA,
         .natDexNum = NATIONAL_DEX_STARAVIA,
-        .categoryName = _("Starling"),
+        .categoryName = _("Estorninho"),
         .height = 6,
         .weight = 155,
-        .description = COMPOUND_STRING(
-            "Recognizing their own weakness, they\n"
-            "maintain huge flocks. Fierce scuffles\n"
-            "break out between various flocks.\n"
-            "When alone, a Staravia cries noisily."),
+        .description = COMPOUND_STRING("Sabendo que são fracos, formam bandos\nenormes. Os bandos brigam feio entre si.\nSozinho, ele chora alto."),
         .pokemonScale = 422,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -869,14 +825,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Staraptor"),
         .cryId = CRY_STARAPTOR,
         .natDexNum = NATIONAL_DEX_STARAPTOR,
-        .categoryName = _("Predator"),
+        .categoryName = _("Predador"),
         .height = 12,
         .weight = 249,
-        .description = COMPOUND_STRING(
-            "When Staravia evolve into Staraptor,\n"
-            "they leave the flock to live alone. It has\n"
-            "a savage nature. It will courageously\n"
-            "challenge foes that are much larger."),
+        .description = COMPOUND_STRING("Quando evoluem, deixam o bando para viver\nsozinhos. Feroz, desafia com coragem\ninimigos muito maiores."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -961,14 +913,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .cryId = CRY_STARAPTOR,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_STARAPTOR,
-        .categoryName = _("Predator"),
+        .categoryName = _("Predador"),
         .height = 19,
         .weight = 500,
-        .description = COMPOUND_STRING(
-            "Mega Staraptor is a top-class flier.\n"
-            "It can easily soar through the sky while\n"
-            "gripping a Steelix that weighs more than\n"
-            "880 lbs."),
+        .description = COMPOUND_STRING("É um voador de primeira. Cruza o céu com\nfacilidade carregando um Steelix de mais\nde 400 kg."),
         .frontPic = gMonFrontPic_StaraptorMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -1017,14 +965,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Bidoof"),
         .cryId = CRY_BIDOOF,
         .natDexNum = NATIONAL_DEX_BIDOOF,
-        .categoryName = _("Plump Mouse"),
+        .categoryName = _("Rato Gordo"),
         .height = 5,
         .weight = 200,
-        .description = COMPOUND_STRING(
-            "A comparison revealed that Bidoof's front\n"
-            "teeth grow at the same rate as Rattata's.\n"
-            "It constantly gnaws on logs and rocks to\n"
-            "whittle down its front teeth."),
+        .description = COMPOUND_STRING("Seus dentes crescem tão rápido quanto os\nde Rattata. Rói troncos e pedras o tempo\ntodo para gastá-los."),
         .pokemonScale = 432,
         .pokemonOffset = 16,
         .trainerScale = 256,
@@ -1103,14 +1047,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Bibarel"),
         .cryId = CRY_BIBAREL,
         .natDexNum = NATIONAL_DEX_BIBAREL,
-        .categoryName = _("Beaver"),
+        .categoryName = _("Castor"),
         .height = 10,
         .weight = 315,
-        .description = COMPOUND_STRING(
-            "It makes its nest by damming streams\n"
-            "with bark and mud. A river dammed by\n"
-            "Bibarel will never overflow its banks,\n"
-            "which is appreciated by people nearby."),
+        .description = COMPOUND_STRING("Faz o ninho represando riachos com\nmadeira e lama. Rios assim nunca\ntransbordam, e os moradores agradecem."),
         .pokemonScale = 305,
         .pokemonOffset = 8,
         .trainerScale = 257,
@@ -1186,14 +1126,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Kricketot"),
         .cryId = CRY_KRICKETOT,
         .natDexNum = NATIONAL_DEX_KRICKETOT,
-        .categoryName = _("Cricket"),
+        .categoryName = _("Grilo"),
         .height = 3,
         .weight = 22,
-        .description = COMPOUND_STRING(
-            "It shakes its head back to front,\n"
-            "causing its antennae to hit each other\n"
-            "and sound like a xylophone.\n"
-            "These sounds are fall hallmarks."),
+        .description = COMPOUND_STRING("Balança a cabeça, e as antenas batem uma\nna outra com som de xilofone. É o som\ntípico do outono."),
         .pokemonScale = 530,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -1282,14 +1218,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Kricketune"),
         .cryId = CRY_KRICKETUNE,
         .natDexNum = NATIONAL_DEX_KRICKETUNE,
-        .categoryName = _("Cricket"),
+        .categoryName = _("Grilo"),
         .height = 10,
         .weight = 255,
-        .description = COMPOUND_STRING(
-            "It signals its emotions with its melodies.\n"
-            "There is a village that hosts a contest\n"
-            "based on the amazingly variable cries\n"
-            "of this Pokémon."),
+        .description = COMPOUND_STRING("Mostra as emoções com melodias. Há uma\nvila que faz um concurso com os variados\ncantos deste Pokémon."),
         .pokemonScale = 305,
         .pokemonOffset = 8,
         .trainerScale = 257,
@@ -1368,14 +1300,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Shinx"),
         .cryId = CRY_SHINX,
         .natDexNum = NATIONAL_DEX_SHINX,
-        .categoryName = _("Flash"),
+        .categoryName = _("Clarão"),
         .height = 5,
         .weight = 95,
-        .description = COMPOUND_STRING(
-            "It rapidly contracts and relaxes its\n"
-            "muscles to generate electricity. Its\n"
-            "body shines if endangered. It flees\n"
-            "while the foe is momentarily blinded."),
+        .description = COMPOUND_STRING("Contrai os músculos depressa para gerar\neletricidade. Em perigo, o corpo brilha, e\nele foge enquanto o rival não vê."),
         .pokemonScale = 432,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -1450,14 +1378,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Luxio"),
         .cryId = CRY_LUXIO,
         .natDexNum = NATIONAL_DEX_LUXIO,
-        .categoryName = _("Spark"),
+        .categoryName = _("Faísca"),
         .height = 9,
         .weight = 305,
-        .description = COMPOUND_STRING(
-            "Strong electricity courses through the\n"
-            "tips of its sharp claws. A light scratch\n"
-            "has enough amperage to cause fainting\n"
-            "in foes."),
+        .description = COMPOUND_STRING("Uma eletricidade forte corre pelas pontas\ndas garras. Um arranhão leve basta para\nfazer o inimigo desmaiar."),
         .pokemonScale = 338,
         .pokemonOffset = 10,
         .trainerScale = 256,
@@ -1536,14 +1460,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Luxray"),
         .cryId = CRY_LUXRAY,
         .natDexNum = NATIONAL_DEX_LUXRAY,
-        .categoryName = _("Gleam Eyes"),
+        .categoryName = _("Olho Brilho"),
         .height = 14,
         .weight = 420,
-        .description = COMPOUND_STRING(
-            "It has eyes which can see through\n"
-            "anything. Luxray's ability to see\n"
-            "through objects comes in handy when\n"
-            "it's scouting for danger."),
+        .description = COMPOUND_STRING("Seus olhos veem através de tudo. Isso\najuda muito na hora de procurar perigos."),
         .pokemonScale = 265,
         .pokemonOffset = 2,
         .trainerScale = 262,
@@ -1620,14 +1540,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Cranidos"),
         .cryId = CRY_CRANIDOS,
         .natDexNum = NATIONAL_DEX_CRANIDOS,
-        .categoryName = _("Head Butt"),
+        .categoryName = _("Cabeçada"),
         .height = 9,
         .weight = 315,
-        .description = COMPOUND_STRING(
-            "A lifelong jungle dweller from 100 million\n"
-            "years ago, its skull is as hard as iron. \n"
-            "It would snap obstructing trees with\n"
-            "headbutts."),
+        .description = COMPOUND_STRING("Viveu na selva há 100 milhões de anos. O\ncrânio é duro como ferro, e ele quebrava\nárvores a cabeçadas."),
         .pokemonScale = 338,
         .pokemonOffset = 10,
         .trainerScale = 256,
@@ -1688,14 +1604,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Rampardos"),
         .cryId = CRY_RAMPARDOS,
         .natDexNum = NATIONAL_DEX_RAMPARDOS,
-        .categoryName = _("Head Butt"),
+        .categoryName = _("Cabeçada"),
         .height = 16,
         .weight = 1025,
-        .description = COMPOUND_STRING(
-            "The result of repeated headbutts\n"
-            "is a skull grown thick and hard.\n"
-            "However, its brain has shrunk in size\n"
-            "compared with Cranidos's."),
+        .description = COMPOUND_STRING("De tanto dar cabeçadas, o crânio ficou\ngrosso e duro. Mas o cérebro é menor que o\nde Cranidos."),
         .pokemonScale = 259,
         .pokemonOffset = 1,
         .trainerScale = 296,
@@ -1759,14 +1671,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Shieldon"),
         .cryId = CRY_SHIELDON,
         .natDexNum = NATIONAL_DEX_SHIELDON,
-        .categoryName = _("Shield"),
+        .categoryName = _("Escudo"),
         .height = 5,
         .weight = 570,
-        .description = COMPOUND_STRING(
-            "This Pokémon lived in primeval jungles.\n"
-            "Few enemies would have been willing to\n"
-            "square off against its heavily armored\n"
-            "face, so it's thought."),
+        .description = COMPOUND_STRING("Viveu nas selvas primitivas. Acredita-se\nque poucos inimigos ousavam enfrentar\nseu rosto blindado."),
         .pokemonScale = 432,
         .pokemonOffset = 16,
         .trainerScale = 256,
@@ -1828,14 +1736,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Bastiodon"),
         .cryId = CRY_BASTIODON,
         .natDexNum = NATIONAL_DEX_BASTIODON,
-        .categoryName = _("Shield"),
+        .categoryName = _("Escudo"),
         .height = 13,
         .weight = 1495,
-        .description = COMPOUND_STRING(
-            "Their rock-hard faces serve to protect\n"
-            "them from any frontral attacks.\n"
-            "When attacked, they form a wall.\n"
-            "They shielded their young in that way."),
+        .description = COMPOUND_STRING("O rosto duro como pedra o protege de\nataques frontais. Formavam uma muralha\npara defender os filhotes."),
         .pokemonScale = 272,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -1897,14 +1801,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Burmy"),
         .cryId = CRY_BURMY,
         .natDexNum = NATIONAL_DEX_BURMY,
-        .categoryName = _("Bagworm"),
+        .categoryName = _("Bicho-Cesto"),
         .height = 2,
         .weight = 34,
-        .description = COMPOUND_STRING(
-            "If its cloak is even slightly damaged, it\n"
-            "will immediately repair it with whatever is\n"
-            "near at hand. The Pokémon within the cloak\n"
-            "is scrawny and vulnerable to the cold."),
+        .description = COMPOUND_STRING("Se o manto se estraga, conserta na hora\ncom o que houver por perto. Por dentro, é\nmagro e sente muito frio."),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -1966,14 +1866,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Burmy"),
         .cryId = CRY_BURMY,
         .natDexNum = NATIONAL_DEX_BURMY,
-        .categoryName = _("Bagworm"),
+        .categoryName = _("Bicho-Cesto"),
         .height = 2,
         .weight = 34,
-        .description = COMPOUND_STRING(
-            "It weaves a cloak together with sand, mud,\n"
-            "and silk it spits out. This earthen cloak\n"
-            "is ruined by wind and rain, so the Pokémon\n"
-            "hides away in caves and other such places."),
+        .description = COMPOUND_STRING("Tece o manto com areia, lama e seda. Como o\nvento e a chuva o estragam, esconde-se em\ncavernas."),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -2035,14 +1931,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Burmy"),
         .cryId = CRY_BURMY,
         .natDexNum = NATIONAL_DEX_BURMY,
-        .categoryName = _("Bagworm"),
+        .categoryName = _("Bicho-Cesto"),
         .height = 2,
         .weight = 34,
-        .description = COMPOUND_STRING(
-            "When confronted by a lack of other\n"
-            "materials, Burmy will create its cloak\n"
-            "using dust and refuse. The cloak seems to\n"
-            "be more comfortable than one would think."),
+        .description = COMPOUND_STRING("Quando faltam materiais, faz o manto com\npó e lixo. Parece ser mais confortável do\nque se imagina."),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -2105,14 +1997,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Wormadam"),
         .cryId = CRY_WORMADAM,
         .natDexNum = NATIONAL_DEX_WORMADAM,
-        .categoryName = _("Bagworm"),
+        .categoryName = _("Bicho-Cesto"),
         .height = 5,
         .weight = 65,
-        .description = COMPOUND_STRING(
-            "Its appearance changes depending\n"
-            "on where Burmy evolved. The materials\n"
-            "on hand become a part of its body.\n"
-            "The cloak is never shed."),
+        .description = COMPOUND_STRING("A aparência muda conforme o lugar onde\nevoluiu. Os materiais viram parte do corpo,\ne o manto nunca cai."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2171,14 +2059,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Wormadam"),
         .cryId = CRY_WORMADAM,
         .natDexNum = NATIONAL_DEX_WORMADAM,
-        .categoryName = _("Bagworm"),
+        .categoryName = _("Bicho-Cesto"),
         .height = 5,
         .weight = 65,
-        .description = COMPOUND_STRING(
-            "Its earthen skin is reasonably hard, it has\n"
-            "no problem repelling a Starly's pecking.\n"
-            "It is said that a Wormadam that evolves\n"
-            "on a cold day will have a thicker cloak."),
+        .description = COMPOUND_STRING("A pele de terra é dura e resiste às bicadas\nde Starly. Dizem que, se evolui num dia\nfrio, o manto fica mais grosso."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2238,14 +2122,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Wormadam"),
         .cryId = CRY_WORMADAM,
         .natDexNum = NATIONAL_DEX_WORMADAM,
-        .categoryName = _("Bagworm"),
+        .categoryName = _("Bicho-Cesto"),
         .height = 5,
         .weight = 65,
-        .description = COMPOUND_STRING(
-            "Its body, composed of refuse, blends in to\n"
-            "the scenery enough to be inconspicuous.\n"
-            "This seems to be the perfect way for it to\n"
-            "evade the detection of predators."),
+        .description = COMPOUND_STRING("O corpo de lixo se confunde com o cenário.\nParece o jeito perfeito de escapar dos\npredadores."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2305,7 +2185,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Mothim"),                                         \
         .cryId = CRY_MOTHIM,                                                \
         .natDexNum = NATIONAL_DEX_MOTHIM,                                   \
-        .categoryName = _("Moth"),                                          \
+        .categoryName = _("Mariposa"),                                          \
         .height = 9,                                                        \
         .weight = 233,                                                      \
         .description = gMothimPokedexText,                                  \
@@ -2373,14 +2253,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Combee"),
         .cryId = CRY_COMBEE,
         .natDexNum = NATIONAL_DEX_COMBEE,
-        .categoryName = _("Tiny Bee"),
+        .categoryName = _("Abelhinha"),
         .height = 3,
         .weight = 55,
-        .description = COMPOUND_STRING(
-            "A Pokémon formed by three others.\n"
-            "It constantly gathers honey from flowers\n"
-            "to please Vespiquen. At night, they\n"
-            "cluster to form a beehive and sleep."),
+        .description = COMPOUND_STRING("É formado por três. Junta mel sem parar\npara agradar Vespiquen. À noite, eles se\nunem em colmeia para dormir."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2460,14 +2336,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Vespiquen"),
         .cryId = CRY_VESPIQUEN,
         .natDexNum = NATIONAL_DEX_VESPIQUEN,
-        .categoryName = _("Beehive"),
+        .categoryName = _("Colmeia"),
         .height = 12,
         .weight = 385,
-        .description = COMPOUND_STRING(
-            "It houses its colony in cells in its body\n"
-            "and releases various pheromones to\n"
-            "make those grubs do its bidding.\n"
-            "There is only one in a colony."),
+        .description = COMPOUND_STRING("Abriga a colônia em células do corpo e\nsolta feromônios para mandar nas larvas.\nSó há uma por colônia."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -2536,14 +2408,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Pachirisu"),
         .cryId = CRY_PACHIRISU,
         .natDexNum = NATIONAL_DEX_PACHIRISU,
-        .categoryName = _("EleSquirrel"),
+        .categoryName = _("Eletroesqui."),
         .height = 4,
         .weight = 39,
-        .description = COMPOUND_STRING(
-            "A pair may be seen rubbing their cheek\n"
-            "pouches together in an effort to share\n"
-            "stored electricity. It stores them with\n"
-            "berries in tree holes."),
+        .description = COMPOUND_STRING("Às vezes, dois esfregam as bochechas para\ndividir a eletricidade. Guardam-na com\nfrutas nos buracos das árvores."),
         .pokemonScale = 491,
         .pokemonOffset = 16,
         .trainerScale = 256,
@@ -2623,14 +2491,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Buizel"),
         .cryId = CRY_BUIZEL,
         .natDexNum = NATIONAL_DEX_BUIZEL,
-        .categoryName = _("Sea Weasel"),
+        .categoryName = _("Doninha Mar"),
         .height = 7,
         .weight = 295,
-        .description = COMPOUND_STRING(
-            "It inflates its flotation sac, keeping its\n"
-            "face above water in order to watch for\n"
-            "prey movement. It swims by rotating its\n"
-            "two tails like a screw."),
+        .description = COMPOUND_STRING("Infla a boia do pescoço e mantém a cabeça\nfora da água para vigiar a presa. Nada\ngirando as duas caudas."),
         .pokemonScale = 365,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -2703,14 +2567,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Floatzel"),
         .cryId = CRY_FLOATZEL,
         .natDexNum = NATIONAL_DEX_FLOATZEL,
-        .categoryName = _("Sea Weasel"),
+        .categoryName = _("Doninha Mar"),
         .height = 11,
         .weight = 335,
-        .description = COMPOUND_STRING(
-            "Its flotation sac developed as a result\n"
-            "of pursuing aquatic prey. It can double\n"
-            "as a rubber raft. It assists in the rescues\n"
-            "of drowning people."),
+        .description = COMPOUND_STRING("A boia cresceu de tanto caçar na água e\nserve de bote. Ajuda a salvar quem está se\nafogando."),
         .pokemonScale = 320,
         .pokemonOffset = 7,
         .trainerScale = 256,
@@ -2788,14 +2648,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Cherubi"),
         .cryId = CRY_CHERUBI,
         .natDexNum = NATIONAL_DEX_CHERUBI,
-        .categoryName = _("Cherry"),
+        .categoryName = _("Cereja"),
         .height = 4,
         .weight = 33,
-        .description = COMPOUND_STRING(
-            "The small ball holds the nutrients needed\n"
-            "for evolution. Apparently, it is also very\n"
-            "sweet and tasty. Pokémon like Starly and\n"
-            "Taillow try to peck it off."),
+        .description = COMPOUND_STRING("A bolinha guarda os nutrientes da\nevolução. É tão doce que Starly e Taillow\ntentam arrancá-la a bicadas."),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -2865,14 +2721,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Cherrim"),
         .cryId = CRY_CHERRIM,
         .natDexNum = NATIONAL_DEX_CHERRIM,
-        .categoryName = _("Blossom"),
+        .categoryName = _("Florada"),
         .height = 5,
         .weight = 93,
-        .description = COMPOUND_STRING(
-            "It's motionless, save for the occasional\n"
-            "quiver. A rich array of Pokémon can be\n"
-            "found gathered around it, drawn by the\n"
-            "scent exuded from Cherrim's folded petals."),
+        .description = COMPOUND_STRING("Fica parado, só tremendo de vez em quando.\nO perfume das pétalas fechadas atrai\nmuitos Pokémon."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2937,14 +2789,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Cherrim"),
         .cryId = CRY_CHERRIM,
         .natDexNum = NATIONAL_DEX_CHERRIM,
-        .categoryName = _("Blossom"),
+        .categoryName = _("Florada"),
         .height = 5,
         .weight = 93,
-        .description = COMPOUND_STRING(
-            "Cherrim takes this form on sunny days.\n"
-            "Its faint scent entices bug Pokémon to it.\n"
-            "It immediately closes its petals and\n"
-            "becomes immobile once the sun hides."),
+        .description = COMPOUND_STRING("Fica assim em dias de sol. O perfume suave\natrai insetos. Quando o sol se esconde,\nfecha as pétalas e para."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -3011,14 +2859,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Shellos"),
         .cryId = CRY_SHELLOS,
         .natDexNum = NATIONAL_DEX_SHELLOS,
-        .categoryName = _("Sea Slug"),
+        .categoryName = _("Lesma do Mar"),
         .height = 3,
         .weight = 63,
-        .description = COMPOUND_STRING(
-            "It oozes a purple fluid to deter enemies.\n"
-            "While harmless, the fluid is awfully sticky.\n"
-            "Apparently, there are more West Sea\n"
-            "Shellos now than there were in the past."),
+        .description = COMPOUND_STRING("Solta um líquido roxo para afastar\ninimigos. Não faz mal, mas gruda muito. O do\nMar Oeste está mais comum hoje."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -3077,14 +2921,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Shellos"),
         .cryId = CRY_SHELLOS,
         .natDexNum = NATIONAL_DEX_SHELLOS,
-        .categoryName = _("Sea Slug"),
+        .categoryName = _("Lesma do Mar"),
         .height = 3,
         .weight = 63,
-        .description = COMPOUND_STRING(
-            "It's capable of spending a limited amount\n"
-            "of time on land until their skin dries out.\n"
-            "One theory suggests that living in cold\n"
-            "seas causes Shellos to take on this form."),
+        .description = COMPOUND_STRING("Aguenta um tempo em terra, até a pele\nsecar. Uma teoria diz que os mares frios\nlhe dão esta forma."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -3143,14 +2983,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Gastrodon"),
         .cryId = CRY_GASTRODON,
         .natDexNum = NATIONAL_DEX_GASTRODON,
-        .categoryName = _("Sea Slug"),
+        .categoryName = _("Lesma do Mar"),
         .height = 9,
         .weight = 299,
-        .description = COMPOUND_STRING(
-            "It appears on shallow-water beaches to\n"
-            "eat sand for nourishment. Should one\n"
-            "Gastrodon encounter another of a\n"
-            "different color, a fierce battle will ensue."),
+        .description = COMPOUND_STRING("Aparece em praias rasas para comer areia.\nSe encontra um Gastrodon de outra cor, há\numa luta feroz."),
         .pokemonScale = 338,
         .pokemonOffset = 8,
         .trainerScale = 256,
@@ -3207,14 +3043,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Gastrodon"),
         .cryId = CRY_GASTRODON,
         .natDexNum = NATIONAL_DEX_GASTRODON,
-        .categoryName = _("Sea Slug"),
+        .categoryName = _("Lesma do Mar"),
         .height = 9,
         .weight = 299,
-        .description = COMPOUND_STRING(
-            "Found more often on land than in the sea.\n"
-            "They normally live in rocky seashores, but\n"
-            "when cloudy or rainy, they can sometimes\n"
-            "be found on mountains, far from the sea."),
+        .description = COMPOUND_STRING("É mais visto em terra que no mar. Vive em\ncostões, mas, com chuva, às vezes aparece\nnas montanhas."),
         .pokemonScale = 338,
         .pokemonOffset = 8,
         .trainerScale = 256,
@@ -3274,14 +3106,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Drifloon"),
         .cryId = CRY_DRIFLOON,
         .natDexNum = NATIONAL_DEX_DRIFLOON,
-        .categoryName = _("Balloon"),
+        .categoryName = _("Balão"),
         .height = 4,
         .weight = 12,
-        .description = COMPOUND_STRING(
-            "Because of the way it floats aimlessly,\n"
-            "an old folktale calls it a “Signpost for\n"
-            "Wandering Spirits.” Children holding\n"
-            "them sometimes vanish."),
+        .description = COMPOUND_STRING("Flutua sem rumo, e uma lenda o chama de\n“Sinal dos Espíritos Perdidos”. Crianças\nque o seguram às vezes somem."),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -3346,14 +3174,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Drifblim"),
         .cryId = CRY_DRIFBLIM,
         .natDexNum = NATIONAL_DEX_DRIFBLIM,
-        .categoryName = _("Blimp"),
+        .categoryName = _("Dirigível"),
         .height = 12,
         .weight = 150,
-        .description = COMPOUND_STRING(
-            "Even while under careful observation,\n"
-            "large flocks of Drifblim flying at dusk\n"
-            "will inexplicably disappear from view.\n"
-            "No one knows where they go."),
+        .description = COMPOUND_STRING("Mesmo observados com atenção, grandes\nbandos voam ao entardecer e somem de\nvista. Ninguém sabe para onde vão."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -3419,14 +3243,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Buneary"),
         .cryId = CRY_BUNEARY,
         .natDexNum = NATIONAL_DEX_BUNEARY,
-        .categoryName = _("Rabbit"),
+        .categoryName = _("Coelho"),
         .height = 4,
         .weight = 55,
-        .description = COMPOUND_STRING(
-            "You can tell how it feels by the way\n"
-            "it rolls its ears. When it's scared,\n"
-            "both ears are rolled up. When it senses\n"
-            "danger, it perks them up."),
+        .description = COMPOUND_STRING("O jeito das orelhas mostra o que sente.\nCom medo, enrola as duas. Quando percebe\nperigo, levanta-as."),
         .pokemonScale = 491,
         .pokemonOffset = 16,
         .trainerScale = 256,
@@ -3487,14 +3307,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Lopunny"),
         .cryId = CRY_LOPUNNY,
         .natDexNum = NATIONAL_DEX_LOPUNNY,
-        .categoryName = _("Rabbit"),
+        .categoryName = _("Coelho"),
         .height = 12,
         .weight = 333,
-        .description = COMPOUND_STRING(
-            "An extremely cautious Pokémon.\n"
-            "It is very conscious of its looks and\n"
-            "never fails to groom its ears.\n"
-            "It runs with sprightly jumps."),
+        .description = COMPOUND_STRING("É extremamente cauteloso. Cuida muito da\naparência e nunca deixa de pentear as\norelhas. Corre aos saltos."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -3561,14 +3377,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .cryId = CRY_LOPUNNY,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_LOPUNNY,
-        .categoryName = _("Rabbit"),
+        .categoryName = _("Coelho"),
         .height = 13,
         .weight = 283,
-        .description = COMPOUND_STRING(
-            "Mega Evolution awakens its combative\n"
-            "instincts. It has shed any fur that got in\n"
-            "the way of its attacks.\n"
-            "crescent."),
+        .description = COMPOUND_STRING("A Mega Evolução desperta seu instinto de\nluta. Perdeu todo o pelo que atrapalhava\nos ataques."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -3632,14 +3444,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Glameow"),
         .cryId = CRY_GLAMEOW,
         .natDexNum = NATIONAL_DEX_GLAMEOW,
-        .categoryName = _("Catty"),
+        .categoryName = _("Gatuno"),
         .height = 5,
         .weight = 39,
-        .description = COMPOUND_STRING(
-            "It is a very fickle Pokémon, which is \n"
-            "very popular among some. It claws its\n"
-            "Trainer's nose if it isn't fed and\n"
-            "purrs when affectionate."),
+        .description = COMPOUND_STRING("É muito temperamental, e há quem adore\nisso. Arranha o nariz do Treinador se está\ncom fome e ronrona quando quer carinho."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -3701,14 +3509,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Purugly"),
         .cryId = CRY_PURUGLY,
         .natDexNum = NATIONAL_DEX_PURUGLY,
-        .categoryName = _("Tiger Cat"),
+        .categoryName = _("Gato Tigre"),
         .height = 10,
         .weight = 438,
-        .description = COMPOUND_STRING(
-            "It is a brazen brute that barges its way\n"
-            "into another Pokémon's nest and claims\n"
-            "it as its own. It binds its body with its\n"
-            "tails to make itself look bigger."),
+        .description = COMPOUND_STRING("Folgado e bruto, invade o ninho dos outros\ne toma para si. Aperta o corpo com as\ncaudas para parecer maior."),
         .pokemonScale = 305,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -3774,14 +3578,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Stunky"),
         .cryId = CRY_STUNKY,
         .natDexNum = NATIONAL_DEX_STUNKY,
-        .categoryName = _("Skunk"),
+        .categoryName = _("Gambá"),
         .height = 4,
         .weight = 192,
-        .description = COMPOUND_STRING(
-            "It protects itself by spraying a\n"
-            "nose-curling, stinky fluid from its rear\n"
-            "to repel attackers. The stench lingers\n"
-            "for 24 hours."),
+        .description = COMPOUND_STRING("Protege-se soltando pelo traseiro um\nlíquido fedorento. O cheiro dura 24 horas."),
         .pokemonScale = 491,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -3845,14 +3645,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Skuntank"),
         .cryId = CRY_SKUNTANK,
         .natDexNum = NATIONAL_DEX_SKUNTANK,
-        .categoryName = _("Skunk"),
+        .categoryName = _("Gambá"),
         .height = 10,
         .weight = 380,
-        .description = COMPOUND_STRING(
-            "It attacks by spraying a horribly smelly\n"
-            "fluid from the tip of its tail. The fluid\n"
-            "smells worse the longer it is allowed\n"
-            "to fester."),
+        .description = COMPOUND_STRING("Ataca com um líquido horrível que sai da\nponta da cauda. Quanto mais tempo fica\nguardado, pior o fedor."),
         .pokemonScale = 305,
         .pokemonOffset = 9,
         .trainerScale = 257,
@@ -3918,11 +3714,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Bronze"),
         .height = 5,
         .weight = 605,
-        .description = COMPOUND_STRING(
-            "Implements shaped like it were discovered\n"
-            "in ancient tombs. There are researchers\n"
-            "who believe this Pokémon reflected like a\n"
-            "mirror in the distant past."),
+        .description = COMPOUND_STRING("Objetos com sua forma foram achados em\ntúmulos antigos. Alguns creem que, no\npassado, ele refletia como espelho."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -3993,14 +3785,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Bronzong"),
         .cryId = CRY_BRONZONG,
         .natDexNum = NATIONAL_DEX_BRONZONG,
-        .categoryName = _("Bronze Bell"),
+        .categoryName = _("Sino Bronze"),
         .height = 13,
         .weight = 1870,
-        .description = COMPOUND_STRING(
-            "In ages past, this Pokémon was revered as\n"
-            "a bringer of rain. One caused a news stir\n"
-            "when it was dug up at a construction site\n"
-            "after a 2000-year sleep."),
+        .description = COMPOUND_STRING("Antigamente, era adorado por trazer a\nchuva. Um deles virou notícia ao ser\ndesenterrado depois de dormir 2.000 anos."),
         .pokemonScale = 272,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -4066,14 +3854,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Chatot"),
         .cryId = CRY_CHATOT,
         .natDexNum = NATIONAL_DEX_CHATOT,
-        .categoryName = _("Music Note"),
+        .categoryName = _("Nota Musical"),
         .height = 5,
         .weight = 19,
-        .description = COMPOUND_STRING(
-            "It mimics the cries of other Pokémon to\n"
-            "trick them into thinking it's one of them.\n"
-            "This way they won't attack it. It can\n"
-            "also learn and speak human words."),
+        .description = COMPOUND_STRING("Imita o canto dos outros para pensarem\nque é um deles e não o atacarem. Também\naprende e fala palavras humanas."),
         .pokemonScale = 432,
         .pokemonOffset = 15,
         .trainerScale = 256,
@@ -4152,14 +3936,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Spiritomb"),
         .cryId = CRY_SPIRITOMB,
         .natDexNum = NATIONAL_DEX_SPIRITOMB,
-        .categoryName = _("Forbidden"),
+        .categoryName = _("Proibido"),
         .height = 10,
         .weight = 1080,
-        .description = COMPOUND_STRING(
-            "A Pokémon that was formed by 108 spirits.\n"
-            "Its constant mischief and misdeeds\n"
-            "resulted in it being bound to an\n"
-            "Odd Keystone by a mysterious spell."),
+        .description = COMPOUND_STRING("Foi formado por 108 espíritos. De tanto\naprontar, foi preso a uma Odd Keystone por\num feitiço misterioso."),
         .pokemonScale = 305,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -4221,14 +4001,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Gible"),
         .cryId = CRY_GIBLE,
         .natDexNum = NATIONAL_DEX_GIBLE,
-        .categoryName = _("Land Shark"),
+        .categoryName = _("Tubarão Terr"),
         .height = 7,
         .weight = 205,
-        .description = COMPOUND_STRING(
-            "It nests in horizontal holes warmed by\n"
-            "geothermal heat. Foes who stray too\n"
-            "close can expect to be pounced on\n"
-            "and bitten."),
+        .description = COMPOUND_STRING("Faz o ninho em buracos aquecidos pelo\ncalor da terra. Quem chega perto demais\nleva um bote e uma mordida."),
         .pokemonScale = 365,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -4303,14 +4079,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Gabite"),
         .cryId = CRY_GABITE,
         .natDexNum = NATIONAL_DEX_GABITE,
-        .categoryName = _("Cave"),
+        .categoryName = _("Caverna"),
         .height = 14,
         .weight = 560,
-        .description = COMPOUND_STRING(
-            "Shiny objects are its passion. It can be\n"
-            "found in its cave, scarcely moving,\n"
-            "its gaze fixed on the jewels it's amassed\n"
-            "or Carbink it has caught."),
+        .description = COMPOUND_STRING("Sua paixão são objetos brilhantes. Fica\nquase imóvel na caverna, admirando as\njoias que juntou."),
         .pokemonScale = 265,
         .pokemonOffset = 2,
         .trainerScale = 262,
@@ -4392,11 +4164,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Mach"),
         .height = 19,
         .weight = 950,
-        .description = COMPOUND_STRING(
-            "When it folds up its body and extends its\n"
-            "wings, it looks like a jet plane. It is\n"
-            "covered in fine scales that reduce drag,\n"
-            "enabling it to fly at high speeds."),
+        .description = COMPOUND_STRING("Com o corpo dobrado e as asas abertas,\nparece um jato. As escamas finas reduzem\no atrito, e ele voa bem rápido."),
         .pokemonScale = 256,
         .pokemonOffset = 1,
         .trainerScale = 326,
@@ -4480,11 +4248,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Mach"),
         .height = 19,
         .weight = 950,
-        .description = COMPOUND_STRING(
-            "Excess energy melted its arms and wings\n"
-            "into giant scythes, sending it mad with\n"
-            "rage. It swings its scythes wildly and\n"
-            "slices the ground to pieces."),
+        .description = COMPOUND_STRING("A energia derreteu braços e asas em\nfoices gigantes e o enlouqueceu de raiva.\nEle corta o chão em pedaços."),
         .pokemonScale = 256,
         .pokemonOffset = 1,
         .trainerScale = 326,
@@ -4560,11 +4324,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Mach"),
         .height = 19,
         .weight = 990,
-        .description = COMPOUND_STRING(
-            "Garchomp has gained a new Mega-Evolved\n"
-            "form. It flies around foes at Mach speed\n"
-            "and cuts them to shreds with its sinister\n"
-            "wing claws."),
+        .description = COMPOUND_STRING("Ganhou uma nova Mega forma. Voa em volta\ndos inimigos na velocidade do som e os\nretalha com as garras das asas."),
         .frontPic = gMonFrontPic_GarchompMegaZ,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -4614,14 +4374,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Riolu"),
         .cryId = CRY_RIOLU,
         .natDexNum = NATIONAL_DEX_RIOLU,
-        .categoryName = _("Emanation"),
+        .categoryName = _("Emanação"),
         .height = 7,
         .weight = 202,
-        .description = COMPOUND_STRING(
-            "It can discern the physical and emotional\n"
-            "states of people, Pokémon, and other\n"
-            "natural things from the shape of their\n"
-            "aura waves."),
+        .description = COMPOUND_STRING("Percebe o estado físico e emocional de\npessoas, Pokémon e da natureza pela forma\ndas ondas de aura."),
         .pokemonScale = 365,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -4688,11 +4444,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Aura"),
         .height = 12,
         .weight = 540,
-        .description = COMPOUND_STRING(
-            "It understands human speech.\n"
-            "It is said that no foe can remain invisible\n"
-            "to Lucario, since it can detect Auras.\n"
-            "Even foes it could not otherwise see."),
+        .description = COMPOUND_STRING("Entende a fala humana. Dizem que ninguém\nfica invisível para ele, pois sente a aura\naté de quem não vê."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -4762,11 +4514,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Aura"),
         .height = 13,
         .weight = 575,
-        .description = COMPOUND_STRING(
-            "It readies itself to face its enemies by\n"
-            "focusing its mental energies. Its fighting\n"
-            "style can be summed up in a single word:\n"
-            "heartless."),
+        .description = COMPOUND_STRING("Concentra a energia da mente para\nenfrentar os inimigos. Seu estilo de luta\nse resume numa palavra: impiedoso."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -4837,11 +4585,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Aura"),
         .height = 13,
         .weight = 494,
-        .description = COMPOUND_STRING(
-            "By completely cloaking itself in its aura,\n"
-            "Mega Lucario Z can parry all manner of\n"
-            "attacks, battling as if it were gracefully\n"
-            "dancing."),
+        .description = COMPOUND_STRING("Envolto na própria aura, Mega Lucario Z\ndesvia de todo tipo de ataque e luta como\nse dançasse."),
         .frontPic = gMonFrontPic_LucarioMegaZ,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -4890,14 +4634,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Hippopotas"),
         .cryId = CRY_HIPPOPOTAS,
         .natDexNum = NATIONAL_DEX_HIPPOPOTAS,
-        .categoryName = _("Hippo"),
+        .categoryName = _("Hipopótamo"),
         .height = 8,
         .weight = 495,
-        .description = COMPOUND_STRING(
-            "Hippopotas shuts its nostrils tight when\n"
-            "travelling through sand. Instead of\n"
-            "perspiration, it expels grains of sand\n"
-            "from its body."),
+        .description = COMPOUND_STRING("Fecha bem as narinas para andar na areia.\nEm vez de suor, solta grãos de areia pelo\ncorpo."),
         .pokemonScale = 366,
         .pokemonOffset = 11,
         .trainerScale = 257,
@@ -4974,14 +4714,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Hippowdon"),
         .cryId = CRY_HIPPOWDON,
         .natDexNum = NATIONAL_DEX_HIPPOWDON,
-        .categoryName = _("Heavyweight"),
+        .categoryName = _("Peso Pesado"),
         .height = 20,
         .weight = 3000,
-        .description = COMPOUND_STRING(
-            "It is surprisingly quick to anger.\n"
-            "It brandishes its gaping mouth in a\n"
-            "display of fearsome strength and raises\n"
-            "vast quantities of sand while attacking."),
+        .description = COMPOUND_STRING("Irrita-se com surpreendente facilidade.\nAbre a boca enorme para mostrar a força e\nlevanta muita areia ao atacar."),
         .pokemonScale = 261,
         .pokemonOffset = 2,
         .trainerScale = 334,
@@ -5055,14 +4791,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Skorupi"),
         .cryId = CRY_SKORUPI,
         .natDexNum = NATIONAL_DEX_SKORUPI,
-        .categoryName = _("Scorpion"),
+        .categoryName = _("Escorpião"),
         .height = 8,
         .weight = 120,
-        .description = COMPOUND_STRING(
-            "It grips prey with its tail claws and\n"
-            "injects poison. It tenaciously hangs\n"
-            "on until the poison takes.\n"
-            "It can survive a year without food."),
+        .description = COMPOUND_STRING("Agarra a presa com as garras da cauda e\ninjeta veneno até fazer efeito. Aguenta\num ano sem comer."),
         .pokemonScale = 366,
         .pokemonOffset = 12,
         .trainerScale = 257,
@@ -5138,14 +4870,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Drapion"),
         .cryId = CRY_DRAPION,
         .natDexNum = NATIONAL_DEX_DRAPION,
-        .categoryName = _("Ogre Scorp"),
+        .categoryName = _("Escorp Ogro"),
         .height = 13,
         .weight = 615,
-        .description = COMPOUND_STRING(
-            "Possessing a sturdy build, it takes\n"
-            "pride in its strength. It has the power\n"
-            "in its clawed arms to make scrap\n"
-            "out of a car."),
+        .description = COMPOUND_STRING("De corpo robusto, tem orgulho da própria\nforça. Os braços com garras transformam\num carro em sucata."),
         .pokemonScale = 272,
         .pokemonOffset = 5,
         .trainerScale = 256,
@@ -5214,14 +4942,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Croagunk"),
         .cryId = CRY_CROAGUNK,
         .natDexNum = NATIONAL_DEX_CROAGUNK,
-        .categoryName = _("Toxic Mouth"),
+        .categoryName = _("Boca Tóxica"),
         .height = 7,
         .weight = 230,
-        .description = COMPOUND_STRING(
-            "Croagunk rarely fights fairly. Inflating\n"
-            "its poison sacs, it fills the area with\n"
-            "an odd sound and hits flinching\n"
-            "opponents with a poison jab."),
+        .description = COMPOUND_STRING("Raramente luta limpo. Infla as bolsas de\nveneno com um som estranho e ataca quem\nse assusta."),
         .pokemonScale = 365,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -5298,14 +5022,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Toxicroak"),
         .cryId = CRY_TOXICROAK,
         .natDexNum = NATIONAL_DEX_TOXICROAK,
-        .categoryName = _("Toxic Mouth"),
+        .categoryName = _("Boca Tóxica"),
         .height = 13,
         .weight = 444,
-        .description = COMPOUND_STRING(
-            "Swaying and dodging the attacks\n"
-            "of its foes, it weaves its flexible body\n"
-            "in close, then lunges out with its\n"
-            "poisonous claws."),
+        .description = COMPOUND_STRING("Gingando, desvia dos golpes com o corpo\nflexível. Chega perto e então ataca com\nas garras venenosas."),
         .pokemonScale = 272,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -5383,14 +5103,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Carnivine"),
         .cryId = CRY_CARNIVINE,
         .natDexNum = NATIONAL_DEX_CARNIVINE,
-        .categoryName = _("Bug Catcher"),
+        .categoryName = _("Caça-Insetos"),
         .height = 14,
         .weight = 270,
-        .description = COMPOUND_STRING(
-            "Hanging from branches using its\n"
-            "tentacles, it looks like a plant.\n"
-            "It attracts prey with its sweet-smelling\n"
-            "saliva, then chomps down."),
+        .description = COMPOUND_STRING("Pendurado nos galhos pelos tentáculos,\nparece uma planta. Atrai a presa com a\nsaliva doce e dá o bote."),
         .pokemonScale = 265,
         .pokemonOffset = 2,
         .trainerScale = 262,
@@ -5463,14 +5179,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Finneon"),
         .cryId = CRY_FINNEON,
         .natDexNum = NATIONAL_DEX_FINNEON,
-        .categoryName = _("Wing Fish"),
+        .categoryName = _("Peixe-Asa"),
         .height = 4,
         .weight = 70,
-        .description = COMPOUND_STRING(
-            "Its double tail fins propel its energetic\n"
-            "jumps. When it breaks the surface of the\n"
-            "sea, Wingull swoop down to grab it on\n"
-            "the fly."),
+        .description = COMPOUND_STRING("As duas caudas lhe dão saltos cheios de\nenergia. Quando sai da água, Wingull\nmergulha para pegá-lo no ar."),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -5553,11 +5265,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Neon"),
         .height = 12,
         .weight = 240,
-        .description = COMPOUND_STRING(
-            "Lumineon swimming in the darkness\n"
-            "of the deep sea look like stars shining\n"
-            "in the night sky. It competes for food\n"
-            "with Lanturn."),
+        .description = COMPOUND_STRING("No escuro do fundo do mar, parecem\nestrelas no céu da noite. Disputam comida\ncom Lanturn."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -5636,14 +5344,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Snover"),
         .cryId = CRY_SNOVER,
         .natDexNum = NATIONAL_DEX_SNOVER,
-        .categoryName = _("Frost Tree"),
+        .categoryName = _("Árvore Gelo"),
         .height = 10,
         .weight = 505,
-        .description = COMPOUND_STRING(
-            "During cold seasons, it migrates to the\n"
-            "mountain's lower reaches. Seemingly\n"
-            "curious about people, they gather around\n"
-            "footsteps they find on snowy mountains."),
+        .description = COMPOUND_STRING("No frio, desce para o pé da montanha.\nCurioso com as pessoas, junta-se em volta\ndas pegadas na neve."),
         .pokemonScale = 305,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -5720,14 +5424,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Abomasnow"),
         .cryId = CRY_ABOMASNOW,
         .natDexNum = NATIONAL_DEX_ABOMASNOW,
-        .categoryName = _("Frost Tree"),
+        .categoryName = _("Árvore Gelo"),
         .height = 22,
         .weight = 1355,
-        .description = COMPOUND_STRING(
-            "It lives a quiet life on mountains that\n"
-            "are perpetually covered in snow. It hides\n"
-            "itself by whipping up blizzards.\n"
-            "It is also known as “The Ice Monster.”"),
+        .description = COMPOUND_STRING("Vive quieto em montanhas sempre nevadas\ne se esconde criando nevascas. É\nconhecido como “Monstro do Gelo”."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 348,
@@ -5807,14 +5507,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .cryId = CRY_ABOMASNOW,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_ABOMASNOW,
-        .categoryName = _("Frost Tree"),
+        .categoryName = _("Árvore Gelo"),
         .height = 27,
         .weight = 1850,
-        .description = COMPOUND_STRING(
-            "The sprouts on Abomasnow's back grow into\n"
-            "great shafts of ice when it Mega Evolves.\n"
-            "Dislikes associating with others and\n"
-            "chooses to live quietly deep in mountains."),
+        .description = COMPOUND_STRING("Os brotos das costas viram grandes\ncolunas de gelo. Não gosta de companhia e\nvive quieto no fundo das montanhas."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 348,
@@ -5884,11 +5580,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Plasma"),
         .height = 3,
         .weight = 3,
-        .description = COMPOUND_STRING(
-            "Its body is composed of plasma and loves\n"
-            "to surprise others. One boy's invention led\n"
-            "to the development of many machines that\n"
-            "can use of Rotom's unique capabilities."),
+        .description = COMPOUND_STRING("O corpo é de plasma, e ele adora dar\nsustos. A invenção de um menino levou a\nvárias máquinas que usam seu poder."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -5969,11 +5661,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Plasma"),
         .height = 3,
         .weight = 3,
-        .description = COMPOUND_STRING(
-            "If the convection microwave oven is\n"
-            "not working properly, then the Rotom\n"
-            "inhabiting it will become lethargic. It\n"
-            "makes mischief by turning up the heat."),
+        .description = COMPOUND_STRING("Se o forno de micro-ondas não funciona\nbem, o Rotom que mora nele fica mole. Sua\ntravessura é aumentar o calor."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6045,11 +5733,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Plasma"),
         .height = 3,
         .weight = 3,
-        .description = COMPOUND_STRING(
-            "It enjoys coming up with water-based\n"
-            "pranks. The model of washing machine that\n"
-            "Rotom can inspirit has been discontinued,\n"
-            "so they are now traded at high prices."),
+        .description = COMPOUND_STRING("Adora travessuras com água. A máquina de\nlavar em que ele entra saiu de linha e hoje\né vendida bem caro."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6120,11 +5804,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Plasma"),
         .height = 3,
         .weight = 3,
-        .description = COMPOUND_STRING(
-            "In this form, Rotom likes to play freezing\n"
-            "cold pranks. You may find it's turned the\n"
-            "bath you just filled to solid ice!\n"
-            "It battles by spewing cold air."),
+        .description = COMPOUND_STRING("Assim, gosta de travessuras geladas. Pode\ntransformar seu banho em puro gelo! Luta\nsoltando ar frio."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6194,11 +5874,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Plasma"),
         .height = 3,
         .weight = 3,
-        .description = COMPOUND_STRING(
-            "The first appliance developed that Rotom\n"
-            "coud inspirit was the electric fan. It uses\n"
-            "its power over wind in its pranks, happily\n"
-            "blowing any important documents it finds."),
+        .description = COMPOUND_STRING("O ventilador foi o primeiro aparelho em que\nele entrou. Usa o vento para espalhar\ndocumentos importantes."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6293,11 +5969,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Plasma"),
         .height = 3,
         .weight = 3,
-        .description = COMPOUND_STRING(
-            "The lawn mower is an appliance that led to\n"
-            "the development of the Rotom Dex. It will\n"
-            "mow down grass and flowers, then swagger\n"
-            "around with pride at its accomplishments."),
+        .description = COMPOUND_STRING("O cortador de grama levou à criação da\nRotom Dex. Corta grama e flores e depois\ndesfila todo orgulhoso."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6371,14 +6043,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Uxie"),
         .cryId = CRY_UXIE,
         .natDexNum = NATIONAL_DEX_UXIE,
-        .categoryName = _("Knowledge"),
+        .categoryName = _("Sabedoria"),
         .height = 3,
         .weight = 3,
-        .description = COMPOUND_STRING(
-            "Known as ”The Being of Knowledge,”\n"
-            "according to some sources, this Pokémon\n"
-            "provided people with the intelligence\n"
-            "necessary to solve various problems."),
+        .description = COMPOUND_STRING("Conhecido como “O Ser do Conhecimento”,\nteria dado às pessoas a inteligência para\nresolver problemas."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6451,14 +6119,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Mesprit"),
         .cryId = CRY_MESPRIT,
         .natDexNum = NATIONAL_DEX_MESPRIT,
-        .categoryName = _("Emotion"),
+        .categoryName = _("Emoção"),
         .height = 3,
         .weight = 3,
-        .description = COMPOUND_STRING(
-            "Although it slumbers at the bottom of a\n"
-            "lake, its spirit is said to leave its body\n"
-            "and flitter on the water surface. It\n"
-            "taught humans of sorrow, pain, and joy."),
+        .description = COMPOUND_STRING("Dorme no fundo do lago, mas o espírito\nsairia do corpo para voar sobre a água.\nEnsinou a tristeza, a dor e a alegria."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6535,14 +6199,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Azelf"),
         .cryId = CRY_AZELF,
         .natDexNum = NATIONAL_DEX_AZELF,
-        .categoryName = _("Willpower"),
+        .categoryName = _("Determinação"),
         .height = 3,
         .weight = 3,
-        .description = COMPOUND_STRING(
-            "This Pokémon is said to have endowed\n"
-            "humans with the determination needed to\n"
-            "do things. It is thought that Uxie, Mesprit\n"
-            "and Azelf all came from the same egg."),
+        .description = COMPOUND_STRING("Teria dado aos humanos a determinação\npara agir. Dizem que Uxie, Mesprit e Azelf\nvieram do mesmo ovo."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6616,11 +6276,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Temporal"),
         .height = 54,
         .weight = 6830,
-        .description = COMPOUND_STRING(
-            "A Pokémon spoken of in legend.\n"
-            "It completely controls the flow of time.\n"
-            "It uses its power to travel at will\n"
-            "through the past and future."),
+        .description = COMPOUND_STRING("Pokémon das lendas que controla\ntotalmente o tempo. Viaja quando quer\npelo passado e pelo futuro."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 721,
@@ -6687,11 +6343,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Temporal"),
         .height = 70,
         .weight = 8500,
-        .description = COMPOUND_STRING(
-            "Radiant light caused Dialga to take on a\n"
-            "form bearing a striking resemblance to the\n"
-            "creator Pokémon. It wields such a colossal\n"
-            "strength that this might be its true form."),
+        .description = COMPOUND_STRING("Uma luz radiante lhe deu uma forma\nparecida com a do criador. Sua força é tão\ncolossal que esta pode ser a verdadeira."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 721,
@@ -6760,14 +6412,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Palkia"),
         .cryId = CRY_PALKIA,
         .natDexNum = NATIONAL_DEX_PALKIA,
-        .categoryName = _("Spatial"),
+        .categoryName = _("Espacial"),
         .height = 42,
         .weight = 3360,
-        .description = COMPOUND_STRING(
-            "Palkia has the ability to distort space.\n"
-            "Its total control over the boundaries of\n"
-            "space enable it to transport itself to\n"
-            "faraway places and other dimensions."),
+        .description = COMPOUND_STRING("Distorce o espaço. Com total controle\nsobre seus limites, vai a lugares\ndistantes e a outras dimensões."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 650,
@@ -6831,14 +6479,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Palkia"),
         .cryId = CRY_PALKIA,
         .natDexNum = NATIONAL_DEX_PALKIA,
-        .categoryName = _("Spatial"),
+        .categoryName = _("Espacial"),
         .height = 63,
         .weight = 6600,
-        .description = COMPOUND_STRING(
-            "It soars across the sky in a form that\n"
-            "resembles the creator of all things.\n"
-            "Perhaps this imitation of appearance is a\n"
-            "strategy for gaining Arceus's powers."),
+        .description = COMPOUND_STRING("Cruza o céu numa forma parecida com a do\ncriador de tudo. Talvez o imite para obter\nos poderes de Arceus."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 650,
@@ -6907,14 +6551,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Heatran"),
         .cryId = CRY_HEATRAN,
         .natDexNum = NATIONAL_DEX_HEATRAN,
-        .categoryName = _("Lava Dome"),
+        .categoryName = _("Domo de Lava"),
         .height = 17,
         .weight = 4300,
-        .description = COMPOUND_STRING(
-            "Boiling blood, like magma, circulates\n"
-            "through its body. It dwells in volcanic\n"
-            "caves, using its cross-shaped feet\n"
-            "to crawl on ceilings and walls."),
+        .description = COMPOUND_STRING("Um sangue fervente como magma corre no\nseu corpo. Vive em vulcões e anda por\ntetos e paredes com os pés em cruz."),
         .pokemonScale = 259,
         .pokemonOffset = 1,
         .trainerScale = 290,
@@ -6989,14 +6629,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .cryId = CRY_HEATRAN,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_HEATRAN,
-        .categoryName = _("Lava Dome"),
+        .categoryName = _("Domo de Lava"),
         .height = 28,
         .weight = 5700,
-        .description = COMPOUND_STRING(
-            "It's said that if it goes all out, it\n"
-            "can heat its body up to temperatures\n"
-            "over 1.8 million degrees Fahrenheit.\n"
-            "This heat keeps enemies at bay."),
+        .description = COMPOUND_STRING("Dizem que, com toda a força, o corpo chega\na um milhão de graus. Esse calor mantém os\ninimigos longe."),
         .frontPic = gMonFrontPic_HeatranMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -7056,11 +6692,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Colossal"),
         .height = 37,
         .weight = 4200,
-        .description = COMPOUND_STRING(
-            "There is an enduring legend that\n"
-            "states this Pokémon shaped Regirock,\n"
-            "Regice, and Registeel out of clay, ice,\n"
-            "and magma."),
+        .description = COMPOUND_STRING("Uma antiga lenda diz que ele moldou\nRegirock, Regice e Registeel com barro,\ngelo e magma."),
         .pokemonScale = 256,
         .pokemonOffset = 2,
         .trainerScale = 610,
@@ -7131,14 +6763,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Giratina"),
         .cryId = CRY_GIRATINA,
         .natDexNum = NATIONAL_DEX_GIRATINA,
-        .categoryName = _("Renegade"),
+        .categoryName = _("Renegado"),
         .height = 45,
         .weight = 7500,
-        .description = COMPOUND_STRING(
-            "This Pokémon is said to live in a world\n"
-            "on the reverse side of ours, where common\n"
-            "knowledge is distorted and strange.\n"
-            "It was banished for its violence."),
+        .description = COMPOUND_STRING("Dizem que vive no avesso do nosso mundo,\nonde nada faz sentido. Foi banido por sua\nviolência."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 614,
@@ -7203,14 +6831,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Giratina"),
         .cryId = CRY_GIRATINA,
         .natDexNum = NATIONAL_DEX_GIRATINA,
-        .categoryName = _("Renegade"),
+        .categoryName = _("Renegado"),
         .height = 69,
         .weight = 6500,
-        .description = COMPOUND_STRING(
-            "Giratina loses its legs upon changing into\n"
-            "this form. It's believed it hails from a\n"
-            "world where the heavens and the earth\n"
-            "are as one."),
+        .description = COMPOUND_STRING("Perde as pernas ao mudar para esta forma.\nViria de um mundo em que o céu e a terra\nsão um só."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 614,
@@ -7291,11 +6915,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .categoryName = _("Lunar"),
         .height = 15,
         .weight = 856,
-        .description = COMPOUND_STRING(
-            "Those who sleep holding one of\n"
-            "Cresselia's feathers are assured of\n"
-            "joyful dreams. It is said to represent\n"
-            "the crescent moon."),
+        .description = COMPOUND_STRING("Quem dorme com uma pena de Cresselia com\ncerteza tem bons sonhos. Dizem que\nrepresenta a lua crescente."),
         .pokemonScale = 268,
         .pokemonOffset = 2,
         .trainerScale = 271,
@@ -7369,14 +6989,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Phione"),
         .cryId = CRY_PHIONE,
         .natDexNum = NATIONAL_DEX_PHIONE,
-        .categoryName = _("Sea Drifter"),
+        .categoryName = _("Deriva Mar"),
         .height = 4,
         .weight = 31,
-        .description = COMPOUND_STRING(
-            "When the water warms, they inflate the\n"
-            "flotation sac on their heads and drift\n"
-            "languidly on the sea in packs.\n"
-            "It always returns to where it was born."),
+        .description = COMPOUND_STRING("Quando a água esquenta, infla a boia da\ncabeça e flutua em grupo pelo mar. Sempre\nvolta ao lugar onde nasceu."),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -7446,14 +7062,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Manaphy"),
         .cryId = CRY_MANAPHY,
         .natDexNum = NATIONAL_DEX_MANAPHY,
-        .categoryName = _("Seafaring"),
+        .categoryName = _("Navegante"),
         .height = 3,
         .weight = 14,
-        .description = COMPOUND_STRING(
-            "Water makes up 80% of its body.\n"
-            "It starts its life with a wondrous power\n"
-            "that permits it to bond with any kind\n"
-            "of Pokémon."),
+        .description = COMPOUND_STRING("A água forma 80% do corpo. Nasce com o\npoder maravilhoso de criar laços com\nqualquer Pokémon."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -7528,14 +7140,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Darkrai"),
         .cryId = CRY_DARKRAI,
         .natDexNum = NATIONAL_DEX_DARKRAI,
-        .categoryName = _("Pitch-Black"),
+        .categoryName = _("Breu"),
         .height = 15,
         .weight = 505,
-        .description = COMPOUND_STRING(
-            "It chases people and Pokémon from its\n"
-            "territory by causing them to experience\n"
-            "deep, nightmarish slumbers. However,\n"
-            "it means no harm."),
+        .description = COMPOUND_STRING("Expulsa pessoas e Pokémon do seu\nterritório com um sono cheio de pesadelos.\nMas não faz por mal."),
         .pokemonScale = 268,
         .pokemonOffset = 2,
         .trainerScale = 271,
@@ -7613,14 +7221,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .cryId = CRY_DARKRAI,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_DARKRAI,
-        .categoryName = _("Pitch-Black"),
+        .categoryName = _("Breu"),
         .height = 30,
         .weight = 2400,
-        .description = COMPOUND_STRING(
-            "Its dark power blocks out the sun,\n"
-            "plunging the surrounding area into\n"
-            "darkness. There is no escaping its\n"
-            "evil eye."),
+        .description = COMPOUND_STRING("Seu poder sombrio esconde o sol e mergulha\ntudo na escuridão. Ninguém escapa do seu\nolhar maligno."),
         .frontPic = gMonFrontPic_DarkraiMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -7683,14 +7287,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Shaymin"),
         .cryId = CRY_SHAYMIN_LAND,
         .natDexNum = NATIONAL_DEX_SHAYMIN,
-        .categoryName = _("Gratitude"),
+        .categoryName = _("Gratidão"),
         .height = 2,
         .weight = 21,
-        .description = COMPOUND_STRING(
-            "The flowers all over its body bloom if it is\n"
-            "lovingly hugged and senses gratitude. It\n"
-            "dissolves toxins in the air to transform\n"
-            "ruined land into a lush field of flowers."),
+        .description = COMPOUND_STRING("As flores do corpo se abrem com carinho e\ngratidão. Limpa as toxinas do ar e\ntransforma terra arrasada em campo\nflorido."),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -7762,14 +7362,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Shaymin"),
         .cryId = CRY_SHAYMIN_SKY,
         .natDexNum = NATIONAL_DEX_SHAYMIN,
-        .categoryName = _("Gratitude"),
+        .categoryName = _("Gratidão"),
         .height = 4,
         .weight = 52,
-        .description = COMPOUND_STRING(
-            "Upon taking in the scent of a particular\n"
-            "rare flower, Shaymin is enveloped in light\n"
-            "and its tiny body transforms, confering\n"
-            "the power of flight upon it."),
+        .description = COMPOUND_STRING("Ao sentir o perfume de uma flor rara, uma\nluz o envolve, o corpinho se transforma e\nele ganha o poder de voar."),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -7854,7 +7450,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .speciesName = _("Arceus"),                                                 \
         .cryId = CRY_ARCEUS,                                                        \
         .natDexNum = NATIONAL_DEX_ARCEUS,                                           \
-        .categoryName = _("Alpha"),                                                 \
+        .categoryName = _("Alfa"),                                                 \
         .height = 32,                                                               \
         .weight = 3200,                                                             \
         .description = gArceusPokedexText,                                          \

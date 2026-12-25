@@ -235,7 +235,39 @@ def pairs():
         for text in sorted(set(table.values()) - used):
             print(f"{name}: no such text: {text}")
         count += len(table)
-    return count
+    return count + dex()
+
+
+def dex():
+    """Pokédex categories and entries, from dex.pairs, into species_info."""
+    kinds, entries = [], []
+    into = kinds
+    for line in (PT / "dex.pairs").read_text().splitlines():
+        if line == "@ entries":
+            into = entries
+        elif " => " in line:
+            into.append(line.split(" => "))
+    for _, text in kinds + entries:
+        for c in re.sub(r"\\.", "", text):
+            if c not in WIDTH:
+                sys.exit(f"dex.pairs: the game has no letter {c!r} (in {text!r})")
+    kinds, entries, left = dict(kinds), dict(entries), set(dict(entries).values())
+    for path in sorted((ROOT / "src/data/pokemon/species_info").glob("*.h")):
+        old = path.read_text()
+
+        def put(m):
+            english = "".join(re.findall(r'"((?:[^"\\]|\\.)*)"', m[2]))
+            text = entries.get(english, english)
+            left.discard(text)
+            return m[0] if text == english else f'{m[1]}"{text}"{m[3]}'
+        new = ANY.sub(put, old)
+        new = re.sub(r'(\.categoryName = _\(")([^"]*)(?="\))',
+                     lambda m: m[1] + kinds.get(m[2], m[2]), new)
+        if new != old:
+            path.write_text(new)
+    for text in sorted(left):
+        print(f"dex.pairs: no such text: {text}")
+    return len(kinds) + len(entries)
 
 
 def dump(pattern, every=False):
