@@ -255,6 +255,9 @@ TEST("Saga: a save only opens in the episode it belongs to, or in the next one")
 
     SagaEpisode_StampSave(1);
     EXPECT_EQ(SagaEpisode_GetSaveStatus(1), SAGA_SAVE_CURRENT);
+    EXPECT_EQ(SagaEpisode_GetSaveStatus(2), SAGA_SAVE_UNFINISHED); // seven of the ten regions are still to win
+    for (u32 region = REGION_KANTO; region < REGIONS_COUNT; region++)
+        gSaveBlock3Ptr->episode.championOf |= 1 << region;
     EXPECT_EQ(SagaEpisode_GetSaveStatus(2), SAGA_SAVE_TRANSFER);
     EXPECT_EQ(SagaEpisode_GetSaveStatus(3), SAGA_SAVE_UNFINISHED); // no skipping
 

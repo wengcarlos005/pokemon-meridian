@@ -57,7 +57,7 @@ u32 Saga_GetTrainerTier(u32 trainerId, u32 level)
     return max(0, min(tier, TIER_MAX));
 }
 
-static u32 GetTierOfTrainer(u32 trainerId)
+static UNUSED u32 GetTierOfTrainer(u32 trainerId)
 {
     const struct TrainerMon *party = GetTrainerPartyFromId(trainerId);
 
@@ -237,7 +237,7 @@ static void ConsiderAttack(enum Species species, enum Move move, const enum Move
     }
 }
 
-static void ChooseMoves(struct Pokemon *mon, u32 tier, u32 hash)
+static UNUSED void ChooseMoves(struct Pokemon *mon, u32 tier, u32 hash)
 {
     enum Species species = GetMonData(mon, MON_DATA_SPECIES);
     u32 level = GetMonData(mon, MON_DATA_LEVEL), maxPower = level >= 100 ? 250 : 40 + level;
@@ -408,7 +408,7 @@ static const u16 sReinforcements[NUMBER_OF_MON_TYPES][6] =
     [TYPE_FAIRY]    = {SPECIES_GARDEVOIR, SPECIES_TOGEKISS, SPECIES_SYLVEON, SPECIES_AZUMARILL, SPECIES_MIMIKYU_DISGUISED, SPECIES_GRANBULL},
 };
 
-static u32 GetWantedPartySize(u32 trainerId, u32 level)
+static UNUSED u32 GetWantedPartySize(u32 trainerId, u32 level)
 {
     enum TrainerStanding standing = Saga_GetTrainerStanding(trainerId);
 
@@ -533,7 +533,7 @@ const u16 *Saga_StockShop(const u16 *items)
 }
 
 // Writes down the team of trainer VAR_0x8004 for tools/saga/teams.py.
-#if IS_SAGA && !defined(NDEBUG) && !TESTING
+#if IS_SAGA && !defined(NDEBUG)
 struct TeamLine
 {
     u16 species, level, item, moves[MAX_MON_MOVES], stats[NUM_STATS], tier;
