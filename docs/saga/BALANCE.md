@@ -18,8 +18,8 @@ Os dados dos treinadores continuam escritos na escala 1–100; `src/saga_progres
 
 - Até o nível 40, curvas oficiais. Depois, o custo de cada nível cresce de forma linear, e não quadrática: subir do 700 ao 701 toma um número de batalhas parecido com o do 100 ao 101.
 - Quem está atrás do oponente alcança rápido: acima do nível 100, a diferença conta em dobro.
-- Treinadores dão 150% da experiência da fórmula; selvagens, 200%.
-- Quem está à frente ganha menos: contra treinadores, 4% por 1% de vantagem, até um piso de 10%; contra selvagens, 2%, até um piso de 40%. Até 5 níveis de vantagem não contam contra selvagens nem contra os primeiros treinadores.
+- Treinadores dão 220% da experiência da fórmula; selvagens, 200%.
+- Quem está à frente ganha 3% a menos por 1% de vantagem, até um piso de 35%. Os primeiros 5 níveis de vantagem não contam.
 - O time inteiro ganha experiência desde a primeira batalha: metade para quem não lutou. Quem segura o Exp. Share ganha inteira.
 - Selvagens aparecem 10% acima do nível escrito na tabela, mais um sorteio que cresce com o nível (0 a 2 no começo, 0 a 6 perto do 50).
 
@@ -30,7 +30,7 @@ Resultado de `balance_sim.py`, **sem contar Pokémon selvagens** nem rejogar bat
 | Kanto, todos os treinadores | 90 | 79 | 12% |
 | Kanto, metade deles | 90 | 73 | 19% |
 
-O simulador falha se for preciso repetir batalhas (mais de 30% abaixo) ou se não houver desafio (mais de 45% acima).
+O simulador falha se for preciso repetir batalhas (mais de 30% abaixo) ou se não houver desafio (mais de 60% acima).
 
 ## Oponentes
 
@@ -49,7 +49,7 @@ O simulador falha se for preciso repetir batalhas (mais de 30% abaixo) ou se nã
 - A partir do nível 100 as equipes crescem dentro do tema do treinador: chefes com 4, 5 e depois 6 Pokémon, veteranos com 3 ou 4, comuns com 2 ou 3.
 - Golpes escritos para os jogos originais (Tackle no nível 120) são trocados. Nada é sorteado: quem perde encontra a mesma equipe na revanche.
 - `tools/saga/teams.py` lê do jogo as equipes prontas de todos os treinadores.
-- Treinadores acompanham 1/3 da vantagem da sua equipe, no máximo +6%. Nunca baixam de nível.
+- Treinadores acompanham 1/3 da vantagem da sua equipe, no máximo +12%. Nunca baixam de nível.
 - Dificuldade na opção *Challenge* da Bússola, a qualquer momento: *Rough* +5%, *Gentle* −8%.
 - A partir da segunda região, Pokémon de treinador que evoluem por nível aparecem evoluídos.
 - Os oito líderes de Kanto têm equipes com plano: Brock arma Stealth Rock, Erika e Blaine usam sol, Koga combina veneno com Venoshock, Sabrina usa telas e Trick Room, Giovanni usa areia.

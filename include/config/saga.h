@@ -15,7 +15,7 @@
 #define SAGA_SHINY_ROLLS            40
 
 // Experience in percent of what the formula gives: against trainers and in the wild.
-#define SAGA_EXP_PERCENT            150
+#define SAGA_EXP_PERCENT            220
 #define SAGA_WILD_EXP_PERCENT       200
 
 // Two against two: one in this many of the trainers on the road (bosses keep their own way).
@@ -37,7 +37,7 @@
 
 // Trainers follow part of the gap between their level and the player's best Pokemon.
 #define SAGA_ADAPTIVE_DIVISOR       3   // 1/3 of the gap...
-#define SAGA_ADAPTIVE_CAP_PERCENT   6   // ...up to 6% of the trainer's own level
+#define SAGA_ADAPTIVE_CAP_PERCENT   12  // ...up to 12% of the trainer's own level
 
 // The strong ones are ahead of the road: leaders, champions and rivals 3% more in the first region
 // and 1.5% more in each of the next ones; veterans half of that.

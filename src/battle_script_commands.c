@@ -7087,16 +7087,13 @@ void ApplyExperienceMultipliers(s32 *expAmount, enum PartySlot expGetterMonId, e
     *expAmount = *expAmount * ((gBattleTypeFlags & BATTLE_TYPE_TRAINER) ? SAGA_EXP_PERCENT : SAGA_WILD_EXP_PERCENT) / 100;
 #endif
 #if IS_SAGA
-    // Soft ceiling: less for every 1% of lead over the foe. Exploring and fighting everybody is never
-    // punished, but it does not make the next leader trivial. Trainers: 4%, down to a tenth.
-    // Wild ones: 2%, down to 40%. In the first routes a level is a lot of percents, so there
-    // up to 5 levels of lead are free.
-    bool32 isTrainer = (gBattleTypeFlags & BATTLE_TYPE_TRAINER) != 0;
+    // Soft ceiling: 3% less for every 1% of lead over the foe, never below 35%. The first 5 levels of
+    // lead are free, for in the first routes a level is a lot of percents. Trainers keep up with the
+    // party (SAGA_ADAPTIVE), so exploring and fighting everybody does not make the next leader trivial.
     s32 foeLevel = gBattleMons[faintedBattler].level;
-    s32 lead = (s32)GetMonData(&gParties[B_TRAINER_PLAYER][expGetterMonId], MON_DATA_LEVEL) - foeLevel;
-    lead -= isTrainer ? max(0, 5 - foeLevel / 4) : 5;
+    s32 lead = (s32)GetMonData(&gParties[B_TRAINER_PLAYER][expGetterMonId], MON_DATA_LEVEL) - foeLevel - 5;
     if (lead > 0)
-        *expAmount = max(1, *expAmount * max(isTrainer ? 10 : 40, 100 - (isTrainer ? 400 : 200) * lead / (foeLevel + 10)) / 100);
+        *expAmount = max(1, *expAmount * max(35, 100 - 300 * lead / (foeLevel + 10)) / 100);
 #endif
 }
 

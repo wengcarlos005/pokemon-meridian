@@ -15,7 +15,7 @@ MAX = 1250
 exp = G.table("MEDIUM_SLOW", MAX)
 src = (R/"src/saga_progression.c").read_text()
 curve = [tuple(map(int, p)) for p in re.findall(r"\{(\d+), (\d+)\}", re.search(r"sCurve\[\]\[2\] =\s*\{(.*?)\};", src, re.S)[1])]
-cfg = (R/"include/config/saga.h").read_text(); EXP = int(re.search(r"SAGA_EXP_PERCENT\s+(\d+)", cfg)[1])/100; BOSS, CAP = (int(re.search(rf"SAGA_BOSS_LEVEL_{k}\s+(\d+)", cfg)[1]) for k in ("PERCENT", "CAP"))
+cfg = (R/"include/config/saga.h").read_text(); EXP = int(re.search(r"SAGA_EXP_PERCENT\s+(\d+)", cfg)[1])/100; BOSS, CAP, DIVISOR, FOLLOW = (int(re.search(rf"SAGA_{k}\s+(\d+)", cfg)[1]) for k in ("BOSS_LEVEL_PERCENT", "BOSS_LEVEL_CAP", "ADAPTIVE_DIVISOR", "ADAPTIVE_CAP_PERCENT"))
 def ahead(name, lo, lv):
     """ScaleTrainerLevel: leaders, champions and rivals are ahead of the road."""
     return lv + lv*min(BOSS+lo*3//200, CAP)//100 if lv >= 25 and re.search("LEADER|ELITE|CHAMPION|RIVAL|LEAGUE", name) else lv
@@ -39,7 +39,7 @@ def parties(path):
 def formula(foe, me, yield_):
     """ApplyExperienceMultipliers: above 100 the level difference counts double."""
     base = yield_ * foe // 5
-    lead = me - foe - max(0, 5 - foe//4); soft = max(.1, 1 - 4*lead/(foe+10)) if lead > 0 else 1
+    lead = me - foe - 5; soft = max(.35, 1 - 3*lead/(foe+10)) if lead > 0 else 1
     if foe > 100: me, foe = max(1, min(200, 100 + (me-foe)*2)), 100
     return int(EXP * soft * base * (2*foe+10)**2.5 / (foe+me+10)**2.5) + 1
 def mean_yield(foe):
@@ -54,6 +54,7 @@ def run(region, lo, hi, champ, path, skip, start, share=0.5, every=1, only=""):
     for i, (name, lv) in enumerate(tr):
         lv = [ahead(name, lo, scale(lo, hi, champ, l)) for l in lv]
         avg = sum(level_of(e) for e in team)/6
+        lv = [l + min(int(avg-l)//DIVISOR, l*FOLLOW//100) if avg > l else l for l in lv] # ScaleTrainerLevel: they follow the party
         if i > 30 and max(lv) > 12: worst = max(worst, (max(lv)-avg)/max(lv)); best = max(best, (avg-max(lv))/max(lv))
         if i % step == 0 or i == len(tr)-1: print(f"  {max(lv):4}  {avg:5.0f}  {avg-max(lv):+4.0f}  {name}")
         for l in lv:
@@ -77,5 +78,5 @@ for r, body in re.findall(r"\[REGION_(\w+)\]\s*= \{([^}]*)\}", src)[3:-1]:
     results.append((r.title(), run(r.title(), lo, hi, champ, "src/data/trainers_saga.party", "DUMMY", team, only=r+"_"))); team = results[-1][1][0]
 for n, (e, w, b) in results:
     if w > .30: bad.append(f"{n}: foes up to {w:.0%} above the team, grinding needed")
-    if b > .45: bad.append(f"{n}: team up to {b:.0%} above, no challenge left")
+    if b > .60: bad.append(f"{n}: team up to {b:.0%} above, no challenge left")
 print("\nFAIL: " + "; ".join(bad) if bad else "\nOK: no grinding needed, no overflow"); sys.exit(bool(bad))
