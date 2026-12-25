@@ -4761,18 +4761,14 @@ BattleScript_DynamaxBegins::
 	jumpifcangigantamax BS_ATTACKER, BattleScript_DynamaxBegins_GigantamaxString_01
 	printstring STRINGID_TIMETODYNAMAX
 	waitmessage B_WAIT_TIME_MED
-	goto BattleScript_DynamaxBegins_SwitchIn
+	goto BattleScript_DynamaxBegins_Growth
 BattleScript_DynamaxBegins_GigantamaxString_01:
 	printstring STRINGID_TIMETOGIGANTAMAX
 	waitmessage B_WAIT_TIME_MED
-BattleScript_DynamaxBegins_SwitchIn:
-	returnatktoball
-	pause B_WAIT_TIME_SHORT
-	returntoball BS_SCRIPTING, TRUE
-	switchinanim BS_SCRIPTING, TRUE, TRUE
-	updatedynamax
-	playanimation BS_SCRIPTING, B_ANIM_DYNAMAX_GROWTH
+BattleScript_DynamaxBegins_Growth:
+	playanimation BS_SCRIPTING, B_ANIM_DYNAMAX_GROWTH @ grows on the field, the ball stays out of it
 	waitanimation
+	updatedynamax
 	jumpifbyteequal B_SHOW_DYNAMAX_MESSAGE, FALSE, BattleScript_DynamaxBegins_Ret
 	jumpifcangigantamax BS_ATTACKER, BattleScript_DynamaxBegins_GigantamaxString_02
 	printstring STRINGID_PKMNDYNAMAXED

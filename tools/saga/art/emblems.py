@@ -55,23 +55,38 @@ cut = np.array(cut) > 0
 rain = lerp([(0, (255, 88, 176)), (.2, (176, 112, 255)), (.4, (64, 176, 255)), (.58, (48, 224, 192)), (.76, (112, 232, 72)), (1, (255, 232, 56))], (Y+29)/58)
 finish(leaf, np.where(cut[..., None], (28, 16, 56), rain), 'emblem_mega.png')
 
-# Dynamax: a crossed star over a storm cloud
-r = np.hypot(X, Y); th = np.arctan2(Y, X)
-cloud = r < 23+3.2*np.cos(th*9)
-p, q = (X+Y)*.7071, (Y-X)*.7071
-star = (np.abs(p) < 6.5*np.clip(1-np.abs(q)/31, 0, 1)+.2) & (np.abs(q) < 30) | (np.abs(q) < 6.5*np.clip(1-np.abs(p)/31, 0, 1)+.2) & (np.abs(p) < 30) | (r < 7)
-col = lerp([(0, (255, 120, 168)), (.5, (224, 32, 96)), (1, (120, 8, 72))], (r+Y*.4)/27)
-col = np.where((np.abs(((th*3/np.pi + r/14) % 1)-.5) < .13)[..., None] & (r > 9)[..., None], col*1.25+20, col)
-finish(cloud | star, np.where(star[..., None], lerp([(0, (255, 255, 255)), (1, (255, 208, 224))], r/30), col), 'emblem_dynamax.png', edge=(72, 0, 40))
+def area(*shapes):  # shapes in dots from the middle of the picture
+    im = Image.new('L', (N*K, N*K)); pen = ImageDraw.Draw(im)
+    for pts in shapes:
+        pen.polygon([((x+32)*K, (y+32)*K) for x, y in pts], fill=255)
+    return np.array(im) > 0
 
-# Z-Move: the crystal and its letter
-d = np.abs(X)+np.abs(Y); gem = d < 29
-face = np.where((X+Y) < 0, 1, .82)*np.where((X-Y) > 0, 1.0, .9)
-col = lerp([(0, (255, 250, 176)), (.5, (255, 200, 48)), (1, (240, 128, 24))], (Y+29)/58)*face[..., None]
-z = (np.abs(X) < 9.5) & ((np.abs(Y+9) < 2.6) | (np.abs(Y-9) < 2.6)) | (np.abs(X+Y*1.0) < 4.0) & (np.abs(Y) < 9)
-line = (np.abs(d-23) < .9)
-col = np.where(line[..., None], (255, 255, 236), col); col = np.where(z[..., None], (56, 32, 72), col)
-finish(gem, col, 'emblem_z.png', edge=(88, 40, 16))
+
+both = lambda pts: (pts, [(-x, y) for x, y in pts])
+
+# Dynamax: the symbol of the games. A crown of three points that closes like a V, and two legs swept outwards.
+disc = np.hypot(X, Y-1) < 25
+crown = area(curve([(-28, -25), (-19, -20), (-9, -10), (0, 4)])+curve([(0, 4), (9, -10), (19, -20), (28, -25)])
+             + curve([(28, -25), (17, -26), (8, -19)])+[(0, -30)]+curve([(-8, -19), (-17, -26), (-28, -25)]))
+legs = area(*both(curve([(-4, 3), (-15, 7), (-24, 16), (-29, 29)])+curve([(-29, 29), (-19, 23), (-9, 18), (-2, 7)])))
+glow = lerp([(0, (255, 136, 160)), (.45, (240, 40, 104)), (1, (136, 8, 80))], (Y+26)/52)
+white = lerp([(0, (255, 255, 255)), (.6, (255, 240, 246)), (1, (255, 192, 216))], (Y+30)/60)
+mark = crown | legs
+fat = area(); d_ = 1.5  # a dark line keeps the mark apart from the disc
+for dx in range(-12, 13, 3):
+    for dy in range(-12, 13, 3):
+        if dx*dx+dy*dy <= 150:
+            fat = fat | np.roll(mark, (dy, dx), (0, 1))
+col = np.where(fat[..., None], (96, 0, 56), glow); col = np.where(mark[..., None], white, col)
+finish(disc | mark, col, 'emblem_dynamax.png', edge=(72, 0, 40))
+
+# Z-Move: the symbol of the games. A roof over a dark gem, and the Z that crosses it.
+roof = area(curve([(-30, -8), (-17, -19), (0, -30)])+curve([(0, -30), (17, -19), (30, -8)])+curve([(30, -8), (15, -14), (0, -17), (-15, -14), (-30, -8)]))
+gem = area([(-24, 8), (0, -7), (24, 8), (0, 23)])
+zed = area([(-18, -9), (19, -9), (2, 16), (15, 17), (21, 27), (-21, 27), (-3, 2), (-13, 1)])
+gold = lerp([(0, (255, 255, 224)), (.4, (255, 236, 88)), (.75, (255, 196, 32)), (1, (240, 136, 16))], (Y+30)/58)
+col = np.where((X+Y*.6 < 2)[..., None], (84, 72, 104), (48, 40, 68)); col = np.where((roof | zed)[..., None], gold, col)
+finish(roof | gem | zed, col, 'emblem_z.png', edge=(64, 36, 16))
 
 
 def sky(name, light, stops):

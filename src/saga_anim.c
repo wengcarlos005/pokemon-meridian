@@ -3,6 +3,8 @@
 #include "battle_anim.h"
 #include "data.h"
 #include "decompress.h"
+#include "palette.h"
+#include "util.h"
 #include "event_data.h"
 #include "pokemon.h"
 #include "sprite.h"
@@ -249,4 +251,39 @@ void AnimTask_SagaTrainerCall(u8 taskId)
         FreeAndDestroyTrainerPicSprite(task->tSpriteId);
         DestroyAnimVisualTask(taskId);
     }
+}
+
+// Dynamax: the Pokemon grows where it stands, in three beats, and holds. The new form comes at the third.
+static const union AffineAnimCmd sAffineAnim_Giant[] =
+{
+    AFFINEANIMCMD_FRAME(-4, -4, 0, 12),
+    AFFINEANIMCMD_FRAME(2, 2, 0, 6),
+    AFFINEANIMCMD_FRAME(-5, -5, 0, 14),
+    AFFINEANIMCMD_FRAME(2, 2, 0, 6),
+    AFFINEANIMCMD_FRAME(-4, -4, 0, 10),
+    AFFINEANIMCMD_FRAME(0, 0, 0, 96),
+    AFFINEANIMCMD_FRAME(6, 6, 0, 19),
+    AFFINEANIMCMD_END,
+};
+
+static void AnimTask_SagaGiantStep(u8 taskId)
+{
+    if (!RunAffineAnimFromTaskData(&gTasks[taskId]))
+        DestroyAnimVisualTask(taskId);
+}
+
+void AnimTask_SagaGiant(u8 taskId)
+{
+    PrepareAffineAnimInTaskData(&gTasks[taskId], GetAnimBattlerSpriteId(ANIM_ATTACKER), sAffineAnim_Giant);
+    gTasks[taskId].func = AnimTask_SagaGiantStep;
+}
+
+// Loads the picture of the new form under the full tint. args: the tint
+void AnimTask_SagaSwapForm(u8 taskId)
+{
+    struct Sprite *sprite = &gSprites[gBattlerSpriteIds[gBattleAnimAttacker]];
+
+    HandleSpeciesGfxDataChange(gBattleAnimAttacker, gBattleAnimTarget, SPECIES_GFX_CHANGE_FORM_CHANGE);
+    BlendPalette(OBJ_PLTT_ID(sprite->oam.paletteNum), 16, 16, gBattleAnimArgs[0]);
+    DestroyAnimVisualTask(taskId);
 }

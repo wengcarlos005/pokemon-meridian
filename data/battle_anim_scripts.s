@@ -35047,7 +35047,7 @@ gBattleAnimMove_GMaxGoldRush::
 	end
 
 @@@ DYNAMAX AND MAX RAIDS
-gBattleAnimGeneral_DynamaxGrowth:: @ PORTED FROM CFRU
+gBattleAnimGeneral_DynamaxGrowth::
 	createvisualtask AnimTask_BlendParticle, 5, ANIM_TAG_ELECTRICITY, 0, 13, 13, RGB(31, 2, 12)
 	fadetobg BG_SAGA_DYNAMAX
 	waitbgfadein
@@ -35056,14 +35056,17 @@ gBattleAnimGeneral_DynamaxGrowth:: @ PORTED FROM CFRU
 	waitforvisualfinish
 	loopsewithpan SE_M_MEGA_KICK, SOUND_PAN_ATTACKER, 13, 3
 	call MegaEvolutionSpinEffect
-	createsprite gSagaEmblemDynamaxSpriteTemplate, ANIM_ATTACKER, 41
+	createvisualtask AnimTask_SagaGiant, 5
+	createvisualtask AnimTask_BlendBattleAnimPal, 5, F_PAL_ATTACKER, 2, 0, 16, RGB(31, 6, 14)
 	call MegaEvolutionSpinEffect
-	delay 40
+	delay 34
+	createvisualtask AnimTask_SagaSwapForm, 5, RGB(31, 6, 14)
+	delay 2
+	createvisualtask AnimTask_BlendBattleAnimPal, 5, F_PAL_ATTACKER, 1, 16, 0, RGB(31, 6, 14)
 	createvisualtask SoundTask_PlayDynamaxCry, 0
+	createsprite gSagaEmblemDynamaxSpriteTemplate, ANIM_ATTACKER, 41
+	call SagaSparks
 	createvisualtask AnimTask_HorizontalShake, 5, ANIM_TARGET, 6, 40
-	delay 8
-	createvisualtask AnimTask_DynamaxGrowth, 5, 1, 0
-	call MegaEvolutionSpinEffect
 	waitforvisualfinish
 	call UnsetBackground
 	end
@@ -35084,7 +35087,7 @@ SagaSparks:
 	createsprite gSagaSparkSpriteTemplate, ANIM_ATTACKER, 2, 0, -30
 	return
 
-@ Off until the players approve it: include/config/saga.h
+@ Can be turned off: include/config/saga.h
 SagaTrainerCall:
 .if SAGA_TRAINER_CALL
 	playsewithpan SE_M_JUMP_KICK, SOUND_PAN_ATTACKER

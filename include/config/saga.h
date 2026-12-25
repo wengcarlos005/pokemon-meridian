@@ -16,7 +16,7 @@
 
 // The trainer appears on the screen to call Mega Evolution, Dynamax and Z-Moves.
 #ifndef SAGA_TRAINER_CALL
-#define SAGA_TRAINER_CALL           FALSE
+#define SAGA_TRAINER_CALL           TRUE
 #endif
 
 // Save layout shared by every episode; checked in src/saga_episode.c.
