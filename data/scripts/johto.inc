@@ -18,7 +18,7 @@ Johto_EventScript_HallOfFame::
 	special HealPlayerParty
 	fadescreen FADE_TO_WHITE
 	delay 60
-	warp MAP_JOHTO_NEW_BARK, 14, 12
+	warp MAP_JOHTO_NEW_BARK, 34, 26
 	waitstate
 	release
 	end
@@ -44,7 +44,7 @@ Johto_EventScript_FerryOlivine::
 	closemessage
 	playse SE_SHIP
 	waitse
-	warp MAP_JOHTO_CIANWOOD, 12, 17
+	warp MAP_JOHTO_CIANWOOD, 37, 27
 	waitstate
 	release
 	end
@@ -57,7 +57,7 @@ Johto_EventScript_FerryCianwood::
 	closemessage
 	playse SE_SHIP
 	waitse
-	warp MAP_JOHTO_OLIVINE, 16, 23
+	warp MAP_JOHTO_OLIVINE, 23, 33
 	waitstate
 	release
 	end

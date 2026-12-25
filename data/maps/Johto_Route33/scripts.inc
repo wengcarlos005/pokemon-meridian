@@ -6,7 +6,7 @@ Johto_Route33_EventScript_Sign1::
 	end
 
 Johto_Route33_EventScript_Sign1_Text::
-	.string "ROTA 33 AZALEA TOWN ao sul$"
+	.string "ROTA 33 AZALEA TOWN a oeste$"
 
 Johto_Route33_EventScript_Route33_1::
 	trainerbattle_single TRAINER_JOHTO_ROUTE33_1, Johto_Route33_EventScript_Route33_1_Intro, Johto_Route33_EventScript_Route33_1_Lose

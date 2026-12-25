@@ -1543,61 +1543,6 @@ const struct Tileset gTileset_HallOfFame =
 
 #endif // IS_FRLG
 
-const struct Tileset gTileset_JohtoA =
-{
-    .isCompressed = TRUE,
-    .isSecondary = TRUE,
-    .tiles = gTilesetTiles_JohtoA,
-    .palettes = gTilesetPalettes_JohtoA,
-    .metatiles = gMetatiles_JohtoA,
-    .metatileAttributes = gMetatileAttributes_JohtoA,
-    .callback = NULL,
-};
-
-const struct Tileset gTileset_JohtoB =
-{
-    .isCompressed = TRUE,
-    .isSecondary = TRUE,
-    .tiles = gTilesetTiles_JohtoB,
-    .palettes = gTilesetPalettes_JohtoB,
-    .metatiles = gMetatiles_JohtoB,
-    .metatileAttributes = gMetatileAttributes_JohtoB,
-    .callback = NULL,
-};
-
-const struct Tileset gTileset_JohtoC =
-{
-    .isCompressed = TRUE,
-    .isSecondary = TRUE,
-    .tiles = gTilesetTiles_JohtoC,
-    .palettes = gTilesetPalettes_JohtoC,
-    .metatiles = gMetatiles_JohtoC,
-    .metatileAttributes = gMetatileAttributes_JohtoC,
-    .callback = NULL,
-};
-
-const struct Tileset gTileset_JohtoD =
-{
-    .isCompressed = TRUE,
-    .isSecondary = TRUE,
-    .tiles = gTilesetTiles_JohtoD,
-    .palettes = gTilesetPalettes_JohtoD,
-    .metatiles = gMetatiles_JohtoD,
-    .metatileAttributes = gMetatileAttributes_JohtoD,
-    .callback = NULL,
-};
-
-const struct Tileset gTileset_JohtoE =
-{
-    .isCompressed = TRUE,
-    .isSecondary = TRUE,
-    .tiles = gTilesetTiles_JohtoE,
-    .palettes = gTilesetPalettes_JohtoE,
-    .metatiles = gMetatiles_JohtoE,
-    .metatileAttributes = gMetatileAttributes_JohtoE,
-    .callback = NULL,
-};
-
 // Regions begin (tools/saga/art/regions.py)
 const struct Tileset gTileset_General_Cool =
 {
@@ -2358,3 +2303,93 @@ const struct Tileset gTileset_Hisui6 =
     .callback = NULL,
 };
 // Regions end
+
+// Johto begin (tools/saga/art/johto.py)
+const struct Tileset gTileset_Johto1 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Johto1,
+    .palettes = gTilesetPalettes_Johto1,
+    .metatiles = gMetatiles_Johto1,
+    .metatileAttributes = gMetatileAttributes_Johto1,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Johto2 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Johto2,
+    .palettes = gTilesetPalettes_Johto2,
+    .metatiles = gMetatiles_Johto2,
+    .metatileAttributes = gMetatileAttributes_Johto2,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Johto3 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Johto3,
+    .palettes = gTilesetPalettes_Johto3,
+    .metatiles = gMetatiles_Johto3,
+    .metatileAttributes = gMetatileAttributes_Johto3,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Johto4 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Johto4,
+    .palettes = gTilesetPalettes_Johto4,
+    .metatiles = gMetatiles_Johto4,
+    .metatileAttributes = gMetatileAttributes_Johto4,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Johto5 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Johto5,
+    .palettes = gTilesetPalettes_Johto5,
+    .metatiles = gMetatiles_Johto5,
+    .metatileAttributes = gMetatileAttributes_Johto5,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Johto6 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Johto6,
+    .palettes = gTilesetPalettes_Johto6,
+    .metatiles = gMetatiles_Johto6,
+    .metatileAttributes = gMetatileAttributes_Johto6,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Johto7 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Johto7,
+    .palettes = gTilesetPalettes_Johto7,
+    .metatiles = gMetatiles_Johto7,
+    .metatileAttributes = gMetatileAttributes_Johto7,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Johto8 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Johto8,
+    .palettes = gTilesetPalettes_Johto8,
+    .metatiles = gMetatiles_Johto8,
+    .metatileAttributes = gMetatileAttributes_Johto8,
+    .callback = NULL,
+};
+// Johto end

@@ -65,14 +65,14 @@
       "y": 20,
       "elevation": 3,
       "dest_map": "MAP_JOHTO_GOLDENROD",
-      "dest_warp_id": "0"
+      "dest_warp_id": "2"
     },
     {
       "x": 6,
       "y": 20,
       "elevation": 3,
       "dest_map": "MAP_JOHTO_GOLDENROD",
-      "dest_warp_id": "0"
+      "dest_warp_id": "2"
     }
   ],
   "coord_events": [],

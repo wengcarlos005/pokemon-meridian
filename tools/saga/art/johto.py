@@ -7,7 +7,6 @@ import mapkit
 from original import BUILDINGS, building, borrow, cliffs, size, source, door_table
 from halls import HALLS
 from johto_data import *
-from kanto_data import KANTO
 import texture
 
 NAME = lambda k: 'Johto_'+k
@@ -29,40 +28,7 @@ def stock(ts, kind, ground=None, low=1):
     return ts.stock[key]
 
 class JMap(Map):
-    def __init__(self, ts, spec, seed):
-        w, h = spec['size']; g = np.full((h, w), spec.get('fill', 'T')); self.spec = spec
-        def rect(c, x0, y0, x1, y1): g[y0:y1, x0:x1] = c
-        for r in spec['open']: rect('.', *r)
-        for k, c in (('trees', 'T'), ('rocks', 'R'), ('ice', 'I')):
-            for r in spec.get(k, ()): assert not any(v % 2 for v in r), r; rect(c, *r)
-        for c, *r in spec['rect']:
-            if c == 'f':  # flowers grow two by two, not in rows
-                x0, y0, x1, y1 = r; y, x = np.mgrid[y0:y1, x0:x1]; g[y0:y1, x0:x1][(x+y) % 2 == 0] = 'f'
-            else: rect(c, *r)
-        self.walk = []
-        for c, pts in spec['path']:
-            for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
-                a, b, e, f = min(x0, x1), min(y0, y1), max(x0, x1)+2, max(y0, y1)+2
-                if x1 >= w-1 or x0 >= w-1: e = w
-                rect(c, a, b, min(e, w), min(f, h)); self.walk.append(((x0, y0), (x1, y1)))
-        self.build = [b for b in spec.get('build', ())]
-        for kind, x, y, dest in self.build+[(*b, None) for b in spec.get('prop', ())]:
-            iw, ih = size(kind); dx = BUILDINGS[kind][0] or 0; a = g[y-ih:y, x-dx:x-dx+iw]
-            assert a.shape == (ih, iw) and np.isin(a, ('.', 'f')).all(), (spec['sec'], kind, x, y, a)
-            a[...] = '.'
-        if spec.get('kind', 'ROUTE') == 'ROUTE':
-            for side, (wall, road) in spec.get('ends', {}).items():  # the last steps of a route already look like the town it leads to
-                a = g[dict(N=np.s_[:8], S=np.s_[-8:], W=np.s_[:, :8], E=np.s_[:, -8:])[side]]; a[np.isin(a, ('R', 'I', 'T')) if wall != 'T' else np.isin(a, ('R', 'I'))] = wall
-                if wall == 'R' and spec.get('fill') == 'I':  # a pair of trees between the ice and the bare rock
-                    a = g[dict(N=np.s_[6:8], S=np.s_[-8:-6], W=np.s_[:, 6:8], E=np.s_[:, -8:-6])[side]]; a[a == 'R'] = 'T'
-                a = g[dict(N=np.s_[:5], S=np.s_[-5:], W=np.s_[:, :5], E=np.s_[:, -5:])[side]]; a[np.isin(a, ('s', 'o', 'm'))] = road
-        self.grid = g; self.rocks = np.isin(g, ('R', 'I')); rows = [''.join('.' if c in 'RI' else c for c in r) for r in g]
-        super().__init__(ts, rows, seed); self.paint_rocks()
-
-    def finish(self, ts):
-        self.ts = ts; self.doors = {}
-        for b in self.build+[(*b, None) for b in self.spec.get('prop', ())]: self.place(*b)
-
+    """Buildings on a map; what it stands on comes from remix.RMap."""
     def place(self, kind, x, y, dest):
         """Puts a building with its door in column x; y is the first row below it."""
         ids, col, el, _ = stock(self.ts, kind, *self.ground(x, y)); dx, dy = BUILDINGS[kind][:2]; h, w = ids.shape; s = np.s_[y-h:y, x-(dx or 0):x-(dx or 0)+w]
@@ -71,14 +37,6 @@ class JMap(Map):
 
     def ground(self, x, y): return ()
 
-    def paint_rocks(self):
-        for y, x in zip(*np.nonzero(self.rocks)):
-            if not hasattr(self, 'cliff'): self.cliff = cliffs(self.rocks)
-            n = int(self.cliff[y, x])
-            if self.grid[y, x] == 'I':
-                e, a = self.ts.entry(n); n = self.ts.add([v & 0xFFF | ICE << 12 if v >> 12 == CLIFF_PAL else v for v in e], a)
-            self.id[y, x] = n
-        self.col[self.rocks] = 1; self.el[self.rocks] = 0
 ICE = 12
 ICE_COLOURS = [(238, 238, 246), (205, 230, 238), (180, 205, 238), (123, 180, 230), (90, 156, 197), (74, 115, 172)]  # Seafoam Islands
 
@@ -123,27 +81,6 @@ def interior(key, layout, exits, town, sec, music, people):
     d = header(key, layout, sec, music, 'INDOOR'); i = [k for k in done[town].doors].index(key.split('_', 1)[1])
     d['warp_events'] = [warp(x, y, CONST(town), i, 3) for x, y in exits]; d['object_events'] = people; maps[key] = d
 
-def redraw(kanto, preview):
-    """New shapes for existing maps: moves their events to the places listed in kanto_data.py."""
-    for k, m in kanto.items():
-        v = KANTO[k]; f = f'data/maps/{k}/map.json'; d = json.loads(read(f))
-        for n, (x, y) in m.doors.items(): d['warp_events'][n].update(x=int(x), y=int(y))
-        for kind in ('object_events', 'coord_events', 'bg_events'):
-            assert len(d[kind]) == len(v[kind]), (k, kind)
-            for e, (x, y) in zip(d[kind], v[kind]): e.update(x=x, y=y)
-        for i, (x, y) in enumerate(v['bg_events']):
-            if i not in v.get('doors_with_text', ()): check(m.col[y, x] == 0 and m.grid[y, x] in '.f', k, 'sign', x, y); m.id[y, x], m.col[y, x], m.el[y, x] = 3, 1, 0
-        far = m.reach(v['start'])
-        for x, y in v['exits']+v['object_events']+v['coord_events']+[(x, y+1) for x, y in m.doors.values()]: check((x, y) in far, k, 'cell', x, y)
-        jdump(f, d); emit_redraw.append((k, v, m))
-        for other, local, x, y in v.get('clones', ()):
-            g = f'data/maps/{other}/map.json'; c = json.loads(read(g))
-            for e in c['object_events']:
-                if e.get('target_local_id') == local: e.update(x=x, y=y)
-            jdump(g, c)
-        if preview: m.preview(f'{preview}/k_{k}.png', 1)
-emit_redraw = []
-
 def edge(m, s): return m.id[dict(N=np.s_[:7], S=np.s_[-7:], W=np.s_[:, :8], E=np.s_[:, -8:])[s]]
 
 def dress(m, seed, spots):
@@ -151,136 +88,119 @@ def dress(m, seed, spots):
     rows = np.array([list(r) for r in m.rows]); tree = rows == 'T'; below = np.zeros_like(tree); below[:-1] = tree[1:]; land = m.id.copy()
     free = (m.col == 0) | (rows == 'w'); m.id = np.where(free & ~below, texture.scatter(land, seed, tree, rows == 'w', spots), m.id)
 
-def share(maps):
-    """A map seen from a neighbour is drawn with the neighbour's secondary set, so what lies near such an edge moves to free places
-    of the primary set, which both load."""
-    G = 'data/tilesets/primary/general_frlg/'; meta = [list(m) for m in struct.iter_unpack('<8H', base(G+'metatiles.bin'))]; attr = list(struct.unpack('<640I', base(G+'metatile_attributes.bin')))
-    used = set()
-    for l in json.loads(read('data/layouts/layouts.json'))['layouts']:
-        if l.get('primary_tileset') == 'gTileset_General_Frlg' and l['id'] not in [v['layout'] for _, v, _ in emit_redraw]:
-            for f in (l['blockdata_filepath'], l['border_filepath']):
-                with open(p(f), 'rb') as h: used |= {v & 1023 for v, in struct.iter_unpack('<H', h.read())}
-    used |= {int(v, 16) for v in re.findall(r'#define METATILE_General\w+\s+(0x[0-9A-F]+)', read('include/constants/metatile_labels.h'))}|set(sum((list(t) for t in (SAND, WATER, MOWED, STONE) if isinstance(t, tuple)), []))
-    for m, _ in maps: used |= {int(v) for v in np.unique(m.id) if v < NP}
-    # places taken by an earlier run are free again: only what this function writes uses them
-    slots = f'tools/saga/art/shared_metatiles.json'; old = json.loads(read(slots)) if os.path.exists(p(slots)) else []
-    free = [n for n in range(1, NP) if (n not in used or n in old) and n not in texture.RESERVED]; moved = {}
-    for m, sides in maps:
-        y, x = np.mgrid[0:m.h, 0:m.w]; near = np.zeros_like(m.id, bool)
-        for s in sides: near |= dict(N=y < 7, S=y >= m.h-7, W=x < 8, E=x >= m.w-8)[s]
-        for n in np.unique(m.id[near & (m.id >= NP)]):
-            if n in moved: continue
-            assert n < common, ('building too close to the edge', n); e, a = m.ts.entry(int(n)); assert all((t & 1023) < 640 and t >> 12 < 7 for t in e), ('building too close to the edge', n)
-            moved[int(n)] = k = free.pop(0); meta[k], attr[k] = e, a
-    for m, _ in maps:
-        for n, k in moved.items(): m.id[m.id == n] = k
-    texture.metatiles(meta, attr); texture.write_tiles()
-    with open(p(G+'metatiles.bin'), 'wb') as f: f.write(b''.join(struct.pack('<8H', *m) for m in meta))
-    with open(p(G+'metatile_attributes.bin'), 'wb') as f: f.write(struct.pack('<640I', *attr))
-    jdump(slots, sorted(moved.values())); print('shared', len(moved), 'metatiles;', len(free), 'places left')
-
-problems = []; common = 0
-# Five building palettes fit in a set: which set each town uses (A: Pallet, lab, lighthouse).
-SETS = dict(Violet='B', Ecruteak='B', Blackthorn='B', Goldenrod='C', Azalea='D', ViridianCity_Frlg='D', Olivine='E', SilverPath='E')
+problems = []; places = {}
 def check(ok, *what):
     if not ok: problems.append(what)
 
 def build(preview=None):
-    global common
-    # Neighbours show each other's edges, so everything common to both sets has the same number in both.
-    for a, s, b in LINKS:
-        for k, side, o in ((a, s, b), (b, dict(N='S', S='N', E='W', W='E')[s], a)):
-            if MAPS[k].get('kind', 'ROUTE') == 'ROUTE': MAPS[k].setdefault('ends', {})[side] = (MAPS[o].get('fill', 'T'), MAPS[o]['path'][0][0])
-    ice = list(source('PALLET_TOWN').palette(CLIFF_PAL)); ice[9:15] = ICE_COLOURS
-    town = Tileset('johto_a_frlg', {ICE: ice}); order = list(MAPS)
-    for n, k in enumerate(order): done[k] = JMap(town, MAPS[k], n+11)
-    kanto = {k: JMap(town, v, n+41) for n, (k, v) in enumerate(KANTO.items())}
-    from pallet import PALLET, ROUTE1
-    first = Map(town, [''.join('.' if c in 'LACH' else c for c in r) for r in ([r.replace('sT', 'TT') if r.endswith('sT') else r for r in PALLET])], 3), Map(town, ROUTE1, 7)
-    print('terrain', len(town.tiles), len(town.meta))
-    for b in ('center', 'mart', 'gym'): stock(town, b)  # drawn with shared art: the same everywhere
-    common = NP+len(town.meta); sets = {}
-    for q in 'ABCDE':
-        sets[q] = Tileset(f'johto_{q.lower()}_frlg', town.pal)
-        for f in ('tiles', 'meta', 'attr', 'seen', 'made'): setattr(sets[q], f, copy.deepcopy(getattr(town, f)))
-    town = sets['A']; kinds = lambda spec: [b[0] for b in spec.get('build', ())]+[b[0] for b in spec.get('prop', ())]
-    for b in ('pallet', 'lab', 'lighthouse'): stock(town, b)
-    for k, m in {**done, **kanto}.items():
-        m.set = SETS.get(k, 'A')
-        for b in kinds(MAPS.get(k) or KANTO[k]): stock(sets[m.set], b)
-    print({q: (len(t.tiles), len(t.meta), sorted(t.stock), ' '.join(k for k in {**done, **kanto} if {**done, **kanto}[k].set == q)) for q, t in sets.items()})
-    for k, m in {**done, **kanto}.items(): m.finish(sets[m.set])
-    redraw(kanto, preview); m, r = first; m.doors = {}; m.set = r.set = 'A'; m.ts = town
-    for kind, x, y in (('pallet', 4, 14), ('pallet', 14, 14), ('lab', 16, 7), ('lighthouse', 19, 17)): JMap.place(m, kind, x, y, None)
-    for w in ((16, 7), (14, 14), (7, 0), (9, 22)): check(w in m.reach((4, 14)), 'Pallet', w)
-    for w in ((10, 0), (13, 0), (14, 15)): check(w in r.reach((6, 33)), 'Route1', w)
-    emit_redraw.extend([('PalletTown_Frlg', dict(layout='LAYOUT_PALLET_TOWN', foreign='S'), m), ('Route1_Frlg', dict(layout='LAYOUT_ROUTE1', foreign=''), r)])
-    if preview: m.preview(f'{preview}/k_Pallet.png', 1)
-    if problems: sys.exit('\n'.join(map(str, problems)))
-    share([(m, v['foreign']) for _, v, m in emit_redraw])
+    """The terrain comes from johto_land.py; here it gets its people, in the order that saves know."""
+    from johto_land import Land
+    land = Land(LINKS).build(); problems.extend(land.problems); done.update(land.m); rng = np.random.default_rng(29)
     conn = {k: [] for k in MAPS}; back = dict(N='S', S='N', E='W', W='E'); name = dict(N='up', S='down', E='right', W='left')
     for a, side, b in LINKS:
-        off = MAPS[a]['port'][side]-MAPS[b]['port'][back[side]]
+        off = done[a].port[side]-done[b].port[back[side]]
         conn[a].append(dict(map=CONST(b), offset=off, direction=name[side])); conn[b].append(dict(map=CONST(a), offset=-off, direction=name[back[side]]))
-    for a, side, b in LINKS:  # neighbours draw each other's edge with their own set
-        for k, s in ((a, side), (b, back[side])): check(done[a].set == done[b].set or (edge(done[k], s) < common).all(), k, 'landmark too close to the edge', s)
-    def cell(k, side):
-        v = MAPS[k]['port'][side]; m = done[k]; return dict(N=(v, 0), S=(v, m.h-1), E=(m.w-1, v), W=(0, v))[side]
     for k, m in done.items():
-        spec = MAPS[k]; kind = spec.get('kind', 'ROUTE'); scripts[k] = ''; d = header(k, LAYOUT(k), SEC(k), spec['music'], kind, conn[k] or None); maps[k] = d; used = set()
-        start = cell(k, next(iter(spec['port']))) if spec['port'] else (12, 13); far = m.reach(start)
-        for side in spec['port']: check(cell(k, side) in far, k, 'port', side)
-        def put(x, y): check((x, y) in far and (x, y) not in used, k, 'cell', x, y); used.add((x, y)); return x, y
+        spec, P = MAPS[k], land.plan[k]; kind = spec.get('kind', 'ROUTE'); scripts[k] = ''; d = header(k, LAYOUT(k), SEC(k), spec['music'], kind, conn[k] or None); maps[k] = d; used = set()
+        cell = lambda s: dict(N=(m.port[s], 0), S=(m.port[s], m.h-1), E=(m.w-1, m.port[s]), W=(0, m.port[s]))[s]
+        start = cell(next(iter(m.port))) if m.port else next((x, y+1) for x, y in m.doors.values()); far = m.reach(start); road = m.road
+        for side in m.port: check(cell(side) in far, k, 'port', side)
+        def put(c, *w): check(c in far and c not in used, k, 'cell', c, *w); used.add(c); return c
         for dest, (x, y) in m.doors.items():
-            check((x, y+1) in far, k, 'door', dest); d['warp_events'].append(warp(x, y, CONST(f'{k}_{dest}'), 1 if dest in ('Center', 'Mart') else 0)); used.add((x, y+1))
+            check((x, y+1) in far, k, 'door', dest); d['warp_events'].append(warp(x, y, CONST(f'{k}_{dest}'), 1 if dest in ('Center', 'Mart') else 0)); used |= {(x, y+1), (x, y+2), (x-1, y+1), (x+1, y+1)}
+        for side in m.port:  # nobody waits on the doorstep of a map
+            x, y = cell(side); used |= {(x+i, y+j) for i in (0, 1) for j in (0, 1)}
+        around = lambda c, r=1: sum((c[0]+a, c[1]+b) in far for a in range(-r, r+1) for b in range(-r, r+1))
+        def beside(limit=3):
+            """Ground right beside a road, where people stand without blocking anybody."""
+            ok = lambda c, e, n: c not in used and m.grid[c[1], c[0]] in '.fpqmzsd' and e < c[0] < m.w-e-1 and e < c[1] < m.h-e-1 and around(c) >= n and not any(abs(c[0]-u[0])+abs(c[1]-u[1]) < limit for u in used)
+            by = lambda c: any((c[0]+a, c[1]+b) in road for a, b in ((0, 1), (0, -1), (1, 0), (-1, 0)))
+            return sorted([c for c in far if c not in road and by(c) and ok(c, 3, 6)] or [c for c in far if ok(c, 2, 8)] or [c for c in far if ok(c, 2, 6)])
+        def pick(cs, what, near=None):
+            check(bool(cs), k, 'no room for', what)
+            if cs: return put(min(cs, key=near) if near else cs[int(rng.integers(0, len(cs)))], what)
+        def sign(x, y, script):
+            d['bg_events'].append(dict(type='sign', x=int(x), y=int(y), elevation=0, player_facing_dir='BG_EVENT_PLAYER_FACING_ANY', script=script))
+        if P.dead:
+            q = f'{NAME(k)}_EventScript_Locked'; scripts[k] += f'{q}::\n\tmsgbox Regions_Text_Locked, MSGBOX_SIGN\n\tend\n\n'
+            for x, y in P.dead: sign(x, y, q); m.col[y, x] = 1
         for i, (x, y, s) in enumerate(spec.get('sign', ())):
-            check(m.col[y, x] == 0 and m.grid[y, x] in '.f,', k, 'sign', x, y); m.id[y, x], m.col[y, x], m.el[y, x] = 3, 1, 0
-            d['bg_events'].append(dict(type='sign', x=x, y=y, elevation=0, player_facing_dir='BG_EVENT_PLAYER_FACING_ANY', script=talk(k, f'Sign{i+1}', s)))
-            scripts[k] = scripts[k].replace(f'Sign{i+1}_Text, MSGBOX_NPC', f'Sign{i+1}_Text, MSGBOX_SIGN')
-        far = m.reach(start)
-        for side, badge in spec.get('gates', {}).items():
-            x, y = cell(k, side); blocks = [(x, y), (x, y+1)] if side in 'EW' else [(x, y), (x+1, y)]
-            f = f'FLAG_SAGA_JOHTO_GATE_{k.upper()}_{side}'; flags.append(f); s = talk(k, f'Gate{side}', f"Sorry! The road ahead shook apart last\\nnight. The crew only lets strong\\pTRAINERS through: {badge} JOHTO BADGE{'S' if badge > 1 else ''}.")
+            # a gym's sign and a tower's stand by them, the others where the traveller comes in
+            what = next((v for w, v in (('GYM', 'Gym'), ('RADIO', 'Radio'), ('TIN TOWER', 'Tin')) if w in s.split('\\n')[0]), None); aim = m.doors[what] if what else P.dead[0] if 'SPROUT' in s else start
+            if s.startswith('SPROUT'): d['bg_events'].pop(next(j for j, e in enumerate(d['bg_events']) if (e['x'], e['y']) == tuple(map(int, aim))))
+            script = talk(k, f'Sign{i+1}', s); scripts[k] = scripts[k].replace(f'Sign{i+1}_Text, MSGBOX_NPC', f'Sign{i+1}_Text, MSGBOX_SIGN')
+            if s.startswith('SPROUT'): sign(*aim, script); continue
+            free = lambda c, n: c in far and c not in used and c not in road and 2 < c[0] < m.w-3 and 2 < c[1] < m.h-3 and (c[0], c[1]+1) in far and around(c) >= n
+            lawn = [c for c in far if int(m.id[c[1], c[0]]) in (1, 8, 9, 16, 17)]; flat = lambda c: (tuple(m.set.entry(int(m.id[c[1], c[0]]))[0][:4]+m.set.pmeta[3][4:]), m.set.pattr[3]) in getattr(m.set, 'made', {}) and not any(m.set.entry(int(m.id[c[1], c[0]]))[0][4:])
+            paved = [c for c in far if m.grid[c[1], c[0]] in 'pq' and 9 <= c[0] < m.w-9 and 8 <= c[1] < m.h-8 and flat(c)]
+            c = pick([c for c in lawn if free(c, 9)] or [c for c in lawn if free(c, 7)] or [c for c in paved if free(c, 9)], 'sign', lambda c: (abs(c[0]-aim[0])+abs(c[1]-aim[1])+3*any(abs(c[0]-u[0])+abs(c[1]-u[1]) < 2 for u in used), c))
+            if c:
+                from regions import sign_on
+                m.id[c[1], c[0]] = 3 if c in lawn else sign_on(m.set, int(m.id[c[1], c[0]])); m.col[c[1], c[0]], m.el[c[1], c[0]] = 1, 0; far = m.reach(start); sign(*c, script)
+        for side, (badge, tag) in spec.get('gates', {}).items():  # tag: the letter in its flag and script, which never change
+            x, y = cell(side); blocks = [(x, y), (x, y+1)] if side in 'EW' else [(x, y), (x+1, y)]
+            f = f'FLAG_SAGA_JOHTO_GATE_{k.upper()}_{tag}'; flags.append(f); s = talk(k, f'Gate{tag}', f"Sorry! The road ahead shook apart last\\nnight. The crew only lets strong\\pTRAINERS through: {badge} JOHTO BADGE{'S' if badge > 1 else ''}.")
             step = dict(E=(-1, 0), W=(1, 0), N=(0, 1), S=(0, -1))[side]; d.setdefault('_gates', []).append((f, badge))
-            for bx, by in blocks: d['object_events'].append(obj('WORKER_M', bx+step[0], by+step[1], s, f, dict(E='MOVEMENT_TYPE_FACE_LEFT', W='MOVEMENT_TYPE_FACE_RIGHT', N='MOVEMENT_TYPE_FACE_DOWN', S='MOVEMENT_TYPE_FACE_UP')[side])); used.add((bx+step[0], by+step[1]))
+            for bx, by in blocks: d['object_events'].append(obj('WORKER_M', bx+step[0], by+step[1], s, f, 'MOVEMENT_TYPE_FACE_'+dict(E='LEFT', W='RIGHT', N='DOWN', S='UP')[side])); used.add((bx+step[0], by+step[1]))
         for i, (gfx, x, y, s) in enumerate(spec.get('npc', ())):
-            put(x, y); tag = s if s in ('Boat', 'Ferry') else f'Npc{i+1}'
-            script = {'Boat': 'Johto_EventScript_Boat', 'Ferry': f'Johto_EventScript_Ferry{k}'}.get(s) or talk(k, tag, s)
-            d['object_events'].append(obj(gfx, x, y, script, 'FLAG_SAGA_JOHTO_RADIO_FREED' if gfx == 'ROCKET_M' else '0', 'MOVEMENT_TYPE_FACE_UP' if tag == 'Boat' or tag == 'Ferry' else 'MOVEMENT_TYPE_FACE_DOWN'))
+            tag = s if s in ('Boat', 'Ferry') else f'Npc{i+1}'; script = {'Boat': 'Johto_EventScript_Boat', 'Ferry': f'Johto_EventScript_Ferry{k}'}.get(s) or talk(k, tag, s)
+            if tag in ('Boat', 'Ferry'): x, y = P.pier; places[k] = put((x, y-1), 'boat'); c = x, y; used.add(c)
+            elif gfx == 'ROCKET_M': dx, dy = m.doors['Radio']; c = pick([c for c in far if c not in used and around(c) >= 6 and abs(c[0]-dx) > 1], 'guard', lambda c: (abs(c[0]-dx)+2*abs(c[1]-dy-1), c))
+            else: c = pick(beside(), 'npc')
+            if c: d['object_events'].append(obj(gfx, *c, script, 'FLAG_SAGA_JOHTO_RADIO_FREED' if gfx == 'ROCKET_M' else '0', 'MOVEMENT_TYPE_FACE_UP' if tag in ('Boat', 'Ferry') else 'MOVEMENT_TYPE_FACE_DOWN' if gfx == 'ROCKET_M' else 'MOVEMENT_TYPE_LOOK_AROUND'))
         for t, x, y, who in SILVER:
             if t == k:
-                put(x, y); c = trainer(who); s = f'{NAME(k)}_EventScript_Silver'; f = f'FLAG_SAGA_JOHTO_{who["key"]}'; flags.append(f)
+                xy = pick(beside(), 'rival', lambda c: (abs(c[0]-m.w/2)+abs(c[1]-m.h/2), c)); c = trainer(who); s = f'{NAME(k)}_EventScript_Silver'; f = f'FLAG_SAGA_JOHTO_{who["key"]}'; flags.append(f)
                 scripts[k] += f'{s}::\n\tlock\n\tfaceplayer\n\ttrainerbattle_no_intro {c}, {s}_Lose\n\tmsgbox {s}_After, MSGBOX_DEFAULT\n\tclosemessage\n\tfadescreen FADE_TO_BLACK\n\tremoveobject VAR_LAST_TALKED\n\tsetflag {f}\n\tfadescreen FADE_FROM_BLACK\n\trelease\n\tend\n\n'.replace('\ttrainerbattle_no', f'\tmsgbox {s}_Intro, MSGBOX_DEFAULT\n\ttrainerbattle_no')+text(s+'_Intro', who['intro'])+text(s+'_Lose', who['lose'])+text(s+'_After', who['after'])
-                d['object_events'].append(obj('BLUE', x, y, s, f))
+                if xy: d['object_events'].append(obj('BLUE', *xy, s, f))
         # trainers stand beside the path, looking at it
         cells = []
-        for (x0, y0), (x1, y1) in m.walk:
+        for (x0, y0), (x1, y1) in P.walk:
             n = max(abs(x1-x0), abs(y1-y0))
             for i in range(n):
-                cx, cy = x0+(x1-x0)*i//n, y0+(y1-y0)*i//n
-                for (tx, ty), mv in (((cx, cy-1), 'DOWN'), ((cx, cy+2), 'UP')) if y0 == y1 else (((cx-1, cy), 'RIGHT'), ((cx+2, cy), 'LEFT')): cells.append((tx, ty, mv))
+                cx, cy = x0+(x1-x0)*i//n, y0+(y1-y0)*i//n; cells += [((cx, cy-1), 'DOWN'), ((cx, cy+2), 'UP')] if y0 == y1 else [((cx-1, cy), 'RIGHT'), ((cx+2, cy), 'LEFT')]
         rows = ROUTE.get(k, ())
         for i, r in enumerate(rows):
-            ok = lambda c: (c[0], c[1]) in far and m.grid[c[1], c[0]] in '.f' and not any(abs(c[0]-u[0])+abs(c[1]-u[1]) < 3 for u in used)
-            goal = len(cells)*(i+1)//(len(rows)+1); c = min((c for c in cells if ok(c)), key=lambda c: abs(cells.index(c)-goal)); put(c[0], c[1])
-            s, _ = simple_trainer(k, grunt(k, i, r)); d['object_events'].append(obj(r[1], c[0], c[1], s, move='MOVEMENT_TYPE_FACE_'+c[2], sight=3))
-        if 'item' in spec:  # the farthest corner
-            path = [(x, y) for y in range(m.h) for x in range(m.w) if m.grid[y, x] in 'smo']
-            x, y = max((c for c in far if m.grid[c[1], c[0]] in '.f' and c not in used), key=lambda c: (min(abs(c[0]-a)+abs(c[1]-b) for a, b in path), c)); put(x, y)
-            f = f'FLAG_SAGA_JOHTO_ITEM_{k.upper()}'; flags.append(f); s = f'{NAME(k)}_EventScript_Item'; scripts[k] += f'{s}::\n\tfinditem ITEM_{spec["item"]}\n\tend\n\n'; d['object_events'].append(obj('ITEM_BALL', x, y, s, f))
-        if 'legend' in spec: d['object_events'].append(legend(k, *spec['legend'])); put(*spec['legend'][1:])
+            goal = len(cells)*(i+1)//(len(rows)+1); inner = lambda c: c in far and c not in P.path and c not in used and 2 < c[1] < m.h-3 and 2 < c[0] < m.w-3
+            cs = [(abs(j-goal), c, mv) for j, (c, mv) in enumerate(cells) if inner(c) and m.grid[c[1], c[0]] in '.fs' and not any(abs(c[0]-u[0])+abs(c[1]-u[1]) < 4 for u in used)] or [(abs(j-goal), c, mv) for j, (c, mv) in enumerate(cells) if inner(c)]
+            check(bool(cs), k, 'no room for trainer', i); s, _ = simple_trainer(k, grunt(k, i, r))
+            if cs: _, c, mv = min(cs); put(c); d['object_events'].append(obj(r[1], *c, s, move='MOVEMENT_TYPE_FACE_'+mv, sight=3))
+        away = lambda c: (-min(abs(c[0]-a)+abs(c[1]-b) for a, b in list(road) or [start]), c)
+        def corner(what): return pick([c for c in far if sum((c[0]+i, c[1]+j) in far for i, j in ((0, 1), (0, -1), (1, 0), (-1, 0))) > 1 and m.grid[c[1], c[0]] in '.f,s' and c not in road and not any(abs(c[0]-u[0])+abs(c[1]-u[1]) < 3 for u in used) and 2 < c[0] < m.w-3 and 2 < c[1] < m.h-3], what, away)
+        if 'item' in spec:
+            c = corner('item'); f = f'FLAG_SAGA_JOHTO_ITEM_{k.upper()}'; flags.append(f); s = f'{NAME(k)}_EventScript_Item'; scripts[k] += f'{s}::\n\tfinditem ITEM_{spec["item"]}\n\tend\n\n'
+            if c: d['object_events'].append(obj('ITEM_BALL', *c, s, f))
+        if 'legend' in spec:
+            c = corner('legend')
+            if c: d['object_events'].append(legend(k, spec['legend'][0], *c))
         if 'wild' in spec:
             sp, lo, hi = spec['wild']; sp = sp.split(); mons = [dict(min_level=lo+j % 3, max_level=max(lo+j % 3, hi-(j % 2)), species='SPECIES_'+sp[(0, 1, 0, 1, 2, 2, 0, 1, 2, 3, 3, 3)[j]]) for j in range(12)]
-            wild.append(dict(map=CONST(k), base_label='s'+NAME(k), land_mons=dict(encounter_rate=16, mons=mons)))
+            e = dict(map=CONST(k), base_label='s'+NAME(k), land_mons=dict(encounter_rate=16, mons=mons)); wild.append(e)
+        else: e = dict(map=CONST(k), base_label='s'+NAME(k))
+        if (m.grid == 'w').any():
+            lo = SEA[0] if 'wild' not in spec else spec['wild'][1]; mon = lambda s, b=0: dict(min_level=max(2, lo-1+b), max_level=max(3, lo+2+b), species='SPECIES_'+s)
+            e['water_mons'] = dict(encounter_rate=4, mons=[mon(SEA[1][i]) for i in (0, 0, 1, 1, 2)]); e['fishing_mons'] = dict(encounter_rate=30, mons=[mon(SEA[2][i]) for i in (0, 0, 0, 1, 1, 1, 2, 2, 3, 3)])
+            if e not in wild: wild.append(e)
         if k == 'NewBark': scripts[k] += f'{NAME(k)}_OnTransition::\n\tsetflag FLAG_SAGA_JOHTO_STARTED\n\tsetrespawn HEAL_LOCATION_JOHTO_NEW_BARK\n\tend\n\n'
-        if preview: m.preview(f'{preview}/j_{k}.png', 1)
-    for n, (k, m) in enumerate(list(done.items())+[(k, m) for k, _, m in emit_redraw]): dress(m, n+71, {(e['x'], e['y']) for e in maps[k]['bg_events']} if k in maps else set())
+        # nobody may stand in the way
+        keep = m.col.copy()
+        for o in d['object_events']:
+            if o['flag'] == '0' or 'ITEM' in o['flag']: m.col[o['y'], o['x']] = 1
+        open_ = m.reach(start); m.col = keep
+        for s in m.port: check(cell(s) in open_, k, 'somebody stands in the way to', s)
+        for dest, (x, y) in m.doors.items(): check((x, y+1) in open_, k, 'somebody closes the door', dest)
+        for o in d['object_events']: check(any((o['x']+a, o['y']+b) in open_ for a, b in ((0, 1), (0, -1), (1, 0), (-1, 0))), k, 'nobody can reach', o['x'], o['y'], o['graphics_id'])
+    for n, (k, m) in enumerate(done.items()): dress(m, n+71, {(e['x'], e['y']) for e in maps[k]['bg_events']})
     if preview:
-        for k, m in done.items(): m.preview(f'{preview}/j_{k}.png', 1)
-    town_sets.extend(sets.values())
+        os.makedirs(preview, exist_ok=True)
+        for k, m in done.items(): m.preview(f'{preview}/johto_{k}.png', 1, dict(Plain='frlg').get(land.mood(k), land.mood(k).lower()))
+        land.overview(preview)
+    town_sets.extend(land.sets); moods_.update({k: land.mood(k) for k in done}); fills.update({k: land.places[k].get('fill') or land.plan[k].fill if land.places[k]['t'] != 'town' else land.places[k].get('fill', 'T') for k in done})
     interiors(); halls(preview)
     for w in problems: print('PROBLEM', *w)
     if not problems: emit()
+moods_, fills = {}, {}
+SEA = (22, ('TENTACOOL', 'MANTINE', 'CHINCHOU'), ('MAGIKARP', 'GOLDEEN', 'CORSOLA', 'QWILFISH'))
 
 def legend(k, sp, x, y):
     s = f'{NAME(k)}_EventScript_{sp.title()}'; f = f'FLAG_SAGA_JOHTO_HIDE_{sp}'; flags.append(f); lv = dict(CELEBI=40, RAIKOU=42, ENTEI=42, SUICUNE=42, LUGIA=50, HO_OH=50)[sp]
@@ -387,7 +307,7 @@ def leader(key, k, badge, prize, t):
 '''+text(s+'_Intro', t['intro'])+text(s+'_Lose', t['lose'])+text(s+'_After', t['after'])+text(s+'_Badge', f"{{PLAYER}} received the {badge}BADGE\\nfrom {t['name']}!")
     return s
 
-COMMON = '''@ Generated by tools/saga/art/johto.py. Edit johto_data.py and run it again.
+COMMON = lambda: '''@ Generated by tools/saga/art/johto.py. Edit johto_data.py and run it again.
 
 Johto_EventScript_NotYet::
 	msgbox Johto_Text_NotYet, MSGBOX_DEFAULT
@@ -407,7 +327,7 @@ Johto_EventScript_HallOfFame::
 	special HealPlayerParty
 	fadescreen FADE_TO_WHITE
 	delay 60
-	warp MAP_JOHTO_NEW_BARK, 14, 12
+	warp MAP_JOHTO_NEW_BARK, @HALL@
 	waitstate
 	release
 	end
@@ -433,7 +353,7 @@ Johto_EventScript_FerryOlivine::
 	closemessage
 	playse SE_SHIP
 	waitse
-	warp MAP_JOHTO_CIANWOOD, 12, 17
+	warp MAP_JOHTO_CIANWOOD, @Cianwood@
 	waitstate
 	release
 	end
@@ -446,7 +366,7 @@ Johto_EventScript_FerryCianwood::
 	closemessage
 	playse SE_SHIP
 	waitse
-	warp MAP_JOHTO_OLIVINE, 16, 23
+	warp MAP_JOHTO_OLIVINE, @Olivine@
 	waitstate
 	release
 	end
@@ -529,18 +449,16 @@ town_sets = []
 def emit():
     for s in town_sets: s.save()
     L = json.loads(read('data/layouts/layouts.json')); L['layouts'] = [l for l in L['layouts'] if not l.get('id', '').startswith('LAYOUT_JOHTO_')]
+    mood_symbol = lambda k: 'gTileset_General_Frlg' if k == 'Plain' else f'gTileset_General_{k}'
     for key, m in list(done.items())+layouts:
-        d = f'data/layouts/{NAME(key)}'; os.makedirs(p(d), exist_ok=True)
-        extra = dict(primary_tileset='gTileset_General_Frlg', secondary_tileset=f'gTileset_Johto{m.set}', layout_version='frlg') if key in done else dict(primary_tileset=m.src.primary, secondary_tileset=m.src.secondary, layout_version='frlg' if m.src.frlg else 'emerald')
-        fill = m.src.border if key not in done else [28, 29, 20, 21] if MAPS[key].get('fill') not in ('R', 'I') else [int(m.id[0, 0])]*4
-        with open(p(d, 'border.bin'), 'wb') as f: f.write(struct.pack('<4H', *[v & 1023 | 1 << 10 for v in fill]))
-        L['layouts'].append(dict(id=LAYOUT(key), name=NAME(key)+'_Layout', width=m.w, height=m.h, border_width=2, border_height=2, border_filepath=d+'/border.bin', blockdata_filepath=d+'/map.bin', **extra))
-    for k, v, m in emit_redraw:
-        l = next(l for l in L['layouts'] if l.get('id') == v['layout']); l.update(secondary_tileset=f'gTileset_Johto{m.set}', width=m.w, height=m.h)
-        with open(p(l['border_filepath']), 'wb') as f: f.write(struct.pack('<4H', *[t | 1 << 10 for t in (28, 29, 20, 21)]))
+        d = f'data/layouts/{NAME(key)}'; os.makedirs(p(d), exist_ok=True); sea = 0
+        if key in done:
+            extra = dict(primary_tileset=mood_symbol(moods_[key]), secondary_tileset=m.set.symbol, layout_version='frlg'); fill = [28, 29, 20, 21] if fills[key] == 'T' else [299]*4 if fills[key] == 'w' else [int(m.id[0, 0])]*4; sea = (fills[key] == 'w') << 12
+        else: extra = dict(primary_tileset=m.src.primary, secondary_tileset=m.src.secondary, layout_version='frlg' if m.src.frlg else 'emerald'); fill = m.src.border
+        with open(p(d, 'border.bin'), 'wb') as f: f.write(struct.pack('<4H', *[v & 1023 | 1 << 10 | sea for v in fill]))
+        with open(p(d, 'map.bin'), 'wb') as f: f.write((m.id | m.col << 10 | m.el << 12).astype('<u2').tobytes())
+        L['layouts'].append(dict(id=LAYOUT(key), name=NAME(key)+'_Layout', width=int(m.w), height=int(m.h), border_width=2, border_height=2, border_filepath=d+'/border.bin', blockdata_filepath=d+'/map.bin', **extra))
     jdump('data/layouts/layouts.json', L)
-    for k, v, m in emit_redraw: m.save(v['layout'])
-    for key, m in list(done.items())+layouts: m.save(LAYOUT(key))
     order = list(MAPS)+[k for k in maps if k not in MAPS]
     G = json.loads(read('data/maps/map_groups.json')); g = 'gMapGroup_Johto'; old = G.get(g, []); new = [NAME(k) for k in order]
     if g not in G['group_order']: G['group_order'].append(g)
@@ -549,7 +467,9 @@ def emit():
         d = dict(maps[k]); d.pop('_gates', None); jdump(f'data/maps/{NAME(k)}/map.json', d)
         head = f'{NAME(k)}_MapScripts::\n'+(f'\tmap_script MAP_SCRIPT_ON_TRANSITION, {NAME(k)}_OnTransition\n' if f'{NAME(k)}_OnTransition::' in scripts[k] else '')+'\t.byte 0\n\n'
         write(f'data/maps/{NAME(k)}/scripts.inc', head+scripts[k])
-    write('data/scripts/johto.inc', COMMON)
+    at = lambda c: f'{int(c[0])}, {int(c[1])}'; hall = done['NewBark'].doors['Lab']; common = COMMON().replace('@HALL@', at((hall[0], hall[1]+1)))
+    for k in ('Cianwood', 'Olivine'): common = common.replace(f'@{k}@', at(places[k]))
+    write('data/scripts/johto.inc', common); f = 'data/maps/SSMeridian_Deck/scripts.inc'; write(f, re.sub(r'(warp MAP_JOHTO_NEW_BARK, )\d+, \d+', lambda q: q[1]+at(places['NewBark']), read(f)))
     stand = {}
     for k in MAPS: stand[k] = next(((x, y+1) for x, y in done[k].doors.values()), None) or done[k].walk[len(done[k].walk)//2][0]
     for k in maps:
@@ -559,8 +479,6 @@ def emit():
     S = json.loads(read('src/data/region_map/region_map_sections.json')); have = {s['id'] for s in S['map_sections']}
     S['map_sections'] += [dict(id=SEC(k), name=MAPS[k]['sec'], x=0, y=0, width=1, height=1) for k in MAPS if SEC(k) not in have]; jdump('src/data/region_map/region_map_sections.json', S)
     H = json.loads(read('src/data/heal_locations.json')); have = {h['id']: h for h in H['heal_locations']}
-    for _, v, _ in emit_redraw:
-        if 'heal' in v: have[v['heal']['id']].update(v['heal'])
     for h in heals: have[h['id']].update(h) if h['id'] in have else H['heal_locations'].append(h)
     jdump('src/data/heal_locations.json', H)
     W = json.loads(read('src/data/wild_encounters.json')); E = W['wild_encounter_groups'][0]; E['encounters'] = [e for e in E['encounters'] if not e['map'].startswith('MAP_JOHTO_')]+wild; jdump('src/data/wild_encounters.json', W)
@@ -573,13 +491,19 @@ def emit():
     names = [c for c, _ in trainers]; body, n = numbered('include/constants/saga_opponents.h', names, lambda i, n: f'#define {n:<43} (SAGA_TRAINERS_START + {5+i})\n')
     section('include/constants/saga_opponents.h', '// Johto begin', '// Johto end', body, '#define SAGA_OLD_TRAINERS_COUNT'); t = read('include/constants/saga_opponents.h'); write('include/constants/saga_opponents.h', re.sub(r'(#define SAGA_OLD_TRAINERS_COUNT\s+)\d+', rf'\g<1>{5+n}', t)); assert 5+n <= 128
     section('src/data/trainers_saga.party', '/* Johto begin (tools/saga/art/johto.py) */', '/* Johto end */', '\n'.join(b for _, b in trainers))
+    b, e, sets = '// Johto begin (tools/saga/art/johto.py)', '// Johto end', town_sets
+    section('src/data/tilesets/graphics.h', b, e, '\n'.join(f'const u32 gTilesetTiles_{s.symbol[9:]}[] = INCGFX_U32("{s.dir}tiles.png", ".4bpp.fastSmol");\n\nconst u16 gTilesetPalettes_{s.symbol[9:]}[][16] =\n{{\n'+''.join(f'    INCGFX_U16("{s.dir}palettes/{i:02}.pal", ".gbapal"),\n' for i in range(16))+'};\n' for s in sets))
+    section('src/data/tilesets/metatiles.h', b, e, '\n'.join(f'const u16 gMetatiles_{s.symbol[9:]}[] = INCBIN_U16("{s.dir}metatiles.bin");\nconst u16 gMetatileAttributes_{s.symbol[9:]}[] = INCBIN_U16("{s.dir}metatile_attributes.bin");' for s in sets))
+    section('src/data/tilesets/headers.h', b, e, '\n'.join(f'const struct Tileset {s.symbol} =\n{{\n    .isCompressed = TRUE,\n    .isSecondary = TRUE,\n    .tiles = gTilesetTiles_{s.symbol[9:]},\n    .palettes = gTilesetPalettes_{s.symbol[9:]},\n    .metatiles = gMetatiles_{s.symbol[9:]},\n    .metatileAttributes = gMetatileAttributes_{s.symbol[9:]},\n    .callback = NULL,\n}};\n' for s in sets))
+    section('include/tilesets.h', b, e, ''.join(f'extern const struct Tileset {s.symbol};\n' for s in sets))
     pals, rows = {}, ''  # the originals' door animations, with their colours at this set's palette numbers
     for t in town_sets:
         for kind, (ids, _, _, door) in sorted(t.stock.items()):
+            kind = kind.split('@')[0]
             if not door or (door[0].secondary, door[1]) not in door_table() : continue
             s, n = door; snd, tiles, pal = door_table()[s.secondary, n]; dx, dy = BUILDINGS[kind][:2]
-            pal = [v if v < 7 else t.origin[s.secondary, v] for v in pal]; name = pals.setdefault(tuple(pal), f'sDoorAnimPalettes_Johto_{len(pals)}')
-            rows += f'    {{\n        .metatileNum = 0x{int(ids[dy, dx]):03X},\n        .tileset = &gTileset_Johto{t.name[6].upper()},\n        .sound = {snd},\n        .size = DOOR_SIZE_1x1,\n        .tiles = {tiles},\n        .palettes = {name}\n    }},\n'
+            pal = [t.origin.get((s.secondary, v), v) if v >= s.npal else v for v in pal]; name = pals.setdefault(tuple(pal), f'sDoorAnimPalettes_Johto_{len(pals)}')
+            rows += f'    {{\n        .metatileNum = 0x{int(ids[dy, dx]):03X},\n        .tileset = &{t.symbol},\n        .sound = {snd},\n        .size = DOOR_SIZE_1x1,\n        .tiles = {tiles},\n        .palettes = {name}\n    }},\n'
     write('src/data/saga_doors.h', '// Generated by tools/saga/art/johto.py\n#ifdef SAGA_DOOR_TILES\n'+''.join(f'static const u8 {n}[] = {{{", ".join(map(str, v))}}};\n' for v, n in pals.items())+'#else\n'+rows+'#endif\n')
     print(len(maps), 'maps', len(trainers), 'trainers', len(flags)+2, 'flags')
 

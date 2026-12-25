@@ -61,7 +61,7 @@ Johto_Azalea_Gym_EventScript_BUGSY_Lose::
 
 Johto_Azalea_Gym_EventScript_BUGSY_After::
 	.string "Os insetos da ILEX FOREST olham todos\n"
-	.string "para o mesmo lado. Para o oeste. Para a\l"
+	.string "para o mesmo lado. Para o norte. Para a\l"
 	.string "torre.$"
 
 Johto_Azalea_Gym_EventScript_BUGSY_Badge::

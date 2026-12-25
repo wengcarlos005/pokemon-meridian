@@ -104,7 +104,7 @@ SSMeridian_EventScript_ToJohto::
 	msgbox SSMeridian_Text_JohtoFirstTime, MSGBOX_DEFAULT
 SSMeridian_EventScript_SailToJohto::
 	call SSMeridian_EventScript_Sail
-	warp MAP_JOHTO_NEW_BARK, 20, 17
+	warp MAP_JOHTO_NEW_BARK, 24, 33
 	waitstate
 	release
 	end

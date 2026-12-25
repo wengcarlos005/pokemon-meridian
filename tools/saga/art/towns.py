@@ -99,6 +99,7 @@ def build(plan, flip, wanted, sides, rng, pier=False, fill=3, boards=False):
     todo = sorted(wanted, key=lambda k: -size(k[0])[0]*size(k[0])[1]-(500 if k[1] else 0))
     for kind, dest in todo:
         if not place(kind, dest, .45) and not place(kind, dest, 0) and dest and not hew(kind, dest): raise ValueError(f'no room for {kind}')
+    for q in [q for q in R.build if q[3] == '-']: R.build.remove(q); R.prop.append(q[:3]); R.dead.append((q[1], q[2]-size(q[0])[1]+BUILDINGS[q[0]][1]))  # a landmark nobody enters, but which has to be there
     small = [k for k, d in wanted if k in HOUSES]
     if plan == 'saffron': small = small[:2] or ['saffron']; fill = 9
     for i in range(fill if small else 0): place(small[i % len(small)], None, .8)
@@ -121,6 +122,7 @@ def build(plan, flip, wanted, sides, rng, pier=False, fill=3, boards=False):
         if q and (q[0], q[1]-1) in far: R.pier = q; c = None
         elif not c: raise ValueError('no shore')
         if c: _, x, y = min(c); s = np.s_[y+1:y+5, x:x+2]; R.new[s] = '='; R.col[s] = 0; R.el[s] = R.el[y, x]; R.pier = (x, y+4)
+    for x, y in fronts+[(x, y) for k, x, y in R.prop if BUILDINGS[k][0] is not None]: R.yard[y:y+2, max(x-1, 0):x+2] = False  # no tree before a door
     finish(R, sides, rng, fronts); return R
 
 def town(v, sides, used, rng, boards):

@@ -113,11 +113,6 @@ extern const struct Tileset gTileset_General_Gold;
 extern const struct Tileset gTileset_General_Autumn;
 extern const struct Tileset gTileset_General_Snow;
 // Regions end
-extern const struct Tileset gTileset_JohtoA;
-extern const struct Tileset gTileset_JohtoB;
-extern const struct Tileset gTileset_JohtoC;
-extern const struct Tileset gTileset_JohtoD;
-extern const struct Tileset gTileset_JohtoE;
 extern const struct Tileset gTileset_ViridianCity;
 extern const struct Tileset gTileset_PewterCity;
 extern const struct Tileset gTileset_SaffronCity;
@@ -138,3 +133,14 @@ extern const struct Tileset gTileset_SeaCottage;
 extern const struct Tileset gTileset_TrainerTower;
 
 #endif //GUARD_tilesets_H
+
+// Johto begin (tools/saga/art/johto.py)
+extern const struct Tileset gTileset_Johto1;
+extern const struct Tileset gTileset_Johto2;
+extern const struct Tileset gTileset_Johto3;
+extern const struct Tileset gTileset_Johto4;
+extern const struct Tileset gTileset_Johto5;
+extern const struct Tileset gTileset_Johto6;
+extern const struct Tileset gTileset_Johto7;
+extern const struct Tileset gTileset_Johto8;
+// Johto end

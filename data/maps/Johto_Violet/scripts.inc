@@ -1,6 +1,10 @@
 Johto_Violet_MapScripts::
 	.byte 0
 
+Johto_Violet_EventScript_Locked::
+	msgbox Regions_Text_Locked, MSGBOX_SIGN
+	end
+
 Johto_Violet_EventScript_Sign1::
 	msgbox Johto_Violet_EventScript_Sign1_Text, MSGBOX_SIGN
 	end

@@ -126,8 +126,9 @@ def compose(names, sides, rng, limit=(36, 66), dead=False):
         for d, i, j in best: options.append((A.cut(np.s_[:, :i]) if axis else A.cut(np.s_[:i])).join(B.cut(np.s_[:, j:]) if axis else B.cut(np.s_[j:]), axis)); options[-1].seam = d; heal(options[-1], i, axis)
     why = 'no seam'
     for R in options:
-        try: return finish(R, sides, rng)
-        except ValueError as e: why = str(e)
+        try: finish(R, sides, rng)
+        except ValueError as e: why = str(e); continue
+        old = (R.new == ' ') & np.isin(R.n, (2, 3)); R.new[old] = '.'; R.col[old] = 0; R.el[old] = 3; return R  # their signs spoke of other places
     raise ValueError(f'{names} {sides}: {why}')
 
 def finish(R, sides, rng, stops=()):
@@ -140,11 +141,11 @@ def finish(R, sides, rng, stops=()):
             if not runs[s]: raise ValueError(f'nothing opens to {s}')
     cell = lambda s, v: dict(N=(v, 0), S=(v, R.h-1), W=(0, v), E=(R.w-1, v))[s]; order = list(sides)
     # the openings that can be walked between
-    first = None
-    for run in runs[order[0]]:
+    first = None if order else ((0, 0), [], walk(R, stops[0], g, beh))  # an island: nothing but the sea around it
+    for run in runs[order[0]] if order else ():
         far = walk(R, cell(order[0], run[len(run)//2]), g, beh); score = sum(any(cell(s, v) in far for r in runs[s] for v in r) for s in order[1:])
         if first is None or (score, len(run)) > first[0]: first = (score, len(run)), run, far
-    ports[order[0]] = first[1]
+    if order: ports[order[0]] = first[1]
     if len(order) > 1 and first[0][0] < len(order)-1:  # climb some ledge or cut a way
         pass
     def deep(s, v):  # how far the way in goes straight on

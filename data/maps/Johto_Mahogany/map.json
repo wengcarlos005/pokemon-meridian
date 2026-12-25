@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_JOHTO_ROUTE42",
-      "offset": 4,
+      "offset": 17,
       "direction": "left"
     },
     {
       "map": "MAP_JOHTO_ROUTE44",
-      "offset": 4,
+      "offset": 10,
       "direction": "right"
     }
   ],
@@ -30,8 +30,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 28,
-      "y": 14,
+      "x": 46,
+      "y": 18,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
@@ -44,8 +44,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 28,
-      "y": 15,
+      "x": 46,
+      "y": 19,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
@@ -59,9 +59,9 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_NINJA_BOY",
       "x": 5,
-      "y": 17,
+      "y": 22,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -72,24 +72,24 @@
   ],
   "warp_events": [
     {
-      "x": 8,
-      "y": 13,
+      "x": 35,
+      "y": 32,
       "elevation": 0,
       "dest_map": "MAP_JOHTO_MAHOGANY_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 15,
-      "y": 13,
+      "x": 18,
+      "y": 16,
       "elevation": 0,
-      "dest_map": "MAP_JOHTO_MAHOGANY_MART",
+      "dest_map": "MAP_JOHTO_MAHOGANY_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 22,
-      "y": 13,
+      "x": 26,
+      "y": 31,
       "elevation": 0,
-      "dest_map": "MAP_JOHTO_MAHOGANY_CENTER",
+      "dest_map": "MAP_JOHTO_MAHOGANY_MART",
       "dest_warp_id": "1"
     }
   ],
@@ -97,16 +97,16 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 10,
-      "y": 17,
+      "x": 30,
+      "y": 31,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Johto_Mahogany_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 19,
-      "y": 17,
+      "x": 44,
+      "y": 21,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Johto_Mahogany_EventScript_Sign2"

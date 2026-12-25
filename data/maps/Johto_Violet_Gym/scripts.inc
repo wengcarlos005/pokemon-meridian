@@ -60,8 +60,8 @@ Johto_Violet_Gym_EventScript_FALKNER_Lose::
 	.string "chão?$"
 
 Johto_Violet_Gym_EventScript_FALKNER_After::
-	.string "O vento mudou quando você chegou. A\n"
-	.string "oeste fica a ROTA 33. Vá com elegância.$"
+	.string "O vento mudou quando você chegou. Ao\n"
+	.string "sul fica a ROTA 33. Vá com elegância.$"
 
 Johto_Violet_Gym_EventScript_FALKNER_Badge::
 	.string "{PLAYER} recebeu a ZEPHYRBADGE de\n"

@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_JOHTO_GOLDENROD",
-      "offset": -10,
+      "offset": -18,
       "direction": "down"
     },
     {
       "map": "MAP_JOHTO_ECRUTEAK",
-      "offset": -4,
+      "offset": -18,
       "direction": "up"
     }
   ],
@@ -30,10 +30,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_PSYCHIC_M",
-      "x": 6,
-      "y": 22,
+      "x": 9,
+      "y": 9,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NORMAL",
@@ -44,10 +44,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG",
-      "x": 17,
-      "y": 18,
+      "x": 16,
+      "y": 34,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NORMAL",
@@ -58,8 +58,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 25,
-      "y": 31,
+      "x": 3,
+      "y": 45,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -75,8 +75,8 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 15,
-      "y": 30,
+      "x": 12,
+      "y": 14,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Johto_Route37_EventScript_Sign1"

@@ -37,21 +37,21 @@
       "y": 16,
       "elevation": 3,
       "dest_map": "MAP_JOHTO_SILVER_PATH",
-      "dest_warp_id": "1"
+      "dest_warp_id": "0"
     },
     {
       "x": 6,
       "y": 16,
       "elevation": 3,
       "dest_map": "MAP_JOHTO_SILVER_PATH",
-      "dest_warp_id": "1"
+      "dest_warp_id": "0"
     },
     {
       "x": 8,
       "y": 16,
       "elevation": 3,
       "dest_map": "MAP_JOHTO_SILVER_PATH",
-      "dest_warp_id": "1"
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

@@ -17,12 +17,12 @@
   "connections": [
     {
       "map": "MAP_JOHTO_ROUTE35",
-      "offset": 2,
-      "direction": "right"
+      "offset": 8,
+      "direction": "down"
     },
     {
       "map": "MAP_JOHTO_ROUTE37",
-      "offset": 10,
+      "offset": 18,
       "direction": "up"
     }
   ],
@@ -30,7 +30,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 22,
+      "x": 28,
       "y": 1,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -44,7 +44,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 23,
+      "x": 29,
       "y": 1,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -58,10 +58,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ROCKER",
-      "x": 25,
-      "y": 20,
+      "x": 24,
+      "y": 13,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -72,10 +72,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WOMAN_1_FRLG",
-      "x": 12,
-      "y": 31,
+      "x": 30,
+      "y": 8,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -86,8 +86,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_ROCKET_M",
-      "x": 15,
-      "y": 18,
+      "x": 38,
+      "y": 25,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -100,77 +100,117 @@
   ],
   "warp_events": [
     {
-      "x": 8,
-      "y": 15,
+      "x": 27,
+      "y": 24,
       "elevation": 0,
-      "dest_map": "MAP_JOHTO_GOLDENROD_GYM",
+      "dest_map": "MAP_JOHTO_GOLDENROD_TOWER",
       "dest_warp_id": "0"
     },
     {
-      "x": 17,
-      "y": 15,
+      "x": 40,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_JOHTO_GOLDENROD_RADIO",
       "dest_warp_id": "0"
     },
     {
       "x": 29,
-      "y": 15,
+      "y": 32,
+      "elevation": 0,
+      "dest_map": "MAP_JOHTO_GOLDENROD_GYM",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 19,
+      "y": 32,
       "elevation": 0,
       "dest_map": "MAP_JOHTO_GOLDENROD_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 33,
-      "y": 15,
+      "x": 41,
+      "y": 32,
       "elevation": 0,
       "dest_map": "MAP_JOHTO_GOLDENROD_HOUSE",
       "dest_warp_id": "0"
     },
     {
-      "x": 9,
-      "y": 27,
-      "elevation": 0,
-      "dest_map": "MAP_JOHTO_GOLDENROD_MART",
-      "dest_warp_id": "1"
-    },
-    {
-      "x": 29,
-      "y": 27,
-      "elevation": 0,
-      "dest_map": "MAP_JOHTO_GOLDENROD_TOWER",
-      "dest_warp_id": "0"
-    },
-    {
       "x": 17,
-      "y": 27,
+      "y": 24,
       "elevation": 0,
       "dest_map": "MAP_JOHTO_GOLDENROD_HOUSE2",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 21,
+      "y": 15,
+      "elevation": 0,
+      "dest_map": "MAP_JOHTO_GOLDENROD_MART",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [],
   "bg_events": [
     {
       "type": "sign",
-      "x": 25,
-      "y": 18,
+      "x": 35,
+      "y": 32,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Johto_Goldenrod_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 21,
+      "y": 24,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Johto_Goldenrod_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 45,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Johto_Goldenrod_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 35,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Johto_Goldenrod_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 16,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Johto_Goldenrod_EventScript_Locked"
+    },
+    {
+      "type": "sign",
+      "x": 9,
+      "y": 20,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Johto_Goldenrod_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 12,
-      "y": 18,
+      "x": 50,
+      "y": 21,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Johto_Goldenrod_EventScript_Sign2"
     },
     {
       "type": "sign",
-      "x": 20,
-      "y": 18,
+      "x": 52,
+      "y": 21,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Johto_Goldenrod_EventScript_Sign3"

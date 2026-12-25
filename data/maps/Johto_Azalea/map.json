@@ -17,23 +17,23 @@
   "connections": [
     {
       "map": "MAP_JOHTO_ROUTE33",
-      "offset": 0,
-      "direction": "up"
+      "offset": -2,
+      "direction": "right"
     },
     {
       "map": "MAP_JOHTO_ROUTE35",
-      "offset": 6,
-      "direction": "left"
+      "offset": -16,
+      "direction": "up"
     }
   ],
   "object_events": [
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 1,
-      "y": 18,
+      "x": 10,
+      "y": 1,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -44,10 +44,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 1,
-      "y": 19,
+      "x": 11,
+      "y": 1,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -58,10 +58,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_WOMAN_FRLG",
-      "x": 12,
-      "y": 14,
+      "x": 15,
+      "y": 17,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -72,10 +72,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(SLOWPOKE)",
-      "x": 10,
-      "y": 13,
+      "x": 15,
+      "y": 27,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -86,48 +86,48 @@
   ],
   "warp_events": [
     {
-      "x": 23,
-      "y": 9,
+      "x": 10,
+      "y": 27,
       "elevation": 0,
       "dest_map": "MAP_JOHTO_AZALEA_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 6,
-      "y": 9,
+      "x": 9,
+      "y": 19,
       "elevation": 0,
       "dest_map": "MAP_JOHTO_AZALEA_CENTER",
       "dest_warp_id": "1"
     },
     {
-      "x": 23,
-      "y": 17,
-      "elevation": 0,
-      "dest_map": "MAP_JOHTO_AZALEA_MART",
-      "dest_warp_id": "1"
-    },
-    {
-      "x": 9,
-      "y": 17,
+      "x": 6,
+      "y": 12,
       "elevation": 0,
       "dest_map": "MAP_JOHTO_AZALEA_HOUSE",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 12,
+      "y": 12,
+      "elevation": 0,
+      "dest_map": "MAP_JOHTO_AZALEA_MART",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [],
   "bg_events": [
     {
       "type": "sign",
-      "x": 17,
-      "y": 12,
+      "x": 20,
+      "y": 9,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Johto_Azalea_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 18,
-      "y": 13,
+      "x": 10,
+      "y": 31,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Johto_Azalea_EventScript_Sign2"

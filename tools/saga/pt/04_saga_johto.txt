@@ -17,7 +17,7 @@ Johto_Azalea_EventScript_Npc1_Text: Os SLOWPOKE olharam para cima todos juntos. 
 Johto_Azalea_EventScript_Npc2_Text: SLOWPOKE: … / … / …Yado?
 Johto_Azalea_Gym_EventScript_BUGSY_Intro: Eu sou BUGSY! Ninguém conhece POKéMON inseto como eu. / Minha pesquisa vai fazer de mim a maior autoridade. Venha, seja meus dados!
 Johto_Azalea_Gym_EventScript_BUGSY_Lose: Uau, incrível! Você entende de POKéMON!
-Johto_Azalea_Gym_EventScript_BUGSY_After: Os insetos da ILEX FOREST olham todos para o mesmo lado. Para o oeste. Para a torre.
+Johto_Azalea_Gym_EventScript_BUGSY_After: Os insetos da ILEX FOREST olham todos para o mesmo lado. Para o norte. Para a torre.
 Johto_Azalea_Gym_EventScript_BUGSY_Badge: {PLAYER} recebeu a HIVEBADGE de BUGSY!
 Johto_Azalea_House_EventScript_Resident_Text: KURT está no poço, escutando. Ele diz que as pedras guardam melodias.
 Johto_Blackthorn_EventScript_Sign1_Text: GINÁSIO DE BLACKTHORN CITY LÍDER: CLAIR / A abençoada mestra dos POKéMON dragão!
@@ -93,7 +93,7 @@ Johto_Route29_EventScript_Route29_1_Intro: Meu RATICATE não é um RATICATE qual
 Johto_Route31_EventScript_Sign1_Text: ROTA 31 VIOLET CITY à frente
 Johto_Route31_EventScript_Route31_1_Intro: Peguei todos ao amanhecer!
 Johto_Route31_EventScript_Route31_2_Intro: O chão daqui zumbe à noite!
-Johto_Route33_EventScript_Sign1_Text: ROTA 33 AZALEA TOWN ao sul
+Johto_Route33_EventScript_Sign1_Text: ROTA 33 AZALEA TOWN a oeste
 Johto_Route33_EventScript_Route33_1_Intro: Com chuva ou avalanche, fico de pé!
 Johto_Route33_EventScript_Route33_2_Intro: Eu me perdi, então vamos batalhar!
 Johto_Route33_EventScript_Route33_3_Intro: O peixe morde quando a pedra zumbe!
@@ -148,7 +148,7 @@ Johto_Violet_EventScript_Sign3_Text: SPROUT TOWER Fechada para orações: o gran
 Johto_Violet_EventScript_Npc1_Text: FALKNER só deixa passar quem mostra que sabe ler o vento.
 Johto_Violet_Gym_EventScript_FALKNER_Intro: Eu sou FALKNER, do GINÁSIO de VIOLET CITY! / Dizem que um choque corta as asas de qualquer pássaro. Não admito esse insulto!
 Johto_Violet_Gym_EventScript_FALKNER_Lose: Os pássaros queridos do meu pai… no chão?
-Johto_Violet_Gym_EventScript_FALKNER_After: O vento mudou quando você chegou. A oeste fica a ROTA 33. Vá com elegância.
+Johto_Violet_Gym_EventScript_FALKNER_After: O vento mudou quando você chegou. Ao sul fica a ROTA 33. Vá com elegância.
 Johto_Violet_Gym_EventScript_FALKNER_Badge: {PLAYER} recebeu a ZEPHYRBADGE de FALKNER!
 Johto_Violet_House_EventScript_Resident_Text: O pilar da torre balança para salvá-la dos terremotos. Parou de se mexer na noite em que o rádio mudou.
 Johto_Text_NotYet: Você tem poucas INSÍGNIAS DE JOHTO para me enfrentar. Siga a estrada e volte depois.

@@ -134,7 +134,7 @@ class Region:
         B = self.known(); key = f'{self.key}.{k}'; s = ''.join(sorted(sides)); rng = np.random.default_rng([self.bank, i, v.get('seed', 0), 9]); used = {}
         for q, (_, n) in B.items():
             if q != key and q.split('.')[1] in self.places and len(n) == 1: n = n[0]; here = 4 if q.startswith(self.key+'.') else 1; used[n.rstrip("'")] = used.get(n.rstrip("'"), 0)+here; used[n] = used.get(n, 0)+here
-        v = dict(v, pier=k == self.D['start']); wish = v.get('map') or (B[key][1][0] if B.get(key, [0])[0] == s else None)
+        v = dict(v, pier=k == self.D['start'] or v.get('pier')); wish = v.get('map') or (B[key][1][0] if B.get(key, [0])[0] == s else None)
         try: n, P = plans_.town(dict(v, map=wish) if wish else v, s, used, rng, v.get('boards', False))
         except Bad as e:
             if not wish: raise SystemExit(f'{self.key} {k}: {e}')

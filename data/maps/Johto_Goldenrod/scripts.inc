@@ -1,6 +1,10 @@
 Johto_Goldenrod_MapScripts::
 	.byte 0
 
+Johto_Goldenrod_EventScript_Locked::
+	msgbox Regions_Text_Locked, MSGBOX_SIGN
+	end
+
 Johto_Goldenrod_EventScript_Sign1::
 	msgbox Johto_Goldenrod_EventScript_Sign1_Text, MSGBOX_SIGN
 	end

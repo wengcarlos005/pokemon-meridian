@@ -410,20 +410,10 @@ const u16 gMetatileAttributes_HallOfFame[] = INCBIN_U16("data/tilesets/secondary
 
 #endif // IS_FRLG
 
-const u16 gMetatiles_JohtoA[] = INCBIN_U16("data/tilesets/secondary/johto_a_frlg/metatiles.bin");
-const u16 gMetatileAttributes_JohtoA[] = INCBIN_U16("data/tilesets/secondary/johto_a_frlg/metatile_attributes.bin");
 
-const u16 gMetatiles_JohtoB[] = INCBIN_U16("data/tilesets/secondary/johto_b_frlg/metatiles.bin");
-const u16 gMetatileAttributes_JohtoB[] = INCBIN_U16("data/tilesets/secondary/johto_b_frlg/metatile_attributes.bin");
 
-const u16 gMetatiles_JohtoC[] = INCBIN_U16("data/tilesets/secondary/johto_c_frlg/metatiles.bin");
-const u16 gMetatileAttributes_JohtoC[] = INCBIN_U16("data/tilesets/secondary/johto_c_frlg/metatile_attributes.bin");
 
-const u16 gMetatiles_JohtoD[] = INCBIN_U16("data/tilesets/secondary/johto_d_frlg/metatiles.bin");
-const u16 gMetatileAttributes_JohtoD[] = INCBIN_U16("data/tilesets/secondary/johto_d_frlg/metatile_attributes.bin");
 
-const u16 gMetatiles_JohtoE[] = INCBIN_U16("data/tilesets/secondary/johto_e_frlg/metatiles.bin");
-const u16 gMetatileAttributes_JohtoE[] = INCBIN_U16("data/tilesets/secondary/johto_e_frlg/metatile_attributes.bin");
 
 // Regions begin (tools/saga/art/regions.py)
 const u16 gMetatiles_Orange1[] = INCBIN_U16("data/tilesets/secondary/orange_1_frlg/metatiles.bin");
@@ -551,3 +541,22 @@ const u16 gMetatileAttributes_Hisui5[] = INCBIN_U16("data/tilesets/secondary/his
 const u16 gMetatiles_Hisui6[] = INCBIN_U16("data/tilesets/secondary/hisui_6_frlg/metatiles.bin");
 const u16 gMetatileAttributes_Hisui6[] = INCBIN_U16("data/tilesets/secondary/hisui_6_frlg/metatile_attributes.bin");
 // Regions end
+
+// Johto begin (tools/saga/art/johto.py)
+const u16 gMetatiles_Johto1[] = INCBIN_U16("data/tilesets/secondary/johto_1_frlg/metatiles.bin");
+const u16 gMetatileAttributes_Johto1[] = INCBIN_U16("data/tilesets/secondary/johto_1_frlg/metatile_attributes.bin");
+const u16 gMetatiles_Johto2[] = INCBIN_U16("data/tilesets/secondary/johto_2_frlg/metatiles.bin");
+const u16 gMetatileAttributes_Johto2[] = INCBIN_U16("data/tilesets/secondary/johto_2_frlg/metatile_attributes.bin");
+const u16 gMetatiles_Johto3[] = INCBIN_U16("data/tilesets/secondary/johto_3_frlg/metatiles.bin");
+const u16 gMetatileAttributes_Johto3[] = INCBIN_U16("data/tilesets/secondary/johto_3_frlg/metatile_attributes.bin");
+const u16 gMetatiles_Johto4[] = INCBIN_U16("data/tilesets/secondary/johto_4_frlg/metatiles.bin");
+const u16 gMetatileAttributes_Johto4[] = INCBIN_U16("data/tilesets/secondary/johto_4_frlg/metatile_attributes.bin");
+const u16 gMetatiles_Johto5[] = INCBIN_U16("data/tilesets/secondary/johto_5_frlg/metatiles.bin");
+const u16 gMetatileAttributes_Johto5[] = INCBIN_U16("data/tilesets/secondary/johto_5_frlg/metatile_attributes.bin");
+const u16 gMetatiles_Johto6[] = INCBIN_U16("data/tilesets/secondary/johto_6_frlg/metatiles.bin");
+const u16 gMetatileAttributes_Johto6[] = INCBIN_U16("data/tilesets/secondary/johto_6_frlg/metatile_attributes.bin");
+const u16 gMetatiles_Johto7[] = INCBIN_U16("data/tilesets/secondary/johto_7_frlg/metatiles.bin");
+const u16 gMetatileAttributes_Johto7[] = INCBIN_U16("data/tilesets/secondary/johto_7_frlg/metatile_attributes.bin");
+const u16 gMetatiles_Johto8[] = INCBIN_U16("data/tilesets/secondary/johto_8_frlg/metatiles.bin");
+const u16 gMetatileAttributes_Johto8[] = INCBIN_U16("data/tilesets/secondary/johto_8_frlg/metatile_attributes.bin");
+// Johto end

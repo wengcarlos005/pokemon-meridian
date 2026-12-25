@@ -37,21 +37,21 @@
       "y": 7,
       "elevation": 3,
       "dest_map": "MAP_JOHTO_BLACKTHORN",
-      "dest_warp_id": "2"
+      "dest_warp_id": "3"
     },
     {
       "x": 4,
       "y": 7,
       "elevation": 3,
       "dest_map": "MAP_JOHTO_BLACKTHORN",
-      "dest_warp_id": "2"
+      "dest_warp_id": "3"
     },
     {
       "x": 5,
       "y": 7,
       "elevation": 3,
       "dest_map": "MAP_JOHTO_BLACKTHORN",
-      "dest_warp_id": "2"
+      "dest_warp_id": "3"
     }
   ],
   "coord_events": [],

@@ -17,17 +17,17 @@
   "connections": [
     {
       "map": "MAP_JOHTO_ROUTE29",
-      "offset": 0,
+      "offset": 2,
       "direction": "left"
     },
     {
       "map": "MAP_JOHTO_ROUTE45",
-      "offset": 2,
+      "offset": 14,
       "direction": "up"
     },
     {
       "map": "MAP_JOHTO_SILVER_PATH",
-      "offset": -4,
+      "offset": 2,
       "direction": "right"
     }
   ],
@@ -35,8 +35,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 26,
-      "y": 8,
+      "x": 46,
+      "y": 20,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
@@ -49,8 +49,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
-      "x": 26,
-      "y": 9,
+      "x": 46,
+      "y": 21,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 1,
@@ -63,8 +63,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
-      "x": 21,
-      "y": 18,
+      "x": 24,
+      "y": 34,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 1,
@@ -77,10 +77,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL_FRLG",
-      "x": 9,
-      "y": 13,
+      "x": 38,
+      "y": 22,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -91,10 +91,10 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FAT_MAN_FRLG",
-      "x": 18,
-      "y": 13,
+      "x": 7,
+      "y": 20,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -105,15 +105,15 @@
   ],
   "warp_events": [
     {
-      "x": 7,
-      "y": 7,
+      "x": 34,
+      "y": 25,
       "elevation": 0,
       "dest_map": "MAP_JOHTO_NEW_BARK_LAB",
       "dest_warp_id": "0"
     },
     {
-      "x": 21,
-      "y": 7,
+      "x": 19,
+      "y": 17,
       "elevation": 0,
       "dest_map": "MAP_JOHTO_NEW_BARK_CENTER",
       "dest_warp_id": "1"
@@ -123,8 +123,8 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 12,
-      "y": 10,
+      "x": 37,
+      "y": 20,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Johto_NewBark_EventScript_Sign1"
