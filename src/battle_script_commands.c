@@ -7082,6 +7082,9 @@ void ApplyExperienceMultipliers(s32 *expAmount, enum PartySlot expGetterMonId, e
 
         *expAmount = value + 1;
     }
+#if IS_SAGA && !TESTING
+    *expAmount = *expAmount * SAGA_EXP_PERCENT / 100;
+#endif
 #if IS_SAGA
     // Soft ceiling: 4% less for every 1% of lead over the foe, down to a tenth. Exploring and
     // fighting everybody is never punished, but it does not make the next leader trivial.

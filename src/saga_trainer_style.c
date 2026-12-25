@@ -4,8 +4,10 @@
 #include "item.h"
 #include "move.h"
 #include "pokemon.h"
+#include "saga_challenge.h"
 #include "saga_trainer_style.h"
 #include "config/battle.h"
+#include "config/saga.h"
 #include "constants/form_change_types.h"
 #include "constants/hold_effects.h"
 #include "constants/items.h"
@@ -74,6 +76,15 @@ bool32 Saga_IsTrainerMonShiny(u32 trainerId, u32 slot, bool32 isAce)
     return Saga_TrainerHash(trainerId, slot + 1) % 40 == 0;
 }
 
+// How many Pokemon the trainer really brings, with the company that joins it at high levels.
+static u32 GetTeamSize(u32 trainerId)
+{
+    struct TrainerMon extra[1];
+    u32 size = GetTrainerPartySizeFromId(trainerId);
+
+    return size < 2 ? size + Saga_GetReinforcements(trainerId, GetTrainerStructFromId(trainerId), extra, 1) : size;
+}
+
 // Two against two: trainers written that way, everybody when the player asked for it on the ANCHOR
 // COMPASS, and now and then somebody on the road. The player needs two Pokemon able to battle.
 bool32 Saga_IsDoubleTrainerBattle(u32 trainerId)
@@ -82,14 +93,14 @@ bool32 Saga_IsDoubleTrainerBattle(u32 trainerId)
 
     if (GetTrainerBattleType(trainerId) == TRAINER_BATTLE_TYPE_DOUBLES)
         return GetMonsStateToDoubles() == PLAYER_HAS_TWO_USABLE_MONS;
-    if (TESTING || GetTrainerPartySizeFromId(trainerId) < 2 || GetMonsStateToDoubles() != PLAYER_HAS_TWO_USABLE_MONS)
+    if (TESTING || GetTeamSize(trainerId) < 2 || GetMonsStateToDoubles() != PLAYER_HAS_TWO_USABLE_MONS)
         return FALSE;
     if (FlagGet(FLAG_SAGA_DOUBLE_MODE))
         return TRUE;
     standing = Saga_GetTrainerStanding(trainerId);
     if (standing == STANDING_BOSS)
         return FALSE;
-    return Saga_TrainerHash(trainerId, 99) % (standing == STANDING_SKILLED ? 4 : 9) == 0;
+    return Saga_TrainerHash(trainerId, 99) % (standing == STANDING_SKILLED ? SAGA_DOUBLE_SKILLED_ONE_IN : SAGA_DOUBLE_COMMON_ONE_IN) == 0;
 }
 
 static enum Item GetMegaStoneFor(enum Species species, u32 hash)

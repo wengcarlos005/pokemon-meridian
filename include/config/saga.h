@@ -11,8 +11,15 @@
 // the last place that healed the player, never inside a wall. Everything else in it is kept.
 #define SAGA_MAP_REVISION           5
 
-// Extra chances of a wild shiny: 7 makes it one in 1024 instead of 8192.
-#define SAGA_SHINY_ROLLS            7
+// Extra chances of a wild shiny: 11 makes it 12 in 8192, about one in 683.
+#define SAGA_SHINY_ROLLS            11
+
+// Experience of every battle, in percent of what the formula gives.
+#define SAGA_EXP_PERCENT            150
+
+// Two against two: one in this many of the trainers on the road (bosses keep their own way).
+#define SAGA_DOUBLE_SKILLED_ONE_IN  2
+#define SAGA_DOUBLE_COMMON_ONE_IN   3
 
 // The trainer appears on the screen to call Mega Evolution, Dynamax and Z-Moves.
 #ifndef SAGA_TRAINER_CALL

@@ -41,7 +41,7 @@ def formula(foe, me, yield_):
     base = yield_ * foe // 5
     lead = me - foe; soft = max(.1, 1 - 4*lead/(foe+10)) if lead > 0 else 1
     if foe > 100: me, foe = max(1, min(200, 100 + (me-foe)*2)), 100
-    return int(soft * base * (2*foe+10)**2.5 / (foe+me+10)**2.5) + 1
+    return int(1.5 * soft * base * (2*foe+10)**2.5 / (foe+me+10)**2.5) + 1
 def mean_yield(foe):
     return 65 if foe < 15 else 110 if foe < 28 else 150 if foe < 40 else 170 # measured per stage of evolution
 def run(region, lo, hi, champ, path, skip, start, share=0.5, every=1, only=""):

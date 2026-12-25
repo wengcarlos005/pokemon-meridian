@@ -1,0 +1,401 @@
+LilycoveCity_ContestLobby_Text_InterviewRequest: Oh, olá! Você participou de um CONCURSO POKéMON, não foi? Dá para ver pelo seu POKéMON. / Faço reportagens. Estou preparando uma sobre os CONCURSOS POKéMON. / Se puder, responderia a algumas perguntas?
+LilycoveCity_ContestLobby_Text_DescribeContest: Oh, responde? Obrigada. / Em poucas palavras, como descreveria o CONCURSO de agora há pouco?
+LilycoveCity_ContestLobby_Text_WhatImageWhenYouHearX: Ah, entendo. Que comentário esclarecedor. / Dá para sentir bem como foi o CONCURSO. / Tenho uma última pergunta. / Quando ouve “{STR_VAR_2}”, que imagem lhe vem à cabeça?
+LilycoveCity_ContestLobby_Text_ThatsAllForInterview: Entendo! / Então é assim que você imagina “{STR_VAR_2}”. / Obrigada! Você me deu boas ideias. / Agora acho que consigo escrever uma boa matéria sobre CONCURSOS POKéMON. / Talvez, só talvez, ela até passe na televisão. Fique de olho!
+LilycoveCity_ContestLobby_Text_PleaseDoShareStoryWithMe: Oh, que pena… / Bem, se souber de uma boa história, conte para mim.
+LilycoveCity_ContestLobby_Text_LookingForwardToNextContest: Estarei à espera do seu próximo CONCURSO POKéMON.
+gTVBravoTrainerText00: É isso aí! É hora do BRAVO, TREINADOR! / Hoje vamos conhecer um POKéMON de {STR_VAR_1}. / Este POKéMON tem o nível {STR_VAR_3} na categoria {STR_VAR_2}.
+gTVBravoTrainerText01: Apresentamos {STR_VAR_2}, um {STR_VAR_1}! / O apelido {STR_VAR_2}… / Só o apelido já tem um ar que proclama: “{STR_VAR_3}”!
+gTVBravoTrainerText02: Bem, quando {STR_VAR_1} inscreveu o POKéMON num CONCURSO, conseguimos umas palavras apaixonadas sobre o fiel parceiro.
+gTVBravoTrainerText03: Depois do CONCURSO, {STR_VAR_1} respondeu com um sorriso enorme: “{STR_VAR_2}!” / Claro, o POKéMON de {STR_VAR_1} ficou em {STR_VAR_3}.o lugar no CONCURSO. / Eu diria que essa frase combina muito com {STR_VAR_1} agora!
+gTVBravoTrainerText04: Depois do CONCURSO, {STR_VAR_1} respondeu com um toque de amargura: “{STR_VAR_2}.” / Claro, o POKéMON de {STR_VAR_1} ficou em {STR_VAR_3}.o lugar no CONCURSO. / A decepção de {STR_VAR_1} é bem clara, eu diria!
+gTVBravoTrainerText05: Você também não quer saber como {STR_VAR_1} imagina “{STR_VAR_2}”? / Nós queríamos! Então perguntamos, claro! / A resposta está toda aqui: “{STR_VAR_3}!” / É isso que “{STR_VAR_2}” representa para {STR_VAR_1}!
+gTVBravoTrainerText06: O último golpe, {STR_VAR_2}, usado por {STR_VAR_1}, é puro “{STR_VAR_3}”!
+gTVBravoTrainerText07: Bravo, {STR_VAR_1}! Bravo, {STR_VAR_2}! / Esperamos ver {STR_VAR_1} chegar ainda mais alto! / Nosso tempo acabou! Até a próxima!
+gTVBravoTrainerText08: Apresentamos o {STR_VAR_1} deste TREINADOR!
+BattleFrontier_BattleTowerLobby_Text_InterviewRequest: Olá! Você acabou de batalhar, certo? / Estou entrevistando TREINADORES por toda parte. / Posso ouvir umas palavras suas sobre a batalha?
+BattleFrontier_BattleTowerLobby_Text_HowDidBattleTowerTurnOut: Vai responder? Mesmo? Obrigada! Então, hã… / Como foram as coisas hoje na TORRE DE BATALHA? / Você gostou da batalha? Ou não gostou?
+BattleFrontier_BattleTowerLobby_Text_SorryWeDisturbedYou: Oh… Desculpe o incômodo. / Dê uma entrevista para nós na próxima visita à TORRE DE BATALHA.
+BattleFrontier_BattleTowerLobby_Text_ObviousYouHadGreatBattle: Mas é claro! / Essa cara inconfundível de satisfação… / É óbvio que foi uma ótima batalha.
+BattleFrontier_BattleTowerLobby_Text_DifficultToMakeBattleTurnOutAsPlanned: Oh, entendo… / Bem, é mesmo difícil fazer uma batalha sair exatamente como o planejado.
+BattleFrontier_BattleTowerLobby_Text_DescribeYourBattle: Oh, oh, posso fazer mais uma pergunta? / Se tivesse que descrever essa batalha com uma frase, qual seria?
+BattleFrontier_BattleTowerLobby_Text_ThatsGreatLine: Oh, que coisa mais legal! / É uma ótima frase! Tomara que vá bem da próxima vez também. / Espero ver você de novo!
+BattleFrontier_BattleTowerLobby_Text_SilentType: Oh, entendo… / Mas falar pouco também tem seu charme, não é? / Espero ter outra chance de ouvir você!
+BattleFrontier_BattleTowerLobby_Text_LookingForwardToNextBattle: Estarei à espera da sua próxima batalha!
+BravoTrainerBattleTower_Text_Intro: É isso aí! É hora do BRAVO, TREINADOR! / Hoje vamos conhecer {STR_VAR_1}, que encarou a TORRE DE BATALHA! / Para o desafio, {STR_VAR_1} levou um {STR_VAR_2} incrível.
+BravoTrainerBattleTower_Text_NewRecord: A dupla bateu um novo recorde de {STR_VAR_2} vitórias seguidas na categoria {STR_VAR_1}! Bravo, TREINADOR!
+BravoTrainerBattleTower_Text_Lost: A dupla enfim caiu diante de {STR_VAR_1} na batalha número {STR_VAR_2}. Boa tentativa, TREINADOR! / Mas é muito azar topar com {STR_VAR_1} tão cedo no desafio. / Perguntamos ao TREINADOR o que achou da batalha com {STR_VAR_1}.
+BravoTrainerBattleTower_Text_Won: A dupla venceu tudo ao derrotar por completo {STR_VAR_2}, de {STR_VAR_1}. Bravo, TREINADOR! / Derrubar até {STR_VAR_1}… É inacreditável! Simplesmente espantoso! / Perguntamos ao TREINADOR sobre esse momento de glória.
+BravoTrainerBattleTower_Text_LostFinal: Depois de várias vitórias, a dupla enfim caiu diante de {STR_VAR_2}, de {STR_VAR_1}, o último obstáculo. / Boa tentativa, TREINADOR! / É preciso reconhecer: não se veem muitas duplas famosas como {STR_VAR_1} e {STR_VAR_2}. / Perguntamos ao TREINADOR como foi batalhar com essas celebridades.
+BravoTrainerBattleTower_Text_Satisfied: Eis o que o TREINADOR disse: “Gostei!” / Não é uma resposta refrescante? Bravo, TREINADOR! / Não é incrível batalhar até ficar satisfeito? / Descobri o tamanho dessa satisfação quando ouvi o TREINADOR dizer isto:
+BravoTrainerBattleTower_Text_Unsatisfied: Eis o que o TREINADOR disse: “Não gostei…” / Dava para ver um certo desânimo nessa hora. / Mas não é fácil batalhar com satisfação total, não é? / Descobri o tamanho dessa insatisfação quando ouvi isto:
+BravoTrainerBattleTower_Text_None1: Nada
+BravoTrainerBattleTower_Text_None2: Nada
+BravoTrainerBattleTower_Text_None3: Nada
+BravoTrainerBattleTower_Text_None4: Nada
+BravoTrainerBattleTower_Text_Response: “{STR_VAR_1}.”
+BravoTrainerBattleTower_Text_ResponseSatisfied: “{STR_VAR_1}.” Não é ótimo? / Expressa bem a alegria de {STR_VAR_2}, eu diria. / Aquela batalha com {STR_VAR_3} no fim… Foi mesmo “{STR_VAR_1}”!
+BravoTrainerBattleTower_Text_ResponseUnsatisfied: “{STR_VAR_1}.” Não combina? / Aquela batalha com {STR_VAR_3} no fim… Só dá para descrever como “{STR_VAR_1}”! / A decepção de {STR_VAR_2} é bem clara, eu diria!
+BravoTrainerBattleTower_Text_Outro: Bravo, {STR_VAR_1}! Bravo, {STR_VAR_2}! / Esperamos ver {STR_VAR_1} chegar ainda mais alto! / Nosso tempo acabou! Até a próxima!
+SlateportCity_PokemonFanClub_Text_InterviewRequestHasName: Uau! / Dá para ver todo o carinho que você tem pelo seu {STR_VAR_1}. / Certo, o nome dele é {STR_VAR_2}. / Posso pedir um favor? / Sou repórter de TV e estou fazendo uma pesquisa sobre POKéMON. / Você responderia a umas perguntinhas simples?
+SlateportCity_PokemonFanClub_Text_HereGoesQuickAnswers: Ótimo! Obrigada! / Certo, lá vai. Só preciso de respostas rápidas, tá?
+SlateportCity_PokemonFanClub_Text_DescribeFeelingsFirstMetMon: Quando conheceu {STR_VAR_1}, o que você sentiu? / Como descreveria seus sentimentos naquela hora?
+SlateportCity_PokemonFanClub_Text_LikenMonToSomethingYouLike: Seu {STR_VAR_1} é muito bem cuidado. / Se fosse compará-lo com algo de que você gosta, o que seria?
+SlateportCity_PokemonFanClub_Text_WhatAttractedYouAboutMon: Esta pergunta também é sobre seu querido {STR_VAR_1}. / O que atraiu você em {STR_VAR_1}?
+SlateportCity_PokemonFanClub_Text_WhatDoPokemonMeanToYou: Certo, faz sentido. / A próxima pergunta talvez seja um pouco difícil. / Lá vai… / O que os POKéMON significam para você?
+SlateportCity_PokemonFanClub_Text_ThatsAllForInterview: Entendo! / Hmhm… / Certo! Obrigada pela ajuda. / Foi divertido e esclarecedor conversar com você. / Pode ser que nossa entrevista passe na TV. Fique de olho! / Certo, é só isso. Tchauzinho!
+SlateportCity_PokemonFanClub_Text_HereIfYouGetUrgeToTellMe: Oh, tudo bem… / Se der vontade de falar de POKéMON, estarei aqui!
+SlateportCity_PokemonFanClub_Text_EnjoyDoingInterviews: Gosto deste trabalho: a gente aprende sobre POKéMON fazendo entrevistas.
+SlateportCity_PokemonFanClub_Text_InterviewRequest: Oi, você e seu {STR_VAR_1} parecem muito unidos. / Sabe de uma coisa? Sou repórter de TV. / Viajo por aí entrevistando pessoas sobre POKéMON. / Será que você me contaria um pouco sobre seu {STR_VAR_1}?
+SlateportCity_PokemonFanClub_Text_TellMeAnythingAboutYourMon: Uau, obrigada! / Certo, então me conte o que quiser sobre seu {STR_VAR_1}.
+SlateportCity_PokemonFanClub_Text_ThatsAllForInterview2: Uau… Que relato interessante. / Você e {STR_VAR_1} são mesmo unidos, não são? / Acho que seu relato vai dar uma ótima matéria de TV. / Prometo que vou fazer um programa divertido. Fique de olho. / Certo, é só isso. Tchauzinho!
+gTVFanClubOpinionsText00: NÓS SOMOS O FÃ-CLUBE POKéMON! / Estamos no ar! / Neste programa, recebemos sua opinião e eu a grito por você! Não é um conceito fantástico? / Hoje, uma reportagem direto do FÃ-CLUBE POKéMON. / E quem será o fã de POKéMON de hoje? / … … … … … … … … / {STR_VAR_1}! / Vamos ouvir o que {STR_VAR_1} tem a dizer sobre {STR_VAR_3}, um {STR_VAR_2}. / E eu vou gritar essas palavras de amor na TV! / Hoo-hah! / Vamos gritar!
+gTVFanClubOpinionsText01: Perguntamos a {STR_VAR_1}: “Quando viu {STR_VAR_2} pela primeira vez, o que pensou?” / “{STR_VAR_3}!” / É isso aí! Que grito bonito! / Não traz de volta lembranças de tempos que já se foram?
+gTVFanClubOpinionsText02: Perguntamos a {STR_VAR_1}: “Se fosse comparar {STR_VAR_2} com alguma coisa, seria…” / … … … … … … … … / “{STR_VAR_3}!” / Uoooh, que ideia original! / Dá para sentir a intensidade do sentimento por {STR_VAR_2}.
+gTVFanClubOpinionsText03: E vamos ver… O que foi que atraiu {STR_VAR_1} em {STR_VAR_2}? / … … … … … … … … / “{STR_VAR_3}!” / Uau! Que declaração espetacular! / O amor por {STR_VAR_2} fica muito claro!
+gTVFanClubOpinionsText04: Hm? Oh, ainda tem mais. Vamos conferir! / Deixe-me ver… / Perguntamos a {STR_VAR_1}: “O que os POKéMON significam para você?” / … … … … … … / “{STR_VAR_3}!” / Bravo! / Foi o melhor grito do dia! / “{STR_VAR_3}!” / Dá vontade de gritar de novo e de novo! / Depois desse belo grito, é hora de dizer adeus até a próxima! / Então vamos a um último grito! Todos juntos… / “{STR_VAR_3}!”
+gTVFanClubText00: NÓS SOMOS O FÃ-CLUBE POKéMON! / Estamos no ar! / Hoje começamos com o CANTO DA PESQUISA POKéMON. / Entre tantas histórias de POKéMON e TREINADORES, que drama vai prender nossa atenção hoje? / Deixe-me ver… / Esta aqui! / Vamos começar com esta carta! / É uma carta de {STR_VAR_1} sobre seu querido {STR_VAR_2}. / Vamos ver com quanta paixão ela expressa o amor por {STR_VAR_2}! Hmhm…
+gTVFanClubText01: Uau! Que carta incrível!
+gTVFanClubText02: Eu adorei, então lá vai de novo!
+gTVFanClubText03: Uma ótima carta merece ser lida várias vezes!
+gTVFanClubText04: O trecho “{STR_VAR_3}” aumenta muito a emoção! / É uma ótima carta, com profundidade de verdade!
+gTVFanClubText05: Principalmente o trecho “{STR_VAR_3}”! / Adoro o jeito como “{STR_VAR_3}” foi usado!
+gTVFanClubText06: A propósito, e não é importante, mas “{STR_VAR_3}” é uma ótima frase. / Tenho usado muito “{STR_VAR_3}” nas conversas ultimamente.
+gTVFanClubText07: Se eu fosse dar nota a esta carta, seriam {STR_VAR_3} pontos. / Da próxima vez, espero uma carta ainda melhor, {STR_VAR_1}! / Opa, olhem só a hora! É hora de dizer adeus até a próxima!
+SlateportCity_OceanicMuseum_1F_Text_InterviewRequest: Oh? Por acaso você gosta de POKéMON? / Estou a serviço da emissora de TV. / Estou juntando histórias recentes de POKéMON e TREINADORES. / Se não se importa, pode me contar algo sobre você?
+SlateportCity_OceanicMuseum_1F_Text_InterviewRequestShort: Estou juntando histórias recentes de POKéMON e TREINADORES. / Se não se importa, pode me contar algo sobre você?
+SlateportCity_OceanicMuseum_1F_Text_TellMeExperienceInvolvingPokemon: Oh, conta? Obrigado! / Então me conte algo interessante que viveu há pouco com POKéMON.
+SlateportCity_OceanicMuseum_1F_Text_LetMeKnowIfYouHaveStory: Oh, entendo… / Bem, se tiver uma história interessante para contar, me avise.
+SlateportCity_OceanicMuseum_1F_Text_ThatsAllForInterview: Oh, que história animadora! / Vou fazer sua história passar na televisão. / Acho que ela vai ao ar qualquer hora dessas, então aguarde.
+SlateportCity_OceanicMuseum_1F_Text_BetterWriteUpStory: Hmmm… Tenho uma boa história para um programa de TV. / Preciso escrevê-la depressa!
+gTVRecentHappeningsText00: Olá, está na hora de ACONTECEU HÁ POUCO. / Para TREINADORES POKéMON, todo dia parece um conto. / Queremos apresentar alguns desses contos. / Hoje, trazemos a história de {STR_VAR_1}. / O que aconteceu com {STR_VAR_1} ultimamente? Vamos descobrir. / Vejamos…
+gTVRecentHappeningsText01: Não foi esclarecedor? / A história dá uma ideia clara do que {STR_VAR_1} viveu ultimamente. É como se estivéssemos lá!
+gTVRecentHappeningsText02: “{STR_VAR_3}”. Isso realça a história e lhe dá profundidade.
+gTVRecentHappeningsText03: “{STR_VAR_3}”. Isso dá à história um senso de lugar. Faz a gente imaginar o cenário.
+gTVRecentHappeningsText04: O trecho “{STR_VAR_3}” é muito expressivo.
+gTVRecentHappeningsText05: {STR_VAR_1} contou uma história maravilhosa com POKéMON. / E agora ela está gravada na sua alma também. / Por hoje é só. Até a próxima.
+gTVMassOutbreakText00: Saudações! Está na hora do JORNAL POKéMON. / Acabamos de saber de um acontecimento muito raro. / Há relatos de um grande número de {STR_VAR_2} perto de {STR_VAR_1}. / Como já devem saber, {STR_VAR_2} é um POKéMON raro e difícil de achar. / Parece uma rara chance de ver esse misterioso surto de {STR_VAR_2} na natureza. / Essas foram as notícias do JORNAL POKéMON.
+gTV3CheersForPokeblocksText00: APRESENTADOR: Esperamos que estejam de bom humor: começou o “3 VIVAS PARA OS {POKEBLOCK}S”! / Hoje examinamos o {POKEBLOCK} misturado por {STR_VAR_1} e companhia. / Sem demora, vou dá-lo ao meu POKéMON gourmet, GULPIN. / … … … … … … … … … … … …
+gTV3CheersForPokeblocksText01: GULPIN: Gubi! Gubii! / APRESENTADOR: E o veredito é: muito {STR_VAR_1}! GULPIN diz que o gosto é “{STR_VAR_2}!” / Muito obrigado, {STR_VAR_3}!
+gTV3CheersForPokeblocksText02: A mistura de {STR_VAR_1} deixou a desejar. / Se {STR_VAR_1} misturasse melhor, o {POKEBLOCK} seria bem mais gostoso.
+gTV3CheersForPokeblocksText03: GULPIN: Gubi! Gubii! / APRESENTADOR: Hmm… É {STR_VAR_1} demais. GULPIN diz que o gosto é “{STR_VAR_2}!” / Parece que os erros de {STR_VAR_3} atrapalharam a mistura…
+gTV3CheersForPokeblocksText04: Pena que o grande esforço de {STR_VAR_1} foi por água abaixo. / Tomara que {STR_VAR_2} se saia melhor da próxima vez!
+gTV3CheersForPokeblocksText05: Até a próxima! Nosso lema é “3 VIVAS PARA OS {POKEBLOCK}S!”
+LilycoveCity_PokemonTrainerFanClub_Text_WhatsYourOpinionOfTrainer: Oi! / Sou muito fã de {STR_VAR_1}. O que você acha de {STR_VAR_1}?
+LilycoveCity_PokemonTrainerFanClub_Text_ThatsWhatYouThink: Sei, sei. Então é isso que você acha.
+LilycoveCity_PokemonTrainerFanClub_Text_HaveYouForgottenTrainer: Você se esqueceu completamente de {STR_VAR_1}?
+LilycoveCity_PokemonTrainerFanClub_Text_WhatsYourOpinionOfTrainer2: Sou muito fã de {STR_VAR_1}. O que você acha de {STR_VAR_1}?
+LilycoveCity_PokemonTrainerFanClub_Text_HowStrongRateTrainer: De zero a cem, que nota você dá à força de {STR_VAR_1}?
+LilycoveCity_PokemonTrainerFanClub_Text_HaveYouForgottenTrainer2: Você se esqueceu completamente de {STR_VAR_1}?
+LilycoveCity_PokemonTrainerFanClub_Text_YouShouldMeetTrainer: Oh, entendi! Você devia conhecer {STR_VAR_1} um dia. Com certeza vai virar fã também!
+LilycoveCity_PokemonTrainerFanClub_Text_ThankYouIllShareThisInfo: Sei, sei. / Obrigado! É muito útil saber disso. / Vou contar aos outros fãs de {STR_VAR_1} e conversar a respeito.
+LilycoveCity_PokemonTrainerFanClub_HopeYouCatchTVSpecial: Logo vai passar um especial de TV sobre {STR_VAR_1}. / Tomara que você veja!
+gTVTrainerFanClubSpecialText00: FÃ-CLUBE DE TREINADORES: ESPECIAL {STR_VAR_1}! / Uma apresentação especial para os fãs de {STR_VAR_1} em toda HOENN! / Hoje perguntamos: “O que acham de {STR_VAR_1}?” / Fizemos a pergunta a {STR_VAR_2}, representando os TREINADORES. / Perguntamos: “Em uma palavra, como você descreve {STR_VAR_1}?” / A resposta: “{STR_VAR_3}.” / Parabéns a {STR_VAR_2}! Que opinião perspicaz! / “{STR_VAR_3} {STR_VAR_1}.” Soa tão bem! / {STR_VAR_2} também deu uma nota de 0 a 100 à força de {STR_VAR_1}.
+gTVTrainerFanClubSpecialText01: A nota foi {STR_VAR_3}! É uma nota altíssima! / {STR_VAR_2} deve ter enorme admiração por {STR_VAR_1}.
+gTVTrainerFanClubSpecialText02: A nota foi {STR_VAR_3}! É uma nota bem boa. / {STR_VAR_2} deve ver em {STR_VAR_1} um rival.
+gTVTrainerFanClubSpecialText03: A nota foi {STR_VAR_3}! É uma nota meio fraca. / {STR_VAR_2} deve achar que {STR_VAR_1} é só coadjuvante.
+gTVTrainerFanClubSpecialText04: A nota foi {STR_VAR_3}! É uma nota péssima. / {STR_VAR_2} deve achar que {STR_VAR_1} nem dá para o gasto.
+gTVTrainerFanClubSpecialText05: É isso, pessoal! / Acho que todos aprendemos algo novo sobre {STR_VAR_1}. / Para encerrar, deixo vocês com as palavras de {STR_VAR_2}. / {STR_VAR_3} {STR_VAR_1}!
+gTVNameRaterText00: E agora é hora do… SHOW DO AVALIADOR DE NOMES. / Leio a sorte do seu POKéMON pelo apelido que você lhe deu. / Dou conselhos, e são conselhos úteis. / Hoje vou ler o apelido {STR_VAR_3}, do POKéMON {STR_VAR_2} de {STR_VAR_1}. / Hmhm… / Hmm… Este apelido…
+gTVNameRaterText01: É um apelido que sugere talento de muitas formas. / Peço que tenha coragem e encare muitos desafios.
+gTVNameRaterText02: É um apelido que combina à perfeição com o nome {STR_VAR_1}. / Sugere que vocês formarão uma bela parceria, no tempo certo.
+gTVNameRaterText03: É um apelido digno de um POKéMON único! / Se for bem criado, essa originalidade vai florescer até demais!
+gTVNameRaterText04: É um apelido que alimenta o lado carinhoso do POKéMON. / Se for bem criado, ele mostrará um calor de verdade!
+gTVNameRaterText05: É um ótimo apelido, que sugere grandeza pela frente. / Estou curioso para saber o que o futuro reserva a este POKéMON.
+gTVNameRaterText06: É um bom apelido, que deve deixar o POKéMON forte e saudável! / Ele deve ficar em forma por muito, muito tempo.
+gTVNameRaterText07: É um bom apelido, que deve deixar o POKéMON muito ativo! / Imagino que ele se saia muito bem nas batalhas.
+gTVNameRaterText08: É um apelido atraente, que deve deixar o POKéMON um encanto! / Não duvido de que ele vá encantar nos CONCURSOS POKéMON.
+gTVNameRaterText09: O apelido {STR_VAR_1} tem raiz na letra “{STR_VAR_3}”. / Essa letra é apoiada pela primeira, “{STR_VAR_2}”, o que dá ao apelido uma presença sólida.
+gTVNameRaterText10: O apelido {STR_VAR_1} tem uma forma muito agradável. / A presença das letras “{STR_VAR_2}” e “{STR_VAR_3}”… isso é notável!
+gTVNameRaterText11: O apelido {STR_VAR_1} tem uma fluidez sublime. / A passagem da letra inicial “{STR_VAR_2}” para “{STR_VAR_3}” é especialmente maravilhosa.
+gTVNameRaterText12: Vamos ver outros exemplos de bons apelidos?
+gTVNameRaterText13: Veja este exemplo. Pegue uma parte do nome {STR_VAR_1} e chegue ao belo apelido {STR_VAR_2}{STR_VAR_3}.
+gTVNameRaterText14: O apelido {STR_VAR_2}{STR_VAR_3} também funcionaria muito bem.
+gTVNameRaterText15: O nome da espécie, {STR_VAR_2}, pode servir de base para o apelido {STR_VAR_1}{STR_VAR_3}.
+gTVNameRaterText16: {STR_VAR_1}{STR_VAR_3} também seria um bom apelido.
+gTVNameRaterText17: O que se deve evitar é usar o nome de outra espécie de POKéMON. / Por exemplo, não pegue o nome {STR_VAR_2} para fazer o apelido {STR_VAR_1}{STR_VAR_3}. Isso é inaceitável.
+gTVNameRaterText18: Devo dizer que {STR_VAR_1} é um apelido muito bom. / Espero que {STR_VAR_1} continue sendo tratado com amor. / É tudo por hoje. Que nos encontremos de novo.
+gTVPokemonAnglerText00: PESCA DE {STR_VAR_2} / LOCUTOR: Olá! Hoje teremos dicas para pescar {STR_VAR_2}. / GURU, que conselho dá para pescar {STR_VAR_2}? / GURU: Hm? Pescar {STR_VAR_2}? Pois eu digo: tenha paciência e espere. É só isso. / Está vendo {STR_VAR_1} ali? É um bom exemplo. / Já deixou escapar {STR_VAR_3} POKéMON. / Mas {STR_VAR_1} continua esperando. Sem desistir. É a lei para pescar {STR_VAR_2}. / LOCUTOR: Entendo… / Oh! {STR_VAR_1} enfim fisgou um arisco {STR_VAR_2}! / Parece que vai chorar de alegria! / Vendo essa cara de felicidade, também me deu vontade de pescar! / Telespectadores, que tal tentar pescar {STR_VAR_2} também? / Até o próximo programa. Adeus e boa pescaria a todos!
+gTVPokemonAnglerText01: PESCA DE {STR_VAR_2} / LOCUTOR: Olá! Hoje teremos dicas para pescar {STR_VAR_2}. / GURU, que conselho dá para pescar {STR_VAR_2}? / GURU: Hm? Pescar {STR_VAR_2}? Pois eu digo: use a VARA com vigor! / Está vendo {STR_VAR_1} ali? Vê como maneja a VARA? / Já pescou {STR_VAR_3} seguidos. / LOCUTOR: É incrível! Parece uma tempestade… / Vendo uma técnica dessas, também me deu vontade de pescar. / Telespectadores, que tal tentar pescar {STR_VAR_2} também? / Até o próximo programa. Adeus e boa pescaria a todos!
+gTVPokemonTodayFailedText00: Olá! / Está na hora de POKéMON HOJE! / MANA: Oi! Todo mundo animado hoje? / Hoje vamos ver o POKéMON {STR_VAR_2}, de {STR_VAR_1}! / MANO: É! É isso que vamos fazer!
+gTVPokemonTodayFailedText01: Oh! Falando em {STR_VAR_1}… / MANA, eu vi essa pessoa com meus próprios olhos! / MANA: Oh, e o que você viu? / MANO: Bem, tive que viajar até {STR_VAR_2}. / Foi aí que topei com {STR_VAR_1}, tentando capturar o POKéMON {STR_VAR_3}, mas…
+gTVPokemonTodayFailedText02: O POKéMON conseguiu fugir! / Foi um desperdício deste número de POKé BOLAS: {STR_VAR_2}! / Vocês tinham que ver a cara de frustração de {STR_VAR_1} quando o POKéMON fugiu!
+gTVPokemonTodayFailedText03: Mas {STR_VAR_1} vacilou e fez o POKéMON desmaiar! / Foi um desperdício deste número de POKé BOLAS: {STR_VAR_2}! / Vocês tinham que ver a cara de espanto de {STR_VAR_1} quando o POKéMON desmaiou!
+gTVPokemonTodayFailedText04: MANA: Ei! Isso não é legal! / Não se ri do azar dos outros! / Oh, pobre de {STR_VAR_1}. Que pena! / MANO: É verdade! Desculpem a risada.
+gTVPokemonTodayFailedText05: MANA: Bufufu… / MANO: Ei! Você também riu! / MANA: Hã?! / Eu não ri! Juro que não! / Oh, pobre de {STR_VAR_1}. Que pena! / MANO: …
+gTVPokemonTodayFailedText06: MANA: Chega de bobagem! Vamos ver o POKéMON de hoje… / Hã? O tempo já acabou? / Aaah! Hoje não deu para mostrar um POKéMON! / MANO: Até a próxima! / MANA: Ei, não encerre o programa sem mim!
+gTVPokemonTodaySuccessfulText00: Olá! / Está na hora de POKéMON HOJE! / MANA: Oi! Todo mundo animado hoje? / Hoje vamos ver o POKéMON {STR_VAR_2}, de {STR_VAR_1}! / MANO: É! É isso que vamos fazer!
+gTVPokemonTodaySuccessfulText01: MANA: {STR_VAR_1} deu o apelido {STR_VAR_3} ao {STR_VAR_2}! / Parece que {STR_VAR_3} está recebendo muito carinho!
+gTVPokemonTodaySuccessfulText02: MANO: Foi preciso jogar este número de POKé BOLAS para capturá-lo: {STR_VAR_3}! / No fim, bastou uma {STR_VAR_2} para capturá-lo!
+gTVPokemonTodaySuccessfulText03: MANA: Se foi tão fácil assim, só pode ter sido o destino que uniu {STR_VAR_1} e {STR_VAR_2}!
+gTVPokemonTodaySuccessfulText04: MANA: Uau! Que legal! / Mas sabe o que dizem: POKéMON difícil de capturar ganha o amor do TREINADOR!
+gTVPokemonTodaySuccessfulText05: MANA: {STR_VAR_2}, de {STR_VAR_1}, é inesquecível porque custou uma preciosa MASTER BALL! / MANO: Uau! Que mega-demais! / MANA: {STR_VAR_1} devia querer muito {STR_VAR_2}, com certeza!
+gTVPokemonTodaySuccessfulText06: MANO: E ainda dar o apelido {STR_VAR_3} a {STR_VAR_2}… / Dá para ter uma boa ideia do estilo de {STR_VAR_1}. / MANA: Eu também acho!
+gTVPokemonTodaySuccessfulText07: Se fosse eu, daria esse apelido a algo como este {STR_VAR_3}! / MANO: Uau! Pode ser o começo de algo novo!
+gTVPokemonTodaySuccessfulText08: {STR_VAR_2}, o {STR_VAR_1}? Não soa perfeito? / As letras e tudo mais… combinam direitinho com {STR_VAR_1}! / MANO: É, verdade!
+gTVPokemonTodaySuccessfulText09: Que eu saiba, ninguém nunca deu o apelido {STR_VAR_2} a um {STR_VAR_1}! / MANO: Isso mostra o ótimo gosto que essa pessoa tem para apelidos!
+gTVPokemonTodaySuccessfulText10: O próximo POKéMON que eu capturar vai se chamar {STR_VAR_2}. / MANO: Hã? Eu também! Também vou usar o apelido {STR_VAR_2}!
+gTVPokemonTodaySuccessfulText11: MANA: Oh, não! Olhem a hora! / Bem, turma, por hoje é só. Até a próxima! / MANO: Lembrem: da próxima vez, pode ser o seu POKéMON!
+SmartShopper_Text_Intro: Olá! / Está na hora de COMPRADOR ESPERTO DE HOJE. / REPÓRTER: Como vão, telespectadores? / Hoje visitamos uma loja em {STR_VAR_2}. / Vamos ver o que mais tem vendido por aqui.
+SmartShopper_Text_ClerkNormal: Vamos entrevistar o balconista para saber tudo. / Oi, como vão as vendas? / BALCONISTA: Oh, vão muito bem. / Ultimamente, {STR_VAR_2} tem vendido muito. / Outro dia mesmo, alguém chamado {STR_VAR_1} comprou {STR_VAR_3}.
+SmartShopper_Text_RandomComment1: REPÓRTER: Comprou {STR_VAR_3} de {STR_VAR_2}? Que carregamento! / Se me permitem, {STR_VAR_1} devia estar se preparando para uma longa viagem. / Para viajar, {STR_VAR_2} é muito importante!
+SmartShopper_Text_RandomComment2: REPÓRTER: Falando em {STR_VAR_2}, também comprei {STR_VAR_3} há pouco. / Afinal, {STR_VAR_2} é um ótimo item!
+SmartShopper_Text_RandomComment3: REPÓRTER: {STR_VAR_2}?! Mas {STR_VAR_3}?! / Não imaginei que alguém comprasse tanto. / Minha nossa, só posso comprar um ou dois por vez…
+SmartShopper_Text_RandomComment4: REPÓRTER: Uma vez comprei um monte do item {STR_VAR_2}. / Mas foi demais. Acabei me arrependendo… / Desde então, só compro o que preciso mesmo… / Opa! / Não adianta falar de mim!
+SmartShopper_Text_SecondItem: BALCONISTA: {STR_VAR_1} também comprou {STR_VAR_2} aos montes, levando {STR_VAR_3}. / REPÓRTER: Oh, que esperteza. {STR_VAR_2} também é um item muito bom.
+SmartShopper_Text_ThirdItem: BALCONISTA: E também comprou {STR_VAR_3} do item {STR_VAR_2}.
+SmartShopper_Text_DuringSale: BALCONISTA: E foi durante uma grande liquidação. Isso é que é comprar bem.
+SmartShopper_Text_OutroNormal: REPÓRTER: Hmm… {STR_VAR_1} parece ter faro para pechinchas! / No total, as compras de {STR_VAR_1} deram… / ¥{STR_VAR_2}?! Que soma incrível! / Opa! Nosso tempo acabou! Até o próximo programa!
+SmartShopper_Text_IsVIP: BALCONISTA: {STR_VAR_1} é cliente VIP, sem dúvida.
+SmartShopper_Text_ClerkMax: Vamos entrevistar o balconista para saber tudo. / Oi, como vão as vendas? / BALCONISTA: Oh, estão inacreditáveis. Quase não damos conta. / Há pouco, alguém chamado {STR_VAR_1} comprou {STR_VAR_2} aos montes. / Quase levou todo o nosso estoque de {STR_VAR_2}. / Nunca sonhei que alguém precisasse de tanto {STR_VAR_2}. Nunca se viu isso! / REPÓRTER: Então foram uns 100 ou 200? / BALCONISTA: Oh, não, muito mais do que isso! / REPÓRTER: Minha nossa! {STR_VAR_1} deve ser cliente especial! / BALCONISTA: {STR_VAR_1} é cliente VIP, sem dúvida.
+SmartShopper_Text_OutroMax: REPÓRTER: Hmm… Que incrível. / Mas por que precisaria comprar tanto? / … … / O mistério aumenta, mas nosso tempo acabou. Até o próximo programa! / Ainda assim, {STR_VAR_1} é mesmo um enigma…
+gTVWorldOfMastersText00: O MUNDO DOS MESTRES / Olá, telespectadores. / Talvez já conheçam o nome {STR_VAR_1}. / {STR_VAR_1} tem fama de ser mestre em capturar POKéMON. / Sua busca por POKéMON depende só de uma cuidadosa procura a pé. / Num dia memorável, andou uns {STR_VAR_2} passos. / O número de POKéMON capturados naquele dia chegou a impressionantes {STR_VAR_3}!
+gTVWorldOfMastersText01: Essa façanha só deve ter sido possível graças à confiança entre o TREINADOR e {STR_VAR_1}.
+gTVWorldOfMastersText02: O último do dia foi {STR_VAR_3}, capturado perto de {STR_VAR_2}. / Parece que esse POKéMON tem um lugar especial como recordista. / Que TREINADORES habilidosos tentem superar esse belo recorde. / Por hoje é só. Até a próxima.
+gTVTodaysRivalTrainerText00: O RIVAL DE HOJE! / Olá, colegas TREINADORES POKéMON! Como vamos hoje? / Hoje, como todo dia, vamos conhecer um dos nossos rivais!
+gTVTodaysRivalTrainerText07: O rival de hoje é {STR_VAR_1}, que está perto de {STR_VAR_3} agora. / {STR_VAR_1} já registrou {STR_VAR_2} POKéMON na POKéDEX.
+gTVTodaysRivalTrainerText08: O rival de hoje é {STR_VAR_1}, que está numa BASE SECRETA agora. / {STR_VAR_1} já registrou {STR_VAR_2} POKéMON na POKéDEX.
+gTVTodaysRivalTrainerText09: O rival de hoje é {STR_VAR_1}. / Até agora, {STR_VAR_1} registrou {STR_VAR_2} POKéMON na POKéDEX.
+gTVTodaysRivalTrainerText10: O rival de hoje é {STR_VAR_1}, que está numa balsa agora. / {STR_VAR_1} já registrou {STR_VAR_2} POKéMON na POKéDEX.
+gTVTodaysRivalTrainerText01: E quantas INSÍGNIAS tem o nosso rival? São {STR_VAR_1}!
+gTVTodaysRivalTrainerText02: Mas nosso rival ainda não tem nenhuma INSÍGNIA!
+gTVTodaysRivalTrainerText03: Nosso rival ainda não tem nenhum Símbolo da FRENTE DE BATALHA.
+gTVTodaysRivalTrainerText04: Vejamos quantos Símbolos da FRENTE DE BATALHA tem o nosso rival. / Símbolos de Ouro: {STR_VAR_1}! Símbolos de Prata: {STR_VAR_2}!
+gTVTodaysRivalTrainerText05: Nosso rival já juntou {STR_VAR_1} Pontos de Batalha na FRENTE DE BATALHA.
+gTVTodaysRivalTrainerText06: E então, como você se compara a {STR_VAR_1}? / A aventura continua! / Colegas TREINADORES! / Vamos seguir em frente e deixar os rivais para trás!
+TrendWatcher_Text_Intro: REDE DE OLHO NA MODA DE DEWFORD! / APRESENTADOR: E aí? Aqui é papo reto sobre o que está na moda em DEWFORD. / Nosso convidado é este vovô, famoso por saber tudo de DEWFORD. / Velhinho: Prazer em estar aqui. / APRESENTADOR: Vamos direto ao assunto. / O que está balançando o povo de DEWFORD? / Velhinho: {STR_VAR_1} {STR_VAR_2}. / APRESENTADOR: {STR_VAR_1} {STR_VAR_2}, é isso? / Velhinho: Não. / {STR_VAR_1} {STR_VAR_2} nunca pegou. / Quer saber como foi? / APRESENTADOR: Hã, não. Queremos saber qual é a moda do momento…
+TrendWatcher_Text_MaleTaughtMePhrase: Velhinho: {STR_VAR_1} {STR_VAR_2} foi o que {STR_VAR_3}, de LITTLEROOT, me ensinou como a última moda…
+TrendWatcher_Text_FemaleTaughtMePhrase: Velhinho: {STR_VAR_1} {STR_VAR_2} foi o que {STR_VAR_3}, de LITTLEROOT, me ensinou como a última moda…
+TrendWatcher_Text_PhraseWasHopeless: Mas não teve jeito mesmo. / Festival {STR_VAR_1} {STR_VAR_2}! / Concurso {STR_VAR_1} {STR_VAR_2}! / Tentei ensinar a todos o melhor que pude, mas… / Talvez a parte “{STR_VAR_1}” não estivesse boa… / APRESENTADOR: Hã, com licença, amigão, preciso saber da moda de agora…
+TrendWatcher_Text_MaleTellMeBigger: Velhinho: {STR_VAR_3}! Por favor, me ensine algo maior do que {STR_VAR_1} {STR_VAR_2}!
+TrendWatcher_Text_FemaleTellMeBigger: Velhinho: {STR_VAR_3}! Por favor, me ensine algo maior do que {STR_VAR_1} {STR_VAR_2}!
+TrendWatcher_Text_Outro: APRESENTADOR: …Hã… É isso aí, turma ligada na moda! / {STR_VAR_1} {STR_VAR_2}… hã… Não pegou em DEWFORD! / Meu tempo acabou. A gente se vê! / Velhinho: {STR_VAR_1} {STR_VAR_2}!
+gTVHoennTreasureInvestigatorsText00: CAÇADORES DE TESOUROS DE HOENN! / Oi, turma! Acharam itens escondidos? / Como sempre, vamos ver relatos de segredos de toda parte! / Começamos com uma carta. Ela diz: “{STR_VAR_1} foi encontrado!”
+gTVHoennTreasureInvestigatorsText01: Uau, vamos ver esta carta! Vou ler para vocês. / …Caros CAÇADORES, espero que estejam bem. / Há pouco vi {STR_VAR_2} perto de {STR_VAR_3}. / Achou o item {STR_VAR_1}. Fiquei com inveja. / …Muito bem, {STR_VAR_2}! / Telespectadores, animem-se, liguem seus ITEMFINDERS e procurem! / Espero notícias emocionantes de todos vocês!
+gTVHoennTreasureInvestigatorsText02: Uau, vamos ver esta carta! Vou ler para vocês. / …Caros CAÇADORES, espero que estejam bem. / Há pouco vi {STR_VAR_2} numa balsa. / Achou o item {STR_VAR_1}. Fiquei com inveja. / …Muito bem, {STR_VAR_2}! / Telespectadores, animem-se, liguem seus ITEMFINDERS e procurem! / Espero notícias emocionantes de todos vocês!
+gTVFindThatGamerText00: ACHE O JOGADOR! / Ei, jogadores! Como anda seu jogo de {STR_VAR_2}? / Como sempre, nosso holofote vai para alguém especial que visitou o CASSINO! / Hoje, nosso n.o 1 é… {STR_VAR_1}!
+gTVFindThatGamerText01: {STR_VAR_1} jogou {STR_VAR_2} e ganhou {STR_VAR_3} FICHAS, coisa rara. / “Quando {STR_VAR_1} vem, precisamos conferir se há FICHAS suficientes.” / É o que os funcionários do CASSINO cochicham quando {STR_VAR_1} joga! / Telespectadores, cuidem das suas FICHAS como {STR_VAR_1} se forem ao CASSINO jogar {STR_VAR_2}. / Ao vivo do CASSINO, onde se sente a emoção! / Por hoje é só!
+gTVFindThatGamerText02: {STR_VAR_1} jogou {STR_VAR_2} e perdeu {STR_VAR_3} FICHAS. / “Quando {STR_VAR_1} vem, parece que vendemos mais FICHAS.” / É o que os funcionários do CASSINO dizem quando {STR_VAR_1} joga!
+gTVFindThatGamerText03: Telespectadores, cuidem das suas FICHAS melhor do que {STR_VAR_1} se forem ao CASSINO jogar {STR_VAR_2}. / Ao vivo do CASSINO, onde se sente a emoção! / Por hoje é só!
+gTVBreakingNewsText00: TV PLANTÃO DE NOTÍCIAS!
+gTVBreakingNewsText01: O raro {STR_VAR_2} foi capturado por {STR_VAR_1}! / Estamos ao vivo perto de {STR_VAR_3}! / Mais cedo, {STR_VAR_1} conseguiu capturar aqui um raro {STR_VAR_2}!
+gTVBreakingNewsText02: Quando {STR_VAR_1} encontrou o raro {STR_VAR_2}, mandou o POKéMON {STR_VAR_3} para a batalha.
+gTVBreakingNewsText03: Na batalha, foram jogadas {STR_VAR_1} POKé BOLAS. / No fim, o POKéMON raro foi capturado pela última, uma {STR_VAR_2}.
+gTVBreakingNewsText04: Naquele instante, os gritos de alegria de {STR_VAR_1} ecoaram em {STR_VAR_2}. / Confesso que tenho um pouco de inveja de {STR_VAR_1}. Também queria gritar assim. / …Assim termina a transmissão da cena feliz!
+gTVBreakingNewsText05: {STR_VAR_1} não consegue capturar um raro {STR_VAR_2}! / Estamos ao vivo perto de {STR_VAR_3}! / Foi aqui que {STR_VAR_1} não conseguiu capturar um raro {STR_VAR_2}!
+gTVBreakingNewsText06: Quando {STR_VAR_1} encontrou o raro {STR_VAR_2}, mandou o POKéMON {STR_VAR_3} para a batalha.
+gTVBreakingNewsText07: Mandou {STR_VAR_2} usar o golpe {STR_VAR_1}. / Sem querer, fez o POKéMON raro desmaiar…
+gTVBreakingNewsText12: Mas {STR_VAR_1} entrou em pânico ao ver o raro {STR_VAR_2}. / Na confusão, mandou {STR_VAR_3} atacar. / Sem querer, fez o POKéMON raro desmaiar.
+gTVBreakingNewsText08: Naquele instante, os gritos de frustração de {STR_VAR_1} ecoaram em {STR_VAR_2}…
+gTVBreakingNewsText09: Mas parece que {STR_VAR_1} ficou sem POKé BOLAS. / Foi preciso interromper a batalha com o raro {STR_VAR_2}. / Naquele instante, os gritos de frustração de {STR_VAR_1} ecoaram em {STR_VAR_3}…
+gTVBreakingNewsText10: Mas {STR_VAR_2} fugiu sem aviso. / Naquele instante, os gritos de frustração de {STR_VAR_1} ecoaram em {STR_VAR_3}…
+gTVBreakingNewsText11: Sinto muito por {STR_VAR_1}. Também me dá vontade de gritar. / …Assim termina a transmissão da cena melancólica!
+gTVSecretBaseVisitText00: Olá, pessoal! Está na hora da VISITA À BASE SECRETA. / Hoje visitamos a BASE SECRETA de {STR_VAR_1}. / Que toque pessoal {STR_VAR_1} deu à BASE SECRETA? / Vamos descobrir! … … … … … …
+gTVSecretBaseVisitText01: Oh! Que maravilha! / Este {STR_VAR_2}… Não é o que se espera encontrar aqui!
+gTVSecretBaseVisitText02: Oh! Que notável! / Não há um único móvel ou enfeite! / Meros mortais não poderiam imitar essa ousadia! / É simples, mas explode, sim, explode de selvageria! / Tiro meu chapéu, {STR_VAR_1}. Só podia ser você!
+gTVSecretBaseVisitText03: Oh! Entendo! Com perfeita clareza, entendo! / Este {STR_VAR_2} aqui… passa uma mensagem e tanto!
+gTVSecretBaseVisitText04: Oh! Entendo! Com perfeita clareza, entendo! / Este espaço foi mantido vazio de propósito! / Passa uma mensagem e tanto!
+gTVSecretBaseVisitText05: Uuuuh! / A combinação de {STR_VAR_2} com {STR_VAR_3}! / É o par dos sonhos, sem dúvida!
+gTVSecretBaseVisitText06: Uuuuh! / Este {STR_VAR_2} posto bem aqui… / Tem uma presença que enche toda a BASE SECRETA!
+gTVSecretBaseVisitText07: Uuuuh! / Não há nada posto aqui. / Este espaço vazio afeta toda a BASE SECRETA.
+gTVSecretBaseVisitText08: Oh! Lá vem {STR_VAR_1}! Vamos desafiar! / … … … … … … … … … … … …
+gTVSecretBaseVisitText09: Ufa… Tenho que tirar o chapéu para {STR_VAR_1}. / Os POKéMON eram mesmo dignos do título da LIGA. / Deram ampla prova da força de {STR_VAR_1} como TREINADOR. / E {STR_VAR_2} conhecia o golpe {STR_VAR_3}… / Isso mostra que tipo de TREINADOR é {STR_VAR_1}. / Foi uma bela lição!
+gTVSecretBaseVisitText10: Aiaiai! Tenho que tirar o chapéu para {STR_VAR_1}. / Os POKéMON eram monstruosamente fortes! / Deram ampla prova da garra de {STR_VAR_1} como TREINADOR. / E {STR_VAR_2} conhecia o golpe {STR_VAR_3}… / Isso mostra que tipo de TREINADOR é {STR_VAR_1}. / Foi uma bela lição!
+gTVSecretBaseVisitText11: Uuuuh! Tenho que tirar o chapéu para {STR_VAR_1}. / Os POKéMON foram criados com muito equilíbrio. / Deram ampla prova do cuidado de {STR_VAR_1} como TREINADOR. / E {STR_VAR_2} conhecia o golpe {STR_VAR_3}… / Isso mostra que tipo de TREINADOR é {STR_VAR_1}. / Foi uma bela lição!
+gTVSecretBaseVisitText12: Ora, ora! Tenho que tirar o chapéu para {STR_VAR_1}. / Os POKéMON prometem crescer muito. / Representam as esperanças e os sonhos de {STR_VAR_1}. / E {STR_VAR_2} conhecia o golpe {STR_VAR_3}… / Isso mostra que tipo de TREINADOR é {STR_VAR_1}. / Foi uma bela lição!
+gTVSecretBaseVisitText13: Que BASE SECRETA magnífica! / Telespectadores, se tiverem a chance, visitem a BASE SECRETA de {STR_VAR_1}. / Até a próxima, me despeço!
+gTVPokemonLotteryWinnerFlashReportText00: É emocionante! É dramático! / É o PLANTÃO DA LOTERIA POKéMON! / Olá! Estamos ao vivo do CANTO DA LOTERIA POKéMON, no térreo da LOJA DE DEPARTAMENTOS de LILYCOVE! / Como sempre acontece, hoje apareceu mais um TREINADOR de sorte! / O nome… {STR_VAR_1}! / {STR_VAR_1} ganhou o prêmio {STR_VAR_2} e levou para casa: {STR_VAR_3}! / {STR_VAR_1}! Parabéns! / Telespectadores, não fiquem só olhando, participem! / Todos nós da LOJA DE DEPARTAMENTOS de LILYCOVE esperamos sua visita! / Esta foi uma transmissão ao vivo da LOJA DE DEPARTAMENTOS de LILYCOVE, a maior variedade de toda HOENN!
+gTVThePokemonBattleSeminarText00: O SEMINÁRIO DE BATALHA POKéMON! / Examinamos batalhas para aprender com os outros. / O caso de hoje é a batalha de {STR_VAR_1}. / {STR_VAR_2}, de {STR_VAR_1}, batalhava contra {STR_VAR_3}…
+gTVThePokemonBattleSeminarText01: E usou o golpe {STR_VAR_3} contra {STR_VAR_2}… / Hmm… {STR_VAR_1}! Isso é um erro!
+gTVThePokemonBattleSeminarText02: Além desse golpe infeliz, {STR_VAR_1} também conhecia
+gTVThePokemonBattleSeminarText03: os golpes {STR_VAR_1}, {STR_VAR_2} e {STR_VAR_3}.
+gTVThePokemonBattleSeminarText04: os golpes {STR_VAR_1} e {STR_VAR_2}.
+gTVThePokemonBattleSeminarText05: o golpe {STR_VAR_2}.
+gTVThePokemonBattleSeminarText06: Então, nessa situação, qual golpe devia ter sido usado? / … … … … … … O golpe {STR_VAR_1}! / O golpe {STR_VAR_1} teria sido muito melhor do que {STR_VAR_2}. / Telespectadores, aprendam com este caso e batalhem com inteligência! / Até a próxima, adeus!
+gTVTrainerFanClubText00: Todos juntos! FÃ-CLUBE DE TREINADORES! / APRESENTADOR: Tudo beleza? Hoje reunimos os fãs do hiperpopular {STR_VAR_1}! / FÃS: Uooooooaaaaah! / FÃS: {STR_VAR_1}! / APRESENTADOR: Pessoal! O que acham de {STR_VAR_1}?! / FÃS: Amamos {STR_VAR_1}! / APRESENTADOR: O que vocês amam em {STR_VAR_1}?!
+gTVTrainerFanClubText01: FÃS: O jeito estiloso de jogar POKé BOLAS!
+gTVTrainerFanClubText02: FÃS: O jeito fofo de correr!
+gTVTrainerFanClubText03: FÃS: A garra quando a coisa aperta!
+gTVTrainerFanClubText04: FÃS: O conhecimento sobre POKéMON!
+gTVTrainerFanClubText05: FÃS: O carinho com todos os POKéMON!
+gTVTrainerFanClubText06: FÃS: As manobras incríveis de BICICLETA!
+gTVTrainerFanClubText07: FÃS: O jeito impressionante de comprar itens!
+gTVTrainerFanClubText08: FÃS: O jeito encantador de dar apelidos aos POKéMON!
+gTVTrainerFanClubText09: FÃS: O bom gosto para decorar a BASE SECRETA!
+gTVTrainerFanClubText10: FÃS: A ousadia no uso dos TMs!
+gTVTrainerFanClubText11: APRESENTADOR: Como viram, {STR_VAR_1} está pegando fogo! Quente demais para encostar, ai! / Entre os FÃS de {STR_VAR_1} há um lema especial! / APRESENTADOR: Quando eu disser {STR_VAR_1}, vocês dizem… / FÃS: {STR_VAR_2}! / FÃS: {STR_VAR_3}! / FÃS: {STR_VAR_2}! / FÃS: {STR_VAR_3}! / APRESENTADOR: Isso! Quando alguém disser “{STR_VAR_1}”… / Responda “{STR_VAR_2} {STR_VAR_3}!” / Que som original! Dá para entender por que as pessoas viram FÃS de {STR_VAR_1}! / Você aí, na frente da TV, venha com a gente! Todos juntos! / APRESENTADOR: Quando eu disser {STR_VAR_1}, vocês dizem… / FÃS: {STR_VAR_2}! / FÃS: {STR_VAR_3}! / FÃS: {STR_VAR_2}! / FÃS: {STR_VAR_3}! / APRESENTADOR: Obrigado, FÃS animados de {STR_VAR_1}! O programa acabou! Até a próxima! / APRESENTADOR: Quando eu disser {STR_VAR_1}, vocês dizem… / FÃS: {STR_VAR_2}! / FÃS: {STR_VAR_3}!
+TVSpotTheCuties_Text_Intro: ACHEI UMA FOFURA! POKéMON COM FITAS! / Olá, meus queridos telespectadores! / Com certeza concordam: um POKéMON com FITAS é simplesmente divino! / Hoje quero mostrar um lindo POKéMON que vi passeando pela cidade. / A gracinha de hoje é {STR_VAR_2}, de {STR_VAR_1}.
+TVSpotTheCuties_Text_RibbonsLow: O número de FITAS que {STR_VAR_2} usa é {STR_VAR_3}. / Isso diz muito sobre o amor de {STR_VAR_1} pelo POKéMON.
+TVSpotTheCuties_Text_RibbonsMid: {STR_VAR_2} usa {STR_VAR_3} FITAS, que incrível! / Isso diz tudo sobre a dedicação de {STR_VAR_1} ao POKéMON!
+TVSpotTheCuties_Text_RibbonsHigh: {STR_VAR_2} usa {STR_VAR_3} FITAS, inacreditável! / Isso mostra como {STR_VAR_1} coleciona com total dedicação!
+TVSpotTheCuties_Text_RibbonIntro: Vamos ver mais de perto as muitas FITAS de {STR_VAR_2}.
+TVSpotTheCuties_Text_RibbonChampion: A FITA DE CAMPEÃO é especialmente bonita. / {STR_VAR_2} a recebeu ao entrar no HALL DA FAMA. / Ela realça mesmo a bravura de {STR_VAR_2}. / {STR_VAR_2} e a FITA DE CAMPEÃO! A combinação é supereficaz!
+TVSpotTheCuties_Text_RibbonCool: A FITA DE ESTILO é especialmente bonita. / {STR_VAR_2} a recebeu ao vencer um CONCURSO DE ESTILO. / Ela realça mesmo o estilo de {STR_VAR_2}. / {STR_VAR_2} e a FITA DE ESTILO! A combinação é supereficaz!
+TVSpotTheCuties_Text_RibbonBeauty: A FITA DE BELEZA é especialmente bonita. / {STR_VAR_2} a recebeu ao vencer um CONCURSO DE BELEZA. / Ela realça mesmo a beleza de {STR_VAR_2}. / {STR_VAR_2} e a FITA DE BELEZA! A combinação é supereficaz!
+TVSpotTheCuties_Text_RibbonCute: A FITA DE FOFURA é especialmente bonita. / {STR_VAR_2} a recebeu ao vencer um CONCURSO DE FOFURA. / Ela realça mesmo a fofura de {STR_VAR_2}. / {STR_VAR_2} e a FITA DE FOFURA! A combinação é supereficaz!
+TVSpotTheCuties_Text_RibbonSmart: A FITA DE INTELIGÊNCIA é especialmente bonita. / {STR_VAR_2} a recebeu ao vencer um CONCURSO DE INTELIGÊNCIA. / Ela realça mesmo a inteligência de {STR_VAR_2}. / {STR_VAR_2} e a FITA DE INTELIGÊNCIA! A combinação é supereficaz!
+TVSpotTheCuties_Text_RibbonTough: A FITA DE FORÇA é especialmente bonita. / {STR_VAR_2} a recebeu ao vencer um CONCURSO DE FORÇA. / Ela realça mesmo a força de {STR_VAR_2}. / {STR_VAR_2} e a FITA DE FORÇA! A combinação é supereficaz!
+TVSpotTheCuties_Text_RibbonWinning: A FITA DE CONQUISTA é especialmente bonita. / {STR_VAR_2} a recebeu por suas façanhas na TORRE DE BATALHA. / Ela realça mesmo o poder de {STR_VAR_2}. / {STR_VAR_2} e a FITA DE CONQUISTA! A combinação é supereficaz!
+TVSpotTheCuties_Text_RibbonVictory: A FITA DE VITÓRIA é especialmente bonita. / {STR_VAR_2} a recebeu por suas façanhas na TORRE DE BATALHA. / Ela realça mesmo o incrível poder de {STR_VAR_2}. / {STR_VAR_2} e a FITA DE VITÓRIA! A combinação é supereficaz!
+TVSpotTheCuties_Text_RibbonArtist: A FITA DE ARTISTA é especialmente bonita. / {STR_VAR_2} a recebeu por posar para um artista. / Ela realça mesmo o charme de estrela de {STR_VAR_2}. / {STR_VAR_2} e a FITA DE ARTISTA! A combinação é supereficaz!
+TVSpotTheCuties_Text_RibbonEffort: A FITA DO ESFORÇO é especialmente bonita. / {STR_VAR_2} a recebeu por sua enorme dedicação. / Ela realça mesmo a determinação de {STR_VAR_2}. / {STR_VAR_2} e a FITA DO ESFORÇO! A combinação é supereficaz!
+TVSpotTheCuties_Text_Outro: …Ai, ai… / FITAS e POKéMON… Combinam tão bem! / Antes que eu desmaie, adeus a todos!
+gTVPokemonNewsBattleFrontierText00: Saudações! Está na hora do JORNAL POKéMON. / Temos uma notícia animadora da FRENTE DE BATALHA.
+gTVPokemonNewsBattleFrontierText01: {STR_VAR_1} bateu um novo recorde de {STR_VAR_2} vitórias seguidas na SALA DE BATALHA SIMPLES da TORRE DE BATALHA. / Viva {STR_VAR_1}!
+gTVPokemonNewsBattleFrontierText02: {STR_VAR_1} bateu um novo recorde de {STR_VAR_2} vitórias seguidas na SALA DE BATALHA EM DUPLA da TORRE DE BATALHA. / Viva {STR_VAR_1}!
+gTVPokemonNewsBattleFrontierText03: {STR_VAR_1} bateu um novo recorde de {STR_VAR_2} vitórias seguidas na SALA DE BATALHA MULTI da TORRE DE BATALHA. / Viva {STR_VAR_1}!
+gTVPokemonNewsBattleFrontierText04: {STR_VAR_1} bateu um novo recorde de {STR_VAR_2} vitórias seguidas na SALA DE BATALHA MULTI POR CONEXÃO da TORRE DE BATALHA. / Viva {STR_VAR_1}!
+gTVPokemonNewsBattleFrontierText05: {STR_VAR_1} bateu um novo recorde de {STR_VAR_2} títulos seguidos nos Torneios de BATALHA SIMPLES do DOMO DE BATALHA. / Viva {STR_VAR_1}!
+gTVPokemonNewsBattleFrontierText06: {STR_VAR_1} bateu um novo recorde de {STR_VAR_2} títulos seguidos nos Torneios de BATALHA EM DUPLA do DOMO DE BATALHA. / Viva {STR_VAR_1}!
+gTVPokemonNewsBattleFrontierText07: {STR_VAR_1} bateu um novo recorde de {STR_VAR_2} vitórias seguidas no desafio Troca Simples da FÁBRICA DE BATALHA. / Viva {STR_VAR_1}!
+gTVPokemonNewsBattleFrontierText08: {STR_VAR_1} bateu um novo recorde de {STR_VAR_2} vitórias seguidas no desafio Troca em Dupla da FÁBRICA DE BATALHA. / Viva {STR_VAR_1}!
+gTVPokemonNewsBattleFrontierText09: {STR_VAR_1} bateu um novo recorde ao passar por {STR_VAR_2} salas no desafio da LANÇA DE BATALHA. / Viva {STR_VAR_1}!
+gTVPokemonNewsBattleFrontierText10: {STR_VAR_1} bateu um novo recorde de {STR_VAR_2} vitórias seguidas nos Torneios de KO da ARENA DE BATALHA. / Viva {STR_VAR_1}!
+gTVPokemonNewsBattleFrontierText11: {STR_VAR_1} bateu um novo recorde de {STR_VAR_2} vitórias seguidas no SALÃO DE BATALHA SIMPLES do PALÁCIO DE BATALHA. / Viva {STR_VAR_1}!
+gTVPokemonNewsBattleFrontierText12: {STR_VAR_1} bateu um novo recorde de {STR_VAR_2} vitórias seguidas no SALÃO DE BATALHA EM DUPLA do PALÁCIO DE BATALHA. / Viva {STR_VAR_1}!
+gTVPokemonNewsBattleFrontierText13: {STR_VAR_1} bateu um novo recorde ao passar por {STR_VAR_2} andares no desafio da PIRÂMIDE DE BATALHA. / Viva {STR_VAR_1}!
+gTVPokemonNewsBattleFrontierText14: E aos três POKéMON, {STR_VAR_1}, {STR_VAR_2} e {STR_VAR_3}! / Parabéns pelo desempenho recorde!
+gTVPokemonNewsBattleFrontierText15: E aos dois POKéMON, {STR_VAR_1} e {STR_VAR_2}! / Parabéns pelo desempenho recorde!
+gTVPokemonNewsBattleFrontierText16: E aos quatro POKéMON: {STR_VAR_1}! / {STR_VAR_2}! / {STR_VAR_3}!
+gTVPokemonNewsBattleFrontierText17: E {STR_VAR_1}! / Parabéns pelo desempenho recorde!
+gTVPokemonNewsBattleFrontierText18: Que venham mais recordes de {STR_VAR_1} e seus fiéis POKéMON! / Essas foram as notícias do JORNAL POKéMON!
+gTVWhatsNo1InHoennTodayText00: QUEM É O N.o 1 DE HOENN HOJE? Sim, está na hora de novo! / Olá, telespectadores! Estão dando o melhor de si? / Vamos ver quem mais se destacou hoje! / O n.o 1 de hoje é ninguém menos que {STR_VAR_1}!
+gTVWhatsNo1InHoennTodayText01: Num só dia, {STR_VAR_1} jogou no CAÇA-NÍQUEIS do CASSINO {STR_VAR_2} vezes. / Durante o jogo, ouviram {STR_VAR_1} murmurar: “Para mim, os rolos nem se mexem…” Não é interessante?
+gTVWhatsNo1InHoennTodayText02: Num só dia, {STR_VAR_1} jogou ROLETA no CASSINO {STR_VAR_2} vezes. / Durante o jogo, {STR_VAR_1} gritou: “Que a bolinha decida!” / Os olhos fixos e o rosto mostravam concentração.
+gTVWhatsNo1InHoennTodayText03: Num só dia, {STR_VAR_1} batalhou com POKéMON selvagens {STR_VAR_2} vezes! / Pelo visto, os POKéMON de {STR_VAR_1} ficaram muito mais fortes. / Parecem prontos para batalhar em qualquer lugar, a qualquer hora!
+gTVWhatsNo1InHoennTodayText04: Em um só dia, {STR_VAR_1} girou o BERRY BLENDER {STR_VAR_2} vezes! / No fim, até {STR_VAR_1} parecia ter tontura. / Cambaleava por aí como um SPINDA!
+gTVWhatsNo1InHoennTodayText05: Em um só dia, {STR_VAR_1} plantou {STR_VAR_2} FRUTAS! / Por isso, suas roupas ficaram cobertas de terra. / Onde {STR_VAR_1} plantou, inúmeras flores se abriram. / Dizem que essas flores acalmam as pessoas.
+gTVWhatsNo1InHoennTodayText06: Em um só dia, {STR_VAR_1} colheu {STR_VAR_2} FRUTAS! / A BOLSA de {STR_VAR_1} ficou tão cheia de FRUTAS que mal dava para andar!
+gTVWhatsNo1InHoennTodayText07: Em um só dia, {STR_VAR_1} ganhou {STR_VAR_2} Pontos de Batalha! / Depois, {STR_VAR_1} ficou na dúvida entre trocar os Pontos por um item legal ou por um enfeite bacana. / Dizem que sorria enquanto pensava.
+gTVWhatsNo1InHoennTodayText08: Ora, que coisa! / {STR_VAR_1}! Hoje o n.o 1 é você! / Telespectadores, inspirem-se em {STR_VAR_1}! Vocês também podem ser o n.o 1 todo dia!
+TVSecretBaseSecrets_Text_Intro: SEGREDOS DAS BASES SECRETAS! / O que os TREINADORES fazem escondidos nas BASES SECRETAS? / Hoje investigamos a BASE SECRETA de {STR_VAR_1}. / Oh? Parece que {STR_VAR_2} veio fazer uma visita. / Vamos dar uma espiada! / O que {STR_VAR_2} vai fazer?
+TVSecretBaseSecrets_Text_WhatWillPlayerDoNext1: O que {STR_VAR_2} vai fazer agora?
+TVSecretBaseSecrets_Text_WhatWillPlayerDoNext2: E agora, o que {STR_VAR_2} vai fazer?
+TVSecretBaseSecrets_Text_TookXStepsBeforeLeaving: No fim, {STR_VAR_2} deu {STR_VAR_3} passos na BASE SECRETA de {STR_VAR_1} antes de ir embora.
+TVSecretBaseSecrets_Text_BaseFailedToInterestPlayer: Hmm… / Parece que a BASE SECRETA de {STR_VAR_1} não interessou a {STR_VAR_2}…
+TVSecretBaseSecrets_Text_PlayerEnjoyedBase: {STR_VAR_2} parece ter gostado muito da BASE SECRETA de {STR_VAR_1}.
+TVSecretBaseSecrets_Text_PlayerHugeFanOfBase: {STR_VAR_2} parece ter virado grande fã da BASE SECRETA de {STR_VAR_1}.
+TVSecretBaseSecrets_Text_Outro: Telespectadores, visitem também a BASE SECRETA de {STR_VAR_1}. / Na próxima, visitaremos outra BASE SECRETA! Obrigado pela companhia!
+TVSecretBaseSecrets_Text_StoppedMoving1: A visita parou! / A visita não se mexe! / Será que a BASE SECRETA de {STR_VAR_1} é tão sem graça assim?
+TVSecretBaseSecrets_Text_StoppedMoving2: A visita parou! / A visita não se mexe! / Será fadiga? A visita se cansou?
+TVSecretBaseSecrets_Text_UsedChair: A visita se sentou numa cadeira! Está sentada! / Olhem só essa cara de prazer! / A cadeira deve ser muito confortável!
+TVSecretBaseSecrets_Text_UsedBalloon: A visita correu para um balão! / Estourou! Minha nossa, estourou! / A visita parece ter levado um susto com o barulho!
+TVSecretBaseSecrets_Text_UsedTent: A visita entrou numa BARRACA! / A visita está correndo por ali! / Puxa, a visita está se divertindo! / Parece surpresa com o tamanho da BARRACA!
+TVSecretBaseSecrets_Text_UsedPlant: A visita está examinando uma planta! / Que gosto surpreendentemente maduro!
+TVSecretBaseSecrets_Text_UsedGoldShield: A visita está examinando um ESCUDO DE OURO! / Seus olhos parecem brilhar de espanto!
+TVSecretBaseSecrets_Text_UsedSilverShield: A visita está examinando um ESCUDO DE PRATA! / A visita está de olhos arregalados!
+TVSecretBaseSecrets_Text_UsedGlassOrnament: A visita está examinando um ENFEITE DE VIDRO! / Oh, não! / A visita está pondo a mão! / Está enchendo tudo de digitais…
+TVSecretBaseSecrets_Text_UsedTV: A visita está vendo televisão! / Parece que temos um grande fã de TV!
+TVSecretBaseSecrets_Text_UsedMudBall: A visita pisou numa BOLA DE LAMA! / A visita parece adorar!
+TVSecretBaseSecrets_Text_UsedBag: …Oh? / A visita está remexendo na própria BOLSA! / A visita tirou de lá: {STR_VAR_2}! / Olhem o sorriso, segurando {STR_VAR_2} no alto! / Parece um comercial de TV!
+TVSecretBaseSecrets_Text_UsedCushion: A visita agarra uma almofada e…
+TVSecretBaseSecrets_Text_HitCushion: …começa a bater nela! / Será que a visita está com muito estresse?
+TVSecretBaseSecrets_Text_HuggedCushion: …dá um abraço apertado! / Será que a visita está feliz com alguma coisa?
+TVSecretBaseSecrets_Text_BattledWon: A visita está conversando com {STR_VAR_1}! / Parece que vão batalhar! / E… / É da visita! A visita venceu fora de casa! / A visita está fazendo a dança da vitória!
+TVSecretBaseSecrets_Text_BattledLost: A visita está conversando com {STR_VAR_1}! / Parece que vão batalhar! / E… / É de {STR_VAR_1}! A visita perdeu! / A visita parece arrasada!
+TVSecretBaseSecrets_Text_DeclinedBattle: A visita está conversando com {STR_VAR_1}! / Parece que vão batalhar! / E… / Não, a visita recusou! / Não vai ter batalha! / Será que a visita não gostou de {STR_VAR_1}?
+TVSecretBaseSecrets_Text_UsedPoster: A visita está encarando um pôster! / Será que gostou do pôster? / …Mas… Há algo de perturbador nesse olhar.
+TVSecretBaseSecrets_Text_UsedNoteMat: A visita pisou num TAPETE DE NOTAS! / …Hmm… Compôs uma melodia engraçada!
+TVSecretBaseSecrets_Text_BattledDraw: A visita está conversando com {STR_VAR_1}! / Parece que vão batalhar! / E… / Empate! Nada resolvido! / Os dois parecem muito desapontados!
+TVSecretBaseSecrets_Text_UsedSpinMat: A visita pisou num TAPETE GIRATÓRIO! / Parece que a visita está com tontura! / Está cambaleando! Cuidado!
+TVSecretBaseSecrets_Text_UsedSandOrnament: A visita está pondo a mão num ENFEITE DE AREIA! / Oh! / Desmoronou! Caiu tudo! / A visita parece sem graça e com culpa!
+TVSecretBaseSecrets_Text_UsedDesk: A visita está passando o dedo numa mesa! / Pelo visto, a visita não aprova poeira! / É surpreendente como se preocupa com a limpeza!
+TVSecretBaseSecrets_Text_UsedBrick: A visita está olhando para um TIJOLO! / Talvez esteja pensando no objeto que está em cima.
+TVSecretBaseSecrets_Text_UsedSolidBoard: A visita está atravessando a TÁBUA. / Não para de olhar para baixo. / Parece ser bem tímida e cautelosa!
+TVSecretBaseSecrets_Text_UsedFence: A visita está olhando fixamente para uma CERCA! / Será que teve uma ideia de armadilha?
+TVSecretBaseSecrets_Text_UsedGlitterMat: A visita pisou num TAPETE CINTILANTE! / A visita está fazendo várias poses! / Parece sonhar em ser uma estrela!
+TVSecretBaseSecrets_Text_UsedTire: A visita está olhando fixamente para um PNEU! / Será que pensa em que tipo de carro o usaria?
+TVSecretBaseSecrets_Text_UsedStand: A visita subiu num PALANQUE! / Está vendo a BASE de {STR_VAR_1} lá do alto! / E… / Solta um rugido! A visita está rugindo!
+TVSecretBaseSecrets_Text_BrokeDoor: A visita se jogou numa PORTA QUEBRÁVEL! / A visita está morrendo de rir!
+TVSecretBaseSecrets_Text_UsedDoll: A visita está falando com um BONECO! / …É um pouco assustador…
+TVSecretBaseSecrets_Text_UsedSlide: A visita está subindo a escada de um ESCORREGADOR! / E… / A visita escorregou! / Parece que está se divertindo muito!
+TVSecretBaseSecrets_Text_UsedSlideButDidntGoDown: A visita está subindo a escada de um ESCORREGADOR! / E… / A visita desceu de volta pela escada! / Será que amarelou de repente?
+TVSecretBaseSecrets_Text_UsedJumpMat: A visita pisou num TAPETE DE PULO! / A visita pulou uma vez! / Pulou duas! / E pousou com sucesso! / A visita está aplaudindo! Que apresentação solo!
+gTVSafariFanClubText00: FÃ-CLUBE DO SAFARI! / REPÓRTER: Muito bem, amigos! Estão jogando SAFARI BALLS? / Pois estou aqui na SAFARI ZONE, cheia de POKéMON incríveis! / Vamos conversar com este bom GUIA DO SAFARI! / E então, amigo, como andam os visitantes?
+gTVSafariFanClubText01: GUIA: Todo mundo parece se esforçar bastante. / {STR_VAR_1} vai especialmente bem. / Há pouco, {STR_VAR_1} capturou {STR_VAR_2} POKéMON.
+gTVSafariFanClubText02: Sabe usar bem os {POKEBLOCK}S. Naquela vez usou {STR_VAR_2}, eu acho.
+gTVSafariFanClubText03: Não usou um só {POKEBLOCK}! Nem unzinho! / Isso é coisa de mestre.
+gTVSafariFanClubText04: REPÓRTER: É mesmo? / Parece que {STR_VAR_1} é um baita mestre do SAFARI! / GUIA: Tomara que volte e nos mostre essa ótima técnica.
+gTVSafariFanClubText05: GUIA: Ninguém parece ir muito bem. / {STR_VAR_1} foi especialmente mal. / Há pouco, só conseguiu capturar {STR_VAR_2} POKéMON.
+gTVSafariFanClubText06: GUIA: Ninguém parece ir muito bem. / {STR_VAR_1} foi especialmente mal. / Há pouco, não capturou nenhum POKéMON. Nem unzinho!
+gTVSafariFanClubText07: Até usa {POKEBLOCK}S. Naquela vez usou {STR_VAR_2}, eu acho. / Mas, puxa, bem que podia melhorar um pouco nisso.
+gTVSafariFanClubText08: Acho que teria mais sorte usando {POKEBLOCK}S, que não usou nenhuma vez.
+gTVSafariFanClubText09: REPÓRTER: É mesmo? / Parece que {STR_VAR_1} precisa de mais experiência no SAFARI. / GUIA: Tomara que volte muitas vezes para pegar o jeito.
+gTVSafariFanClubText10: REPÓRTER: É isso mesmo! Encarar desafios é importante! / Telespectadores, venham ao SAFARI e tentem o desafio! / Até a próxima, tchau!
+ContestLiveUpdates_Text_Intro: “CONCURSO POKéMON AO VIVO!” / APRESENTADOR: Obrigado pela companhia! / Estamos ao vivo do local onde acabou de terminar: {STR_VAR_1}. / O salão ainda está cheio de gente que não quer ir embora. / Público: {STR_VAR_2}! / Público: {STR_VAR_3}! / APRESENTADOR: Como ouviram, o CONCURSO foi vencido pelo POKéMON {STR_VAR_2}, de {STR_VAR_3}. / Público: {STR_VAR_2}! Você é o máximo! / Público: {STR_VAR_3}! Muito bem! / APRESENTADOR: Vamos ouvir o que os fãs acharam do CONCURSO.
+ContestLiveUpdates_Text_WonBothRounds: Público: {STR_VAR_2} foi o melhor nas duas etapas! / {STR_VAR_2} vai continuar vencendo!
+ContestLiveUpdates_Text_BetterRound2: Público: {STR_VAR_2} não foi bem na primeira etapa, mas arrasou na segunda! / Foi uma virada milagrosa de {STR_VAR_2}. Iupi!
+ContestLiveUpdates_Text_EqualRounds: Público: {STR_VAR_2} foi constante nas duas etapas. / {STR_VAR_3} e {STR_VAR_2} não são uma dupla comum!
+ContestLiveUpdates_Text_BetterRound1: Público: Em matéria de {STR_VAR_1}, {STR_VAR_2} foi extraordinário. / Mas espero apelos melhores da próxima vez.
+ContestLiveUpdates_Text_GotNervous: Público: Quando {STR_VAR_2} ficou nervoso, não pude deixar de gritar para dar força. / Queria dizer a {STR_VAR_2}: “Parabéns!”
+ContestLiveUpdates_Text_StartledFoes: Público: O apelo de {STR_VAR_2} assustou até a mim! / {STR_VAR_2}, você foi demais!
+ContestLiveUpdates_Text_UsedCombo: Público: O apelo em combo de {STR_VAR_2} foi deslumbrante! / Mexeu comigo até o fundo!
+ContestLiveUpdates_Text_ExcitingAppeal: Público: O apelo do vencedor {STR_VAR_2} fez meu coração disparar!
+ContestLiveUpdates_Text_WasCool: {STR_VAR_2}! Que estilo!
+ContestLiveUpdates_Text_WasBeautiful: {STR_VAR_2}! Que beleza!
+ContestLiveUpdates_Text_WasCute: {STR_VAR_2}! Que fofura!
+ContestLiveUpdates_Text_WasSmart: {STR_VAR_2}! Que inteligência!
+ContestLiveUpdates_Text_WasTough: {STR_VAR_2}! Que força!
+ContestLiveUpdates_Text_VeryExcitingAppeal: Público: O apelo do vencedor {STR_VAR_2} ainda faz meu coração disparar!
+ContestLiveUpdates_Text_VeryCool: {STR_VAR_2}! Você é o auge do estilo!
+ContestLiveUpdates_Text_VeryBeautiful: {STR_VAR_2}! Ninguém tem tanta beleza!
+ContestLiveUpdates_Text_VeryCute: {STR_VAR_2}! Ninguém é tão fofo!
+ContestLiveUpdates_Text_VerySmart: {STR_VAR_2}! Você é o mais esperto dos espertos!
+ContestLiveUpdates_Text_VeryTough: {STR_VAR_2}! Você é o mais forte dos fortes!
+ContestLiveUpdates_Text_TookBreak: Público: Mesmo quando {STR_VAR_2} parou de fazer apelos, não consegui tirar os olhos dele. / Fiquei fascinado por {STR_VAR_2}.
+ContestLiveUpdates_Text_GotStartled: Público: Quando {STR_VAR_2} se assustou com o apelo de outro POKéMON, quase chorei. / {STR_VAR_2}, você aguentou firme! Muito bem!
+ContestLiveUpdates_Text_MoveWonderful: Público: Oh… {STR_VAR_3}, de {STR_VAR_2}! {STR_VAR_3}, de {STR_VAR_2}! {STR_VAR_3}, de {STR_VAR_2}! Como pode ser tão maravilhoso?
+ContestLiveUpdates_Text_TalkAboutAnotherMon: APRESENTADOR: É isso aí. Este lugar está cheio de fãs de {STR_VAR_1}! / Devo dizer que outro POKéMON também me chamou a atenção: {STR_VAR_3}, de {STR_VAR_2}. / {STR_VAR_3}, de {STR_VAR_2}…
+ContestLiveUpdates_Text_FailedToAppeal: De tão nervoso, não fez um único apelo na segunda etapa. / Da próxima vez, quero ver {STR_VAR_1} fazer ao menos um apelo.
+ContestLiveUpdates_Text_LastInBothRounds: Ficou em último lugar nas duas etapas. / Espero que {STR_VAR_1} treine {STR_VAR_2} de novo e apague a vergonha desse último lugar indiscutível.
+ContestLiveUpdates_Text_NotExcitingEnough: Não aproveitou a animação do público para fazer um bom apelo. / Esperamos que {STR_VAR_1} aprenda a sentir o público e levá-lo ao delírio da próxima vez.
+ContestLiveUpdates_Text_LostAfterWinningRound1: Ficou em primeiro na primeira etapa, mas seus apelos na segunda não pegaram. / Sofreu uma virada humilhante. / Com certeza {STR_VAR_1} está estudando como fazer apelos melhores.
+ContestLiveUpdates_Text_NeverExciting: O público nunca se animou com seus apelos na segunda etapa. / Esperamos que pare de se preocupar com os outros POKéMON e se dirija mais ao público.
+ContestLiveUpdates_Text_LostBySmallMargin: Perdeu para {STR_VAR_2}, de {STR_VAR_1}, por uma pequena diferença. / Deve partir o coração chegar tão perto da vitória e falhar. / Não me surpreenderia se {STR_VAR_3} estivesse chorando.
+ContestLiveUpdates_Text_RepeatedAppeals: Decepcionou o JUIZ repetindo os mesmos apelos. / É um erro imperdoável em qualquer CONCURSO, e o POKéMON pagou por isso. / {STR_VAR_1} devia sentir culpa por essa triste exibição.
+ContestLiveUpdates_Text_ValiantEffortButLost: {STR_VAR_1} fez um esforço valente, mas… / Foi tudo em vão: ficou em último. / {STR_VAR_1} devia aprender com essa derrota e usar bem a lição.
+ContestLiveUpdates_Text_Outro: Quero encerrar com nossa tradicional despedida aos vencedores. / Desta vez, são {STR_VAR_1} e {STR_VAR_2}! / APRESENTADOR: Prontos? Todos juntos! / Público: {STR_VAR_1}! {STR_VAR_2}! Parabéns! Vocês venceram o CONCURSO!
+gTVPokemonBattleUpdateText00: “PLANTÃO DE BATALHA POKéMON!” / Trazemos os resultados das batalhas POKéMON assim que eles chegam!
+gTVPokemonBattleUpdateText01: {STR_VAR_1} e {STR_VAR_2} se enfrentaram numa BATALHA {STR_VAR_3}. / A partida terminou com vitória de {STR_VAR_1}!
+gTVPokemonBattleUpdateText02: Na batalha, {STR_VAR_2}, de {STR_VAR_1}, foi uma força formidável usando {STR_VAR_3}!
+gTVPokemonBattleUpdateText03: {STR_VAR_2}, de {STR_VAR_1}, foi mal, e isso custou caro.
+gTVPokemonBattleUpdateText04: Parabéns pela vitória, {STR_VAR_1}! / E a {STR_VAR_2}, desejamos melhor sorte da próxima vez! / Assim termina este episódio do “PLANTÃO DE BATALHA POKéMON!”
+gTVPokemonBattleUpdateText05: As equipes de {STR_VAR_1} e {STR_VAR_2} se enfrentaram numa BATALHA MULTI. / A partida terminou com vitória da equipe de {STR_VAR_1}.
+gTVPokemonBattleUpdateText06: Na batalha, {STR_VAR_2}, da equipe de {STR_VAR_1}, foi uma força formidável usando {STR_VAR_3}.
+gTVPokemonBattleUpdateText07: {STR_VAR_3}, da equipe de {STR_VAR_2}, foi mal, e isso custou caro. / Parabéns pela vitória da sua equipe, {STR_VAR_1}! / E à equipe de {STR_VAR_2}, desejamos melhor sorte da próxima vez! / Assim termina este episódio do “PLANTÃO DE BATALHA POKéMON!”
+GabbyAndTy_Text_GabbyPreFirstBattle: GABBY: Oh! Achamos alguém com cara de forte, e logo aqui! / Certo, câmera! Vamos a essa entrevista.
+GabbyAndTy_Text_GabbyIntro: GABBY: Oh! É {PLAYER}! Oi! Lembra de nós da última vez? / Pode mostrar como ficou mais forte? Certo, hora da entrevista!
+GabbyAndTy_Text_GabbyDefeatFirstTime: GABBY: Meus olhos não mentiram! Descobri mesmo um talento espantoso!
+GabbyAndTy_Text_WhoAreYouInterview: GABBY: Demais! Demais! Quem é você?! / Eu sabia que tínhamos achado algo grande quando vimos você! / Oh, deixe-me explicar. Viajamos por toda parte entrevistando todo tipo de TREINADOR. / Você nos daria um pouco do seu tempo para uma entrevista?
+GabbyAndTy_Text_QuoteFromLastInterview: GABBY: “{STR_VAR_1}!” / Lembra? Foi a frase que você nos deu no fim da batalha, da última vez. / Eu nunca, nunca esqueço essas coisas!
+GabbyAndTy_Text_YouStompedUsInterviewAgain: Na última batalha, você nos esmagou antes que pudéssemos reagir… / Bem, o que acha? Quer dar outra entrevista?
+GabbyAndTy_Text_YouThrewABallAtUsInterviewAgain: Na última batalha, você não jogou uma POKé BOLA em nós? / Que choque! Contamos para todo mundo, todo mundo mesmo! / Bem, o que acha? Quer dar outra entrevista?
+GabbyAndTy_Text_CleverItemSkillsInterviewAgain: Na última batalha, você acabou conosco usando itens com esperteza. / Bem, o que acha? Quer dar outra entrevista?
+GabbyAndTy_Text_WeLookedRespectableInterviewAgain: Na última batalha, conseguimos não fazer feio. / Bem, o que acha? Quer dar outra entrevista?
+GabbyAndTy_Text_InterviewAgain: Bem, o que acha? Quer dar outra entrevista?
+GabbyAndTy_Text_DescribeYourFeelings: Aceita? Obrigada! / Certo, descreva o que sentiu na nossa batalha, mas tem que ser curtinho. Vai!
+GabbyAndTy_Text_PerfectWellBeSeeingYou: GABBY: Mmm, isso! É a frase perfeita para fechar! / Acho que isso vai dar um ótimo programa de TV. / Talvez passe na TV, então procure por nós! / Certo! Até mais!
+GabbyAndTy_Text_DontGiveUpKeepingEyeOut: GABBY: Oh… / Tudo bem, mas não desista! Vamos ficar de olho em você!
+GabbyAndTy_Text_KeepingAnEyeOutForYou: GABBY: Vamos ficar de olho em você!
+GabbyAndTy_Text_GabbyNotEnoughMons: GABBY: Será que tem por aí um TREINADOR forte com muitos POKéMON?
+GabbyAndTy_Text_GiveUsAnInterviewThisTime: GABBY: Uau, você é demais! / Ficou muito mais forte, muito mesmo, desde a última batalha. / Acertamos em cheio quando achamos você. / Bem, o que acha? Topa dar uma entrevista desta vez?
+GabbyAndTy_Text_GabbyDefeat: GABBY: Que batalha intensa! Filmou tudo?
+GabbyAndTy_Text_TyPreFirstBattle: TY: Ei, olha só! Alguém com cara de forte, e logo aqui! Câmera rodando!
+GabbyAndTy_Text_TyIntro: TY: Ei, olha só! Eu me lembro de você! / Vou filmar essa batalha todinha!
+GabbyAndTy_Text_TyPostBattle: TY: Você nasceu para isso! Consegui umas imagens ótimas!
+GabbyAndTy_Text_TyNotEnoughMons: TY: Você só tem esse POKéMON e pronto? / Com mais POKéMON, as imagens ficariam melhores, mas…
+GabbyAndTy_Text_TyDefeatFirstTime: TY: É, achamos mesmo um talento. É um furo enorme para nós!
+GabbyAndTy_Text_TyDefeat: TY: É, filmei tudo. A batalha inteira está gravada.
+gTVInSearchOfTrainersText00: EM BUSCA DE TREINADORES… / GABBY: Oi! Hoje visito uma área perto de {STR_VAR_1}. / Queremos achar novos talentos em ação. / Hoje, nossa lente se voltou para {PLAYER}. / Algo ali despertou nosso interesse.
+gTVInSearchOfTrainersText01: Já batalhamos com {PLAYER} antes, e podemos garantir que melhorou muito. / Eu sabia que era alguém especial desde a primeira vez!
+gTVInSearchOfTrainersText02: A melhor forma de medir a força de um TREINADOR… / A mais rápida é batalhar. E assim começou nossa investigação! / … … / Foi assim que acabamos batalhando com {PLAYER}. / Num domínio total, fomos esmagados, enrolados e jogados para o lado! / {PLAYER} tem uma força implacável… / Eis nossas impressões depois da batalha.
+gTVInSearchOfTrainersText03: A combinação de {STR_VAR_1} e {STR_VAR_3} foi divina! / Ver {STR_VAR_1} e {STR_VAR_3} se ajudando sem egoísmo no calor da batalha… / Que cena maravilhosa! / {STR_VAR_2} foi o último golpe usado na nossa batalha. / O golpe {STR_VAR_2} é o sinal da amizade entre {STR_VAR_1} e {STR_VAR_3}!
+gTVInSearchOfTrainersText04: …Perdi a confiança em mim mesma depois desse encontro. / Fomos vencidos antes de um só ataque. Ohhh… Snif… / Mesmo assim, vale a pena ver as batalhas de {PLAYER}. / Recomendo que TREINADORES confiantes desafiem {PLAYER}.
+gTVInSearchOfTrainersText05: Só há uma coisa a dizer. Jamais jogue uma POKé BOLA numa batalha de TREINADORES! / {PLAYER} tem força, claro, mas não faz ideia das regras básicas. / Aos nossos telespectadores, um pedido. / Se virem {PLAYER}, por favor, deem um puxão de orelha!
+gTVInSearchOfTrainersText06: {PLAYER} sabe ler as ações do oponente. / Usou os itens na hora certa, com enorme eficácia!
+gTVInSearchOfTrainersText07: Falando a verdade, achei que eu até era boa nisso. / Acabamos perdendo, mas foi uma batalha disputada. / Mas se você sofre contra mim, ainda tem muito chão, {PLAYER}!
+gTVInSearchOfTrainersText08: Depois da batalha, pedimos a {PLAYER} um resumo curto. / A resposta: “{STR_VAR_1}.” / Os POKéMON de {PLAYER}, {STR_VAR_2} e {STR_VAR_3}… E “{STR_VAR_1}”… / Mmm! Que profundo! Há um grande sentido por trás dessa frase! / Não é surpresa: um bom TREINADOR tem coisas boas a dizer. / Por hoje é só! Até o próximo programa!
+ContestLadyShow_Text_Intro: “CONCURSO POKéMON AO VIVO!” / APRESENTADOR: Desculpem interromper a programação, e obrigado pela companhia! / Estamos ao vivo do local onde acabou de terminar: {STR_VAR_1}! / Público: ?!!!! / APRESENTADOR: Oh! Parece que os participantes vêm para cá! / Vou tentar uma entrevista de improviso para vocês em casa! / Público: ?!!!! ?!!!!
+ContestLadyShow_Text_Won: APRESENTADOR: Com licença! Estamos ao vivo na TV! / Parabéns pela vitória! / Qual foi a chave desse triunfo espantoso? / BELDADE: Meu {STR_VAR_2} e eu demos o melhor hoje! / Mas não teríamos conseguido sem toda a ajuda que recebemos antes do CONCURSO! / APRESENTADOR: Quer dividir sua alegria com alguém especial? Fale ao vivo! / BELDADE: Oi, gente! / {STR_VAR_3}! Está vendo? Conseguimos! Obrigada!
+ContestLadyShow_Text_Lost: APRESENTADOR: Com licença! Estamos ao vivo na TV! / Deve ser uma decepção. Tem algo a dizer? / BELDADE: Parte o coração… Meu {STR_VAR_2} e eu demos o melhor… / Mas sinto que decepcionei todos os que nos apoiaram. / APRESENTADOR: Detesto dizer, mas as cores do POKéMON deixam um pouco a desejar. / BELDADE: {STR_VAR_3}, me desculpe… Da próxima vez vou melhorar, juro… …Snif… Buááááá! / Público: Viram isso? Coitadinha! / APRESENTADOR: Hã… Ai, ai… / Hã… Nosso tempo acabou! Obrigado pela audiência!
+ContestLadyShow_Text_LostBadly: APRESENTADOR: Com licença! Estamos ao vivo na TV! / Como foi sua participação no CONCURSO? / BELDADE: Nada deu certo… Por algum motivo, meu {STR_VAR_2} não agradou a ninguém. / APRESENTADOR: Detesto dizer, mas as cores do POKéMON deixam um pouco a desejar. / BELDADE: … … … … … … …Snif… Buááááá! / Público: Viram isso? Coitadinha! / APRESENTADOR: Hã… Ai, ai… / Hã… Nosso tempo acabou! Obrigado pela audiência!
