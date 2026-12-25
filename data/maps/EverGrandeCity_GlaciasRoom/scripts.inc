@@ -59,25 +59,25 @@ EverGrandeCity_GlaciasRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_GlaciasRoom_Text_IntroSpeech:
-	.string "Welcome, my name is GLACIA\n"
-	.string "of the ELITE FOUR.\p"
-	.string "I've traveled from afar to HOENN\n"
-	.string "so that I may hone my ice skills.\p"
-	.string "But all I have seen are challenges by\n"
-	.string "weak TRAINERS and their POKéMON.\p"
-	.string "What about you?\p"
-	.string "It would please me to no end if I could\n"
-	.string "go all out against you!$"
+	.string "Boas-vindas. Meu nome é GLACIA, da\n"
+	.string "ELITE DOS QUATRO.\p"
+	.string "Vim de longe até HOENN para aperfeiçoar\n"
+	.string "minha arte do gelo.\p"
+	.string "Mas só vi desafios de TREINADORES e\n"
+	.string "POKéMON fracos.\p"
+	.string "E você?\p"
+	.string "Eu ficaria muito feliz se pudesse lutar\n"
+	.string "com tudo o que tenho!$"
 
 EverGrandeCity_GlaciasRoom_Text_Defeat:
-	.string "You and your POKéMON…\n"
-	.string "How hot your spirits burn!\p"
-	.string "The all-consuming heat overwhelms.\p"
-	.string "It's no surprise that my icy skills\n"
-	.string "failed to harm you.$"
+	.string "Você e seus POKéMON… Como arde o seu\n"
+	.string "espírito!\p"
+	.string "Um calor que consome tudo.\p"
+	.string "Não admira que meu gelo não tenha lhe\n"
+	.string "feito mal.$"
 
 EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech:
-	.string "Advance to the next room.\p"
-	.string "And there, confirm the truly fearsome\n"
-	.string "side of the POKéMON LEAGUE.$"
+	.string "Siga para a próxima sala.\p"
+	.string "E lá confirme o lado realmente temível\n"
+	.string "da LIGA POKéMON.$"
 

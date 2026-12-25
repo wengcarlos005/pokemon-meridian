@@ -174,26 +174,24 @@ Route114_EventScript_Kai::
 	end
 
 Route114_Text_AllMyMonDoesIsRoarTakeThis:
-	.string "All my POKéMON does is ROAR…\n"
-	.string "No one dares to come near me…\p"
-	.string "Sigh… If you would, please take\n"
-	.string "this TM away…$"
+	.string "Meu POKéMON só sabe usar ROAR… Ninguém\n"
+	.string "tem coragem de chegar perto de mim…\p"
+	.string "Aah… Por favor, leve este TM embora…$"
 
 Route114_Text_ExplainRoar:
-	.string "TM05 contains ROAR.\n"
-	.string "A ROAR sends POKéMON scurrying.$"
+	.string "O TM05 contém ROAR. Ele faz os POKéMON\n"
+	.string "fugirem correndo.$"
 
 Route114_Text_Poochyena:
-	.string "Bow! Bowwow!$"
+	.string "Au! Au-au!$"
 
 Route114_Text_MeteorFallsSign:
-	.string "METEOR FALLS\n"
-	.string "RUSTBORO CITY THROUGH HERE$"
+	.string "METEOR FALLS RUSTBORO CITY POR AQUI$"
 
 Route114_Text_FossilManiacsHouseSign:
-	.string "FOSSIL MANIAC'S HOUSE\n"
-	.string "“Fossils gratefully accepted!”$"
+	.string "CASA DO MANÍACO POR FÓSSEIS\n"
+	.string "“Aceitamos fósseis com gratidão!”$"
 
 Route114_Text_LanettesHouse:
-	.string "LANETTE'S HOUSE$"
+	.string "CASA DA LANETTE$"
 

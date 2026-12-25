@@ -53,42 +53,35 @@ PetalburgCity_PokemonCenter_1F_EventScript_SayMudkipType::
 	return
 
 PetalburgCity_PokemonCenter_1F_Text_PCStorageSystem:
-	.string "That PC-based POKéMON Storage\n"
-	.string "System…\p"
-	.string "Whoever made it must be some kind\n"
-	.string "of a scientific wizard!$"
+	.string "Aquele Sistema de Armazenamento\n"
+	.string "POKéMON do PC…\p"
+	.string "Quem o fez deve ser um gênio da ciência!$"
 
 PetalburgCity_PokemonCenter_1F_Text_OranBerryRegainedHP:
-	.string "When my POKéMON ate an\n"
-	.string "ORAN BERRY, it regained HP!$"
+	.string "Quando meu POKéMON comeu uma ORAN\n"
+	.string "BERRY, recuperou HP!$"
 
 PetalburgCity_PokemonCenter_1F_Text_ManyTypesOfPokemon:
-	.string "There are many types of POKéMON.\p"
-	.string "All types have their strengths and\n"
-	.string "weaknesses against other types.\p"
-	.string "Depending on the types of POKéMON,\n"
-	.string "a battle could be easy or hard.$"
+	.string "Existem muitos tipos de POKéMON.\p"
+	.string "Cada tipo tem forças e fraquezas\n"
+	.string "contra os outros.\p"
+	.string "Conforme os tipos, a batalha pode ser\n"
+	.string "fácil ou difícil.$"
 
 PetalburgCity_PokemonCenter_1F_Text_TreeckoIsGrassType:
-	.string "For example, your TREECKO\n"
-	.string "is a GRASS type.\p"
-	.string "It's strong against the WATER and\n"
-	.string "GROUND types.\p"
-	.string "But, it's weak against FIRE-type\n"
-	.string "POKéMON.$"
+	.string "Por exemplo, seu TREECKO é do tipo\n"
+	.string "PLANTA.\p"
+	.string "É forte contra ÁGUA e TERRA.\p"
+	.string "Mas é fraco contra POKéMON de FOGO.$"
 
 PetalburgCity_PokemonCenter_1F_Text_TorchicIsFireType:
-	.string "For example, your TORCHIC\n"
-	.string "is a FIRE type.\p"
-	.string "It's strong against the GRASS and\n"
-	.string "BUG types.\p"
-	.string "But, it's weak against WATER-type\n"
-	.string "POKéMON.$"
+	.string "Por exemplo, seu TORCHIC é do tipo FOGO.\p"
+	.string "É forte contra PLANTA e INSETO.\p"
+	.string "Mas é fraco contra POKéMON de ÁGUA.$"
 
 PetalburgCity_PokemonCenter_1F_Text_MudkipIsWaterType:
-	.string "For example, your MUDKIP\n"
-	.string "is a WATER type.\p"
-	.string "It's strong against the FIRE type.\p"
-	.string "But, it's weak against GRASS-type\n"
-	.string "and ELECTRIC-type POKéMON.$"
+	.string "Por exemplo, seu MUDKIP é do tipo ÁGUA.\p"
+	.string "É forte contra FOGO.\p"
+	.string "Mas é fraco contra POKéMON de PLANTA e\n"
+	.string "ELÉTRICOS.$"
 

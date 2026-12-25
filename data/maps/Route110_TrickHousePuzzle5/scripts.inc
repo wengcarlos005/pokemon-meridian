@@ -896,127 +896,121 @@ Route110_TrickHousePuzzle5_Movement_MechadollShake:
 	step_end
 
 Route110_TrickHousePuzzle5_Text_WroteSecretCodeLockOpened:
-	.string "{PLAYER} wrote down the secret code\n"
-	.string "on the door.\p"
-	.string "“TRICK MASTER is a genius.”\n"
-	.string "… … … … … … … …\p"
-	.string "The lock clicked open!$"
+	.string "{PLAYER} escreveu o código secreto na\n"
+	.string "porta.\p"
+	.string "“MESTRE DOS TRUQUES é um gênio.” … … … …\n"
+	.string "… … … …\p"
+	.string "A tranca se abriu com um clique!$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Intro:
-	.string "CLICKETY-CLACK…\n"
-	.string "MECHADOLL 1 AM I!\p"
-	.string "IF YOU ANSWER QUIZZES CORRECTLY,\n"
-	.string "THEN YOU WILL GO TO MECHADOLL 5.\l"
-	.string "THEN YOU CAN OBTAIN THE SECRET CODE.$"
+	.string "CLIQUE-CLAQUE… SOU O MECHADOLL 1!\p"
+	.string "SE ACERTAR AS PERGUNTAS, CHEGARÁ AO\n"
+	.string "MECHADOLL 5. ENTÃO PODERÁ OBTER O\l"
+	.string "CÓDIGO SECRETO.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz1:
-	.string "MECHADOLL 1 QUIZ.\p"
-	.string "One of these POKéMON is not found\n"
-	.string "on ROUTE 110. Which one is it?$"
+	.string "PERGUNTA DO MECHADOLL 1.\p"
+	.string "Um destes POKéMON não é encontrado na\n"
+	.string "ROTA 110. Qual é?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz2:
-	.string "MECHADOLL 1 QUIZ.\p"
-	.string "One of these POKéMON is not of the\n"
-	.string "WATER type. Which one is it?$"
+	.string "PERGUNTA DO MECHADOLL 1.\p"
+	.string "Um destes POKéMON não é do tipo ÁGUA.\n"
+	.string "Qual é?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz3:
-	.string "MECHADOLL 1 QUIZ.\p"
-	.string "One of these POKéMON does not use\n"
-	.string "LEECH LIFE. Which one is it?$"
+	.string "PERGUNTA DO MECHADOLL 1.\p"
+	.string "Um destes POKéMON não usa LEECH LIFE.\n"
+	.string "Qual é?$"
 
 Route110_TrickHousePuzzle5_Text_CorrectGoThrough:
-	.string "CONGRATULATIONS. CORRECT YOU ARE.\n"
-	.string "GO THROUGH. PLEASE.$"
+	.string "PARABÉNS. ACERTOU. PODE PASSAR. POR\n"
+	.string "FAVOR.$"
 
 Route110_TrickHousePuzzle5_Text_DisappointmentError:
-	.string "BZZZT. DISAPPOINTMENT.\n"
-	.string "ERROR.$"
+	.string "BZZZT. DECEPÇÃO. ERRO.$"
 
 Route110_TrickHousePuzzle5_Text_Wahahahaha:
 	.string "WAHAHAHAHA! WAHAHAHAHA!\n"
-	.string "CLICKETY-CLACK!$"
+	.string "CLIQUE-CLAQUE!$"
 
 Route110_TrickHousePuzzle5_Text_WaitForNextChallenge:
-	.string "YOUR NEXT CHALLENGE WE WAIT FOR.$"
+	.string "ESPERAMOS SEU PRÓXIMO DESAFIO.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Intro:
-	.string "CLICKETY-CLACK…\n"
-	.string "MECHADOLL 2 AM I!\p"
-	.string "MECHADOLL 1'S QUIZ DIFFICULTY LEVEL\n"
-	.string "IS SET TOO LOW.$"
+	.string "CLIQUE-CLAQUE… SOU O MECHADOLL 2!\p"
+	.string "A DIFICULDADE DO MECHADOLL 1 ESTÁ\n"
+	.string "BAIXA DEMAIS.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz1:
-	.string "MECHADOLL 2 QUIZ.\p"
-	.string "Which of these POKéMON did WALLY\n"
-	.string "borrow from your father?$"
+	.string "PERGUNTA DO MECHADOLL 2.\p"
+	.string "Qual destes POKéMON o WALLY pegou\n"
+	.string "emprestado do seu pai?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz2:
-	.string "MECHADOLL 2 QUIZ.\p"
-	.string "Which of these POKéMON was chasing\n"
-	.string "PROF. BIRCH?$"
+	.string "PERGUNTA DO MECHADOLL 2.\p"
+	.string "Qual destes POKéMON perseguia o PROF.\n"
+	.string "BIRCH?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz3:
-	.string "MECHADOLL 2 QUIZ.\p"
-	.string "Which of these POKéMON did TEAM AQUA\n"
-	.string "use in PETALBURG FOREST?$"
+	.string "PERGUNTA DO MECHADOLL 2.\p"
+	.string "Qual destes POKéMON a EQUIPE AQUA usou\n"
+	.string "na PETALBURG WOODS?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Intro:
-	.string "CLICKETY-CLACK…\n"
-	.string "MECHADOLL 3 AM I!\p"
-	.string "MATTERS OF MONEY ARE MY SOLE FOCUS.$"
+	.string "CLIQUE-CLAQUE… SOU O MECHADOLL 3!\p"
+	.string "SÓ PENSO EM QUESTÕES DE DINHEIRO.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz1:
-	.string "MECHADOLL 3 QUIZ.\p"
-	.string "Which costs more?\n"
-	.string "Three HARBOR MAILS or one BURN HEAL?$"
+	.string "PERGUNTA DO MECHADOLL 3.\p"
+	.string "O que custa mais? Três HARBOR MAILS ou\n"
+	.string "um BURN HEAL?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz2:
-	.string "MECHADOLL 3 QUIZ.\p"
-	.string "Sell one GREAT BALL and buy\n"
-	.string "one POTION. How much money remains?$"
+	.string "PERGUNTA DO MECHADOLL 3.\p"
+	.string "Venda uma GREAT BALL e compre uma\n"
+	.string "POTION. Quanto dinheiro sobra?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz3:
-	.string "MECHADOLL 3 QUIZ.\p"
-	.string "Do one REPEL and SODA POP cost\n"
-	.string "more than one SUPER POTION?$"
+	.string "PERGUNTA DO MECHADOLL 3.\p"
+	.string "Um REPEL e uma SODA POP custam mais que\n"
+	.string "uma SUPER POTION?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Intro:
-	.string "CLICKETY-CLACK…\n"
-	.string "MECHADOLL 4 THAT IS ME!\p"
-	.string "MY QUIZ IS AN OBJECT OF BEAUTY.$"
+	.string "CLIQUE-CLAQUE… O MECHADOLL 4 SOU EU!\p"
+	.string "MINHA PERGUNTA É UM OBJETO DE BELEZA.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz1:
-	.string "MECHADOLL 4 QUIZ.\p"
-	.string "In SEASHORE HOUSE, were there more men\n"
-	.string "or women?$"
+	.string "PERGUNTA DO MECHADOLL 4.\p"
+	.string "Na CASA DA PRAIA, havia mais homens ou\n"
+	.string "mulheres?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz2:
-	.string "MECHADOLL 4 QUIZ.\p"
-	.string "In LAVARIDGE TOWN, were there more\n"
-	.string "elderly men or elderly women?$"
+	.string "PERGUNTA DO MECHADOLL 4.\p"
+	.string "Em LAVARIDGE TOWN, havia mais idosos ou\n"
+	.string "idosas?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz3:
-	.string "MECHADOLL 4 QUIZ.\p"
-	.string "In the TRAINER'S SCHOOL, how many\n"
-	.string "girl students were there?$"
+	.string "PERGUNTA DO MECHADOLL 4.\p"
+	.string "Na ESCOLA DE TREINADORES, quantas\n"
+	.string "alunas havia?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Intro:
-	.string "CLICKETY-CLACK…\n"
-	.string "MECHADOLL 5 AM I!\p"
-	.string "THE MASTER'S BEST AND PROUDEST\n"
-	.string "ACHIEVEMENT AM I.$"
+	.string "CLIQUE-CLAQUE… SOU O MECHADOLL 5!\p"
+	.string "SOU A MELHOR OBRA E O MAIOR ORGULHO DO\n"
+	.string "MESTRE.$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz1:
-	.string "MECHADOLL 5 QUIZ.\p"
-	.string "In SLATEPORT's POKéMON FAN CLUB,\n"
-	.string "how many POKéMON were there?$"
+	.string "PERGUNTA DO MECHADOLL 5.\p"
+	.string "No FÃ-CLUBE POKéMON de SLATEPORT,\n"
+	.string "quantos POKéMON havia?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz2:
-	.string "MECHADOLL 5 QUIZ.\p"
-	.string "In FORTREE CITY, how many\n"
-	.string "tree houses were there?$"
+	.string "PERGUNTA DO MECHADOLL 5.\p"
+	.string "Em FORTREE CITY, quantas casas na\n"
+	.string "árvore havia?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz3:
-	.string "MECHADOLL 5 QUIZ.\p"
-	.string "On the CYCLING ROAD, how many\n"
-	.string "TRIATHLETES were there?$"
+	.string "PERGUNTA DO MECHADOLL 5.\p"
+	.string "Na CICLOVIA, quantos TRIATLETAS\n"
+	.string "havia?$"

@@ -148,67 +148,62 @@ MossdeepCity_StevensHouse_EventScript_DiveItemBall::
 	end
 
 MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
-	.string "STEVEN: {PLAYER}{KUN}…\p"
-	.string "As you can see, there's not much here,\n"
-	.string "but this is my home.\p"
-	.string "Thank you for all that you've done.\p"
-	.string "This is my token of appreciation.\n"
-	.string "It's the HIDDEN MACHINE DIVE.\p"
-	.string "No need to be shy--you've earned\n"
-	.string "this HM.$"
+	.string "STEVEN: {PLAYER}…\p"
+	.string "Como vê, não há muita coisa, mas esta é\n"
+	.string "minha casa.\p"
+	.string "Obrigado por tudo o que fez.\p"
+	.string "Este é meu agradecimento: o HM DIVE.\p"
+	.string "Não precisa de cerimônia: você mereceu\n"
+	.string "este HM.$"
 
 MossdeepCity_StevensHouse_Text_ExplainDive:
-	.string "STEVEN: While you're using SURF, you\n"
-	.string "should notice dark patches of water.\p"
-	.string "Use DIVE if you come to deep water\n"
-	.string "like it. You'll drop to the seafloor.\p"
-	.string "When you want to come back up, use\n"
-	.string "DIVE again.\p"
-	.string "In some places, it won't be possible\n"
-	.string "for you to surface, though.$"
+	.string "STEVEN: Usando SURF, você deve notar\n"
+	.string "manchas escuras na água.\p"
+	.string "Use DIVE nessa água funda. Você\n"
+	.string "descerá ao fundo do mar.\p"
+	.string "Para voltar à tona, use DIVE de novo.\p"
+	.string "Mas em alguns lugares não dá para subir.$"
 
 MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:
-	.string "STEVEN: Apparently, there's an\n"
-	.string "underwater cavern between\l"
-	.string "MOSSDEEP and SOOTOPOLIS.\p"
-	.string "You know, the one that CAPT. STERN\n"
-	.string "found in his submarine.$"
+	.string "STEVEN: Parece que há uma caverna\n"
+	.string "submarina entre MOSSDEEP e\l"
+	.string "SOOTOPOLIS.\p"
+	.string "Sabe, aquela que o CAPITÃO STERN achou\n"
+	.string "com o submarino.$"
 
 MossdeepCity_StevensHouse_Text_TakeBallContainingBeldum:
-	.string "{PLAYER} checked the POKé BALL.\p"
-	.string "It contained the POKéMON\n"
-	.string "BELDUM.\p"
-	.string "Take the POKé BALL?$"
+	.string "{PLAYER} olhou a POKé BOLA.\p"
+	.string "Dentro dela está o POKéMON BELDUM.\p"
+	.string "Pegar a POKé BOLA?$"
 
 MossdeepCity_StevensHouse_Text_ObtainedBeldum:
-	.string "{PLAYER} obtained a BELDUM.$"
+	.string "{PLAYER} obteve um BELDUM.$"
 
 @ Unused
 MossdeepCity_StevensHouse_Text_NoSpaceForAnotherMon:
-	.string "There is no space for another POKéMON.$"
+	.string "Não há espaço para mais um POKéMON.$"
 
 MossdeepCity_StevensHouse_Text_LeftPokeBallWhereItWas:
-	.string "{PLAYER} left the POKé BALL where\n"
-	.string "it was.$"
+	.string "{PLAYER} deixou a POKé BOLA onde\n"
+	.string "estava.$"
 
 MossdeepCity_StevensHouse_Text_LetterFromSteven:
-	.string "It's a letter.\p"
+	.string "É uma carta.\p"
 	.string "… … … … … …\p"
-	.string "To {PLAYER}{KUN}…\p"
-	.string "I've decided to do a little soul-\n"
-	.string "searching and train on the road.\p"
-	.string "I don't plan to return home for some\n"
-	.string "time.\p"
-	.string "I have a favor to ask of you.\p"
-	.string "I want you to take the POKé BALL on\n"
-	.string "the desk.\p"
-	.string "Inside it is a BELDUM, my favorite\n"
-	.string "POKéMON.\p"
-	.string "I'm counting on you.\p"
-	.string "May our paths cross someday.\p"
+	.string "Para {PLAYER}…\p"
+	.string "Decidi refletir um pouco e treinar na\n"
+	.string "estrada.\p"
+	.string "Não pretendo voltar por algum tempo.\p"
+	.string "Tenho um favor a pedir.\p"
+	.string "Quero que fique com a POKé BOLA que\n"
+	.string "está na mesa.\p"
+	.string "Nela está um BELDUM, meu POKéMON\n"
+	.string "favorito.\p"
+	.string "Conto com você.\p"
+	.string "Que nossos caminhos se cruzem um dia.\p"
 	.string "STEVEN STONE$"
 
 MossdeepCity_StevensHouse_Text_CollectionOfRareRocks:
-	.string "It's a collection of rare rocks and\n"
-	.string "stones assembled by STEVEN.$"
+	.string "É uma coleção de pedras raras reunida\n"
+	.string "por STEVEN.$"
 

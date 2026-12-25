@@ -349,122 +349,107 @@ Route116_EventScript_Johnson::
 	end
 
 Route116_Text_ScoundrelMadeOffWithPeeko:
-	.string "Ohhh, what am I to do?\p"
-	.string "We were on our walk, PEEKO and I, when\n"
-	.string "we were jumped by an odd thug…\p"
-	.string "The scoundrel made off with my\n"
-	.string "darling PEEKO!\p"
-	.string "Wrrrooooooaaaar! PEEKO!$"
+	.string "Ahhh, o que eu faço?\p"
+	.string "Eu passeava com a PEEKO quando um\n"
+	.string "bandido estranho nos atacou…\p"
+	.string "O canalha levou minha querida PEEKO!\p"
+	.string "Uuuoooooaaaar! PEEKO!$"
 
 Route116_Text_WantToDigTunnel:
 	.string "Nnn… Roar!\p"
-	.string "I want to dig that tunnel!$"
+	.string "Quero cavar aquele túnel!$"
 
 Route116_Text_DiggingTunnelWhenGoonOrderedMeOut:
-	.string "Nnn… Roar!\n"
-	.string "What's going on?\p"
-	.string "I was digging the tunnel without any\n"
-	.string "tools when some goon ordered me out!\p"
-	.string "That tunnel's filled with POKéMON\n"
-	.string "that react badly to loud noises.\l"
-	.string "They could cause an uproar.\p"
-	.string "That's why we stopped using heavy\n"
-	.string "equipment for tunneling…\p"
-	.string "I'm worried that the goon will do\n"
-	.string "something stupid and startle the\l"
-	.string "POKéMON into an uproar.$"
+	.string "Nnn… Roar! O que está acontecendo?\p"
+	.string "Eu cavava o túnel sem ferramentas\n"
+	.string "quando um capanga me expulsou!\p"
+	.string "O túnel é cheio de POKéMON que reagem\n"
+	.string "mal a barulho. Podem fazer um alvoroço.\p"
+	.string "Por isso paramos de usar máquinas\n"
+	.string "pesadas…\p"
+	.string "Meu medo é o capanga fazer uma burrice\n"
+	.string "e assustar os POKéMON.$"
 
 Route116_Text_GoonHightailedItOutOfTunnel:
 	.string "Nnn… Roar!\p"
-	.string "That goofy goon hightailed it out of\n"
-	.string "the tunnel! I can go back to digging!$"
+	.string "Aquele capanga pateta fugiu correndo\n"
+	.string "do túnel! Posso voltar a cavar!$"
 
 Route116_Text_ThankYouTokenOfAppreciation:
-	.string "Oh! It's you!\p"
-	.string "You're that person who not only helped\n"
-	.string "me in PETALBURG WOODS, but also got\l"
-	.string "back my stolen package and then even\l"
-	.string "graciously delivered it to SLATEPORT!\p"
-	.string "CAPT. STERN informed us that the\n"
-	.string "package arrived, too!\p"
-	.string "I thank you very, very much!\p"
-	.string "Why, if I were a rain cloud, I would\n"
-	.string "shower you with gratitude and hail\l"
-	.string "you as a hero!\p"
-	.string "For you, the most wonderful TRAINER,\n"
-	.string "I bear good news!\p"
-	.string "Recently, our company developed\n"
-	.string "a new kind of POKé BALL.\p"
-	.string "As a token of our appreciation, this\n"
-	.string "is our gift to our wonderful TRAINER!$"
+	.string "Oh! É você!\p"
+	.string "Você não só me ajudou na PETALBURG\n"
+	.string "WOODS, como recuperou meu pacote\l"
+	.string "roubado e ainda o entregou em\l"
+	.string "SLATEPORT!\p"
+	.string "O CAPITÃO STERN nos avisou que o\n"
+	.string "pacote chegou!\p"
+	.string "Muito, muito obrigado!\p"
+	.string "Se eu fosse uma nuvem, choveria\n"
+	.string "gratidão sobre você e o aclamaria como\l"
+	.string "herói!\p"
+	.string "Para você, o melhor dos TREINADORES,\n"
+	.string "trago boas-novas!\p"
+	.string "Há pouco, nossa empresa criou um novo\n"
+	.string "tipo de POKé BOLA.\p"
+	.string "Como prova de gratidão, este é nosso\n"
+	.string "presente!$"
 
 Route116_Text_NewBallAvailableAtMart:
-	.string "Our new POKé BALL will be available\n"
-	.string "at the POKéMON MART in RUSTBORO.\p"
-	.string "Please do try it out!\n"
-	.string "Thank you and bye-bye!$"
+	.string "Nossa nova POKé BOLA será vendida no\n"
+	.string "MERCADO POKéMON de RUSTBORO.\p"
+	.string "Experimente! Obrigado e tchauzinho!$"
 
 Route116_Text_BagIsJamPacked:
-	.string "Your BAG is jam-packed.\n"
-	.string "I can't give you this REPEAT BALL.$"
+	.string "Sua BOLSA está lotada. Não consigo lhe\n"
+	.string "dar esta REPEAT BALL.$"
 
 Route116_Text_TokenOfAppreciation:
-	.string "As a token of our appreciation for\n"
-	.string "your delivering our package, I have\l"
-	.string "a gift of a new kind of POKé BALL\l"
-	.string "for our most wonderful TRAINER!$"
+	.string "Como prova de gratidão por entregar\n"
+	.string "nosso pacote, tenho uma POKé BOLA nova\l"
+	.string "para o melhor dos TREINADORES!$"
 
 Route116_Text_CanYouHelpMeFindGlasses:
-	.string "I dropped my glasses…\n"
-	.string "Can you help me find them?$"
+	.string "Deixei cair meus óculos… Me ajuda a\n"
+	.string "achar?$"
 
 Route116_Text_MayISeeThoseGlasses:
-	.string "Those glasses!\n"
-	.string "May I see them for a second?$"
+	.string "Esses óculos! Posso ver um segundo?$"
 
 Route116_Text_NotWhatImLookingForMaybeTheyArentHere:
-	.string "Hmm…\n"
-	.string "These are BLACKGLASSES.\l"
-	.string "They're not what I'm looking for…\p"
-	.string "Maybe my glasses aren't around\n"
-	.string "here…$"
+	.string "Hmm… São BLACKGLASSES. Não é o que\n"
+	.string "procuro…\p"
+	.string "Talvez os meus não estejam por aqui…$"
 
 Route116_Text_CantFindGlassesNotHere:
-	.string "Hmm…\n"
-	.string "I can't find my glasses anywhere…\l"
-	.string "Maybe they're not around here…$"
+	.string "Hmm… Não acho meus óculos em lugar\n"
+	.string "nenhum… Talvez não estejam por aqui…$"
 
 Route116_Text_NotWhatImLookingFor:
-	.string "Hmm…\n"
-	.string "These are BLACKGLASSES.\l"
-	.string "They're not what I'm looking for…$"
+	.string "Hmm… São BLACKGLASSES. Não é o que\n"
+	.string "procuro…$"
 
 Route116_Text_RouteSignRustboro:
-	.string "ROUTE 116\n"
-	.string "{LEFT_ARROW} RUSTBORO CITY$"
+	.string "ROTA 116 {LEFT_ARROW} RUSTBORO CITY$"
 
 Route116_Text_RusturfTunnelSign:
-	.string "RUSTURF TUNNEL\n"
-	.string "“Linking RUSTBORO and VERDANTURF\p"
-	.string "“The tunnel project has been\n"
-	.string "canceled.”$"
+	.string "RUSTURF TUNNEL “Ligando RUSTBORO a\n"
+	.string "VERDANTURF\p"
+	.string "“A obra do túnel foi cancelada.”$"
 
 Route116_Text_TunnelersRestHouse:
-	.string "TUNNELER'S REST HOUSE$"
+	.string "CASA DE DESCANSO DOS ESCAVADORES$"
 
 Route116_Text_TrainerTipsBToStopEvolution:
-	.string "TRAINER TIPS\p"
-	.string "If you want to stop a POKéMON from\n"
-	.string "evolving, press the B Button while it\l"
-	.string "is trying to evolve.\l"
-	.string "The startled POKéMON will stop.\p"
-	.string "This is called an evolution cancel.$"
+	.string "DICAS DE TREINADOR\p"
+	.string "Para impedir um POKéMON de evoluir,\n"
+	.string "aperte o Botão B durante a evolução. O\l"
+	.string "POKéMON leva um susto e para.\p"
+	.string "Isso se chama cancelar a evolução.$"
 
 Route116_Text_TrainerTipsBagHasPockets:
-	.string "TRAINER TIPS\p"
-	.string "Your BAG has several POCKETS.\p"
-	.string "Items you obtain are automatically\n"
-	.string "placed in the appropriate POCKETS.\p"
-	.string "No TRAINER can afford to be without\n"
-	.string "a BAG of their own.$"
+	.string "DICAS DE TREINADOR\p"
+	.string "Sua BOLSA tem vários BOLSOS.\p"
+	.string "Os itens que você obtém vão sozinhos\n"
+	.string "para o BOLSO certo.\p"
+	.string "Nenhum TREINADOR pode ficar sem BOLSA.$"
 

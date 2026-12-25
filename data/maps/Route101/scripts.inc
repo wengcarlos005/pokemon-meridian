@@ -257,42 +257,36 @@ Route101_Movement_BirchApproachPlayer:
 	step_end
 
 Route101_Text_HelpMe:
-	.string "H-help me!$"
+	.string "S-socorro!$"
 
 Route101_Text_PleaseHelp:
-	.string "Hello! You over there!\n"
-	.string "Please! Help!\p"
-	.string "In my BAG!\n"
-	.string "There's a POKé BALL!$"
+	.string "Ei! Você aí! Por favor! Socorro!\p"
+	.string "Na minha BOLSA! Tem uma POKé BOLA!$"
 
 Route101_Text_DontLeaveMe:
-	.string "Wh-Where are you going?!\n"
-	.string "Don't leave me like this!$"
+	.string "A-aonde vai?! Não me deixe aqui assim!$"
 
 Route101_Text_YouSavedMe:
-	.string "PROF. BIRCH: Whew…\p"
-	.string "I was in the tall grass studying wild\n"
-	.string "POKéMON when I was jumped.\p"
-	.string "You saved me.\n"
-	.string "Thanks a lot!\p"
-	.string "Oh?\p"
-	.string "Hi, you're {PLAYER}{KUN}!\p"
-	.string "This is not the place to chat, so come\n"
-	.string "by my POKéMON LAB later, okay?$"
+	.string "PROF. BIRCH: Ufa…\p"
+	.string "Eu estudava POKéMON selvagens no mato\n"
+	.string "alto quando fui atacado.\p"
+	.string "Você me salvou. Muito obrigado!\p"
+	.string "Hein?\p"
+	.string "Oi, você é {PLAYER}!\p"
+	.string "Aqui não é lugar para conversar, então\n"
+	.string "passe no meu LAB POKéMON depois, tá?$"
 
 Route101_Text_TakeTiredPokemonToPokeCenter:
-	.string "If POKéMON get tired, take them to\n"
-	.string "a POKéMON CENTER.\p"
-	.string "There's a POKéMON CENTER in OLDALE\n"
-	.string "TOWN right close by.$"
+	.string "Se seus POKéMON se cansarem, leve-os a\n"
+	.string "um CENTRO POKéMON.\p"
+	.string "Há um em OLDALE TOWN, bem pertinho.$"
 
 Route101_Text_WildPokemonInTallGrass:
-	.string "Wild POKéMON will jump out at you in\n"
-	.string "tall grass.\p"
-	.string "If you want to catch POKéMON, you have\n"
-	.string "to go into the tall grass and search.$"
+	.string "POKéMON selvagens pulam em você no\n"
+	.string "mato alto.\p"
+	.string "Se quer capturar POKéMON, precisa\n"
+	.string "entrar lá e procurar.$"
 
 Route101_Text_RouteSign:
-	.string "ROUTE 101\n"
-	.string "{UP_ARROW} OLDALE TOWN$"
+	.string "ROTA 101 {UP_ARROW} OLDALE TOWN$"
 

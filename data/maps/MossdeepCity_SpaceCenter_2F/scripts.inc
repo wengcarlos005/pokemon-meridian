@@ -340,151 +340,139 @@ MossdeepCity_SpaceCenter_2F_EventScript_BrendanRayquazaCall::
 	return
 
 MossdeepCity_SpaceCenter_2F_Text_MossdeepIdealForRockets:
-	.string "MOSSDEEP has mainly sunny weather,\n"
-	.string "and its winds are stable.\p"
-	.string "It's an ideal location for launching\n"
-	.string "rockets.$"
+	.string "MOSSDEEP tem quase sempre sol e ventos\n"
+	.string "estáveis.\p"
+	.string "É o lugar ideal para lançar foguetes.$"
 
 MossdeepCity_SpaceCenter_2F_Text_WhyWouldMagmaStealRocketFuel:
-	.string "Why would TEAM MAGMA want to steal\n"
-	.string "our rocket fuel in the first place?$"
+	.string "Afinal, por que a EQUIPE MAGMA quer\n"
+	.string "roubar nosso combustível?$"
 
 MossdeepCity_SpaceCenter_2F_Text_WouldveLikedToBeAstronaut:
-	.string "If only I was a little younger, I would\n"
-	.string "have liked being an astronaut…\p"
-	.string "No… It's not too late!\n"
-	.string "I can and will try!$"
+	.string "Se eu fosse um pouco mais jovem, queria\n"
+	.string "ser astronauta…\p"
+	.string "Não… Não é tarde! Posso tentar e vou!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MagmaCantGetAwayWithThis:
-	.string "If TEAM MAGMA takes the rocket fuel,\n"
-	.string "I won't be able to go to space!\p"
-	.string "They can't be allowed to get away\n"
-	.string "with such an outrage!$"
+	.string "Se a EQUIPE MAGMA levar o combustível,\n"
+	.string "não vou poder ir ao espaço!\p"
+	.string "Eles não podem sair impunes de tamanho\n"
+	.string "absurdo!$"
 
 MossdeepCity_SpaceCenter_2F_Text_WishOrdinaryPeopleCouldGoIntoSpace:
-	.string "I wish ordinary people could go into\n"
-	.string "space one day…$"
+	.string "Queria que gente comum pudesse ir ao\n"
+	.string "espaço um dia…$"
 
 MossdeepCity_SpaceCenter_2F_Text_DoesMagmaWantToGoToSpace:
-	.string "TEAM MAGMA…\n"
-	.string "Do they want to go to space, too?$"
+	.string "EQUIPE MAGMA… Será que também querem\n"
+	.string "ir ao espaço?$"
 
 MossdeepCity_SpaceCenter_2F_Text_YoureOutnumberedTakeUsOn:
-	.string "What's wrong with you?\p"
-	.string "You're outnumbered three to one,\n"
-	.string "but you still want to take us on?$"
+	.string "O que há com você?\p"
+	.string "Somos três contra um, e ainda quer nos\n"
+	.string "enfrentar?$"
 
 MossdeepCity_SpaceCenter_2F_Text_GoodAnswer:
-	.string "Good answer!\n"
-	.string "That's what a smart person'll do!$"
+	.string "Boa resposta! É assim que gente\n"
+	.string "esperta faz!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5Intro:
-	.string "A reckless go-getter, are you?\n"
-	.string "Okay, I'll go first!$"
+	.string "Que ousadia, hein? Tá, eu vou primeiro!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5Defeat:
-	.string "I lost!\n"
-	.string "But!$"
+	.string "Perdi! Mas!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6Intro:
-	.string "It's too soon to be relieved!\n"
-	.string "I'm up next!$"
+	.string "É cedo para relaxar! Eu sou o próximo!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6Defeat:
-	.string "I lost, too!\n"
-	.string "But!$"
+	.string "Também perdi! Mas!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7Intro:
-	.string "I bet you want to take a break.\n"
-	.string "But I'm not about to let you do that!$"
+	.string "Aposto que quer uma pausa. Mas não vou\n"
+	.string "deixar!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7Defeat:
-	.string "We should've taken a break…\n"
-	.string "That's what we should've done…$"
+	.string "Devíamos ter feito uma pausa… É o que\n"
+	.string "devíamos ter feito…$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6PostBattle:
-	.string "Three of us here, and look at the sorry\n"
-	.string "mess we got ourselves into.$"
+	.string "Somos três, e olhe a enrascada em que\n"
+	.string "nos metemos.$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7PostBattle:
-	.string "We three losing like this…\n"
-	.string "We look worse than usual by triple!$"
+	.string "Nós três perdendo assim… Passamos o\n"
+	.string "triplo de vergonha!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5PostBattle:
-	.string "Are we being useful to our leader\n"
-	.string "at all?$"
+	.string "Será que somos úteis ao nosso líder?$"
 
 MossdeepCity_SpaceCenter_2F_Text_WellTakeCareOfYou:
 	.string "Hehehe!\p"
-	.string "We come all the way here to get some\n"
-	.string "fuel, and we're interfered with again!\p"
-	.string "If you're going to mess with us too,\n"
-	.string "we'll take care of you at the same time!$"
+	.string "Viemos até aqui buscar combustível, e\n"
+	.string "atrapalham de novo!\p"
+	.string "Se você também vai se meter, cuidamos\n"
+	.string "de você ao mesmo tempo!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieDontInterfere:
-	.string "MAXIE: Clear out of the way!\n"
-	.string "Don't you dare interfere!$"
+	.string "MAXIE: Saiam do caminho! Não ousem\n"
+	.string "interferir!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenWhyStealRocketFuel:
-	.string "STEVEN: TEAM MAGMA…\p"
-	.string "What's the point of stealing rocket\n"
-	.string "fuel?$"
+	.string "STEVEN: EQUIPE MAGMA…\p"
+	.string "Para que roubar combustível de\n"
+	.string "foguete?$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieUseFuelToEruptVolcano:
-	.string "MAXIE: Fufufu… Since you're so\n"
-	.string "curious, you deserve an explanation.\p"
-	.string "We're going to jettison the entire\n"
-	.string "load into MT. CHIMNEY!\p"
-	.string "With GROUDON gone, we have no need\n"
-	.string "for that slag heap of a mountain!\p"
-	.string "So we'll use the fuel's power to make\n"
-	.string "the volcano erupt!\p"
-	.string "It will be savage!$"
+	.string "MAXIE: Fufufu… Já que está tão curioso,\n"
+	.string "merece uma explicação.\p"
+	.string "Vamos despejar a carga toda no MT.\n"
+	.string "CHIMNEY!\p"
+	.string "Sem GROUDON, não precisamos daquele\n"
+	.string "monte de entulho!\p"
+	.string "Então vamos usar o combustível para\n"
+	.string "fazer o vulcão explodir!\p"
+	.string "Vai ser brutal!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenAreYouReadyToBattle:
-	.string "STEVEN: {PLAYER}{KUN}!\n"
-	.string "You're going to help me?\p"
-	.string "Let's go into battle together!\n"
-	.string "Are you ready?$"
+	.string "STEVEN: {PLAYER}! Vai me ajudar?\p"
+	.string "Vamos lutar juntos! Tudo pronto?$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenHurryGetReadyQuickly:
-	.string "STEVEN: Then, hurry!\n"
-	.string "Get ready quickly!$"
+	.string "STEVEN: Então depressa! Prepare-se\n"
+	.string "logo!$"
 
 MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand:
-	.string "All I want…\n"
-	.string "I just want to expand the land mass…$"
+	.string "Tudo o que eu quero… é só aumentar a\n"
+	.string "terra…$"
 
 MossdeepCity_SpaceCenter_Text_TabithaDefeat:
-	.string "I'm with our leader…$"
+	.string "Estou com nosso líder…$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeFailedIsAquaAlsoMisguided:
-	.string "MAXIE: We failed to make the volcano\n"
-	.string "erupt…\p"
-	.string "We failed to control GROUDON after\n"
-	.string "we had awoken it…\p"
-	.string "Is our goal to expand the land\n"
-	.string "misguided?\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "If…\n"
-	.string "If we, TEAM MAGMA, are wrong…\l"
-	.string "… … … … … …\p"
-	.string "Then might TEAM AQUA's goal to expand\n"
-	.string "the sea also be equally misguided?$"
+	.string "MAXIE: Não conseguimos fazer o vulcão\n"
+	.string "entrar em erupção…\p"
+	.string "Não conseguimos controlar GROUDON\n"
+	.string "depois de despertá-lo…\p"
+	.string "Será que nosso objetivo de aumentar a\n"
+	.string "terra é um erro?\p"
+	.string "… … … … … … … … … … … …\p"
+	.string "Se… Se nós, da EQUIPE MAGMA, estamos\n"
+	.string "errados… … … … … … …\p"
+	.string "Então o objetivo da EQUIPE AQUA de\n"
+	.string "aumentar o mar também não seria um\l"
+	.string "erro?$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeWillGiveUp:
-	.string "MAXIE: All right…\n"
-	.string "We will give up on the fuel…\p"
-	.string "There appear to be more important\n"
-	.string "matters that I must examine…$"
+	.string "MAXIE: Está bem… Vamos desistir do\n"
+	.string "combustível…\p"
+	.string "Parece haver coisas mais importantes\n"
+	.string "que preciso examinar…$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenThankYouComeSeeMeAtHome:
-	.string "STEVEN: Whew, that was too tense.\n"
-	.string "{PLAYER}{KUN}, thank you.\p"
-	.string "I have something to give you as\n"
-	.string "thanks for your support.\p"
-	.string "Please come see me at home\n"
-	.string "after this.\p"
-	.string "Oh, yes, I don't live in RUSTBORO CITY.\n"
-	.string "I live right here on this island.$"
+	.string "STEVEN: Ufa, foi tenso demais. {PLAYER},\n"
+	.string "obrigado.\p"
+	.string "Tenho algo para lhe dar pela ajuda.\p"
+	.string "Passe na minha casa depois disto.\p"
+	.string "Ah, sim, não moro em RUSTBORO CITY. Moro\n"
+	.string "aqui mesmo, nesta ilha.$"

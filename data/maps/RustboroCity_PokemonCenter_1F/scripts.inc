@@ -29,19 +29,19 @@ RustboroCity_PokemonCenter_1F_EventScript_Girl::
 	end
 
 RustboroCity_PokemonCenter_1F_Text_PokemonHavePersonalities:
-	.string "My POKéMON has a NAIVE nature, and my\n"
-	.string "friend's has a JOLLY nature.\p"
-	.string "It's fascinating how POKéMON have\n"
-	.string "personalities!$"
+	.string "Meu POKéMON tem natureza NAIVE, e o do\n"
+	.string "meu amigo, JOLLY.\p"
+	.string "É fascinante os POKéMON terem\n"
+	.string "personalidade!$"
 
 RustboroCity_PokemonCenter_1F_Text_MaleAndFemalePokemon:
-	.string "Just like people, there are male and\n"
-	.string "female POKéMON.\p"
-	.string "But no one seems to have any idea how\n"
-	.string "they're different.$"
+	.string "Assim como as pessoas, há POKéMON\n"
+	.string "machos e fêmeas.\p"
+	.string "Mas ninguém parece saber qual é a\n"
+	.string "diferença.$"
 
 RustboroCity_PokemonCenter_1F_Text_HMCutNextDoor:
-	.string "The man next door gave me an HM!\p"
-	.string "I used it to teach my POKéMON how to\n"
-	.string "CUT down skinny trees.$"
+	.string "O vizinho me deu um HM!\p"
+	.string "Usei para ensinar CUT ao meu POKéMON e\n"
+	.string "derrubar árvores finas.$"
 

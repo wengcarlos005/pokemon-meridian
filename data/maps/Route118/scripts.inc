@@ -244,57 +244,50 @@ Route118_EventScript_Deandre::
 	end
 
 Route118_Text_StevenQuestions:
-	.string "STEVEN: Hi, {PLAYER}{KUN}!\p"
-	.string "It's me, STEVEN!\n"
-	.string "We met in the cave near DEWFORD.\p"
-	.string "Have you met many kinds of POKéMON\n"
-	.string "since I last saw you?\p"
-	.string "There are many, many kinds of POKéMON\n"
-	.string "in this wide world of ours.\p"
-	.string "If you wanted to raise only your\n"
-	.string "favorites, that's fine.\p"
-	.string "Perhaps you find it more fun to raise\n"
-	.string "all sorts of POKéMON.\p"
-	.string "As a TRAINER of POKéMON,\n"
-	.string "what do you think?\p"
-	.string "Of course, it's not any of my business.\p"
-	.string "It would be nice if we were to meet\n"
-	.string "again somewhere.$"
+	.string "STEVEN: Oi, {PLAYER}!\p"
+	.string "Sou eu, o STEVEN! Nos conhecemos na\n"
+	.string "caverna perto de DEWFORD.\p"
+	.string "Encontrou muitos tipos de POKéMON\n"
+	.string "desde então?\p"
+	.string "Há muitos, muitos tipos de POKéMON\n"
+	.string "neste mundo tão grande.\p"
+	.string "Se quiser criar só os seus favoritos,\n"
+	.string "tudo bem.\p"
+	.string "Talvez você ache mais divertido criar\n"
+	.string "todo tipo de POKéMON.\p"
+	.string "Como TREINADOR, o que você pensa?\p"
+	.string "Claro, não é da minha conta.\p"
+	.string "Seria bom nos encontrarmos de novo por\n"
+	.string "aí.$"
 
 Route118_Text_YouAgreeGoodRodIsGood:
-	.string "Hmm!\n"
-	.string "A GOOD ROD is really good!\p"
-	.string "Wouldn't you agree?$"
+	.string "Hmm! Uma GOOD ROD é muito boa!\p"
+	.string "Não concorda?$"
 
 Route118_Text_IdenticalMindsTakeThis:
-	.string "Hmm!\n"
-	.string "We're of identical minds!\p"
-	.string "Hmm!\n"
-	.string "Take this GOOD ROD!$"
+	.string "Hmm! Pensamos igual!\p"
+	.string "Hmm! Tome esta GOOD ROD!$"
 
 Route118_Text_TryYourLuckFishing:
-	.string "Wherever there's water, try your luck\n"
-	.string "at fishing.$"
+	.string "Onde houver água, tente a sorte na\n"
+	.string "pesca.$"
 
 Route118_Text_DontYouLikeToFish:
-	.string "Don't you like to fish?$"
+	.string "Não gosta de pescar?$"
 
 Route118_Text_TryCatchingMonWithGoodRod:
-	.string "Try catching all sorts of POKéMON\n"
-	.string "with your GOOD ROD.$"
+	.string "Tente pegar todo tipo de POKéMON com\n"
+	.string "sua GOOD ROD.$"
 
 Route118_Text_CanCrossRiversWithSurf:
-	.string "Even if there isn't a boat, you can\n"
-	.string "cross rivers and the sea if you have\l"
-	.string "a POKéMON that knows SURF.\p"
-	.string "POKéMON can be counted on to do so\n"
-	.string "much!$"
+	.string "Mesmo sem barco, dá para cruzar rios e o\n"
+	.string "mar com um POKéMON que saiba SURF.\p"
+	.string "Pode-se contar com os POKéMON para\n"
+	.string "tanta coisa!$"
 
 Route118_Text_RouteSignMauville:
-	.string "ROUTE 118\n"
-	.string "{LEFT_ARROW} MAUVILLE CITY$"
+	.string "ROTA 118 {LEFT_ARROW} MAUVILLE CITY$"
 
 Route118_Text_RouteSign119:
-	.string "ROUTE 118\n"
-	.string "{UP_ARROW} ROUTE 119$"
+	.string "ROTA 118 {UP_ARROW} ROTA 119$"
 

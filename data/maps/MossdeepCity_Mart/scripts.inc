@@ -37,22 +37,22 @@ MossdeepCity_Mart_EventScript_Sailor::
 	end
 
 MossdeepCity_Mart_Text_ReviveIsFantastic:
-	.string "REVIVE is fantastic!\p"
-	.string "Give it to a fainted POKéMON,\n"
-	.string "and the POKéMON will arise.\p"
-	.string "But be careful, REVIVE doesn't restore\n"
-	.string "the used-up PP of moves.$"
+	.string "REVIVE é fantástico!\p"
+	.string "Dê a um POKéMON desmaiado, e ele se\n"
+	.string "levanta.\p"
+	.string "Mas cuidado: REVIVE não recupera os PP\n"
+	.string "gastos.$"
 
 MossdeepCity_Mart_Text_MaxRepelLastsLongest:
-	.string "MAX REPEL keeps all weak POKéMON away.\p"
-	.string "Out of all the REPEL sprays, it lasts\n"
-	.string "the longest.$"
+	.string "MAX REPEL afasta todos os POKéMON\n"
+	.string "fracos.\p"
+	.string "De todos os REPEL, é o que dura mais.$"
 
 MossdeepCity_Mart_Text_NetAndDiveBallsRare:
-	.string "The NET and DIVE BALLS are rare POKé\n"
-	.string "BALLS that are only made in MOSSDEEP.\p"
-	.string "A NET BALL is effective against\n"
-	.string "BUG-type and WATER-type POKéMON.\p"
-	.string "A DIVE BALL works best on POKéMON\n"
-	.string "at the bottom of the sea.$"
+	.string "NET BALL e DIVE BALL são POKé BOLAS\n"
+	.string "raras, feitas só em MOSSDEEP.\p"
+	.string "A NET BALL funciona bem com POKéMON\n"
+	.string "INSETO e de ÁGUA.\p"
+	.string "A DIVE BALL é a melhor para POKéMON do\n"
+	.string "fundo do mar.$"
 

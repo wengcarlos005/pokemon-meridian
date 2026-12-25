@@ -10,13 +10,13 @@ SlateportCity_SternsShipyard_2F_EventScript_Scientist2::
 	end
 
 SlateportCity_SternsShipyard_2F_Text_ShipDesignMoreLikeBuilding:
-	.string "Designing a large ship is more like\n"
-	.string "making a big building than putting\l"
-	.string "together a transportation vehicle.$"
+	.string "Projetar um navio grande é mais\n"
+	.string "parecido com fazer um prédio do que com\l"
+	.string "montar um veículo.$"
 
 SlateportCity_SternsShipyard_2F_Text_FloatsBecauseBuoyancy:
-	.string "Don't you think it's strange that\n"
-	.string "a ship made of heavy iron floats?\p"
-	.string "It floats because of a principle\n"
-	.string "called buoyancy.$"
+	.string "Não acha estranho um navio de ferro\n"
+	.string "pesado flutuar?\p"
+	.string "Ele flutua por um princípio chamado\n"
+	.string "empuxo.$"
 

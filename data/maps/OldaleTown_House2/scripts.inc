@@ -10,11 +10,10 @@ OldaleTown_House2_EventScript_Man::
 	end
 
 OldaleTown_House2_Text_PokemonLevelUp:
-	.string "When POKéMON battle, they eventually\n"
-	.string "level up and become stronger.$"
+	.string "Batalhando, os POKéMON sobem de nível\n"
+	.string "e ficam mais fortes.$"
 
 OldaleTown_House2_Text_YoullGoFurtherWithStrongPokemon:
-	.string "If the POKéMON with you become\n"
-	.string "stronger, you'll be able to go farther\l"
-	.string "away from here.$"
+	.string "Se os seus POKéMON ficarem mais fortes,\n"
+	.string "você poderá ir mais longe daqui.$"
 

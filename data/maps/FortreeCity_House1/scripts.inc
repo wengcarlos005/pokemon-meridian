@@ -41,37 +41,37 @@ FortreeCity_House1_EventScript_Zigzagoon::
 	end
 
 FortreeCity_House1_Text_YouWillTradeWontYou:
-	.string "Wrooooaaar! I need it!\n"
-	.string "I have to get me a {STR_VAR_1}!\l"
-	.string "I'll do anything for it!\p"
-	.string "…Uh… Did you hear that?\n"
-	.string "My shout from the bottom of my heart?\p"
-	.string "Having heard that, you will trade\n"
-	.string "your {STR_VAR_1} for my {STR_VAR_2},\l"
-	.string "won't you?$"
+	.string "Uooooaaar! Eu preciso! Preciso de um\n"
+	.string "{STR_VAR_1}! Faço qualquer coisa por\l"
+	.string "ele!\p"
+	.string "…Hã… Você ouviu? O meu grito do fundo\n"
+	.string "do coração?\p"
+	.string "Depois de ouvir isso, troca seu\n"
+	.string "{STR_VAR_1} pelo meu {STR_VAR_2}, não\l"
+	.string "troca?$"
 
 FortreeCity_House1_Text_MonYouTakeCare:
-	.string "Oh, yeah, right on!\p"
-	.string "{STR_VAR_1}, welcome!\n"
-	.string "{STR_VAR_2}, you take care!$"
+	.string "Isso aí!\p"
+	.string "{STR_VAR_1}, boas-vindas! {STR_VAR_2},\n"
+	.string "cuide-se!$"
 
 FortreeCity_House1_Text_ThisIsntAMon:
-	.string "Uh, no, I don't think so.\n"
-	.string "That isn't a {STR_VAR_1}.$"
+	.string "Hã, não, acho que não. Isso não é um\n"
+	.string "{STR_VAR_1}.$"
 
 FortreeCity_House1_Text_YouWontTradeMe:
-	.string "No? You won't trade me?\n"
-	.string "Even after I bared my heart to you?$"
+	.string "Não? Não vai trocar? Nem depois de eu\n"
+	.string "abrir o coração?$"
 
 FortreeCity_House1_Text_GoingToMakeVolbeatStrong:
-	.string "I'm going to make VOLBEAT super\n"
-	.string "strong from this moment on!\p"
-	.string "I hope you do the same with PLUSLE!$"
+	.string "Daqui para a frente, vou deixar VOLBEAT\n"
+	.string "superforte!\p"
+	.string "Espero que faça o mesmo com PLUSLE!$"
 
 FortreeCity_House1_Text_TradingMemoriesWithOthers:
-	.string "Trading POKéMON with others…\p"
-	.string "It's as if you're trading your own\n"
-	.string "memories with other people.$"
+	.string "Trocar POKéMON com os outros…\p"
+	.string "É como trocar as próprias lembranças\n"
+	.string "com outra pessoa.$"
 
 FortreeCity_House1_Text_Zigzagoon:
 	.string "ZIGZAGOON: Gumomoh?$"

@@ -19,28 +19,25 @@ MauvilleCity_House1_EventScript_ReceivedRockSmash::
 	end
 
 MauvilleCity_House1_Text_ImRockSmashDudeTakeThis:
-	.string "Woohoo!\p"
-	.string "I hear people call me the ROCK SMASH\n"
-	.string "GUY, but I find that sort of degrading.\p"
-	.string "I think I deserve a bit more respect,\n"
-	.string "like maybe the ROCK SMASH DUDE.\p"
-	.string "Woohoo!\p"
-	.string "Anyways, your POKéMON look pretty\n"
-	.string "strong.\p"
-	.string "I like that!\n"
-	.string "Here, take this HIDDEN MACHINE!$"
+	.string "Uhul!\p"
+	.string "Dizem que sou o CARA DO ROCK SMASH, mas\n"
+	.string "acho isso meio rebaixado.\p"
+	.string "Mereço um pouco mais de respeito, tipo o\n"
+	.string "MESTRE DO ROCK SMASH.\p"
+	.string "Uhul!\p"
+	.string "Enfim, seus POKéMON parecem bem\n"
+	.string "fortes.\p"
+	.string "Gostei! Tome este HM!$"
 
 MauvilleCity_House1_Text_ExplainRockSmash:
-	.string "That HM contains ROCK SMASH.\p"
-	.string "If you come across large boulders\n"
-	.string "that block your path…\p"
-	.string "Well, use that HM move and smash\n"
-	.string "them right out of your way!\p"
-	.string "Yes, sir! Smash rocks aside, I say!\n"
-	.string "Woohoo!$"
+	.string "Esse HM contém ROCK SMASH.\p"
+	.string "Se achar pedras grandes bloqueando o\n"
+	.string "caminho…\p"
+	.string "É só usar esse golpe e arrebentar tudo!\p"
+	.string "Sim, senhor! Quebre as pedras! Uhul!$"
 
 MauvilleCity_House1_Text_MonCanFlyOutOfSmashedRock:
-	.string "Oh, yes, if you smash a rock, a POKéMON\n"
-	.string "could come flying out of hiding.\p"
-	.string "Woohoo!$"
+	.string "Ah, sim: ao quebrar uma pedra, pode pular\n"
+	.string "um POKéMON de trás dela.\p"
+	.string "Uhul!$"
 

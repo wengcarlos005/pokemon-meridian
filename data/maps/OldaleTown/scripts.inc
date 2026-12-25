@@ -340,58 +340,53 @@ OldaleTown_Movement_ReturnToOriginalPosition:
 	step_end
 
 OldaleTown_Text_SavingMyProgress:
-	.string "I want to take a rest, so I'm saving my\n"
-	.string "progress.$"
+	.string "Quero descansar, então estou salvando\n"
+	.string "meu progresso.$"
 
 OldaleTown_Text_IWorkAtPokemonMart:
-	.string "Hi!\n"
-	.string "I work at a POKéMON MART.\p"
-	.string "Can I get you to come with me?$"
+	.string "Oi! Trabalho num MERCADO POKéMON.\p"
+	.string "Pode vir comigo?$"
 
 OldaleTown_Text_ThisIsAPokemonMart:
-	.string "This is a POKéMON MART.\n"
-	.string "Just look for our blue roof.\p"
-	.string "We sell a variety of goods including\n"
-	.string "POKé BALLS for catching POKéMON.\p"
-	.string "Here, I'd like you to have this as\n"
-	.string "a promotional item.$"
+	.string "Este é um MERCADO POKéMON. É só\n"
+	.string "procurar o telhado azul.\p"
+	.string "Vendemos vários produtos, inclusive\n"
+	.string "POKé BOLAS para capturar POKéMON.\p"
+	.string "Tome, quero que fique com esta amostra\n"
+	.string "grátis.$"
 
 OldaleTown_Text_PotionExplanation:
-	.string "A POTION can be used anytime, so it's\n"
-	.string "even more useful than a POKéMON CENTER\l"
-	.string "in certain situations.$"
+	.string "A POTION pode ser usada a qualquer\n"
+	.string "hora, então às vezes é até mais útil que\l"
+	.string "um CENTRO POKéMON.$"
 
 OldaleTown_Text_WaitDontComeInHere:
-	.string "Aaaaah! Wait!\n"
-	.string "Please don't come in here.\p"
-	.string "I just discovered the footprints of\n"
-	.string "a rare POKéMON!\p"
-	.string "Wait until I finish sketching\n"
-	.string "them, okay?$"
+	.string "Aaaaah! Espere! Por favor, não venha\n"
+	.string "aqui.\p"
+	.string "Acabei de achar as pegadas de um\n"
+	.string "POKéMON raro!\p"
+	.string "Espere eu acabar de desenhá-las, tá?$"
 
 OldaleTown_Text_DiscoveredFootprints:
-	.string "I just discovered the footprints of\n"
-	.string "a rare POKéMON!\p"
-	.string "Wait until I finish sketching\n"
-	.string "them, okay?$"
+	.string "Acabei de achar as pegadas de um\n"
+	.string "POKéMON raro!\p"
+	.string "Espere eu acabar de desenhá-las, tá?$"
 
 OldaleTown_Text_FinishedSketchingFootprints:
-	.string "I finished sketching the footprints of\n"
-	.string "a rare POKéMON.\p"
-	.string "But it turns out they were only my\n"
-	.string "own footprints…$"
+	.string "Acabei de desenhar as pegadas do\n"
+	.string "POKéMON raro.\p"
+	.string "Mas descobri que eram só as minhas…$"
 
 OldaleTown_Text_MayLetsGoBack:
-	.string "MAY: {PLAYER}{KUN}!\n"
-	.string "Over here!\l"
-	.string "Let's hurry home!$"
+	.string "MAY: {PLAYER}! Aqui! Vamos correr para\n"
+	.string "casa!$"
 
 OldaleTown_Text_BrendanLetsGoBack:
-	.string "BRENDAN: I'm heading back to my dad's\n"
-	.string "LAB now.\l"
-	.string "{PLAYER}, you should hustle back, too.$"
+	.string "BRENDAN: Vou voltar ao LAB do meu pai.\n"
+	.string "{PLAYER}, você também devia se\l"
+	.string "apressar.$"
 
 OldaleTown_Text_TownSign:
-	.string "OLDALE TOWN\n"
-	.string "“Where things start off scarce.”$"
+	.string "OLDALE TOWN “Onde tudo começa\n"
+	.string "pequeno.”$"
 

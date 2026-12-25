@@ -460,205 +460,191 @@ MauvilleCity_EventScript_RegisterWallyCall::
 	end
 
 MauvilleCity_Text_UncleHesTooPeppy:
-	.string "UNCLE: It's because of POKéMON that\n"
-	.string "this boy's got more pep, I suppose…\l"
-	.string "But he's become a bit too peppy…$"
+	.string "TIO: Deve ser por causa dos POKéMON que\n"
+	.string "este menino está mais animado… Mas\l"
+	.string "ficou animado até demais…$"
 
 MauvilleCity_Text_WallyWantToChallengeGym:
-	.string "WALLY: Aww, UNCLE, please?\p"
-	.string "I want to challenge this GYM and see\n"
-	.string "how much better I've become.\p"
-	.string "Please? May I, please?$"
+	.string "WALLY: Ah, TIO, por favor?\p"
+	.string "Quero desafiar este GINÁSIO e ver o\n"
+	.string "quanto melhorei.\p"
+	.string "Por favor? Posso, por favor?$"
 
 MauvilleCity_Text_UncleYourePushingIt:
-	.string "UNCLE: Now hold on, WALLY.\p"
-	.string "Since you started living with POKéMON,\n"
-	.string "you have grown quite a lot stronger.\p"
-	.string "But don't you think you're pushing it\n"
-	.string "to suddenly challenge a GYM?$"
+	.string "TIO: Espere aí, WALLY.\p"
+	.string "Desde que começou a viver com POKéMON,\n"
+	.string "você ficou bem mais forte.\p"
+	.string "Mas não acha exagero desafiar um\n"
+	.string "GINÁSIO assim, de repente?$"
 
 MauvilleCity_Text_WallyWeCanBeatAnyone:
-	.string "WALLY: I'm not pushing it.\p"
-	.string "If I combine forces with RALTS,\n"
-	.string "we can beat anyone!$"
+	.string "WALLY: Não é exagero.\p"
+	.string "Se eu juntar forças com RALTS,\n"
+	.string "vencemos qualquer um!$"
 
 MauvilleCity_Text_WallyWillYouBattleMe:
-	.string "WALLY: Oh! Hi, {PLAYER}!\p"
-	.string "I've gotten a lot stronger since\n"
-	.string "we met.\p"
-	.string "{PLAYER}, I want you and my UNCLE to\n"
-	.string "understand that.\p"
-	.string "{PLAYER}, please, will you have\n"
-	.string "a battle with me?$"
+	.string "WALLY: Oh! Oi, {PLAYER}!\p"
+	.string "Fiquei muito mais forte desde que nos\n"
+	.string "conhecemos.\p"
+	.string "{PLAYER}, quero que você e meu TIO\n"
+	.string "entendam isso.\p"
+	.string "{PLAYER}, por favor, batalha comigo?$"
 
 MauvilleCity_Text_WallyMyUncleWontKnowImStrong:
-	.string "WALLY: Oh… If you won't battle me,\n"
-	.string "{PLAYER}, my UNCLE won't know that I've\l"
-	.string "become really strong.$"
+	.string "WALLY: Ah… Se você não batalhar,\n"
+	.string "{PLAYER}, meu TIO não vai saber que\l"
+	.string "fiquei forte de verdade.$"
 
 MauvilleCity_Text_UncleCanYouBattleWally:
-	.string "UNCLE: {PLAYER}{KUN}, was it?\n"
-	.string "On WALLY's behalf, can I ask you to\l"
-	.string "battle with him just this once?\p"
-	.string "I don't think he's going to listen to\n"
-	.string "any reason the way he is now.$"
+	.string "TIO: {PLAYER}, não é? Pelo WALLY, posso\n"
+	.string "pedir que batalhe com ele só desta vez?\p"
+	.string "Do jeito que está, ele não vai ouvir a\n"
+	.string "razão.$"
 
 MauvilleCity_Text_WallyPleaseBattleMe:
-	.string "WALLY: {PLAYER}, please!\n"
-	.string "Battle with me, please.$"
+	.string "WALLY: {PLAYER}, por favor! Batalhe\n"
+	.string "comigo, por favor.$"
 
 MauvilleCity_Text_WallyHereICome:
-	.string "WALLY: {PLAYER}, thank you.\p"
-	.string "Okay… Here I come!$"
+	.string "WALLY: {PLAYER}, obrigado.\p"
+	.string "Certo… Lá vou eu!$"
 
 MauvilleCity_Text_WallyDefeat:
 	.string "WALLY: … … … … … … …\p"
 	.string "… … … … … … … …\p"
-	.string "I lost…$"
+	.string "Perdi…$"
 
 MauvilleCity_Text_WallyIllGoBackToVerdanturf:
-	.string "WALLY: UNCLE…\n"
-	.string "I'll go back to VERDANTURF…$"
+	.string "WALLY: TIO… Vou voltar para\n"
+	.string "VERDANTURF…$"
 
 MauvilleCity_Text_ThankYouNotEnoughToBattle:
-	.string "{PLAYER}, thank you.\n"
-	.string "Being a TRAINER is tough, isn't it?\p"
-	.string "It's not enough just to have POKéMON\n"
-	.string "and make them battle. That isn't what\l"
-	.string "being a real TRAINER is about.$"
+	.string "{PLAYER}, obrigado. Ser TREINADOR é\n"
+	.string "difícil, não é?\p"
+	.string "Não basta ter POKéMON e fazê-los\n"
+	.string "batalhar. Ser TREINADOR de verdade não\l"
+	.string "é isso.$"
 
 MauvilleCity_Text_UncleNoNeedToBeDown:
-	.string "UNCLE: WALLY, there's no need to be so\n"
-	.string "down on yourself.\p"
-	.string "Why, what's keeping you from becoming\n"
-	.string "stronger and stronger?\p"
-	.string "Come on, let's go home.\n"
-	.string "Everyone's waiting for you.$"
+	.string "TIO: WALLY, não precisa ficar tão\n"
+	.string "abatido.\p"
+	.string "Ora, o que impede você de ficar cada vez\n"
+	.string "mais forte?\p"
+	.string "Vamos para casa. Todos estão\n"
+	.string "esperando.$"
 
 MauvilleCity_Text_UncleVisitUsSometime:
-	.string "UNCLE: {PLAYER}{KUN}, it just dawned on me\n"
-	.string "that you must be the TRAINER who kept\l"
-	.string "an eye out for WALLY when he caught\l"
-	.string "his POKéMON.\p"
-	.string "Why don't you visit us in VERDANTURF\n"
-	.string "sometime?\l"
-	.string "I'm sure WALLY would enjoy it.$"
+	.string "TIO: {PLAYER}, acabei de perceber: você\n"
+	.string "deve ser quem acompanhou o WALLY\l"
+	.string "quando ele pegou o POKéMON.\p"
+	.string "Por que não nos visita em VERDANTURF?\n"
+	.string "Com certeza o WALLY vai gostar.$"
 
 
 MauvilleCity_Text_WallyPokenavCall:
-	.string "… … … … … …\n"
-	.string "… … … … … Beep!\p"
-	.string "WALLY: Oh, hello, {PLAYER}!\p"
-	.string "I just wanted to tell you that\n"
-	.string "my uncle bought me a POKéNAV!\p"
-	.string "Now I can get in touch with you\n"
-	.string "anytime, {PLAYER}!\p"
-	.string "… … … … … …\n"
-	.string "… … … … … Click!$"
+	.string "… … … … … … … … … … … Bip!\p"
+	.string "WALLY: Ah, olá, {PLAYER}!\p"
+	.string "Só queria contar que meu tio me comprou\n"
+	.string "um POKéNAV!\p"
+	.string "Agora posso falar com você a qualquer\n"
+	.string "hora, {PLAYER}!\p"
+	.string "… … … … … … … … … … … Clic!$"
 
 MauvilleCity_Text_RegisteredWally:
-	.string "Registered WALLY\n"
-	.string "in the POKéNAV.$"
+	.string "WALLY foi registrado no POKéNAV.$"
 
 MauvilleCity_Text_ScottYouDidntHoldBack:
-	.string "SCOTT: Hehe…\n"
-	.string "I was watching that match!\p"
-	.string "You're friends with that boy WALLY,\n"
-	.string "aren't you?\p"
-	.string "But you didn't hold anything back\n"
-	.string "and beat him impressively.\p"
-	.string "Yeah! That's what a real POKéMON\n"
-	.string "battle is all about!\p"
-	.string "I idolize TRAINERS like that!\p"
-	.string "… … … … … …\n"
-	.string "I'll be cheering for you!$"
+	.string "SCOTT: Hehe… Eu estava assistindo à\n"
+	.string "batalha!\p"
+	.string "Você é amigo daquele menino, o WALLY,\n"
+	.string "não é?\p"
+	.string "Mas não pegou leve e venceu de forma\n"
+	.string "impressionante.\p"
+	.string "É! Isso é que é uma batalha POKéMON de\n"
+	.string "verdade!\p"
+	.string "Eu idolatro TREINADORES assim!\p"
+	.string "… … … … … … Vou torcer por você!$"
 
 MauvilleCity_Text_WattsonNeedFavorTakeKey:
-	.string "WATTSON: Oh, {PLAYER}{KUN}!\n"
-	.string "You look like you have a lot of zip!\l"
-	.string "That's a good thing, wahahahaha!\p"
-	.string "Fine! I've decided!\n"
-	.string "I need a favor, {PLAYER}{KUN}!\p"
-	.string "MAUVILLE CITY has an underground\n"
-	.string "sector called NEW MAUVILLE.\p"
-	.string "{PLAYER}{KUN}, I'd like you to go there and\n"
-	.string "switch off the GENERATOR.\p"
-	.string "The GENERATOR has been running a bit\n"
-	.string "haywire. It's getting unsafe.\p"
-	.string "Here, this is the KEY to get into\n"
-	.string "NEW MAUVILLE.$"
+	.string "WATTSON: Oh, {PLAYER}! Você parece cheio\n"
+	.string "de energia! Isso é bom, wahahahaha!\p"
+	.string "Muito bem! Decidi! Preciso de um favor,\n"
+	.string "{PLAYER}!\p"
+	.string "MAUVILLE CITY tem uma área\n"
+	.string "subterrânea chamada NEW MAUVILLE.\p"
+	.string "{PLAYER}, quero que vá lá e desligue o\n"
+	.string "GERADOR.\p"
+	.string "O GERADOR anda meio doido. Está ficando\n"
+	.string "perigoso.\p"
+	.string "Tome, esta é a CHAVE de NEW MAUVILLE.$"
 
 MauvilleCity_Text_WattsonWontBeChallenge:
-	.string "WATTSON: Don't you worry about it.\n"
-	.string "It won't be a challenge to you.\p"
-	.string "The entrance to NEW MAUVILLE is just\n"
-	.string "a short SURF away from ROUTE 110.\p"
-	.string "That's it, then, you have my trust!\n"
-	.string "Wahahahaha!$"
+	.string "WATTSON: Não se preocupe. Não vai ser\n"
+	.string "um desafio para você.\p"
+	.string "A entrada de NEW MAUVILLE fica\n"
+	.string "pertinho da ROTA 110, usando SURF.\p"
+	.string "É isso, confio em você! Wahahahaha!$"
 
 MauvilleCity_Text_WattsonThanksTakeTM:
 	.string "WATTSON: Wahahahaha!\p"
-	.string "I knew it, {PLAYER}{KUN}! I knew I'd made\n"
-	.string "the right choice asking you!\p"
-	.string "This is my thanks--a TM containing\n"
+	.string "Eu sabia, {PLAYER}! Sabia que tinha\n"
+	.string "feito a escolha certa!\p"
+	.string "Este é meu agradecimento: um TM com\n"
 	.string "THUNDERBOLT!\p"
-	.string "Go on, you've earned it!$"
+	.string "Tome, você merece!$"
 
 MauvilleCity_Text_WattsonYoungTakeCharge:
 	.string "WATTSON: Wahahahaha!\p"
-	.string "It pleases me to no end to see\n"
-	.string "the young step up and take charge!$"
+	.string "Me alegra muito ver os jovens assumirem\n"
+	.string "a responsabilidade!$"
 
 MauvilleCity_Text_NurseHurtMonBackToHealth:
-	.string "You know, it's cool to have POKéMON\n"
-	.string "battles and stuff…\p"
-	.string "But if your POKéMON gets hurt,\n"
-	.string "you have to nurse it back to health.$"
+	.string "Batalhas POKéMON são legais e tal…\p"
+	.string "Mas, se seu POKéMON se machucar, você\n"
+	.string "precisa cuidar dele.$"
 
 MauvilleCity_Text_AllSortsOfPeopleComeThrough:
-	.string "The roads of this town stretch north\n"
-	.string "and south, and east and west.\p"
-	.string "Because of that, we get all sorts of\n"
-	.string "people coming through.$"
+	.string "As ruas desta cidade vão de norte a sul\n"
+	.string "e de leste a oeste.\p"
+	.string "Por isso passa gente de todo tipo por\n"
+	.string "aqui.$"
 
 MauvilleCity_Text_RydelVeryGenerous:
-	.string "Have you been to RYDEL'S CYCLES yet?\p"
-	.string "RYDEL, the owner, is a very generous\n"
-	.string "man.$"
+	.string "Já foi às BICICLETAS DO RYDEL?\p"
+	.string "O RYDEL, o dono, é um homem muito\n"
+	.string "generoso.$"
 
 MauvilleCity_Text_PokemonCanJumpYouOnBike:
-	.string "Even if you're riding a BIKE,\n"
-	.string "wild POKéMON could jump you.$"
+	.string "Mesmo de BICICLETA, POKéMON selvagens\n"
+	.string "podem atacar você.$"
 
 MauvilleCity_Text_CitySign:
-	.string "MAUVILLE CITY\n"
-	.string "“The bright and shiny city of fun!”$"
+	.string "MAUVILLE CITY “A cidade alegre e\n"
+	.string "brilhante!”$"
 
 MauvilleCity_Text_GymSign:
-	.string "MAUVILLE CITY POKéMON GYM\n"
-	.string "LEADER: WATTSON\l"
-	.string "“The cheerfully electrifying man!”$"
+	.string "GINÁSIO POKéMON DE MAUVILLE CITY\n"
+	.string "LÍDER: WATTSON “O homem alegremente\l"
+	.string "eletrizante!”$"
 
 MauvilleCity_Text_BikeShopSign:
-	.string "“Ride in gravel and shake up your\n"
-	.string "soul!”\l"
-	.string "RYDEL'S CYCLES$"
+	.string "“Pedale no cascalho e sacuda sua alma!”\n"
+	.string "BICICLETAS DO RYDEL$"
 
 MauvilleCity_Text_GameCornerSign:
-	.string "“The play spot for all!”\n"
-	.string "MAUVILLE GAME CORNER$"
+	.string "“Diversão para todos!” CASSINO DE\n"
+	.string "MAUVILLE$"
 
 MauvilleCity_Text_ExplainTV:
-	.string "Hi, do you check out TV at all?\p"
-	.string "They've added a bunch of cool new\n"
-	.string "shows recently.\p"
-	.string "TV is so cool. I've seen my friends on\n"
-	.string "TV just out of the blue.\p"
-	.string "And, sometimes, they even put you on TV\n"
-	.string "without telling you.\p"
-	.string "I wish I would be on TV sometime.\p"
-	.string "That's why I think you should check\n"
-	.string "out TVs whenever you can.$"
+	.string "Oi, você costuma ver TV?\p"
+	.string "Estrearam vários programas legais há\n"
+	.string "pouco.\p"
+	.string "TV é tão legal. Já vi meus amigos na TV\n"
+	.string "do nada.\p"
+	.string "E às vezes mostram você sem nem avisar.\p"
+	.string "Queria aparecer na TV um dia.\p"
+	.string "Por isso acho que você devia ver TV\n"
+	.string "sempre que puder.$"
 
 MauvilleCity_Text_BeenCheckingOutTV:
-	.string "Hi, have you been checking out TVs?$"
+	.string "Oi, tem visto TV?$"

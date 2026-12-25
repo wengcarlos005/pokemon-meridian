@@ -360,8 +360,8 @@ BattleFrontier_ExchangeServiceCorner_Text_ConfirmPurchase:
 	.string "Is that correct?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WellSendItToPC:
-	.string "Thank you!\n"
-	.string "We'll send it to your PC at home.$"
+	.string "Obrigado! Vamos enviar ao PC da sua\n"
+	.string "casa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HereIsYourPrize:
 	.string "Here is your prize!$"

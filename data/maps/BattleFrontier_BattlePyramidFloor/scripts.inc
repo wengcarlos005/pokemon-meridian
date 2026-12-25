@@ -125,16 +125,16 @@ BattlePyramid_Retire::
 
 @ Also used by Trainer Hill
 BattleFacility_TrainerBattle_PlaceholderText:
-	.string "This is a sample message.$"
+	.string "Esta é uma mensagem de exemplo.$"
 
 gText_BattlePyramidConfirmRest::
-	.string "Your BATTLE PYRAMID quest will be\n"
-	.string "saved so that you may quit for now.\l"
-	.string "Is that okay?$"
+	.string "Sua aventura na PIRÂMIDE DE BATALHA\n"
+	.string "será salva para você poder parar por\l"
+	.string "agora. Tudo bem?$"
 
 gText_BattlePyramidConfirmRetire::
-	.string "Are you sure you want to quit your\n"
-	.string "PYRAMID quest?$"
+	.string "Quer mesmo desistir da aventura na\n"
+	.string "PIRÂMIDE?$"
 
 BattlePyramid_Text_ExitHintUp1::
 	.string "This floor's exit is in\n"

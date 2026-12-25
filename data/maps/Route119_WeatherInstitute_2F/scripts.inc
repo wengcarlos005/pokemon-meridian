@@ -204,123 +204,111 @@ Route119_WeatherInstitute_2F_EventScript_WeatherScientist::
 	end
 
 Route119_WeatherInstitute_2F_Text_Grunt2Intro:
-	.string "The INSTITUTE created a type of\n"
-	.string "POKéMON that has something to do with\l"
-	.string "the weather. We're here to take them!$"
+	.string "O INSTITUTO criou um POKéMON que tem a\n"
+	.string "ver com o clima. Viemos levá-lo!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt2Defeat:
-	.string "Our plan's being spoiled by a kid?$"
+	.string "Nosso plano estragado por uma criança?$"
 
 Route119_WeatherInstitute_2F_Text_Grunt2PostBattle:
-	.string "If the POKéMON they made here can\n"
-	.string "control the weather freely, then we of\l"
-	.string "TEAM AQUA definitely need it!$"
+	.string "Se o POKéMON feito aqui controla o clima\n"
+	.string "à vontade, a EQUIPE AQUA precisa dele!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3Intro:
-	.string "We're TEAM AQUA!\n"
-	.string "We appear wherever anything rare is\l"
-	.string "found!$"
+	.string "Somos a EQUIPE AQUA! Aparecemos onde\n"
+	.string "houver algo raro!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3Defeat:
-	.string "You got me!$"
+	.string "Você me pegou!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3PostBattle:
-	.string "You don't have any idea what we of\n"
-	.string "TEAM AQUA are working towards!\l"
-	.string "You stay out of our way!$"
+	.string "Você não faz ideia do que a EQUIPE AQUA\n"
+	.string "busca! Saia do nosso caminho!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5Intro:
-	.string "Don't tell me you're looking for that\n"
-	.string "weather POKéMON, too?\p"
-	.string "That's a no-no!\n"
-	.string "We were here to get it first!$"
+	.string "Não me diga que também quer aquele\n"
+	.string "POKéMON do clima?\p"
+	.string "Nada disso! Chegamos primeiro!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5Defeat:
-	.string "Oh, will you look at my POKéMON?$"
+	.string "Ah, quer ver o meu POKéMON?$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5PostBattle:
-	.string "Humph, so what?\n"
-	.string "What we want…\p"
-	.string "What we really want isn't here…\n"
-	.string "Ihihihihi…$"
+	.string "Humpf, e daí? O que a gente quer…\p"
+	.string "O que a gente quer de verdade não está\n"
+	.string "aqui… Ihihihihi…$"
 
 Route119_WeatherInstitute_2F_Text_ShellyIntro:
 	.string "Ahahahaha!\p"
-	.string "You're going to meddle in TEAM AQUA's\n"
-	.string "affairs?\p"
-	.string "You're either absolutely fearless,\n"
-	.string "simply ignorant, or both!\p"
-	.string "You're so cute, you're disgusting!\n"
-	.string "I'll put you down, kiddy!$"
+	.string "Vai se meter nos assuntos da EQUIPE\n"
+	.string "AQUA?\p"
+	.string "Ou você não tem medo, ou não sabe de\n"
+	.string "nada, ou as duas coisas!\p"
+	.string "Que gracinha, dá até nojo! Vou acabar\n"
+	.string "com você!$"
 
 Route119_WeatherInstitute_2F_Text_ShellyDefeat:
-	.string "Ahahahaha!\n"
-	.string "You're disgustingly strong!$"
+	.string "Ahahahaha! Sua força dá nojo!$"
 
 Route119_WeatherInstitute_2F_Text_ShellyPostBattle:
-	.string "It's bad enough to have TEAM MAGMA\n"
-	.string "blunder about, but now there's you!\p"
-	.string "What makes you want to sniff around\n"
-	.string "in our business, anyway?$"
+	.string "Já não basta a EQUIPE MAGMA\n"
+	.string "atrapalhando, agora tem você!\p"
+	.string "Por que quer tanto farejar nossos\n"
+	.string "assuntos?$"
 
 Route119_WeatherInstitute_2F_Text_TeamMagmaJustPassedBy:
-	.string "We have a situation here!\p"
-	.string "A TEAM MAGMA mob just passed\n"
-	.string "the WEATHER INSTITUTE.\p"
-	.string "They appear to be headed for\n"
-	.string "MT. PYRE!$"
+	.string "Temos um problema!\p"
+	.string "Um bando da EQUIPE MAGMA acabou de\n"
+	.string "passar pelo INSTITUTO DO TEMPO.\p"
+	.string "Parece que vão para o MT. PYRE!$"
 
 Route119_WeatherInstitute_2F_Text_WeHaveToHurryToMtPyre:
-	.string "What?!\p"
-	.string "We can't waste any more time here!\n"
-	.string "We have to hurry to MT. PYRE, too!\p"
-	.string "Ahahahaha!\n"
-	.string "TEAM MAGMA, just you wait!$"
+	.string "O quê?!\p"
+	.string "Não podemos perder mais tempo! Temos\n"
+	.string "que correr para o MT. PYRE também!\p"
+	.string "Ahahahaha! Espere só, EQUIPE MAGMA!$"
 
 Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon:
-	.string "Thanks!\n"
-	.string "Thanks to you, we're safe!\p"
-	.string "It might be an odd way of thanking you,\n"
-	.string "but take this POKéMON.$"
+	.string "Obrigado! Graças a você, estamos a\n"
+	.string "salvo!\p"
+	.string "Pode ser um jeito estranho de\n"
+	.string "agradecer, mas leve este POKéMON.$"
 
 @ Unused
 Route119_WeatherInstitute_2F_Text_NoRoomForPokemon:
-	.string "Hm? You don't seem to have any room\n"
-	.string "for this POKéMON.$"
+	.string "Hm? Parece que não há espaço para este\n"
+	.string "POKéMON.$"
 
 Route119_WeatherInstitute_2F_Text_PlayerReceivedCastform:
-	.string "{PLAYER} received CASTFORM!$"
+	.string "{PLAYER} recebeu CASTFORM!$"
 
 Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather:
-	.string "That POKéMON changes shape according\n"
-	.string "to the weather conditions.\p"
-	.string "There're plenty of them in the\n"
-	.string "INSTITUTE--go ahead and take it.$"
+	.string "Esse POKéMON muda de forma conforme o\n"
+	.string "clima.\p"
+	.string "Há muitos deles no INSTITUTO, então\n"
+	.string "pode levar.$"
 
 Route119_WeatherInstitute_2F_Text_ChangingWeatherRidiculous:
-	.string "I've been researching rain for many\n"
-	.string "years, but it's ridiculous to think that\l"
-	.string "humans can freely change the weather.$"
+	.string "Pesquiso a chuva há muitos anos, mas é\n"
+	.string "ridículo achar que o ser humano pode\l"
+	.string "mudar o clima à vontade.$"
 
 Route119_WeatherInstitute_2F_Text_GroudonWeather:
-	.string "I track weather patterns over\n"
-	.string "the HOENN region.\p"
-	.string "Presently, a drought has been recorded\n"
-	.string "in {STR_VAR_1}.\p"
-	.string "Could that mean, somewhere near\n"
+	.string "Acompanho o clima de toda a região de\n"
+	.string "HOENN.\p"
+	.string "No momento, há uma seca em {STR_VAR_1}.\p"
+	.string "Será que, em algum lugar perto de\n"
 	.string "{STR_VAR_1}…$"
 
 Route119_WeatherInstitute_2F_Text_KyogreWeather:
-	.string "I track weather patterns over\n"
-	.string "the HOENN region.\p"
-	.string "Presently, heavy rainfall has been\n"
-	.string "recorded over {STR_VAR_1}.\p"
-	.string "Could that mean, somewhere near\n"
+	.string "Acompanho o clima de toda a região de\n"
+	.string "HOENN.\p"
+	.string "No momento, chove forte em {STR_VAR_1}.\p"
+	.string "Será que, em algum lugar perto de\n"
 	.string "{STR_VAR_1}…$"
 
 Route119_WeatherInstitute_2F_Text_NoAbnormalWeather:
-	.string "Abnormal weather conditions are\n"
-	.string "no longer being reported.\p"
-	.string "The occasional rainfall is a blessing,\n"
-	.string "really.$"
+	.string "Já não há relatos de clima anormal.\p"
+	.string "Uma chuvinha de vez em quando é uma\n"
+	.string "bênção.$"
 

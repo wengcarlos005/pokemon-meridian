@@ -9,17 +9,15 @@ MtPyre_4F_EventScript_Tasha::
 	end
 
 MtPyre_4F_Text_TashaIntro:
-	.string "I love all things horrifying…\n"
-	.string "It's like a disease…\p"
-	.string "When I'm here…\n"
-	.string "I shiver with fear…$"
+	.string "Amo tudo o que é horripilante… É como\n"
+	.string "uma doença…\p"
+	.string "Quando estou aqui… tremo de medo…$"
 
 MtPyre_4F_Text_TashaDefeat:
-	.string "Losing, I dislike…$"
+	.string "Não gosto de perder…$"
 
 MtPyre_4F_Text_TashaPostBattle:
-	.string "I want to see dreadful things…\n"
-	.string "I can't leave…\p"
-	.string "Stay…\n"
-	.string "Won't you stay with me?$"
+	.string "Quero ver coisas pavorosas… Não\n"
+	.string "consigo ir embora…\p"
+	.string "Fique… Não quer ficar comigo?$"
 

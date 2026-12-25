@@ -28,35 +28,32 @@ Route116_TunnelersRestHouse_EventScript_TunnelOpened::
 	end
 
 Route116_TunnelersRestHouse_Text_WeHadToStopBoring:
-	.string "That RUSTURF TUNNEL there…\p"
-	.string "At first, we had a huge work crew boring\n"
-	.string "through rock with the latest machinery.\l"
-	.string "But, we had to stop.\p"
-	.string "It turns out that we would have had\n"
-	.string "a negative effect on wild POKéMON in\l"
-	.string "the area.\p"
-	.string "So, we've got nothing to do but loll\n"
-	.string "around here doing nothing.$"
+	.string "Aquele RUSTURF TUNNEL ali…\p"
+	.string "No começo, uma equipe enorme furava a\n"
+	.string "rocha com máquinas modernas. Mas\l"
+	.string "tivemos que parar.\p"
+	.string "Íamos prejudicar os POKéMON selvagens\n"
+	.string "da área.\p"
+	.string "Então só nos resta ficar aqui à toa.$"
 
 Route116_TunnelersRestHouse_Text_ManDiggingHisWayToVerdanturf:
-	.string "There's a man digging his way to\n"
-	.string "VERDANTURF all by his lonesome.\l"
-	.string "He's desperate to get through.\p"
-	.string "He says that if he digs little by little\n"
-	.string "without using machines, he won't\l"
-	.string "disturb POKéMON, and he'll avoid\l"
-	.string "harming the natural environment.\p"
-	.string "I wonder if he made it through yet.$"
+	.string "Há um homem cavando sozinho até\n"
+	.string "VERDANTURF. Está desesperado para\l"
+	.string "chegar lá.\p"
+	.string "Ele diz que, cavando aos poucos e sem\n"
+	.string "máquinas, não incomoda os POKéMON nem\l"
+	.string "faz mal à natureza.\p"
+	.string "Será que já conseguiu?$"
 
 Route116_TunnelersRestHouse_Text_GetToVerdanturfWithoutTunnel:
-	.string "To get to VERDANTURF without using\n"
-	.string "this TUNNEL, you'd have to cross the\l"
-	.string "sea to DEWFORD, sail on to SLATEPORT,\l"
-	.string "then travel through MAUVILLE.$"
+	.string "Para ir a VERDANTURF sem este TÚNEL,\n"
+	.string "seria preciso cruzar o mar até DEWFORD,\l"
+	.string "navegar até SLATEPORT e passar por\l"
+	.string "MAUVILLE.$"
 
 Route116_TunnelersRestHouse_Text_TunnelHasGoneThrough:
-	.string "Did you hear? The TUNNEL to VERDANTURF\n"
-	.string "has gone through!\p"
-	.string "Sometimes, if you hope strongly enough,\n"
-	.string "dreams do come true.$"
+	.string "Soube? O TÚNEL até VERDANTURF ficou\n"
+	.string "pronto!\p"
+	.string "Às vezes, se a gente deseja com força,\n"
+	.string "os sonhos se realizam.$"
 

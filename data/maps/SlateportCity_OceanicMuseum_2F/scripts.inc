@@ -269,167 +269,152 @@ SlateportCity_OceanicMuseum_2F_EventScript_MuseumPatron3::
 	end
 
 SlateportCity_OceanicMuseum_2F_Text_ThankYouForTheParts:
-	.string "Yes? If you're looking for STERN,\n"
-	.string "that would be me.\p"
-	.string "Ah! Those must be the parts I ordered\n"
-	.string "from MR. STONE of DEVON.\p"
-	.string "Thank you! That's great!\n"
-	.string "We can prepare for our expedition now.$"
+	.string "Sim? Se procura o STERN, sou eu.\p"
+	.string "Ah! Devem ser as peças que encomendei\n"
+	.string "ao SR. STONE, da DEVON.\p"
+	.string "Obrigado! Que ótimo! Agora podemos\n"
+	.string "preparar nossa expedição.$"
 
 SlateportCity_OceanicMuseum_2F_Text_WellTakeThoseParts:
-	.string "Hehehe, hold it!\n"
-	.string "We'll take those parts!$"
+	.string "Hehehe, parado aí! Essas peças são\n"
+	.string "nossas!$"
 
 SlateportCity_OceanicMuseum_2F_Text_SternWhoAreYou:
-	.string "CAPT. STERN: Wh-what?\n"
-	.string "Who are you people?$"
+	.string "CAPITÃO STERN: O q-quê? Quem são\n"
+	.string "vocês?$"
 
 SlateportCity_OceanicMuseum_2F_Text_WereTeamAqua:
-	.string "We're TEAM AQUA!\p"
-	.string "Our BOSS wants those parts!\n"
-	.string "Shut your yap and fork them over!$"
+	.string "Somos a EQUIPE AQUA!\p"
+	.string "Nosso CHEFE quer essas peças! Cale a\n"
+	.string "boca e passe para cá!$"
 
 SlateportCity_OceanicMuseum_2F_Text_Grunt1Defeat:
-	.string "Awaaaah!\n"
-	.string "A kid beat me!$"
+	.string "Awaaaah! Uma criança me venceu!$"
 
 SlateportCity_OceanicMuseum_2F_Text_BossGoingToBeFurious:
-	.string "Oh, man, what a disaster…\n"
-	.string "The BOSS is going to be furious…$"
+	.string "Puxa, que desastre… O CHEFE vai ficar\n"
+	.string "furioso…$"
 
 SlateportCity_OceanicMuseum_2F_Text_LetMeTakeCareOfThis:
-	.string "Humph, sniveling wimp!\n"
-	.string "Let me take care of this!$"
+	.string "Humpf, chorão! Deixe que eu cuido disso!$"
 
 SlateportCity_OceanicMuseum_2F_Text_Grunt2Defeat:
-	.string "What?!\n"
-	.string "I lost, too!$"
+	.string "O quê?! Eu também perdi!$"
 
 SlateportCity_OceanicMuseum_2F_Text_MeddlingKid:
-	.string "Now what? If we don't get the parts,\n"
-	.string "we're in for it!\p"
-	.string "Arrgh, I didn't count on being meddled\n"
-	.string "with by some meddling kid!$"
+	.string "E agora? Sem as peças, estamos fritos!\p"
+	.string "Arrgh, eu não contava com uma criança\n"
+	.string "intrometida!$"
 
 SlateportCity_OceanicMuseum_2F_Text_CameToSeeWhatsTakingSoLong:
-	.string "I came to see what was taking so\n"
-	.string "long to snatch some parts, and you\l"
-	.string "simps are held up by a mere child?$"
+	.string "Vim ver por que demoravam tanto para\n"
+	.string "pegar umas peças, e uma mera criança\l"
+	.string "segurou vocês, seus patetas?$"
 
 SlateportCity_OceanicMuseum_2F_Text_ArchieWarning:
-	.string "We are TEAM AQUA,\n"
-	.string "and we love the sea!\p"
-	.string "And I am TEAM AQUA's leader,\n"
-	.string "ARCHIE!\p"
-	.string "What makes you interfere with us?\p"
-	.string "…No! You can't be!\n"
-	.string "You're not one of TEAM MAGMA?\p"
-	.string "Wait, that can't be right.\n"
-	.string "You're not dressed for the part.\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "POKéMON, people… All life depends on\n"
-	.string "the sea.\p"
-	.string "So, TEAM AQUA is dedicated to\n"
-	.string "the expansion of the sea.\p"
-	.string "Don't you agree? What we are doing\n"
-	.string "is a magnificent undertaking.\p"
-	.string "Ah, fine…\n"
-	.string "You're still too young to understand\l"
-	.string "our noble objective.\p"
-	.string "But, I warn you, don't even consider\n"
-	.string "interfering with our plans again.\p"
-	.string "The consequences will cost you\n"
-	.string "dearly!\p"
-	.string "And don't you forget it!$"
+	.string "Somos a EQUIPE AQUA, e amamos o mar!\p"
+	.string "E eu sou ARCHIE, o líder da EQUIPE AQUA!\p"
+	.string "Por que se mete conosco?\p"
+	.string "…Não! Não pode ser! Você é da EQUIPE\n"
+	.string "MAGMA?\p"
+	.string "Espere, não deve ser. Não está vestido\n"
+	.string "como eles.\p"
+	.string "… … … … … … … … … … … …\p"
+	.string "POKéMON, pessoas… Toda vida depende do\n"
+	.string "mar.\p"
+	.string "Por isso a EQUIPE AQUA se dedica a\n"
+	.string "aumentar o mar.\p"
+	.string "Não concorda? O que fazemos é uma obra\n"
+	.string "magnífica.\p"
+	.string "Ah, tudo bem… Você ainda é jovem demais\n"
+	.string "para entender nosso nobre objetivo.\p"
+	.string "Mas eu aviso: nem pense em atrapalhar\n"
+	.string "nossos planos de novo.\p"
+	.string "Vai pagar caro por isso!\p"
+	.string "E não se esqueça!$"
 
 SlateportCity_OceanicMuseum_2F_Text_SternThankYouForSavingUs:
-	.string "CAPT. STERN: You're…\n"
-	.string "Ah, okay, you're {PLAYER}{KUN}…\p"
-	.string "Anyway, that was a tense situation!\n"
-	.string "Thank you for saving us!\p"
-	.string "Oh, yes, I almost forgot that you\n"
-	.string "even brought the parts from DEVON!$"
+	.string "CAPITÃO STERN: Você é… Ah, certo, é\n"
+	.string "{PLAYER}…\p"
+	.string "Enfim, que situação tensa! Obrigado por\n"
+	.string "nos salvar!\p"
+	.string "Ah, sim, quase esqueci que você trouxe\n"
+	.string "as peças da DEVON!$"
 
 SlateportCity_OceanicMuseum_2F_Text_SternIveGotToGo:
-	.string "CAPT. STERN: Whoops!\n"
-	.string "There's no time to lose!\p"
-	.string "We have to set out on our ocean-floor\n"
-	.string "expedition really soon.\p"
-	.string "Thanks again, but now I've got\n"
-	.string "to go!\p"
-	.string "Feel free to wander around and check\n"
-	.string "out our facilities, though.$"
+	.string "CAPITÃO STERN: Opa! Não há tempo a\n"
+	.string "perder!\p"
+	.string "Temos que partir logo para a expedição\n"
+	.string "no fundo do mar.\p"
+	.string "Obrigado de novo, mas preciso ir!\p"
+	.string "Fique à vontade para conhecer nossas\n"
+	.string "instalações.$"
 
 SlateportCity_OceanicMuseum_2F_Text_RemindsMeOfAbandonedShip:
-	.string "I saw a model of a ship here.\p"
-	.string "It reminded me of the ABANDONED SHIP\n"
-	.string "near DEWFORD TOWN…$"
+	.string "Vi aqui a maquete de um navio.\p"
+	.string "Me lembrou do ABANDONED SHIP, perto de\n"
+	.string "DEWFORD TOWN…$"
 
 SlateportCity_OceanicMuseum_2F_Text_DontRunInMuseum:
-	.string "Don't you dare run around inside\n"
-	.string "the MUSEUM!$"
+	.string "Nem pense em correr dentro do MUSEU!$"
 
 SlateportCity_OceanicMuseum_2F_Text_WantToRideSubmarine:
-	.string "Wow, the submarine's awesome!\n"
-	.string "I want to go for a ride!$"
+	.string "Uau, o submarino é demais! Quero dar uma\n"
+	.string "volta nele!$"
 
 SlateportCity_OceanicMuseum_2F_Text_WaterQualitySample1:
-	.string "“WATER QUALITY SAMPLE 1,” the\n"
-	.string "label says.\p"
-	.string "The sea is all connected, but the\n"
-	.string "water seems to differ by region.$"
+	.string "“AMOSTRA DE ÁGUA 1”, diz a etiqueta.\p"
+	.string "O mar é todo ligado, mas a água parece\n"
+	.string "mudar de região para região.$"
 
 SlateportCity_OceanicMuseum_2F_Text_WaterQualitySample2:
-	.string "“WATER QUALITY SAMPLE 2,” the\n"
-	.string "label says.\p"
-	.string "Does the saltiness of seawater differ\n"
-	.string "by region, too?$"
+	.string "“AMOSTRA DE ÁGUA 2”, diz a etiqueta.\p"
+	.string "Será que o sal da água do mar também\n"
+	.string "muda conforme a região?$"
 
 SlateportCity_OceanicMuseum_2F_Text_PressureExperiment:
-	.string "A rubber ball is expanding and\n"
-	.string "shrinking.\p"
-	.string "“In the sea, the weight of water itself\n"
-	.string "exerts pressure.\p"
-	.string "“In shallow water, the pressure is not\n"
-	.string "very heavy.\p"
-	.string "“However, in extremely deep water,\n"
-	.string "the pressure can reach even tens of\l"
-	.string "thousands of tons on a small area.”$"
+	.string "Uma bola de borracha incha e encolhe.\p"
+	.string "“No mar, o próprio peso da água exerce\n"
+	.string "pressão.\p"
+	.string "“Em águas rasas, a pressão não é muito\n"
+	.string "grande.\p"
+	.string "“Mas, em águas muito profundas, pode\n"
+	.string "chegar a dezenas de milhares de\l"
+	.string "toneladas numa área pequena.”$"
 
 SlateportCity_OceanicMuseum_2F_Text_HoennModel:
-	.string "“MODEL OF HOENN REGION”\p"
-	.string "It's a miniature diorama of the\n"
-	.string "HOENN region.\p"
-	.string "Where is LITTLEROOT TOWN on this?$"
+	.string "“MAQUETE DA REGIÃO DE HOENN”\p"
+	.string "É uma miniatura da região de HOENN.\p"
+	.string "Onde fica LITTLEROOT TOWN aqui?$"
 
 SlateportCity_OceanicMuseum_2F_Text_DeepSeawaterDisplay:
-	.string "It's a display on the flow of seawater.\p"
-	.string "“Near the bottom of the sea, water\n"
-	.string "flows due to differences in such\l"
-	.string "factors as temperature and salinity.”$"
+	.string "É um painel sobre as correntes do mar.\p"
+	.string "“Perto do fundo do mar, a água corre por\n"
+	.string "diferenças de temperatura e de\l"
+	.string "salinidade.”$"
 
 SlateportCity_OceanicMuseum_2F_Text_SurfaceSeawaterDisplay:
-	.string "It's a display on the flow of seawater.\p"
-	.string "“Toward the surface, seawater flows\n"
-	.string "as currents driven by the winds.”$"
+	.string "É um painel sobre as correntes do mar.\p"
+	.string "“Perto da superfície, a água corre em\n"
+	.string "correntes movidas pelos ventos.”$"
 
 SlateportCity_OceanicMuseum_2F_Text_SSTidalReplica:
-	.string "“THE FERRY S.S. TIDAL\p"
-	.string "“A scale replica of the ship under\n"
-	.string "construction at STERN'S SHIPYARD.”$"
+	.string "“A BALSA S.S. TIDAL\p"
+	.string "“Réplica em escala do navio em\n"
+	.string "construção no ESTALEIRO STERN.”$"
 
 SlateportCity_OceanicMuseum_2F_Text_SubmarineReplica:
-	.string "“SUBMARINE EXPLORER 1\p"
-	.string "“A replica of the high-performance\n"
-	.string "ocean floor exploration submarine.”$"
+	.string "“SUBMARINO EXPLORADOR 1\p"
+	.string "“Réplica do submarino de alto\n"
+	.string "desempenho para explorar o fundo do\l"
+	.string "mar.”$"
 
 SlateportCity_OceanicMuseum_2F_Text_SumbersibleReplica:
-	.string "“SUBMERSIBLE POD\p"
-	.string "“A replica of a compact, unmanned\n"
-	.string "pod for seafloor exploration.”$"
+	.string "“CÁPSULA SUBMERSÍVEL\p"
+	.string "“Réplica de uma cápsula compacta e não\n"
+	.string "tripulada para explorar o fundo do mar.”$"
 
 SlateportCity_OceanicMuseum_2F_Text_SSAnneReplica:
 	.string "“S.S. ANNE\p"
-	.string "“A replica of the luxury liner that\n"
-	.string "circles the globe.”$"
+	.string "“Réplica do navio de luxo que dá a volta\n"
+	.string "ao mundo.”$"

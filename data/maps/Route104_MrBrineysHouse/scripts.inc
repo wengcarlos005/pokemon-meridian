@@ -95,63 +95,59 @@ Route104_MrBrineysHouse_EventScript_Peeko::
 	end
 
 Route104_MrBrineysHouse_Text_WaitUpPeeko:
-	.string "MR. BRINEY: Hold on, lass!\n"
-	.string "Wait up, PEEKO!$"
+	.string "SR. BRINEY: Calma, menina! Espere,\n"
+	.string "PEEKO!$"
 
 Route104_MrBrineysHouse_Text_ItsYouLetsSailToDewford:
-	.string "Hm? You're {PLAYER}{KUN}!\n"
-	.string "You saved my darling PEEKO!\l"
-	.string "We owe so much to you!\p"
-	.string "What's that?\n"
-	.string "You want to sail with me?\p"
+	.string "Hm? Você é {PLAYER}! Salvou minha\n"
+	.string "querida PEEKO! Devemos muito a você!\p"
+	.string "O quê? Quer navegar comigo?\p"
 	.string "Hmhm…\p"
-	.string "You have a LETTER bound for DEWFORD\n"
-	.string "and a package for SLATEPORT, then?\p"
-	.string "Quite the busy life you must lead!\p"
-	.string "But, certainly, what you're asking is\n"
-	.string "no problem at all.\p"
-	.string "You've come to the right man!\n"
-	.string "We'll set sail for DEWFORD.$"
+	.string "Tem uma CARTA para DEWFORD e um pacote\n"
+	.string "para SLATEPORT, então?\p"
+	.string "Que vida corrida a sua!\p"
+	.string "Mas é claro, o que você pede não é\n"
+	.string "problema nenhum.\p"
+	.string "Veio falar com o homem certo! Vamos\n"
+	.string "zarpar para DEWFORD.$"
 
 Route104_MrBrineysHouse_Text_SetSailForDewford:
-	.string "MR. BRINEY: DEWFORD it is, then!\p"
-	.string "Anchors aweigh!\n"
-	.string "PEEKO, we're setting sail, my darling!$"
+	.string "SR. BRINEY: Então vamos a DEWFORD!\p"
+	.string "Levantar âncora! PEEKO, vamos zarpar,\n"
+	.string "minha querida!$"
 
 Route104_MrBrineysHouse_Text_DeclineDeliverySail:
-	.string "MR. BRINEY: Is that so?\n"
-	.string "Your deliveries can wait?\p"
-	.string "You just go on and tell me whenever\n"
-	.string "you want to set sail!$"
+	.string "SR. BRINEY: É mesmo? As entregas podem\n"
+	.string "esperar?\p"
+	.string "É só me avisar quando quiser zarpar!$"
 
 Route104_MrBrineysHouse_Text_NeedToMakeDeliveriesSailToDewford:
-	.string "MR. BRINEY: Ahoy!\n"
-	.string "I know exactly what you want to say!\p"
-	.string "You're to deliver a LETTER to DEWFORD\n"
-	.string "and a package to SLATEPORT.\p"
-	.string "What you need me to do is no problem\n"
-	.string "at all--I'm the man for the job!\p"
-	.string "First, we'll set sail for DEWFORD.$"
+	.string "SR. BRINEY: Ó de bordo! Já sei o que você\n"
+	.string "quer dizer!\p"
+	.string "Tem uma CARTA para DEWFORD e um pacote\n"
+	.string "para SLATEPORT.\p"
+	.string "Não é problema nenhum: sou o homem\n"
+	.string "certo para isso!\p"
+	.string "Primeiro, vamos zarpar para DEWFORD.$"
 
 Route104_MrBrineysHouse_Text_NeedToDeliverPackageSailToDewford:
-	.string "MR. BRINEY: Ahoy!\n"
-	.string "I know exactly what you want to say!\p"
-	.string "You're to deliver a package to\n"
-	.string "CAPT. STERN in SLATEPORT.\p"
-	.string "What you need me to do is no problem\n"
-	.string "at all--I'm the man for the job!\p"
-	.string "First, we'll set sail for DEWFORD.$"
+	.string "SR. BRINEY: Ó de bordo! Já sei o que você\n"
+	.string "quer dizer!\p"
+	.string "Tem um pacote para o CAPITÃO STERN, em\n"
+	.string "SLATEPORT.\p"
+	.string "Não é problema nenhum: sou o homem\n"
+	.string "certo para isso!\p"
+	.string "Primeiro, vamos zarpar para DEWFORD.$"
 
 Route104_MrBrineysHouse_Text_WhereAreWeBound:
-	.string "MR. BRINEY: Ahoy!\n"
-	.string "For you, I'll go out to sea anytime!\p"
-	.string "Now, my friend, where are we bound?$"
+	.string "SR. BRINEY: Ó de bordo! Por você, saio\n"
+	.string "para o mar a qualquer hora!\p"
+	.string "Então, para onde vamos?$"
 
 Route104_MrBrineysHouse_Text_TellMeWheneverYouWantToSail:
-	.string "MR. BRINEY: Is that so?\n"
-	.string "Well, PEEKO owes her life to you.\p"
-	.string "You just go on and tell me whenever\n"
-	.string "you want to set sail!$"
+	.string "SR. BRINEY: É mesmo? Bem, a PEEKO deve a\n"
+	.string "vida a você.\p"
+	.string "É só me avisar quando quiser zarpar!$"
 
 Route104_MrBrineysHouse_Text_Peeko:
 	.string "PEEKO: Pii piihyoro!$"

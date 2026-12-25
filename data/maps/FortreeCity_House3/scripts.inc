@@ -10,20 +10,18 @@ FortreeCity_House3_EventScript_SchoolKidM::
 	end
 
 FortreeCity_House3_Text_MetStevenHadAmazingPokemon:
-	.string "While speaking about POKéDEXES,\n"
-	.string "I remembered something.\p"
-	.string "I met this TRAINER, STEVEN, when\n"
-	.string "I was searching for rare stones.\p"
-	.string "Hoo, boy, he had some amazing POKéMON\n"
-	.string "with him.\p"
-	.string "They weren't just rare, they were\n"
-	.string "trained to terrifying extremes!\p"
-	.string "He might even be stronger than the\n"
-	.string "GYM LEADER in this town…$"
+	.string "Falando em POKéDEX, lembrei de uma\n"
+	.string "coisa.\p"
+	.string "Conheci um TREINADOR, o STEVEN, quando\n"
+	.string "eu procurava pedras raras.\p"
+	.string "Puxa, ele tinha uns POKéMON incríveis.\p"
+	.string "Não eram só raros: eram treinados a um\n"
+	.string "ponto assustador!\p"
+	.string "Talvez seja até mais forte que a LÍDER\n"
+	.string "desta cidade…$"
 
 FortreeCity_House3_Text_OhYouHavePokedex:
-	.string "What's that thing you have there?\p"
+	.string "O que é isso que você tem aí?\p"
 	.string "… … … … … …\p"
-	.string "Oh, it's called a POKéDEX?\n"
-	.string "It's really awesome!$"
+	.string "Ah, chama-se POKéDEX? É demais!$"
 

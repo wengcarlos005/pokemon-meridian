@@ -270,32 +270,31 @@ PlayersHouse_2F_EventScript_GameCube::
 	end
 
 PlayersHouse_2F_Text_ClockIsStopped:
-	.string "The clock is stopped…\p"
-	.string "Better set it and start it!$"
+	.string "O relógio está parado…\p"
+	.string "Melhor acertar e pôr para funcionar!$"
 
 PlayersHouse_2F_Text_HowDoYouLikeYourRoom:
-	.string "MOM: {PLAYER}, how do you like your\n"
-	.string "new room?\p"
-	.string "Good! Everything's put away neatly!\p"
-	.string "They finished moving everything in\n"
-	.string "downstairs, too.\p"
-	.string "POKéMON movers are so convenient!\p"
-	.string "Oh, you should make sure that\n"
-	.string "everything's all there on your desk.$"
+	.string "MAMÃE: {PLAYER}, gostou do quarto novo?\p"
+	.string "Ótimo! Está tudo bem arrumado!\p"
+	.string "Lá embaixo também já acabaram a\n"
+	.string "mudança.\p"
+	.string "Os POKéMON da mudança são tão\n"
+	.string "práticos!\p"
+	.string "Ah, confira se está tudo na sua mesa.$"
 
 PlayersHouse_2F_Text_Notebook:
-	.string "{PLAYER} flipped open the notebook.\p"
-	.string "ADVENTURE RULE NO. 1\n"
-	.string "Open the MENU with START.\p"
-	.string "ADVENTURE RULE NO. 2\n"
-	.string "Record your progress with SAVE.\p"
-	.string "The remaining pages are blank…$"
+	.string "{PLAYER} abriu o caderno.\p"
+	.string "REGRA DE AVENTURA N.o 1 Abra o MENU com\n"
+	.string "START.\p"
+	.string "REGRA DE AVENTURA N.o 2 Grave seu\n"
+	.string "progresso com SALVAR.\p"
+	.string "As outras páginas estão em branco…$"
 
 Common_Text_LookCloserAtMap:
-	.string "{PLAYER} took a closer look at the\n"
-	.string "{REGION} region map.$"
+	.string "{PLAYER} olhou de perto o mapa da região\n"
+	.string "de {REGION}.$"
 
 PlayersHouse_2F_Text_ItsAGameCube:
-	.string "It's a Nintendo GameCube.\p"
-	.string "A Game Boy Advance is connected to\n"
-	.string "serve as the Controller.$"
+	.string "É um Nintendo GameCube.\p"
+	.string "Há um Game Boy Advance ligado como\n"
+	.string "controle.$"

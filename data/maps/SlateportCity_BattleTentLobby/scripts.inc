@@ -273,35 +273,32 @@ SlateportCity_BattleTentLobby_EventScript_ExitRules::
 	end
 
 SlateportCity_BattleTentLobby_Text_CouldntFindMonForMe:
-	.string "So, like, I couldn't find myself any\n"
-	.string "POKéMON that were, like, for me.\p"
-	.string "So, I figured, like, hey, I should file\n"
-	.string "a complaint to the guy there?\p"
-	.string "And he wouldn't hear me out, like, hey!\n"
-	.string "So, like, total bummer, man!\p"
-	.string "Hey, like, you! Zip it, you know?\n"
-	.string "Just, you know, take this!$"
+	.string "Então, tipo, não achei nenhum POKéMON\n"
+	.string "que fosse, tipo, a minha cara.\p"
+	.string "Aí pensei, tipo, ei, vou reclamar com\n"
+	.string "aquele cara ali, né?\p"
+	.string "E ele nem me ouviu, tipo, ei! Tipo, que\n"
+	.string "deprê, cara!\p"
+	.string "Ei, tipo, você! Boca fechada, sabe? Só,\n"
+	.string "tipo, pega isso!$"
 
 SlateportCity_BattleTentLobby_Text_ExplainTorment:
-	.string "That's, like, TM41, you know?\n"
-	.string "Hey, it's TORMENT, you hearing me?\p"
-	.string "Like, it won't let the other guy\n"
-	.string "use the same move twice in a row, see?\p"
-	.string "Hey, now, you listen here, like,\n"
-	.string "I'm not laying a torment on you!$"
+	.string "Isso é, tipo, o TM41, sabe? É o TORMENT,\n"
+	.string "tá ligado?\p"
+	.string "Tipo, ele não deixa o outro usar o mesmo\n"
+	.string "golpe duas vezes seguidas, sacou?\p"
+	.string "Ei, escuta aqui, tipo, eu não tô\n"
+	.string "atormentando você!$"
 
 SlateportCity_BattleTentLobby_Text_IllTryUsingBugMons:
-	.string "I don't really like BUG POKéMON,\n"
-	.string "but maybe I'll try using some for\l"
-	.string "a change of pace.\p"
-	.string "Who knows, I might even get to like\n"
-	.string "them!$"
+	.string "Não gosto muito de POKéMON INSETO, mas\n"
+	.string "talvez eu use alguns para variar.\p"
+	.string "Quem sabe eu até passe a gostar deles!$"
 
 SlateportCity_BattleTentLobby_Text_BattleEvenWithoutToughMons:
-	.string "You can battle all you want here even\n"
-	.string "if you don't have any tough POKéMON.$"
+	.string "Aqui dá para batalhar à vontade, mesmo\n"
+	.string "sem POKéMON fortes.$"
 
 SlateportCity_BattleTentLobby_Text_NiceIfMoreSelection:
-	.string "Wouldn't it be nice if they had more of\n"
-	.string "a selection?$"
+	.string "Não seria bom se tivessem mais opções?$"
 

@@ -255,186 +255,149 @@ DewfordTown_Hall_EventScript_ReceivedSludgeBomb::
 	end
 
 DewfordTown_Hall_Text_CantImagineLifeWithoutTrend:
-	.string "What's in vogue? Why, it has to be\n"
+	.string "O que está na moda? Ora, só pode ser\n"
 	.string "“{STR_VAR_1}”!\p"
-	.string "I can't imagine what life would be like\n"
-	.string "without “{STR_VAR_1}”!$"
+	.string "Nem imagino a vida sem “{STR_VAR_1}”!$"
 
 DewfordTown_Hall_Text_GettingBoredOfTrend:
-	.string "What's in vogue? Why, it has to be\n"
+	.string "O que está na moda? Ora, só pode ser\n"
 	.string "“{STR_VAR_1}”!\p"
-	.string "But I'm getting kind of bored with it.\p"
-	.string "I should look for the next big thing.$"
+	.string "Mas já estou enjoando disso.\p"
+	.string "Preciso achar a próxima sensação.$"
 
 DewfordTown_Hall_Text_TeachingMonAboutTrend:
-	.string "I'm teaching my POKéMON about\n"
-	.string "“{STR_VAR_1},”\l"
-	.string "but it's not going well.\p"
-	.string "It's a bit too much, I think.$"
+	.string "Estou ensinando “{STR_VAR_1}” ao meu\n"
+	.string "POKéMON, mas não está indo bem.\p"
+	.string "Acho que é um pouco demais.$"
 
 DewfordTown_Hall_Text_DeepLinkBetweenXAndY:
-	.string "I'm studying up on the hip and trendy\n"
-	.string "“{STR_VAR_1}” now.\p"
-	.string "Is it true that there's a deep link\n"
-	.string "between “{STR_VAR_1}”\l"
-	.string "and “{STR_VAR_2}”?$"
+	.string "Estou estudando “{STR_VAR_1}”, que\n"
+	.string "está na moda.\p"
+	.string "É verdade que há uma ligação profunda\n"
+	.string "entre “{STR_VAR_1}” e “{STR_VAR_2}”?$"
 
 DewfordTown_Hall_Text_MyHunchWasRight:
-	.string "Oh!\n"
-	.string "So, my hunch was right!\p"
-	.string "I'm one step closer to being hip and\n"
-	.string "happening, yowza!$"
+	.string "Oh! Então meu palpite estava certo!\p"
+	.string "Estou um passo mais perto de ser\n"
+	.string "moderno, uhul!$"
 
 DewfordTown_Hall_Text_NotEasyToKeepUp:
-	.string "What?!\n"
-	.string "Is that so?!\p"
-	.string "It's not easy for an older fellow like\n"
-	.string "me to keep up with trends!$"
+	.string "O quê?! É mesmo?!\p"
+	.string "Não é fácil para um velho como eu\n"
+	.string "acompanhar as modas!$"
 
 DewfordTown_Hall_Text_TVShowAboutTrend:
-	.string "This whole business about\n"
-	.string "“{STR_VAR_1}”…\l"
-	.string "Isn't there a TV show on it?$"
+	.string "Essa história de “{STR_VAR_1}”… Não tem\n"
+	.string "um programa de TV sobre isso?$"
 
 DewfordTown_Hall_Text_IsTrendMorePopularAcrossSea:
-	.string "Across the sea…\p"
-	.string "Is “{STR_VAR_1}”\n"
-	.string "even more popular?$"
+	.string "Do outro lado do mar…\p"
+	.string "“{STR_VAR_1}” é ainda mais popular?$"
 
 DewfordTown_Hall_Text_CollectTrendMerchandise:
-	.string "I collect official\n"
-	.string "“{STR_VAR_1}”\l"
-	.string "licensed merchandise.\p"
-	.string "I have official\n"
-	.string "“{STR_VAR_1}” DOLLS…\p"
-	.string "Official “{STR_VAR_1}”\n"
-	.string "brand clothing…\p"
-	.string "And officially licensed\n"
-	.string "“{STR_VAR_1}”\l"
-	.string "picture books.\p"
-	.string "Heheh, I own!\n"
-	.string "I'm not sharing anything with you!$"
+	.string "Coleciono produtos oficiais de\n"
+	.string "“{STR_VAR_1}”.\p"
+	.string "Tenho BONECOS oficiais de\n"
+	.string "“{STR_VAR_1}”…\p"
+	.string "Roupas da marca oficial “{STR_VAR_1}”…\p"
+	.string "E livros ilustrados licenciados de\n"
+	.string "“{STR_VAR_1}”.\p"
+	.string "Heheh, é tudo meu! Não divido nada com\n"
+	.string "você!$"
 
 DewfordTown_Hall_Text_BooksAboutTrend:
-	.string "IDENTIFYING GOOD\n"
-	.string "“{STR_VAR_1}” &\l"
-	.string "BAD “{STR_VAR_1}”…\p"
-	.string "THE LINK BETWEEN\n"
-	.string "“{STR_VAR_1}” AND\l"
+	.string "COMO DISTINGUIR “{STR_VAR_1}” BOM E\n"
+	.string "RUIM…\p"
+	.string "A LIGAÇÃO ENTRE “{STR_VAR_1}” E OS\n"
 	.string "POKéMON…\p"
-	.string "USEFUL\n"
-	.string "“{STR_VAR_1}”…\p"
-	.string "It's neatly jammed with books about\n"
-	.string "“{STR_VAR_1}.”$"
+	.string "“{STR_VAR_1}” ÚTIL…\p"
+	.string "Está repleta de livros sobre\n"
+	.string "“{STR_VAR_1}”.$"
 
 DewfordTown_Hall_Text_TrendsScream:
-	.string "“{STR_VAR_1}'S\n"
-	.string "SCREAM” is the title.$"
+	.string "O título é “O GRITO DE {STR_VAR_1}”.$"
 
 DewfordTown_Hall_Text_TrendsSmile:
-	.string "“{STR_VAR_1}'S\n"
-	.string "SMILE” is the title.$"
+	.string "O título é “O SORRISO DE {STR_VAR_1}”.$"
 
 DewfordTown_Hall_Text_LastTrend:
-	.string "It's titled “THE LAST\n"
+	.string "O título é “A ÚLTIMA VEZ DE\n"
 	.string "{STR_VAR_1}”.$"
 
 DewfordTown_Hall_Text_BirthOfTrend:
-	.string "It's titled “THE BIRTH OF\n"
+	.string "O título é “O NASCIMENTO DE\n"
 	.string "{STR_VAR_1}”.$"
 
 DewfordTown_Hall_Text_SawTrendCoolestThing:
-	.string "I saw “{STR_VAR_1}”!\n"
-	.string "Cool, huh?\p"
-	.string "It's, like, the coolest thing going!\p"
-	.string "It was awesome!\n"
-	.string "It was the real thing, oh yeah!$"
+	.string "Eu vi “{STR_VAR_1}”! Legal, né?\p"
+	.string "É, tipo, a coisa mais legal que existe!\p"
+	.string "Foi incrível! Era de verdade, isso aí!$"
 
 DewfordTown_Hall_Text_AllegedTrendNotAuthentic:
-	.string "Oh, no, no, no.\p"
-	.string "That alleged\n"
-	.string "“{STR_VAR_1}”\l"
-	.string "you claim to have seen--it's not.\p"
-	.string "The authentic article is much…\n"
-	.string "How should I say it?\l"
-	.string "Sharper, yet more mellow!\p"
-	.string "Ah, no matter. It's astonishing!$"
+	.string "Ah, não, não, não.\p"
+	.string "Esse “{STR_VAR_1}” que você diz ter\n"
+	.string "visto… não é.\p"
+	.string "O autêntico é muito… como direi? Mais\n"
+	.string "marcante, porém mais suave!\p"
+	.string "Ah, não importa. É espantoso!$"
 
 DewfordTown_Hall_Text_ComposedTrendThemeSong:
-	.string "Hey, listen, I composed a theme song\n"
-	.string "for “{STR_VAR_1}.”\p"
-	.string "“{STR_VAR_1}”\n"
-	.string "is really popular right now.\p"
-	.string "Okay, listen!\n"
-	.string "… …\p"
-	.string "Oh!\n"
-	.string "{STR_VAR_1}!\p"
-	.string "Wonderful\n"
-	.string "{STR_VAR_1}!$"
+	.string "Ei, escute, compus uma música-tema para\n"
+	.string "“{STR_VAR_1}”.\p"
+	.string "“{STR_VAR_1}” está muito popular agora.\p"
+	.string "Pronto, ouça! … …\p"
+	.string "Oh! {STR_VAR_1}!\p"
+	.string "Maravilhoso {STR_VAR_1}!$"
 
 DewfordTown_Hall_Text_WorkOnYourSinging:
 	.string "… …\p"
-	.string "I dare say, chap, it would pay for you\n"
-	.string "to work on your singing before you\l"
-	.string "trifle yourself with\l"
-	.string "“{STR_VAR_1}.”$"
+	.string "Atrevo-me a dizer, meu caro, que seria\n"
+	.string "bom treinar o canto antes de se meter\l"
+	.string "com “{STR_VAR_1}”.$"
 
 DewfordTown_Hall_Text_OrganizeTrendParty:
-	.string "Anyway, as I was saying earlier, we\n"
-	.string "should get together and organize a\l"
-	.string "“{STR_VAR_1}” party\l"
-	.string "on the island.$"
+	.string "Enfim, como eu dizia, devíamos\n"
+	.string "organizar uma festa de “{STR_VAR_1}”\l"
+	.string "na ilha.$"
 
 DewfordTown_Hall_Text_BrilliantIndeed:
-	.string "Oh, a smashing good idea!\p"
-	.string "It will settle once and for all\n"
-	.string "who is the best at\l"
-	.string "“{STR_VAR_1}.”\l"
-	.string "Brilliant, indeed!\p"
-	.string "Starting today, our lives will revolve\n"
-	.string "around “{STR_VAR_1}”!$"
+	.string "Oh, uma ideia esplêndida!\p"
+	.string "Vai decidir de uma vez quem é o melhor\n"
+	.string "em “{STR_VAR_1}”. Brilhante mesmo!\p"
+	.string "A partir de hoje, nossa vida vai girar em\n"
+	.string "torno de “{STR_VAR_1}”!$"
 
 DewfordTown_Hall_Text_TrendHasBecomePartOfLife:
-	.string "I was thinking, though…\p"
-	.string "Wouldn't you agree that\n"
-	.string "“{STR_VAR_1}” has\l"
-	.string "grown from being something trendy to\l"
-	.string "being a part of our daily lives?$"
+	.string "Mas andei pensando…\p"
+	.string "Não concorda que “{STR_VAR_1}” deixou\n"
+	.string "de ser moda e virou parte do nosso dia a\l"
+	.string "dia?$"
 
 DewfordTown_Hall_Text_TrendWeighsHeavilyOnMind:
-	.string "Beg pardon?\n"
-	.string "That much, what?\p"
-	.string "However, it's true that\n"
-	.string "“{STR_VAR_1}”\l"
-	.string "weighs heavily on your mind, whether\l"
-	.string "you're awake or asleep.\p"
-	.string "Absolutely, you're the\n"
-	.string "“{STR_VAR_1}”\l"
-	.string "PROFESSOR, old sport!$"
+	.string "Como disse? Tanto assim?\p"
+	.string "Mas é verdade que “{STR_VAR_1}” ocupa\n"
+	.string "sua mente, acordado ou dormindo.\p"
+	.string "Sem dúvida, você é o PROFESSOR de\n"
+	.string "“{STR_VAR_1}”, meu velho!$"
 
 DewfordTown_Hall_Text_IfWeTeamUpWellBeInvincible:
-	.string "If you and me team up as a combo,\n"
-	.string "we'll be invincible when it comes to all\l"
-	.string "things “{STR_VAR_1}”!$"
+	.string "Se nós dois formarmos uma dupla,\n"
+	.string "seremos invencíveis em tudo que for\l"
+	.string "“{STR_VAR_1}”!$"
 
 DewfordTown_Hall_Text_WellBeTrendDuo:
-	.string "Spot on, my friend!\p"
-	.string "We shall be the\n"
-	.string "“{STR_VAR_1}” DUO!\p"
-	.string "Isn't that a ripe image?\n"
-	.string "Hahahah!$"
+	.string "Na mosca, meu amigo!\p"
+	.string "Seremos a DUPLA “{STR_VAR_1}”!\p"
+	.string "Não é uma bela imagem? Hahahah!$"
 
 DewfordTown_Hall_Text_GiveYouSludgeBomb:
-	.string "For me, SLUDGE BOMB is at the peak\n"
-	.string "of popularity. It's the one.\p"
-	.string "Hunh? You're telling me that you don't\n"
-	.string "know about SLUDGE BOMB?\p"
-	.string "That's outright pitiful.\n"
-	.string "I'll give you one.$"
+	.string "Para mim, SLUDGE BOMB está no auge da\n"
+	.string "popularidade. É o melhor.\p"
+	.string "Hein? Você não conhece SLUDGE BOMB?\p"
+	.string "Que lástima. Vou lhe dar um.$"
 
 DewfordTown_Hall_Text_LoveSludgeBombButTrendInToo:
-	.string "I love SLUDGE BOMB.\p"
-	.string "But POKéMON with the move\n"
-	.string "“{STR_VAR_1}”\l"
-	.string "are in, too.$"
+	.string "Eu adoro SLUDGE BOMB.\p"
+	.string "Mas POKéMON com o golpe “{STR_VAR_1}”\n"
+	.string "também estão na moda.$"
 

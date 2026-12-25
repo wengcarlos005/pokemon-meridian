@@ -906,112 +906,102 @@ LittlerootTown_EventScript_GiveRunningShoes::
 	return
 
 LittlerootTown_Text_OurNewHomeLetsGoInside:
-	.string "MOM: {PLAYER}, we're here, honey!\p"
-	.string "It must be tiring riding with our things\n"
-	.string "in the moving truck.\p"
-	.string "Well, this is LITTLEROOT TOWN.\p"
-	.string "How do you like it?\n"
-	.string "This is our new home!\p"
-	.string "It has a quaint feel, but it seems to be\n"
-	.string "an easy place to live, don't you think?\p"
-	.string "And, you get your own room, {PLAYER}!\n"
-	.string "Let's go inside.$"
+	.string "MAMÃE: {PLAYER}, chegamos, meu bem!\p"
+	.string "Deve cansar viajar no caminhão com\n"
+	.string "nossas coisas.\p"
+	.string "Bem, esta é LITTLEROOT TOWN.\p"
+	.string "O que achou? É o nosso novo lar!\p"
+	.string "Tem um jeito simples, mas parece um\n"
+	.string "lugar bom de morar, não acha?\p"
+	.string "E você tem seu próprio quarto, {PLAYER}!\n"
+	.string "Vamos entrar.$"
 
 LittlerootTown_Text_WaitPlayer:
-	.string "MOM: Wait, {PLAYER}!$"
+	.string "MAMÃE: Espere, {PLAYER}!$"
 
 LittlerootTown_Text_WearTheseRunningShoes:
-	.string "MOM: {PLAYER}! {PLAYER}! Did you\n"
-	.string "introduce yourself to PROF. BIRCH?\p"
-	.string "Oh! What an adorable POKéMON!\n"
-	.string "You got it from PROF. BIRCH. How nice!\p"
-	.string "You're your father's child, all right.\n"
-	.string "You look good together with POKéMON!\p"
-	.string "Here, honey! If you're going out on an\n"
-	.string "adventure, wear these RUNNING SHOES.\p"
-	.string "They'll put a zip in your step!$"
+	.string "MAMÃE: {PLAYER}! {PLAYER}! Você se\n"
+	.string "apresentou ao PROF. BIRCH?\p"
+	.string "Oh! Que POKéMON adorável! Foi o PROF.\n"
+	.string "BIRCH que deu. Que legal!\p"
+	.string "Você puxou mesmo ao seu pai. Fica tão\n"
+	.string "bem com os POKéMON!\p"
+	.string "Tome! Se vai sair em aventura, use estes\n"
+	.string "TÊNIS DE CORRIDA.\p"
+	.string "Vão dar mais energia aos seus passos!$"
 
 LittlerootTown_Text_SwitchShoesWithRunningShoes:
-	.string "{PLAYER} switched shoes with the\n"
-	.string "RUNNING SHOES.$"
+	.string "{PLAYER} calçou os TÊNIS DE CORRIDA.$"
 
 LittlerootTown_Text_ExplainRunningShoes:
-	.string "MOM: {PLAYER}, those shoes came with\n"
-	.string "instructions.\p"
-	.string "“Press the B Button while wearing these\n"
-	.string "RUNNING SHOES to run extra-fast!\p"
-	.string "“Slip on these RUNNING SHOES and race\n"
-	.string "in the great outdoors!”$"
+	.string "MAMÃE: {PLAYER}, os tênis vieram com\n"
+	.string "instruções.\p"
+	.string "“Aperte o Botão B com os TÊNIS DE\n"
+	.string "CORRIDA para correr bem rápido!\p"
+	.string "“Calce os TÊNIS DE CORRIDA e corra ao\n"
+	.string "ar livre!”$"
 
 LittlerootTown_Text_ComeHomeIfAnythingHappens:
-	.string "… … … … … … … …\n"
-	.string "… … … … … … … …\p"
-	.string "To think that you have your very own\n"
-	.string "POKéMON now…\l"
-	.string "Your father will be overjoyed.\p"
-	.string "…But please be careful.\n"
-	.string "If anything happens, you can come home.\p"
-	.string "Go on, go get them, honey!$"
+	.string "… … … … … … … … … … … … … … … …\p"
+	.string "E pensar que agora você tem seu próprio\n"
+	.string "POKéMON… Seu pai vai ficar radiante.\p"
+	.string "…Mas tome cuidado. Se acontecer algo,\n"
+	.string "volte para casa.\p"
+	.string "Agora vá, mostre a eles!$"
 
 LittlerootTown_Text_CanUsePCToStoreItems:
-	.string "If you use a PC, you can store items\n"
-	.string "and POKéMON.\p"
-	.string "The power of science is staggering!$"
+	.string "Com um PC, você pode guardar itens e\n"
+	.string "POKéMON.\p"
+	.string "O poder da ciência é impressionante!$"
 
 LittlerootTown_Text_BirchSpendsDaysInLab:
-	.string "PROF. BIRCH spends days in his LAB\n"
-	.string "studying, then he'll suddenly go out in\l"
-	.string "the wild to do more research…\p"
-	.string "When does PROF. BIRCH spend time\n"
-	.string "at home?$"
+	.string "O PROF. BIRCH passa dias estudando no\n"
+	.string "LAB, e de repente sai para pesquisar no\l"
+	.string "mato…\p"
+	.string "Quando é que ele fica em casa?$"
 
 LittlerootTown_Text_IfYouGoInGrassPokemonWillJumpOut:
-	.string "Um, um, um!\p"
-	.string "If you go outside and go in the grass,\n"
-	.string "wild POKéMON will jump out!$"
+	.string "Hum, hum, hum!\p"
+	.string "Se você sair e entrar na grama, pulam\n"
+	.string "POKéMON selvagens!$"
 
 LittlerootTown_Text_DangerousIfYouDontHavePokemon:
-	.string "It's dangerous if you don't have\n"
-	.string "your own POKéMON.$"
+	.string "É perigoso se você não tiver um\n"
+	.string "POKéMON.$"
 
 LittlerootTown_Text_CanYouGoSeeWhatsHappening:
-	.string "Um, hi!\p"
-	.string "There are scary POKéMON outside!\n"
-	.string "I can hear their cries!\p"
-	.string "I want to go see what's going on,\n"
-	.string "but I don't have any POKéMON…\p"
-	.string "Can you go see what's happening\n"
-	.string "for me?$"
+	.string "Hum, oi!\p"
+	.string "Tem POKéMON assustadores lá fora! Dá\n"
+	.string "para ouvir os gritos!\p"
+	.string "Quero ver o que está acontecendo, mas\n"
+	.string "não tenho nenhum POKéMON…\p"
+	.string "Pode ir ver para mim?$"
 
 LittlerootTown_Text_YouSavedBirch:
-	.string "You saved PROF. BIRCH!\n"
-	.string "I'm so glad!$"
+	.string "Você salvou o PROF. BIRCH! Que bom!$"
 
 LittlerootTown_Text_GoodLuckCatchingPokemon:
-	.string "Are you going to catch POKéMON?\n"
-	.string "Good luck!$"
+	.string "Vai pegar POKéMON? Boa sorte!$"
 
 LittlerootTown_Text_TownSign:
-	.string "LITTLEROOT TOWN\n"
-	.string "“A town that can't be shaded any hue.”$"
+	.string "LITTLEROOT TOWN “Uma cidade que\n"
+	.string "nenhuma cor pode tingir.”$"
 
 LittlerootTown_Text_ProfBirchsLab:
-	.string "PROF. BIRCH'S POKéMON LAB$"
+	.string "LAB POKéMON DO PROF. BIRCH$"
 
 LittlerootTown_Text_PlayersHouse:
-	.string "{PLAYER}'s HOUSE$"
+	.string "CASA DE {PLAYER}$"
 
 LittlerootTown_Text_ProfBirchsHouse:
-	.string "PROF. BIRCH'S HOUSE$"
+	.string "CASA DO PROF. BIRCH$"
 
 LittlerootTown_Text_BirchSomethingToShowYouAtLab:
-	.string "PROF. BIRCH: Well, well, {PLAYER}{KUN}!\n"
-	.string "That was good work out there!\p"
-	.string "I knew there was something special\n"
-	.string "about you when I first saw you,\l"
-	.string "but I never expected this.\p"
-	.string "Oh, yes. Do you still have the POKéDEX\n"
-	.string "I gave you?\p"
-	.string "I have something to show you.\n"
-	.string "Let's go to my LAB.$"
+	.string "PROF. BIRCH: Ora, ora, {PLAYER}! Belo\n"
+	.string "trabalho lá fora!\p"
+	.string "Quando vi você, soube que havia algo\n"
+	.string "especial, mas nunca esperei tanto.\p"
+	.string "Ah, sim. Ainda tem a POKéDEX que lhe dei?\p"
+	.string "Tenho algo para mostrar. Vamos ao meu\n"
+	.string "LAB.$"
 

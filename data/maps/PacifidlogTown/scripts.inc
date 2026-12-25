@@ -28,27 +28,27 @@ PacifidlogTown_EventScript_TownSign::
 	end
 
 PacifidlogTown_Text_FastRunningCurrent:
-	.string "The sea between PACIFIDLOG and\n"
-	.string "SLATEPORT has a fast-running tide.\p"
-	.string "If you decide to SURF, you could end\n"
-	.string "up swept away somewhere else.$"
+	.string "O mar entre PACIFIDLOG e SLATEPORT tem\n"
+	.string "uma corrente rápida.\p"
+	.string "Se usar SURF, você pode acabar\n"
+	.string "arrastado para outro lugar.$"
 
 PacifidlogTown_Text_NeatHousesOnWater:
-	.string "See, isn't it neat?\n"
-	.string "These houses are on water!\p"
-	.string "I was born here!$"
+	.string "Viu que legal? Estas casas ficam na\n"
+	.string "água!\p"
+	.string "Eu nasci aqui!$"
 
 PacifidlogTown_Text_SkyPillarTooScary:
-	.string "The SKY PILLAR?\p"
-	.string "…Oh, you must mean that tall, tall\n"
-	.string "tower a little further out.\p"
-	.string "If you asked me, I wouldn't climb it.\n"
-	.string "It's too scary to get up that high.\p"
-	.string "Life at sea level in PACIFIDLOG,\n"
-	.string "that suits me fine.$"
+	.string "O SKY PILLAR?\p"
+	.string "…Ah, deve ser aquela torre alta, alta,\n"
+	.string "mais adiante.\p"
+	.string "Eu é que não subiria. Dá medo ir tão\n"
+	.string "alto.\p"
+	.string "A vida no nível do mar, em PACIFIDLOG,\n"
+	.string "me basta.$"
 
 PacifidlogTown_Text_TownSign:
 	.string "PACIFIDLOG TOWN\p"
-	.string "“Where the morning sun smiles upon\n"
-	.string "the waters.”$"
+	.string "“Onde o sol da manhã sorri sobre as\n"
+	.string "águas.”$"
 

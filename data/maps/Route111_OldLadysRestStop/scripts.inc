@@ -29,22 +29,20 @@ Route111_OldLadysRestStop_EventScript_DeclineRest::
 	end
 
 Route111_OldLadysRestStop_Text_RestUpHere:
-	.string "Oh, dear, dear.\n"
-	.string "Aren't your POKéMON exhausted?\p"
-	.string "If you'd like, rest up here.\n"
-	.string "That's a fine idea! You should do that.$"
+	.string "Ah, puxa, puxa. Seus POKéMON não estão\n"
+	.string "exaustos?\p"
+	.string "Se quiser, descanse aqui. É uma ótima\n"
+	.string "ideia! Descanse, sim.$"
 
 Route111_OldLadysRestStop_Text_TakeYourTimeRestUp:
-	.string "That's right.\n"
-	.string "Take your time and rest up!$"
+	.string "Isso mesmo. Descanse com calma!$"
 
 Route111_OldLadysRestStop_Text_StillTiredTakeAnotherRest:
-	.string "Oh, dear, dear.\n"
-	.string "Are your POKéMON still tired?\p"
-	.string "You should take another rest here.\n"
-	.string "That's a fine idea. You should do that.$"
+	.string "Ah, puxa, puxa. Seus POKéMON ainda\n"
+	.string "estão cansados?\p"
+	.string "Descanse aqui mais um pouco. É uma\n"
+	.string "ótima ideia. Descanse, sim.$"
 
 Route111_OldLadysRestStop_Text_DontNeedToBeShy:
-	.string "Is that so?\n"
-	.string "You don't need to be shy about it.$"
+	.string "É mesmo? Não precisa ter vergonha.$"
 

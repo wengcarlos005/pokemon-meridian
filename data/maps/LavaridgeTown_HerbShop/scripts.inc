@@ -40,25 +40,25 @@ LavaridgeTown_HerbShop_EventScript_ExplainCharcoal::
 	end
 
 LavaridgeTown_HerbShop_Text_WelcomeToHerbShop:
-	.string "Welcome to the HERB SHOP, home of\n"
-	.string "effective and inexpensive medicine!$"
+	.string "Boas-vindas à LOJA DE ERVAS, com\n"
+	.string "remédios eficazes e baratos!$"
 
 LavaridgeTown_HerbShop_Text_YouveComeToLookAtHerbalMedicine:
-	.string "You've come to look at herbal medicine\n"
-	.string "in LAVARIDGE?\p"
-	.string "That's rather commendable.\p"
-	.string "I like you! Take this!$"
+	.string "Veio a LAVARIDGE conhecer os remédios\n"
+	.string "de ervas?\p"
+	.string "É admirável.\p"
+	.string "Gostei de você! Tome isto!$"
 
 LavaridgeTown_HerbShop_Text_ExplainCharcoal:
-	.string "That CHARCOAL I gave you, it's used\n"
-	.string "for making herbal medicine.\p"
-	.string "It also does wonders when held by\n"
-	.string "a POKéMON.\p"
-	.string "It intensifies the power of FIRE-type\n"
-	.string "moves.$"
+	.string "O CHARCOAL que eu dei serve para fazer\n"
+	.string "remédio de ervas.\p"
+	.string "Também faz maravilhas quando um\n"
+	.string "POKéMON o segura.\p"
+	.string "Aumenta o poder dos golpes do tipo\n"
+	.string "FOGO.$"
 
 LavaridgeTown_HerbShop_Text_HerbalMedicineWorksButMonWillDislike:
-	.string "Herbal medicine works impressively well.\n"
-	.string "But your POKéMON will dislike you for it.\l"
-	.string "It must be horribly bitter!$"
+	.string "Remédio de ervas funciona muito bem.\n"
+	.string "Mas seu POKéMON vai ficar zangado. Deve\l"
+	.string "ser amargo demais!$"
 

@@ -42,27 +42,26 @@ FallarborTown_BattleTentCorridor_Movement_AttendantEnterDoor:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 FallarborTown_ContestHall_Text_DoAllRightInPreliminary:
-	.string "We do all right in the preliminary round,\n"
-	.string "but we can never win the appeals…\p"
-	.string "Maybe it means I have to watch what\n"
-	.string "other contestants are doing…$"
+	.string "Vamos bem na rodada preliminar, mas\n"
+	.string "nunca ganhamos nas apresentações…\p"
+	.string "Talvez eu deva prestar atenção no que\n"
+	.string "os outros fazem…$"
 
 @ Unused
 FallarborTown_ContestHall_Text_MonAllTheseRibbons:
-	.string "See!\n"
-	.string "My POKéMON won all these RIBBONS!\p"
-	.string "Have your POKéMON earned any RIBBONS?\n"
-	.string "You can check them on your POKéNAV.$"
+	.string "Olhe! Meu POKéMON ganhou todas estas\n"
+	.string "FITAS!\p"
+	.string "Seus POKéMON ganharam alguma FITA? Dá\n"
+	.string "para ver no POKéNAV.$"
 
 @ Unused
 FallarborTown_ContestHall_Text_CantWinEverywhere:
-	.string "I can't beat GYM LEADERS…\p"
-	.string "I can't win any CONTESTS…\p"
-	.string "I've been here, there, and everywhere,\n"
-	.string "and it's all for naught…$"
+	.string "Não consigo vencer os LÍDERES…\p"
+	.string "Não consigo ganhar CONCURSOS…\p"
+	.string "Já fui a todo lugar, e tudo em vão…$"
 
 @ Unused
 FallarborTown_ContestHall_Text_SuperRankStage:
-	.string "POKéMON CONTESTS\n"
-	.string "SUPER RANK STAGE!$"
+	.string "CONCURSO POKéMON PALCO DA CATEGORIA\n"
+	.string "SUPER!$"
 
