@@ -1,10 +1,4 @@
 {
-"sinnoh.Sandgem": [
-"N",
-[
-"vermilion"
-]
-],
 "sinnoh.Rota202": [
 "NS",
 [
@@ -18,12 +12,6 @@
 "r5'"
 ]
 ],
-"sinnoh.Oreburgh": [
-"EW",
-[
-"pewter"
-]
-],
 "sinnoh.Rota204": [
 "NS",
 [
@@ -31,22 +19,10 @@
 "r1'"
 ]
 ],
-"sinnoh.Eterna": [
-"NS",
-[
-"fuchsia'"
-]
-],
 "sinnoh.Rota208": [
 "EW",
 [
 "r4'"
-]
-],
-"sinnoh.Hearthome": [
-"ESW",
-[
-"celadon"
 ]
 ],
 "sinnoh.Rota209": [
@@ -62,12 +38,6 @@
 "r14'"
 ]
 ],
-"sinnoh.Pastoria": [
-"ENW",
-[
-"pewter"
-]
-],
 "sinnoh.Rota212": [
 "EN",
 [
@@ -79,6 +49,69 @@
 [
 "r24",
 "r23b"
+]
+],
+"sinnoh.Rota222": [
+"EW",
+[
+"r15",
+"bond"
+]
+],
+"sinnoh.Rota223": [
+"NS",
+[
+"r16'",
+"r18"
+]
+],
+"sinnoh.Rota216": [
+"NS",
+[
+"r1'",
+"r23a'"
+]
+],
+"sinnoh.Sandgem": [
+"N",
+[
+"vermilion"
+]
+],
+"sinnoh.Jubilife": [
+"ENSW",
+[
+"saffron'"
+]
+],
+"sinnoh.Oreburgh": [
+"EW",
+[
+"pewter"
+]
+],
+"sinnoh.Eterna": [
+"NS",
+[
+"celadon'"
+]
+],
+"sinnoh.Hearthome": [
+"ESW",
+[
+"viridian"
+]
+],
+"sinnoh.Veilstone": [
+"S",
+[
+"viridian'"
+]
+],
+"sinnoh.Pastoria": [
+"ENW",
+[
+"fuchsia'"
 ]
 ],
 "sinnoh.Canalave": [
@@ -93,49 +126,16 @@
 "pewter'"
 ]
 ],
-"sinnoh.Rota222": [
-"EW",
-[
-"r15",
-"bond"
-]
-],
 "sinnoh.Sunyshore": [
 "NW",
 [
 "vermilion'"
 ]
 ],
-"sinnoh.Rota223": [
-"NS",
-[
-"r16'",
-"r18"
-]
-],
 "sinnoh.Liga": [
 "S",
 [
 "pewter'"
-]
-],
-"sinnoh.Jubilife": [
-"ENSW",
-[
-"cerulean'"
-]
-],
-"sinnoh.Veilstone": [
-"S",
-[
-"pewter'"
-]
-],
-"sinnoh.Rota216": [
-"NS",
-[
-"r1'",
-"r23a'"
 ]
 ]
 }

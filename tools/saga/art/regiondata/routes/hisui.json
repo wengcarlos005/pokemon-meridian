@@ -1,10 +1,4 @@
 {
-"hisui.Jubileu": [
-"N",
-[
-"vermilion'"
-]
-],
 "hisui.Campos1": [
 "NS",
 [
@@ -12,23 +6,11 @@
 "r23a"
 ]
 ],
-"hisui.Coracao": [
-"ENSW",
-[
-"cerulean"
-]
-],
 "hisui.Campos2": [
 "EW",
 [
 "r1",
 "r2s"
-]
-],
-"hisui.Grande": [
-"E",
-[
-"three'"
 ]
 ],
 "hisui.Charco1": [
@@ -45,23 +27,11 @@
 "r24'"
 ]
 ],
-"hisui.Celestica": [
-"ENSW",
-[
-"pewter"
-]
-],
 "hisui.Costa1": [
 "EW",
 [
 "r23b",
 "r14"
-]
-],
-"hisui.Neve": [
-"W",
-[
-"pewter'"
 ]
 ],
 "hisui.Coronet2": [
@@ -70,10 +40,35 @@
 "kindle'"
 ]
 ],
-"hisui.Templo": [
-"S",
+"hisui.Charco2": [
+"NS",
 [
-"pewter'"
+"forest'"
+]
+],
+"hisui.Gelo1": [
+"EW",
+[
+"r23a",
+"r2s"
+]
+],
+"hisui.Jubileu": [
+"N",
+[
+"vermilion'"
+]
+],
+"hisui.Coracao": [
+"ENSW",
+[
+"cerulean"
+]
+],
+"hisui.Grande": [
+"E",
+[
+"three'"
 ]
 ],
 "hisui.Solaceon": [
@@ -82,16 +77,16 @@
 "fuchsia"
 ]
 ],
-"hisui.Charco2": [
-"NS",
-[
-"forest'"
-]
-],
 "hisui.Lago": [
 "N",
 [
-"seven'"
+"celadon"
+]
+],
+"hisui.Celestica": [
+"ENSW",
+[
+"pewter"
 ]
 ],
 "hisui.Ginkgo": [
@@ -100,11 +95,16 @@
 "vermilion"
 ]
 ],
-"hisui.Gelo1": [
-"EW",
+"hisui.Neve": [
+"W",
 [
-"r23a",
-"r2s"
+"pewter'"
+]
+],
+"hisui.Templo": [
+"S",
+[
+"pewter'"
 ]
 ]
 }

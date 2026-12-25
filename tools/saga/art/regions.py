@@ -10,7 +10,7 @@ from mapkit import Tileset, ROOT
 from original import BUILDINGS, source, door_table
 from world import town, route, blend, WMap, Bad
 from rooms import room
-import towns as plans_, remix
+import towns as plans_, remix, mend
 sys.path.insert(0, os.path.join(ROOT, 'tools/saga')); sys.path.insert(0, os.path.join(ROOT, 'tools/saga/art/regiondata'))
 from pt import lay_out
 import common
@@ -133,7 +133,7 @@ class Region:
         except Bad as e:
             if not wish: raise SystemExit(f'{self.key} {k}: {e}')
             n, P = plans_.town({a: b for a, b in v.items() if a != 'map'}, s, used, rng, v.get('boards', False))
-        B[key] = [s, [n]]; self.keep(B); P.key = k; return P
+        B[key] = [s, [n]]; self.keep(B); P.key = k; mend.mend(P, 11+i); return P
     def remix(self, k, v, sides, i):
         """A route out of the original ones. What was chosen stays chosen (regiondata/routes)."""
         B = self.known(); key = f'{self.key}.{k}'; s = ''.join(sorted(sides)); rng = np.random.default_rng([self.bank, i, v.get('seed', 0)]); used = {}
@@ -142,7 +142,7 @@ class Region:
             for q in B.values():
                 for n in [x.rstrip("'") for x in q[1]]+[' '.join(x.rstrip("'") for x in q[1])]: used[n] = used.get(n, 0)+1
             B[key] = [s, remix.choose(s, v['biome'], used, rng)[0]]; self.keep(B)
-        P = remix.compose(B[key][1], s, rng); P.key = k; return P
+        P = remix.compose(B[key][1], s, rng); P.key = k; mend.mend(P, 11+i); return P
     def draw(self, common_ts):
         """Terrain first, the same in every set; then the buildings, packed into as few sets as they fit."""
         self.m = {k: remix.RMap(common_ts, P, 11+i) for i, (k, P) in enumerate(self.plan.items())}
@@ -160,14 +160,14 @@ class Region:
                 t = copy.deepcopy(s)
                 try: fill(t)
                 except AssertionError as e:
-                    if not plans_.strip(self.plan[k]): raise SystemExit(f'{self.key} {k}: {e}')
-                    self.m[k].refresh(); continue
+                    P = self.plan[k]
+                    if not (P.prop and plans_.spare(P)) and not plans_.strip(P): raise SystemExit(f'{self.key} {k}: {e}')
+                    print('  ', k, 'has less than planned'); mend.mend(P, 11); self.m[k].refresh(); continue
                 s = t; break
             self.sets.append(s); self.m[k].set = s
         def houses(k):
             def f(t):
-                for b in sorted(kinds(self.plan[k])): stock(t, b)
-                self.m[k].fill(t)
+                self.m[k].finish(t)
             return f
         towns = [k for k in self.plan if self.places[k]['t'] == 'town']
         for k in sorted(towns, key=lambda k: -len(kinds(self.plan[k]))): add(k, houses(k))
@@ -197,14 +197,16 @@ class Region:
             for x, y in P.dead: d['bg_events'].append(dict(type='sign', x=int(x), y=int(y), elevation=0, player_facing_dir='BG_EVENT_PLAYER_FACING_ANY', script=s)); m.col[y, x] = 1
         def side_cells(limit=2):
             """Grass right beside a road, where people stand without blocking anybody."""
-            return [c for c in far if c not in road and c not in used and m.grid[c[1], c[0]] in '.f' and any((c[0]+a, c[1]+b) in road for a, b in ((0, 1), (0, -1), (1, 0), (-1, 0))) and 3 < c[0] < m.w-4 and 3 < c[1] < m.h-4 and sum((c[0]+a, c[1]+b) in far for a in (-1, 0, 1) for b in (-1, 0, 1)) >= 6 and not any(abs(c[0]-u[0])+abs(c[1]-u[1]) < limit for u in used)]
+            near = lambda c, m_, n: c not in used and m.grid[c[1], c[0]] in '.fpqmzsd' and m_ < c[0] < m.w-m_-1 and m_ < c[1] < m.h-m_-1 and sum((c[0]+a, c[1]+b) in far for a in (-1, 0, 1) for b in (-1, 0, 1)) >= n and not any(abs(c[0]-u[0])+abs(c[1]-u[1]) < limit for u in used)
+            by = lambda c: any((c[0]+a, c[1]+b) in road for a, b in ((0, 1), (0, -1), (1, 0), (-1, 0)))
+            return [c for c in far if c not in road and m.grid[c[1], c[0]] in '.fpqmz' and by(c) and near(c, 3, 6)] or [c for c in far if near(c, 2, 9)]
         def pick(cs, what, near=None):
             self.check(bool(cs), k, 'no room for', what)
             if not cs: return None
             cs = sorted(cs); c = min(cs, key=near) if near else cs[int(self.rng.integers(0, len(cs)))]; return put(c, what)
         # signs: where the traveller comes in
         for i, s in enumerate(v.get('sign', ())):
-            c = pick([c for c in side_cells() if (c[0], c[1]+1) in far], 'sign', (lambda c: abs(c[0]-start[0])+abs(c[1]-start[1])) if i == 0 else None)
+            c = pick([c for c in side_cells() if (c[0], c[1]+1) in far] or [c for c in far if c not in used and all((c[0]+a, c[1]+b) in far for a in (-1, 0, 1) for b in (-1, 0, 1)) and 2 < c[0] < m.w-3 and 2 < c[1] < m.h-3], 'sign', (lambda c: abs(c[0]-start[0])+abs(c[1]-start[1])) if i == 0 else None)
             if c:
                 m.id[c[1], c[0]], m.col[c[1], c[0]], m.el[c[1], c[0]] = 3, 1, 0; far = m.reach(start); d['bg_events'].append(dict(type='sign', x=c[0], y=c[1], elevation=0, player_facing_dir='BG_EVENT_PLAYER_FACING_ANY', script=self.talk(k, f'Sign{i+1}', s, 'MSGBOX_SIGN')))
         # roads that open with a badge, or when the villains are gone
@@ -456,8 +458,6 @@ class Region:
         limit = 640+n
         for a, s, b in self.links:  # a neighbour's edge is drawn with one's own set: only terrain may lie there
             for k, q in ((a, s), (b, BACK[s])): self.check(self.m[a].set is self.m[b].set or (johto.edge(self.m[k], q) < limit).all() or all(int(v) < limit or (self.m[a].set.entry(int(v)) == self.m[b].set.entry(int(v)) if int(v)-640 < min(len(self.m[a].set.meta), len(self.m[b].set.meta)) else False) for v in np.unique(johto.edge(self.m[k], q))), k, 'building too close to the edge', q)
-        if preview:
-            for k, m in self.m.items(): m.preview(f'{preview}/{self.key}_{k}.png', 1)
         self.outdoors()
         for n, (k, m) in enumerate(self.m.items()): johto.dress(m, self.bank*100+n+71, {(e['x'], e['y']) for e in self.maps[k]['bg_events']})
         self.interiors(); self.script = self.common_script()
@@ -548,6 +548,7 @@ def main():
     pals, rows = {}, ''
     for t in sets:
         for kind, (ids, _, _, door) in sorted(t.stock.items()):
+            kind = kind.split('@')[0]
             if not door or (door[0].secondary, door[1]) not in door_table(): continue
             s, n = door; snd, tiles, pal = door_table()[s.secondary, n]; dx, dy = BUILDINGS[kind][:2]; pal = [t.origin.get((s.secondary, v), v) if v >= s.npal else v for v in pal]; name = pals.setdefault(tuple(pal), f'sDoorAnimPalettes_Regions_{len(pals)}')
             rows += f'    {{\n        .metatileNum = 0x{int(ids[dy, dx]):03X},\n        .tileset = &{t.symbol},\n        .sound = {snd},\n        .size = DOOR_SIZE_1x1,\n        .tiles = {tiles},\n        .palettes = {name}\n    }},\n'

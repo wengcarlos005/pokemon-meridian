@@ -1,10 +1,4 @@
 {
-"alola.Hauoli": [
-"ES",
-[
-"vermilion"
-]
-],
 "alola.Rota2": [
 "EW",
 [
@@ -19,23 +13,11 @@
 "r23a"
 ]
 ],
-"alola.Iki": [
-"N",
-[
-"vermilion"
-]
-],
 "alola.Rota1": [
 "NS",
 [
 "bond'",
 "r18'"
-]
-],
-"alola.Heahea": [
-"NW",
-[
-"celadon'"
 ]
 ],
 "alola.Rota5": [
@@ -45,17 +27,69 @@
 "r2s"
 ]
 ],
-"alola.Paniola": [
-"NS",
-[
-"fuchsia'"
-]
-],
 "alola.Rota8": [
 "NS",
 [
 "r6",
 "r24'"
+]
+],
+"alola.Rota12": [
+"NS",
+[
+"r15"
+]
+],
+"alola.Rota17": [
+"EW",
+[
+"r5",
+"r14'"
+]
+],
+"alola.Rota13": [
+"NS",
+[
+"r12'",
+"r14'"
+]
+],
+"alola.Canion": [
+"EW",
+[
+"r24'",
+"r6"
+]
+],
+"alola.Rota15": [
+"NS",
+[
+"r16'",
+"r7'"
+]
+],
+"alola.Iki": [
+"N",
+[
+"vermilion"
+]
+],
+"alola.Hauoli": [
+"ES",
+[
+"cinnabar'"
+]
+],
+"alola.Heahea": [
+"NW",
+[
+"vermilion'"
+]
+],
+"alola.Paniola": [
+"NS",
+[
+"fuchsia'"
 ]
 ],
 "alola.Konikoni": [
@@ -70,36 +104,16 @@
 "celadon'"
 ]
 ],
-"alola.Rota12": [
-"NS",
-[
-"r15"
-]
-],
 "alola.Tapu": [
 "EN",
 [
-"three'"
-]
-],
-"alola.Rota17": [
-"EW",
-[
-"r5",
-"r14'"
+"cerulean'"
 ]
 ],
 "alola.Po": [
 "W",
 [
-"cerulean'"
-]
-],
-"alola.Rota13": [
-"NS",
-[
-"r12'",
-"r14'"
+"three'"
 ]
 ],
 "alola.Seafolk": [
@@ -108,24 +122,10 @@
 "saffron'"
 ]
 ],
-"alola.Canion": [
-"EW",
-[
-"r24'",
-"r6"
-]
-],
 "alola.Lanakila": [
 "NW",
 [
 "pewter'"
-]
-],
-"alola.Rota15": [
-"NS",
-[
-"r16'",
-"r7'"
 ]
 ],
 "alola.Liga": [

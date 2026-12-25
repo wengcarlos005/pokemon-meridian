@@ -2,8 +2,9 @@
 or not, without their buildings, and with other woods, grass and flowers."""
 import functools
 import numpy as np
-from original import source, borrow, ground
+from original import source, borrow
 from mapkit import Map, NP
+import ground as G
 from johto import JMap
 
 # name: original map, window (left, top, right, bottom; right and bottom out), what to remove: (left, top, right, bottom, what grows there)
@@ -17,7 +18,7 @@ PIECES = {
  'ruin': ('SIX_ISLAND_RUIN_VALLEY', (0, 0, 48, 40)), 'brink': ('TWO_ISLAND_CAPE_BRINK', (0, 0, 24, 40), (10, 13, 17, 17, '.')), 'meadow': ('FIVE_ISLAND_MEADOW', (0, 0, 24, 40), (8, 17, 15, 22, '.'), (0, 6, 2, 10, '.')), 'safe': ('SAFARI_ZONE_EAST', (0, 0, 54, 35), (39, 11, 44, 16, '.')),
  'berry': ('THREE_ISLAND_BERRY_FOREST', (0, 0, 57, 47)), 'r25': ('ROUTE25', (0, 0, 72, 20), (48, 1, 55, 5, '.')), 'canyon': ('SEVEN_ISLAND_SEVAULT_CANYON', (0, 0, 24, 58)), 'r2n': ('ROUTE2', (10, 0, 24, 44)),
 }
-TREE = set(range(20, 24)) | set(range(28, 32)) | set(range(36, 40)); LEFT = {20, 22, 28, 30, 36, 38}; TOP = set(range(28, 32)); MB_SWAP = {0x38: 0x39, 0x39: 0x38}
+TREE = set(range(20, 24)) | set(range(28, 32)) | set(range(36, 40)) | {250, 251}; LEFT = {20, 22, 28, 30, 36, 38, 250}; TOP = set(range(28, 32)) | {250, 251}; MB_SWAP = {0x38: 0x39, 0x39: 0x38}
 LEDGE = {0x3B: (0, 1), 0x38: (1, 0), 0x39: (-1, 0), 0x3A: (0, -1)}; WATER = {0x10, 0x11, 0x12, 0x13, 0x14, 0x15, 0x19, 0x1A, 0x1B, 0x50, 0x51, 0x52, 0x53}; HOLES = {0x60, 0x61, 0x62, 0x63, 0x64, 0x65, 0x66, 0x67, 0x69, 0x6A, 0x6B, 0x6C, 0x6D, 0x6E, 0x6F, 0x71}
 
 class Remix:
@@ -41,14 +42,17 @@ class Remix:
         r.shape_(); return r
     def reach(self, start): return set(walk(self, start))
     def behaviour(self):
-        out = np.zeros(self.n.shape, int)
-        for name in set(self.src.ravel()):
-            s = source(name)
-            for n in np.unique(self.n[self.src == name]): out[(self.src == name) & (self.n == n)] = int(s.sets[int(n) >= 640][3][int(n)-(int(n) >= 640)*640]) & 0x1FF
-        f = self.flip; a = out.copy(); out[(a == 0x38) & f] = 0x39; out[(a == 0x39) & f] = 0x38; out[self.new != ' '] = 0; out[self.new == ','] = 2; out[self.new == 's'] = 0x21; return out
+        out = np.zeros(self.n.shape, int); names, at = np.unique(self.src, return_inverse=True); at = at.reshape(self.n.shape)
+        for i, name in enumerate(names): m = at == i; out[m] = habits(str(name))[self.n[m]]
+        f = self.flip; a = out.copy(); out[(a == 0x38) & f] = 0x39; out[(a == 0x39) & f] = 0x38; out[self.new != ' '] = 0; out[self.new == ','] = 2; out[np.isin(self.new, ('s', 'z'))] = 0x21; out[self.new == 'w'] = 0x15; return out
     def chars(self):
         b = self.behaviour(); g = np.full(self.n.shape, '.'); g[self.col > 0] = '#'; g[np.isin(b, list(LEDGE))] = '^'; g[np.isin(b, list(WATER))] = 'w'; g[(b == 2) & (self.col == 0)] = ','; g[(b == 0x21) & (self.col == 0)] = 's'
         g[np.isin(self.n, list(TREE)) & (self.new == ' ') & (self.col > 0)] = 'T'; g[(self.n >= 104) & (self.n <= 125) & (self.new == ' ') & (self.col > 0)] = 'R'; m = self.new != ' '; g[m] = self.new[m]; return g
+
+@functools.lru_cache(None)
+def habits(name):
+    """The behaviour of every metatile that the map uses."""
+    s = source(name); a = [int(v) & 0x1FF for v in s.sets[0][3][:640]]; b = [int(v) & 0x1FF for v in s.sets[1][3]]; return np.array(a+[0]*(640-len(a))+b+[0]*(384-len(b)))
 
 def walk(R, start, g=None, beh=None, ignore=False):
     """Cells within reach, minding ledges and heights. ignore: ledges can be climbed (with their cost), for looking for a way."""
@@ -91,7 +95,7 @@ def lines(R, axis):
     """Per line across the axis: a code for each cell, whether it is hard to redraw (cliffs, water, fences, ledges) and its half of a tree."""
     key = R.n*2+R.flip+(np.array([ord(c) for c in R.new.ravel()]).reshape(R.new.shape)-32)*4096; g = R.chars(); hard = np.isin(g, ('R', 'w', '#', '^')); n, f = R.n, R.flip
     left = np.isin(n, list(LEFT)) ^ f; top = np.isin(n, list(TOP)); tree = g == 'T'; side, end = (np.where(tree, left+1, 0), np.where(tree, top+1, 0)) if not axis else (np.where(tree, top+1, 0), np.where(tree, left+1, 0))
-    return tuple(v.T if axis else v for v in (key, hard, side, end, np.isin(g, ('.', ',', 's', '^'))))
+    return tuple(v.T if axis else v for v in (key, hard, side, end, np.isin(g, list(G.OPEN+'^'))))
 def seams(A, B, axis, lo, hi):
     """Best places to pass from A to B: (difference, cells of A, first cell of B)."""
     if (A.h if axis else A.w) != (B.h if axis else B.w): return []
@@ -102,7 +106,7 @@ def seams(A, B, axis, lo, hi):
     size = I[:, None]+len(kb)-J[None]; cost = cost+999*((size < lo) | (size > hi) | (size % 2 > 0)); o = np.argsort(cost, None)[:40]; return [(int(cost.ravel()[k]), int(I[k//len(J)]), int(J[k % len(J)])) for k in o]
 def heal(R, at, axis):
     """Redraws woods, sand and grass on both sides of a seam."""
-    g = R.chars(); s = np.s_[:, max(at-3, 0):at+3] if axis else np.s_[max(at-3, 0):at+3]; m = np.isin(g[s], ('T', '.', ',', 's')) & (R.new[s] == ' ') & (R.n[s] < 640); R.new[s] = np.where(m, g[s], R.new[s]); return R
+    g = R.chars(); s = np.s_[:, max(at-3, 0):at+3] if axis else np.s_[max(at-3, 0):at+3]; c = G.classes(R)[s]; m = np.isin(g[s], ('T', '.', ',', 's')) & (R.new[s] == ' ') & (R.n[s] < 640); R.new[s] = np.where(m, np.where(np.isin(c, list(G.SETS)), c, g[s]), R.new[s]); return R
 
 class Route:
     """A finished route for regions.py: a Remix with its ports, and the grid that places people."""
@@ -205,7 +209,7 @@ def carve(R, side, g, beh, starts):
     for c in starts:
         if c not in far: far |= set(walk(R, c, g, beh))
     if not far:
-        free = [(x, y) for y in range(2, R.h-2) for x in range(2, R.w-2) if g[y, x] in '.,s']
+        free = [(x, y) for y in range(2, R.h-2) for x in range(2, R.w-2) if g[y, x] in G.OPEN]
         while free: 
             w = set(walk(R, free[len(free)//2], g, beh)); far = max(far, w, key=len); free = [c for c in free if c not in w]
             if len(far) > R.w*R.h/5: break
@@ -237,6 +241,7 @@ def close(R, sides, g, road=()):
     for s in 'NSWE':
         L = R.w if s in 'NS' else R.h; keep = set()
         if s in sides: v = R.port[s]; keep = set(range(v-1, v+3))
+        stub(R, s, keep, road)
         p = parity(R, s); 
         for v in range(p, L-1, 2):
             if {v, v+1} & keep: continue
@@ -247,8 +252,22 @@ def close(R, sides, g, road=()):
             if hit(thin): continue
             q = np.s_[max(v-2, 0):v+4]; shore = g[dict(N=(0, q), S=(-1, q), W=(q, 0), E=(q, -1))[s]]
             if (shore == 'w').any() and getattr(R, 'town', 0): R.col[line] = 1; R.el[line] = 0; continue
-            if np.isin(g[box], ('.', ',', 's', '^', '#')).all() and not hit(box): R.new[box] = 'T'; R.col[box] = 1; R.el[box] = 0
+            if np.isin(g[box], list(G.OPEN+'^#')).all() and not hit(box): R.new[box] = 'T'; R.col[box] = 1; R.el[box] = 0
             elif not (g[line] == 'H').any(): R.new[line] = 'B'; R.col[line] = 1; R.el[line] = 0
+
+def stub(R, s, keep, road):
+    """A road that leads to an edge without an exit goes no further than the last crossing."""
+    c = G.classes(R); at = lambda v, d: dict(N=(d, v), S=(R.h-1-d, v), W=(v, d), E=(v, R.w-1-d))[s]; L, D = (R.w, R.h) if s in 'NS' else (R.h, R.w); v = 0
+    while v < L:
+        if c[at(v, 0)] not in 'szdok': v += 1; continue
+        e = v
+        while e < L and c[at(e, 0)] in 'szdok': e += 1
+        built = any(0 <= i < L and R.new[at(i, 0)] == ' ' and R.n[at(i, 0)] >= NP for i in (v-1, e))
+        if not built and not set(range(v, e)) & keep and e-v <= 6:
+            for d in range(D//2):
+                if any(c[at(i, d)] not in 'szdok' for i in range(v, e)) or v and c[at(v-1, d)] in 'szdokw' or e < L and c[at(e, d)] in 'szdokw' or any(at(i, d)[::-1] in road for i in range(v, e)): break
+                for i in range(v, e): y, x = at(i, d); R.new[y, x] = '.'; R.col[y, x] = 0; R.el[y, x] = 3
+        v = e
 
 def change(R, rng, path, g):
     """Small changes away from the road: tufts of tall grass, flowers, a tree or two."""
@@ -273,48 +292,83 @@ def change(R, rng, path, g):
         if kind == 'T': R.col[s] = 1; R.el[s] = 0
         plain[s] = False
 
-SHORE = {n for n in range(268, 303)}
 def rows_(R):
-    g = np.where(np.isin(R.chars(), ('R', '#', '(', ')', 'H')), '.', R.chars()); g[(R.new == ' ') & np.isin(R.n, (268, 269, 270, 276, 278, 284, 285, 286, 293, 294, 301, 302)) & (R.col == 0)] = 's'; return [''.join(r) for r in g]
+    """What each cell is for those drawn anew beside it."""
+    g = R.chars(); c = G.classes(R); under = getattr(R, 'under', None)
+    if under is not None: g = np.where(g == 'H', under, g); c = np.where((c == ' ') & np.isin(under, list(G.SETS)+list(G.SAFFRON)), under, c)
+    g = np.where(np.isin(g, ('R', '#', '(', ')', 'H', '^')), '.', g); g[c != ' '] = c[c != ' ']; g[(c == ' ') & np.isin(g, ('s',))] = '.'; return [''.join(r) for r in g]
 
 class RMap(Map):
     """A Remix drawn in a tileset. Same interface as world.WMap."""
-    def __init__(self, ts, R, seed):
-        self.R = R; self.w, self.h = R.w, R.h; self.grid = R.chars(); self.port = R.port; self.walk = R.walk; self.road = {(x+a, y+b) for x, y in R.path for a in (0, 1) for b in (0, 1)}; self.build, self.doors, self.plan = [], {}, R; self.col, self.el = R.col.copy(), R.el.copy(); self.id = np.zeros_like(R.n); self.beh = R.behaviour(); self.ts = ts; self.seed = seed
-        self.rows = rows_(R); self.fill(ts, edge=True)
+    def __init__(self, ts, R, seed, exact=False):
+        """exact: with every colour of the original, for measuring; a finished map has to share its colours."""
+        self.exact = exact; self.R = R; self.w, self.h = R.w, R.h; self.grid = R.chars(); self.port = R.port; self.walk = R.walk; self.road = {(x+a, y+b) for x, y in R.path for a in (0, 1) for b in (0, 1)}; self.build, self.doors, self.plan = [], {}, R; self.col, self.el = R.col.copy(), R.el.copy(); self.id = np.zeros_like(R.n); self.beh = R.behaviour(); self.ts = ts; self.seed = seed
+        self.rows = rows_(R)
+        if not exact: self.fill(ts, edge=True)
     def refresh(self):
         R = self.R; self.grid = R.chars(); self.col, self.el = R.col.copy(), R.el.copy(); self.beh = R.behaviour(); self.rows = rows_(R)
     def fill(self, ts, edge=False):
         """edge: only what the neighbours see."""
-        m = Map.__new__(Map); m.ts, m.rows, m.w, m.h, m.rng = ts, self.rows, self.w, self.h, np.random.default_rng(self.seed); R = self.R; cache = {}
+        mix = getattr(self.R, 'mix', {}); tips = getattr(self.R, 'tip', None)
+        m = Map.__new__(Map); m.ts, m.rows, m.w, m.h, m.rng = ts, self.rows, self.w, self.h, np.random.default_rng(self.seed); m.cells = np.array([list(r) for r in self.rows]); R = self.R; m.part = getattr(R, 'part', {}); cache = {}; plain = frozenset() if self.exact else self.plain()
         for y in range(self.h):
             for x in range(self.w):
                 near = any((s == 'N' and y < 8 or s == 'S' and y >= self.h-8 or s == 'W' and x < 9 or s == 'E' and x >= self.w-9) for s in R.port)
                 if edge and not near: continue
+                if self.exact: near = False
                 c = R.new[y, x]
-                if c == ' ':
-                    k = R.src[y, x], int(R.n[y, x]), bool(R.flip[y, x]), bool(edge or near)
+                if (y, x) in mix:
+                    q, f = mix[y, x]; n = ts.add([ts.pmeta[i][k] for k, i in enumerate(q)]+[ts.pmeta[i][4+k] for k, i in enumerate(q)], {'sand': 0x21}.get(f, ts.pattr[q[3]]))
+                elif c == ' ':
+                    k = R.src[y, x], int(R.n[y, x]), bool(R.flip[y, x]), bool(edge or near) or bool(plain & hues(R.src[y, x], int(R.n[y, x])))
                     if k not in cache: cache[k] = copy_(ts, *k)
                     n = cache[k]
-                else: n = redraw(m, ts, x, y, c)
-                if c != 'T' and y+1 < self.h and R.new[y+1, x] == 'T':  # the tip of a new tree
-                    tip = ts.pmeta[14 if m.left(x, y+1) else 15][4:]; e, a = ts.entry(n); low = [v if t and v and ts.opaque(v) else b for b, v, t in zip(e[:4], e[4:], tip)]; n = ts.add(low+[t or v for t, v in zip(tip, e[4:])], a & ~0x60000000)
+                else: n = redraw(m, ts, x, y, self.rows[y][x] if c == 'H' else c, edge or near or bool(plain & hues('SAFFRON_CITY', 745)))
+                if tips is not None and tips[y, x] or tips is None and c != 'T' and y+1 < self.h and R.new[y+1, x] == 'T':  # the tip of a new tree
+                    tip = ts.pmeta[14 if (tips[y, x] == 1 if tips is not None else m.left(x, y+1)) else 15][4:]; e, a = ts.entry(n); low = [v if t and v and ts.opaque(v) else b for b, v, t in zip(e[:4], e[4:], tip)]; n = ts.add(low+[t or v for t, v in zip(tip, e[4:])], a & ~0x60000000)
                 self.id[y, x] = n
+    def plain(self):
+        """The extra palettes that the neighbours see too: what uses them is drawn with the shared colours in the whole map."""
+        R = self.R; out = set(); h, w = R.h, R.w
+        for s in R.port:
+            q = dict(N=np.s_[:8], S=np.s_[-8:], W=np.s_[:, :9], E=np.s_[:, -9:])[s]
+            for n, src, c in {(int(n), src, c) for n, src, c in zip(R.n[q].ravel(), R.src[q].ravel(), R.new[q].ravel())}:
+                if c == ' ' and n >= NP: out |= hues(src, n)
+                elif c in G.SAFFRON: out |= hues('SAFFRON_CITY', 745)
+        return out
     def finish(self, ts):
         self.ts = ts; self.fill(ts)
+        low = self.id.copy(); self.id[:] = -1
         for b in self.plan.build+[(*b, None) for b in self.plan.prop]: JMap.place(self, *b)
+        self.id = np.where(self.id < 0, low, self.id)
+    def ground(self, x, y):
+        """What the building with its door at x, y stands on, when it is not grass."""
+        c = getattr(self.R, 'under', np.full((1, 1), '.')); c = str(c[y-1, x]) if c.size > 1 else '.'
+        return () if c == '.' else (c, 277 if c == 'z' else copy_(self.ts, 'SAFFRON_CITY', dict(p=745, q=748)[c], False))
     def reach(self, start, water=False):
         g = np.where(self.col > 0, '#', np.where(self.grid == 'w', 'w', '.')); g[self.grid == '^'] = '^'; return set(walk(self.R, start, g, self.beh))
 
-def redraw(m, ts, x, y, c):
+def redraw(m, ts, x, y, c, edge=False):
     if c == 'T':
         left = m.left(x, y); low = (y-m.origin(x, y)) % 2; nb = m.at(x-1 if left else x+1, y) == 'T'
         if low: return ((20, 21) if nb else (22, 23))[not left] if m.at(x, y+1) == 'T' and y+1 < m.h else ((36, 37) if nb else (38, 39))[not left]
         return ((28, 29) if nb else (30, 31))[not left]
-    if c == '=': return 445 if m.at(x-1, y) != '=' else 447 if m.at(x+1, y) != '=' else 446
-    if c == 'o': return ts.add(m.blob(x, y, 'stone', {'grass': __import__('mapkit').STONE}), 0)
-    if c == 's': return ts.add(m.blob(x, y, 'sand', __import__('mapkit').SAND and {'grass': __import__('mapkit').SAND, 'water': __import__('mapkit').SAND}), 0x21)
+    if c == '=': return (445 if m.at(x, y-1) == 'w' else 453)+(0 if m.at(x-1, y) == 'w' else 2 if m.at(x+1, y) == 'w' else 1)
+    if c == 'w' and m.at(x, y-1) == '=': return 461 if m.at(x-1, y-1) == 'w' else 463 if m.at(x+1, y-1) == 'w' else 462
+    if c in G.SETS or c in G.SAFFRON:
+        q = [G.pick(c, k, i) for i, k in enumerate(m.part.get((y, x)) or G.quarters(m.cells, y, x, c))]
+        if c in G.SAFFRON: q = [copy_(ts, 'SAFFRON_CITY', n, False, edge) for n in q]
+        if len(set(q)) == 1: return q[0]
+        e = [ts.entry(n)[0] for n in q]; return ts.add([e[i][i] for i in range(4)]+[e[i][4+i] for i in range(4)], G.ATTR.get(c, 0))
+    if c == 'w': e = [ts.entry(n)[0] for n in [{(1, 1): (290, 292), (1, 0): (291, 291), (0, 1): (298, 300), (0, 0): (299, 299)}[int(i < 2 and m.at(x, y-1) not in 'w='), int(m.at(x+(-1, 1)[i % 2], y) not in 'w=')][i % 2] for i in range(4)]]; return ts.add([e[i][i] for i in range(4)]+[e[i][4+i] for i in range(4)], ts.pattr[299])
+    if c == '.' and y and m.at(x, y-1) == 'w': return 306 if m.at(x-1, y) == 'w' else 308 if m.at(x+1, y) == 'w' else 307
     return {',': 13, 'f': 4, 'B': 5, '(': 176, ')': 177}.get(c) or int(m.rng.choice([1, 1, 1, 8, 9, 17, 16]))
+
+@functools.lru_cache(None)
+def hues(name, n):
+    """The extra palettes a metatile uses."""
+    if n < NP: return frozenset()
+    s = source(name); return frozenset(tuple(map(tuple, s.palette(p))) for t, p, *_ in s.art(n)[0] if t.any() and p > 6)
 
 @functools.lru_cache(None)
 def shared_():
@@ -331,6 +385,7 @@ def recolour(t, pal):
 
 def copy_(ts, name, n, flip, edge=False):
     """edge: seen from the next map, so only the shared colours will do."""
+    if flip and n >= NP and n in mirrors(name): n, flip = mirrors(name)[n], False
     s = source(name); parts, attr = s.art(n)
     if n < NP:
         if not flip: return n
@@ -347,19 +402,33 @@ def copy_(ts, name, n, flip, edge=False):
     if flip: e = [v ^ 0x400 if v & 1023 else v for v in (e[1], e[0], e[3], e[2], e[5], e[4], e[7], e[6])]; b = attr & 0x1FF; attr = attr & ~0x1FF | MB_SWAP.get(b, b)
     return ts.add(e, attr)
 
+PAIRS = {n: m for a, b in ((14, 15), (11, 12), (18, 19), (214, 215), (180, 181), (266, 267), (28, 29), (30, 31), (250, 251), (36, 37), (38, 39), (20, 21), (22, 23), (104, 106), (112, 114), (120, 122), (178, 179), (123, 125), (131, 132), (133, 134), (141, 142), (176, 177),
+         (192, 193), (200, 201), (290, 292), (298, 300), (288, 289), (296, 297), (304, 305), (306, 308), (459, 460), (467, 468), (272, 273), (280, 281), (421, 423), (429, 431), (445, 447), (453, 455), (461, 463), (244, 245), (239, 238), (247, 246), (236, 237), (252, 253), (309, 310), (240, 241), (232, 233), (234, 235),
+         (242, 243), (248, 249), (317, 319), *[(v[i], v[i+2]) for v in G.SETS.values() for i in (0, 3, 6)], *[(v[i], v[i+1]) for v in G.SETS.values() for i in (9, 11)]) for n, m in ((a, b), (b, a))}
+PAIRS.update({n: n for n in (1, 8, 9, 16, 17, 2, 3, 4, 5, 10, 13, 113, 105, 121, 124, 135, 231, 230, 291, 299, 307, 446, 454, 462, 422, 430, 318, 441, 449, 457, 358, 366, 374, 212, 220, 228, 209, 217, 225, 190, 198, 206, 470, 277, 486)})
+
+OWN = dict(ROUTE12={n: n for n in (764, 765, 772, 773)}, ROUTE23={653: 654, 654: 653, 645: 646, 646: 645}, VERMILION_CITY={732: 734, 734: 732, 733: 733})  # planks; walls
+
+def pictures(name, ids):
+    s = source(name); P = np.zeros((len(ids), 16, 16, 3)); at = []
+    for j, n in enumerate(ids):
+        parts, attr = s.art(n); at.append(attr & 0x1FF)
+        for i, (t, p, f, _) in enumerate(parts):
+            t = t[:, ::-1] if f & 0x400 else t; t = t[::-1] if f & 0x800 else t; y, x = i % 4//2*8, i % 2*8; m = t > 0; P[j, y:y+8, x:x+8][m] = np.array(s.palette(p), float)[t][m]
+    q = P.mean(3).reshape(len(ids), 2, 8, 2, 8); return P.reshape(len(ids), 8, 2, 8, 2, 3).mean((2, 4)), np.array(at), np.stack([np.abs(np.diff(q, axis=2)).mean((2, 4)), np.abs(np.diff(q, axis=4)).mean((2, 4))], 3)
+
 @functools.lru_cache(None)
-def mirrors():
-    """Metatiles of the shared set that are another one's reflection, but for the grain of the grass and rock."""
-    s = source('PALLET_TOWN'); P = np.zeros((NP, 16, 16, 3)); at = np.array([int(v) & 0x1FF for v in s.sets[0][3][:NP]])
-    for n in range(NP):
-        for i, (t, p, _, _) in enumerate(s.art(n)[0]):
-            y, x = i % 4//2*8, i % 2*8
-            e = int(s.sets[0][2][n][i]); t = t[:, ::-1] if e & 0x400 else t; t = t[::-1] if e & 0x800 else t; c = np.array(s.palette(p) if p < 13 else s.palette(0), float)[t]; m = (t > 0) | (i < 4); P[n, y:y+8, x:x+8][m] = c[m]
-    Q = P.reshape(NP, 8, 2, 8, 2, 3).mean((2, 4)); F = Q[:, :, ::-1]; out = {}; best = {}
-    for n in range(NP):
-        want = MB_SWAP.get(at[n], at[n]); d = np.abs(Q-F[n]).mean((1, 2, 3))+1e6*(at != want); best[n] = int(d.argmin()), float(d.min())
-    for n, (m, d) in best.items():
-        if d < 26 and (best[m][0] == n or d < 6): out[n] = m
+def mirrors(name='PALLET_TOWN'):
+    """Metatiles that are another one's reflection, but for the grain of the grass and rock: the light and the waves stay as they
+    are when a map is turned round."""
+    second = name != 'PALLET_TOWN'; ids = list(range(NP))
+    if second: ids = sorted({int(n) for n in np.unique(source(name).id) if n >= NP})
+    if not ids: return {}
+    Q, at, T = pictures(name, ids); F = Q[:, :, ::-1]; best = {}
+    for j in range(len(ids)):
+        want = MB_SWAP.get(at[j], at[j]); d = np.abs(Q-F[j]).mean((1, 2, 3))+np.abs(T-T[j][:, ::-1]).mean((1, 2, 3))+1e6*(at != want); d[j] -= 1; best[j] = int(d.argmin()), float(d.min())
+    out = {ids[j]: ids[m] for j, (m, d) in best.items() if d < (34 if second else 26) and (best[m][0] == j or d < 6)}
+    out.update(PAIRS if not second else OWN.get(name, {}))
     return out
 
 # ---------------------------------------------------------------- choosing

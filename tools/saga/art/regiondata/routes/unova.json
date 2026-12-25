@@ -1,10 +1,4 @@
 {
-"unova.Nuvema": [
-"N",
-[
-"vermilion'"
-]
-],
 "unova.Rota1": [
 "NS",
 [
@@ -12,23 +6,11 @@
 "r2s'"
 ]
 ],
-"unova.Striaton": [
-"SW",
-[
-"lavender"
-]
-],
 "unova.Rota3": [
 "EW",
 [
 "r8",
 "r16"
-]
-],
-"unova.Nacrene": [
-"EW",
-[
-"pewter'"
 ]
 ],
 "unova.PonteFlecha": [
@@ -44,23 +26,11 @@
 "kindle"
 ]
 ],
-"unova.Nimbasa": [
-"NSW",
-[
-"celadon'"
-]
-],
 "unova.Rota5": [
 "EW",
 [
 "r7'",
 "r18"
-]
-],
-"unova.Driftveil": [
-"EN",
-[
-"fuchsia"
 ]
 ],
 "unova.Rota6": [
@@ -83,29 +53,11 @@
 "r2s"
 ]
 ],
-"unova.Undella": [
-"W",
-[
-"cinnabar"
-]
-],
 "unova.Rota10": [
 "NS",
 [
 "r5'",
 "r24'"
-]
-],
-"unova.Mistralton": [
-"NS",
-[
-"cerulean"
-]
-],
-"unova.Icirrus": [
-"ES",
-[
-"pewter"
 ]
 ],
 "unova.Rota8": [
@@ -115,16 +67,29 @@
 "r8"
 ]
 ],
-"unova.Opelucid": [
-"ENSW",
+"unova.Rota7": [
+"NS",
 [
-"saffron'"
+"r6",
+"r24'"
 ]
 ],
-"unova.Liga": [
-"S",
+"unova.Nuvema": [
+"N",
 [
-"pewter'"
+"vermilion'"
+]
+],
+"unova.Striaton": [
+"SW",
+[
+"lavender"
+]
+],
+"unova.Nacrene": [
+"EW",
+[
+"viridian'"
 ]
 ],
 "unova.Castelia": [
@@ -133,11 +98,46 @@
 "saffron"
 ]
 ],
-"unova.Rota7": [
+"unova.Nimbasa": [
+"NSW",
+[
+"celadon'"
+]
+],
+"unova.Driftveil": [
+"EN",
+[
+"fuchsia"
+]
+],
+"unova.Mistralton": [
 "NS",
 [
-"r6",
-"r24'"
+"three'"
+]
+],
+"unova.Icirrus": [
+"ES",
+[
+"pewter"
+]
+],
+"unova.Opelucid": [
+"ENSW",
+[
+"cerulean"
+]
+],
+"unova.Undella": [
+"W",
+[
+"cinnabar"
+]
+],
+"unova.Liga": [
+"S",
+[
+"viridian'"
 ]
 ]
 }

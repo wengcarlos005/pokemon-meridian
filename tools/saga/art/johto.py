@@ -22,9 +22,11 @@ def read(path):
 
 CLIFF_PAL = 1  # the shared palette that draws the cliffs
 
-def stock(ts, kind):
-    if kind not in ts.stock: ts.stock[kind] = building(ts, kind)
-    return ts.stock[kind]
+def stock(ts, kind, ground=None, low=1):
+    """ground, low: the kind of ground it stands on when that is not grass, and its metatile."""
+    key = f'{kind}@{ground}' if ground else kind
+    if key not in ts.stock: ts.stock[key] = building(ts, kind, low)
+    return ts.stock[key]
 
 class JMap(Map):
     def __init__(self, ts, spec, seed):
@@ -63,9 +65,11 @@ class JMap(Map):
 
     def place(self, kind, x, y, dest):
         """Puts a building with its door in column x; y is the first row below it."""
-        ids, col, el, _ = stock(self.ts, kind); dx, dy = BUILDINGS[kind][:2]; h, w = ids.shape; s = np.s_[y-h:y, x-(dx or 0):x-(dx or 0)+w]
+        ids, col, el, _ = stock(self.ts, kind, *self.ground(x, y)); dx, dy = BUILDINGS[kind][:2]; h, w = ids.shape; s = np.s_[y-h:y, x-(dx or 0):x-(dx or 0)+w]
         self.id[s], self.col[s], self.el[s] = ids, col, el
         if dest is not None: self.doors[dest] = (x, y-h+dy)
+
+    def ground(self, x, y): return ()
 
     def paint_rocks(self):
         for y, x in zip(*np.nonzero(self.rocks)):
@@ -143,11 +147,8 @@ emit_redraw = []
 def edge(m, s): return m.id[dict(N=np.s_[:7], S=np.s_[-7:], W=np.s_[:, :8], E=np.s_[:, -8:])[s]]
 
 def dress(m, seed, spots):
-    """Flowers, tufts, pebbles... and the shadow of the houses. spots: cells to leave plain."""
-    rows = np.array([list(r) for r in m.rows]); tree = rows == 'T'; below = np.zeros_like(tree); below[:-1] = tree[1:]; land = m.id.copy(); house = np.isin(m.id, [n for k in m.ts.stock.values() for n in np.unique(k[0]) if n not in texture.PLAIN]) & (rows == '.') & (m.col == 1)
-    for y in range(m.h):
-        for x in range(1, m.w):
-            if house[y, x-1] and not house[y, x] and m.col[y, x] == 0 and int(m.id[y, x]) in texture.PLAIN: land[y, x] = texture.SHADOW[0 if not y or not house[y-1, x-1] else 1]
+    """Flowers, tufts, pebbles... spots: cells to leave plain."""
+    rows = np.array([list(r) for r in m.rows]); tree = rows == 'T'; below = np.zeros_like(tree); below[:-1] = tree[1:]; land = m.id.copy()
     free = (m.col == 0) | (rows == 'w'); m.id = np.where(free & ~below, texture.scatter(land, seed, tree, rows == 'w', spots), m.id)
 
 def share(maps):

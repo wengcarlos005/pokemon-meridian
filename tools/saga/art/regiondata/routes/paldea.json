@@ -1,21 +1,9 @@
 {
-"paldea.Poco": [
-"N",
-[
-"vermilion"
-]
-],
 "paldea.Sul1": [
 "NS",
 [
 "r7",
 "r16'"
-]
-],
-"paldea.Levincia": [
-"S",
-[
-"vermilion'"
 ]
 ],
 "paldea.Oeste1": [
@@ -25,22 +13,10 @@
 "r8'"
 ]
 ],
-"paldea.Cascarrafa": [
-"ESW",
-[
-"celadon"
-]
-],
 "paldea.Oeste2": [
 "EW",
 [
 "r9"
-]
-],
-"paldea.Mesagoza": [
-"ENSW",
-[
-"saffron"
 ]
 ],
 "paldea.Sul2": [
@@ -50,23 +26,11 @@
 "r1"
 ]
 ],
-"paldea.Cortondo": [
-"ENS",
-[
-"fuchsia"
-]
-],
 "paldea.Sul3": [
 "EW",
 [
 "r23a",
 "r7'"
-]
-],
-"paldea.Artazon": [
-"NW",
-[
-"cerulean'"
 ]
 ],
 "paldea.Leste1": [
@@ -76,23 +40,11 @@
 "r23b'"
 ]
 ],
-"paldea.Porto": [
-"E",
-[
-"cinnabar'"
-]
-],
 "paldea.Oeste3": [
 "EW",
 [
 "r7",
 "r11'"
-]
-],
-"paldea.Medali": [
-"NW",
-[
-"three'"
 ]
 ],
 "paldea.Glaseado": [
@@ -102,12 +54,6 @@
 "r2s'"
 ]
 ],
-"paldea.Montenevera": [
-"S",
-[
-"lavender"
-]
-],
 "paldea.Sul6": [
 "NS",
 [
@@ -115,17 +61,71 @@
 "r24"
 ]
 ],
-"paldea.Alfornada": [
-"N",
-[
-"lavender'"
-]
-],
 "paldea.Cratera": [
 "NS",
 [
 "r2s",
 "r24'"
+]
+],
+"paldea.Poco": [
+"N",
+[
+"vermilion"
+]
+],
+"paldea.Mesagoza": [
+"ENSW",
+[
+"saffron"
+]
+],
+"paldea.Cortondo": [
+"ENS",
+[
+"fuchsia"
+]
+],
+"paldea.Artazon": [
+"NW",
+[
+"cerulean'"
+]
+],
+"paldea.Levincia": [
+"S",
+[
+"vermilion'"
+]
+],
+"paldea.Cascarrafa": [
+"ESW",
+[
+"celadon"
+]
+],
+"paldea.Porto": [
+"E",
+[
+"cinnabar'"
+]
+],
+"paldea.Medali": [
+"NW",
+[
+"viridian"
+]
+],
+"paldea.Montenevera": [
+"S",
+[
+"lavender"
+]
+],
+"paldea.Alfornada": [
+"N",
+[
+"viridian'"
 ]
 ],
 "paldea.Liga": [

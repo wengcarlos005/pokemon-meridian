@@ -134,10 +134,10 @@ def pooled(kind):
         for key in keys: out[key] = new, np.array([0]+[new.index(c, 1) if i in use[key][1] else 0 for i, c in enumerate(use[key][0]) if i])
     return out
 
-def borrow(ts, src, n, scenery, pools, bare=False):
-    """The same metatile in tileset `ts` standing on grass, copying the pixels and colours it needs."""
-    parts, attr = src.art(n); out = []; grass = ts.entry(1)[0]; cut = [t.any() and num in scenery for t, _, _, num in parts]
-    if n in (2, 3) or not any(t.any() and not c for (t, *_), c in zip(parts, cut)): return 1
+def borrow(ts, src, n, scenery, pools, bare=False, low=1):
+    """The same metatile in tileset `ts` standing on grass (or on metatile `low`), copying the pixels and colours it needs."""
+    parts, attr = src.art(n); out = []; grass = ts.entry(low)[0]; cut = [t.any() and num in scenery for t, _, _, num in parts]
+    if n in (2, 3) or not any(t.any() and not c for (t, *_), c in zip(parts, cut)): return low
     if bare: cut[:4] = [True]*4
     if not any(cut) and src.frlg and n < NP: return n
     for k, (t, p, flip, number) in enumerate(parts):
@@ -149,14 +149,14 @@ def borrow(ts, src, n, scenery, pools, bare=False):
         out.append((number | flip if src.frlg and number < NP else ts.tile(t) ^ flip) | pal << 12)
     return ts.add(out, attr)
 
-def building(ts, kind):
+def building(ts, kind, low=1):
     """Metatile ids, collision and elevation of a building, and the original of its door."""
     dx, dy, *parts = BUILDINGS[kind]; ids, col, el = [], [], []
     for layout, l, t, r, b in parts:
         s = source(layout)
         for y in range(t, b+1):
-            ids.append([borrow(ts, s, int(n), ground(layout), pooled(kind), kind == 'lighthouse') for n in s.id[y, l:r+1]]); col.append(s.col[y, l:r+1]); el.append(s.el[y, l:r+1])
-    ids, col, el = np.array(ids), np.array(col), np.array(el); door = None; col[ids == 1], el[ids == 1] = 0, 3
+            ids.append([borrow(ts, s, int(n), ground(layout), pooled(kind), kind == 'lighthouse', low) for n in s.id[y, l:r+1]]); col.append(s.col[y, l:r+1]); el.append(s.el[y, l:r+1])
+    ids, col, el = np.array(ids), np.array(col), np.array(el); door = None; col[ids == low], el[ids == low] = 0, 3
     if dx is not None:
         layout, l, t, r, b = parts[-1]; s = source(layout); door = s, int(s.id[b-(len(ids)-1-dy), l+dx]); col[dy, dx] = 0
         for y in range(len(ids)):

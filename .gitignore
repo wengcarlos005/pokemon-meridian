@@ -79,3 +79,4 @@ src/data/trainers_saga.h
 *.sav.tmp
 /build*.log
 /tools/saga/web/core/
+/tools/saga/.cache/

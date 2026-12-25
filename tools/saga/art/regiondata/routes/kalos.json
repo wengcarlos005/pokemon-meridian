@@ -1,21 +1,9 @@
 {
-"kalos.Santalune": [
-"NS",
-[
-"fuchsia"
-]
-],
 "kalos.Rota4": [
 "NS",
 [
 "r16'",
 "r8"
-]
-],
-"kalos.Cyllage": [
-"EN",
-[
-"vermilion"
 ]
 ],
 "kalos.Rota11": [
@@ -39,23 +27,11 @@
 "r24"
 ]
 ],
-"kalos.Couriway": [
-"EN",
-[
-"pewter'"
-]
-],
 "kalos.Rota19": [
 "EW",
 [
 "r18'",
 "r16"
-]
-],
-"kalos.Snowbelle": [
-"NW",
-[
-"pewter"
 ]
 ],
 "kalos.Rota21": [
@@ -65,29 +41,11 @@
 "r24"
 ]
 ],
-"kalos.Liga": [
-"S",
-[
-"lavender'"
-]
-],
-"kalos.Aquacorde": [
-"N",
-[
-"vermilion'"
-]
-],
 "kalos.Rota3": [
 "NS",
 [
 "r8",
 "r11"
-]
-],
-"kalos.Lumiose": [
-"ENSW",
-[
-"saffron"
 ]
 ],
 "kalos.Rota5": [
@@ -97,23 +55,11 @@
 "r8"
 ]
 ],
-"kalos.Coumarine": [
-"EW",
-[
-"cerulean'"
-]
-],
 "kalos.Rota13": [
 "EW",
 [
 "r8'",
 "r4'"
-]
-],
-"kalos.Laverre": [
-"SW",
-[
-"three"
 ]
 ],
 "kalos.Rota14": [
@@ -123,10 +69,35 @@
 "r6'"
 ]
 ],
-"kalos.Anistar": [
-"SW",
+"kalos.Rota12": [
+"EW",
 [
-"celadon"
+"r14'",
+"r12'"
+]
+],
+"kalos.Aquacorde": [
+"N",
+[
+"vermilion'"
+]
+],
+"kalos.Santalune": [
+"NS",
+[
+"fuchsia"
+]
+],
+"kalos.Lumiose": [
+"ENSW",
+[
+"saffron"
+]
+],
+"kalos.Cyllage": [
+"EN",
+[
+"vermilion"
 ]
 ],
 "kalos.Shalour": [
@@ -135,11 +106,40 @@
 "cinnabar'"
 ]
 ],
-"kalos.Rota12": [
+"kalos.Coumarine": [
 "EW",
 [
-"r14'",
-"r12'"
+"cerulean'"
+]
+],
+"kalos.Laverre": [
+"SW",
+[
+"celadon"
+]
+],
+"kalos.Anistar": [
+"SW",
+[
+"viridian"
+]
+],
+"kalos.Couriway": [
+"EN",
+[
+"lavender'"
+]
+],
+"kalos.Snowbelle": [
+"NW",
+[
+"pewter"
+]
+],
+"kalos.Liga": [
+"S",
+[
+"lavender'"
 ]
 ]
 }

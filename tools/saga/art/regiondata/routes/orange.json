@@ -1,32 +1,14 @@
 {
-"orange.Valencia": [
-"E",
-[
-"vermilion'"
-]
-],
 "orange.Coral": [
 "EW",
 [
 "bond"
 ]
 ],
-"orange.Mikan": [
-"NW",
-[
-"vermilion"
-]
-],
 "orange.Tangelo": [
 "NS",
 [
 "forest'"
-]
-],
-"orange.Navel": [
-"ES",
-[
-"celadon'"
 ]
 ],
 "orange.Mandarin": [
@@ -36,22 +18,10 @@
 "r12'"
 ]
 ],
-"orange.Trovita": [
-"SW",
-[
-"fuchsia"
-]
-],
 "orange.Sunburst": [
 "NS",
 [
 "r18'"
-]
-],
-"orange.Kumquat": [
-"NW",
-[
-"cerulean'"
 ]
 ],
 "orange.Pinkan": [
@@ -60,10 +30,40 @@
 "r11"
 ]
 ],
+"orange.Valencia": [
+"E",
+[
+"cinnabar'"
+]
+],
+"orange.Mikan": [
+"NW",
+[
+"vermilion"
+]
+],
+"orange.Navel": [
+"ES",
+[
+"cinnabar'"
+]
+],
+"orange.Trovita": [
+"SW",
+[
+"vermilion'"
+]
+],
+"orange.Kumquat": [
+"NW",
+[
+"pewter"
+]
+],
 "orange.Pomelo": [
 "E",
 [
-"seven"
+"viridian"
 ]
 ]
 }
