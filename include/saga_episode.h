@@ -30,6 +30,7 @@ enum SagaSaveStatus
 
 bool32 SagaEpisode_AreMapsOutdated(void);
 void SagaEpisode_UpdateSavedPlaces(void);
+void SagaEpisode_SplitStarters(void);
 void SagaEpisode_StampSave(u32 episode);
 u32 SagaEpisode_CountAllBadges(u32 episode);
 bool32 SagaEpisode_IsFinished(u32 episode);

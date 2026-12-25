@@ -441,8 +441,21 @@ static void CrashScreen(enum Mode mode, const void *return1, const void *return0
         Free(backup);
 }
 
+#if IS_SAGA
+// The game can go on after a failed assertf, so a player is never stopped by one: it is only written
+// to the emulator's log. The test harness (tools/saga) turns the screen on to catch them.
+EWRAM_DATA bool8 gSagaStopOnAssert = FALSE;
+#endif
+
 void AssertfCrashScreen(const void *return1, const char *fmt, ...)
 {
+#if IS_SAGA
+    if (!gSagaStopOnAssert)
+    {
+        DebugPrintfLevel(MGBA_LOG_ERROR, "assertf %p %s", return1, fmt);
+        return;
+    }
+#endif
     va_list va;
     va_start(va, fmt);
     CrashScreen(MODE_ASSERTF, return1, __builtin_return_address(0), fmt, va);

@@ -48,10 +48,7 @@ EventScript_NoDoubleTrainerBattle::
 	gotopostbattlescript
 
 EventScript_DoNoIntroTrainerBattle::
-	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-	applymovement VAR_LAST_TALKED, Movement_RevealTrainer
-	waitmovement 0
-	clearflag FLAG_SAFE_FOLLOWER_MOVEMENT
+	call EventScript_RevealTrainer
 	special PlayTrainerEncounterMusic
 	dotrainerbattle
 	gotopostbattlescript
@@ -98,10 +95,7 @@ EventScript_NotEnoughMonsForDoubleRematchBattle::
 
 EventScript_RevealTrainer::
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-	applymovement VAR_LAST_TALKED, Movement_RevealTrainer
-	waitmovement 0
-	clearflag FLAG_SAFE_FOLLOWER_MOVEMENT
-	return
+	goto EventSnippet_RevealTrainer
 
 Movement_RevealTrainer:
 	reveal_trainer
@@ -149,8 +143,10 @@ EventSnippet_TrainerApproach::
 	return
 
 EventSnippet_RevealTrainer::
+	goto_if_eq VAR_LAST_TALKED, LOCALID_NONE, EventSnippet_RevealTrainer_End @ SAGA: the battle began on a floor trigger
 	applymovement VAR_LAST_TALKED, Movement_RevealTrainer
 	waitmovement 0
+EventSnippet_RevealTrainer_End::
 	clearflag FLAG_SAFE_FOLLOWER_MOVEMENT
 	return
 

@@ -354,3 +354,35 @@ TEST("Saga: Pokemon left at a Day Care travel in the boxes")
     gSaveBlock1Ptr->route5DayCareMon = (struct DaycareMon){};
     memset(&gSaveBlock1Ptr->daycare, 0, sizeof(gSaveBlock1Ptr->daycare));
 }
+
+// Three vars and flags of Hoenn were left at 0, which reads and writes outside the save.
+TEST("Saga: every var and flag that the scripts use exists")
+{
+    EXPECT_NE(VAR_ASH_GATHER_COUNT, 0);
+    EXPECT_NE(VAR_CRUISE_STEP_COUNT, 0);
+    EXPECT_NE(FLAG_SYS_TV_START, 0);
+    EXPECT(GetVarPointer(VAR_SAGA_HOENN_STARTER_MON) != NULL);
+}
+
+TEST("Saga: Birch's gift does not change the team of Kanto's rival")
+{
+    FlagClear(FLAG_SAGA_HOENN_STARTER_KEPT);
+    VarSet(VAR_SAGA_HOENN_STARTER_MON, 0);
+    VarSet(VAR_STARTER_MON, 2);
+
+    // A save that has not met Birch has nothing to split
+    FlagClear(FLAG_RESCUED_BIRCH);
+    SagaEpisode_SplitStarters();
+    EXPECT(!FlagGet(FLAG_SAGA_HOENN_STARTER_KEPT));
+
+    // One from version 2 that has: both regions used the same var
+    FlagSet(FLAG_RESCUED_BIRCH);
+    SagaEpisode_SplitStarters();
+    EXPECT_EQ(VarGet(VAR_SAGA_HOENN_STARTER_MON), 2);
+
+    // Afterwards they never touch each other
+    VarSet(VAR_STARTER_MON, 1);
+    SagaEpisode_SplitStarters();
+    EXPECT_EQ(VarGet(VAR_SAGA_HOENN_STARTER_MON), 2);
+    EXPECT_EQ(VarGet(VAR_STARTER_MON), 1);
+}

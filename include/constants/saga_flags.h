@@ -67,4 +67,5 @@
 #define FLAG_SAGA_JOHTO_BEAT_KAREN                  (SAGA_STORY_FLAGS_START + 0x51)
 #define FLAG_SAGA_JOHTO_BEAT_LANCE                  (SAGA_STORY_FLAGS_START + 0x52)
 // Johto end
+#define FLAG_SAGA_HOENN_STARTER_KEPT                (SAGA_STORY_FLAGS_START + 0x53) // VAR_SAGA_HOENN_STARTER_MON is valid
 #define SAGA_FLAGS_COUNT                    0x100 // keep a multiple of 8

@@ -350,7 +350,7 @@ static const struct SpriteTemplate sSpriteTemplate_StarterCircle =
 // .text
 u16 GetStarterPokemon(u16 chosenStarterId)
 {
-    if (chosenStarterId > STARTER_MON_COUNT)
+    if (chosenStarterId >= STARTER_MON_COUNT)
         chosenStarterId = 0;
 #if IS_SAGA
     if (GetCurrentRegion() == REGION_HOENN)
@@ -361,6 +361,19 @@ u16 GetStarterPokemon(u16 chosenStarterId)
 #endif
     return sStarterMon[chosenStarterId];
 }
+
+#if IS_SAGA
+// The Pokemon that Oak or Birch gave to the player, by the region the player is in.
+u16 GetChosenStarterPokemon(void)
+{
+    // In the order of VAR_STARTER_MON, which is not that of the bag on Route 101
+    static const u16 sKantoStarters[STARTER_MON_COUNT] = {SPECIES_BULBASAUR, SPECIES_SQUIRTLE, SPECIES_CHARMANDER};
+
+    if (GetCurrentRegion() == REGION_HOENN)
+        return GetStarterPokemon(VarGet(VAR_SAGA_HOENN_STARTER_MON));
+    return sKantoStarters[min(VarGet(VAR_STARTER_MON), STARTER_MON_COUNT - 1)];
+}
+#endif
 
 static void VblankCB_StarterChoose(void)
 {

@@ -1013,7 +1013,8 @@ static void CB2_GiveStarter(void)
 {
     u16 starterMon;
 
-    *GetVarPointer(VAR_STARTER_MON) = gSpecialVar_Result;
+    *GetVarPointer(VAR_SAGA_HOENN_STARTER_MON) = gSpecialVar_Result;
+    FlagSet(FLAG_SAGA_HOENN_STARTER_KEPT);
     starterMon = GetStarterPokemon(gSpecialVar_Result);
     ScriptGiveMon(starterMon, ScaleWildLevel(5), ITEM_NONE);
     ResetTasks();

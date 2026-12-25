@@ -2159,6 +2159,7 @@ void CB2_ContinueSavedGame(void)
         return;
     }
     SagaEpisode_UpdateSavedPlaces();
+    SagaEpisode_SplitStarters();
 #endif
 
     LoadSaveblockMapHeader();

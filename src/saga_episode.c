@@ -184,6 +184,15 @@ void SagaEpisode_UpdateSavedPlaces(void)
     SetContinueGameWarpStatus();
 }
 
+// Until version 3 both regions wrote their starter to the same var. Called on CONTINUE.
+void SagaEpisode_SplitStarters(void)
+{
+    if (FlagGet(FLAG_SAGA_HOENN_STARTER_KEPT) || !FlagGet(FLAG_RESCUED_BIRCH))
+        return;
+    VarSet(VAR_SAGA_HOENN_STARTER_MON, VarGet(VAR_STARTER_MON));
+    FlagSet(FLAG_SAGA_HOENN_STARTER_KEPT);
+}
+
 // Every episode opens aboard the S.S. Meridian. Nothing is written until the player saves.
 void SagaEpisode_StartTransferredGame(void)
 {

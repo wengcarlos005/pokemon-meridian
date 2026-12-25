@@ -55,9 +55,15 @@ Gera `pokesaga.gba`. Dependências em `docs/INSTALL.md`. Mapas abrem no [Porymap
 | Tabela de lendários em dia | `python3 tools/saga/gen_influences.py --check` |
 | Curvas em dia | `python3 tools/saga/gen_exp_tables.py --check` |
 | Jogar por roteiro, sem tela | `tools/saga/run.sh PASTA < roteiro` |
+| Ler todos os ramos dos scripts (variável, flag ou personagem que não existe) | `python3 tools/saga/check_scripts.py` |
+| Rodar os scripts de todos os mapas no emulador | `gcc -O2 -o sweep tools/saga/sweep.c -lmgba` e `arm-none-eabi-nm pokesaga.elf > sym.txt`, depois `./sweep pokesaga.gba sym.txt 4` |
 | Ver um mapa em texto | `python3 tools/saga/mapinfo.py Route3_Frlg` |
 
 A suíte completa (`make check`) leva cerca de 15 minutos. Cinco testes estão marcados como falha conhecida: comparam o save e o Pokémon com o formato original, que mudou de propósito. Por isso **saves de outras ROMs não são compatíveis**.
+
+No relatório da varredura, `CRASH` é erro. `STUCK` é um script que não terminou no tempo dado: pode ser só uma cena longa ou um menu (aumente com `SWEEP_MAX=9000`). `MISSING` e `ABSENT` são personagens fora de cena naquele momento da história.
+
+As falhas recuperáveis da engine (`assertf`) não param o jogo do jogador: vão para o log do emulador. A tela azul só aparece com `gSagaStopOnAssert` ligado, como a varredura faz.
 
 `data/scripts/saga_test.inc` contém atalhos para o teste por roteiro. Eles somem em `make release`.
 

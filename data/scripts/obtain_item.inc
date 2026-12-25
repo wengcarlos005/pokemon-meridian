@@ -239,7 +239,9 @@ EventScript_NoRoomForHiddenItem::
 	end
 
 EventScript_RestorePrevTextColor::
+	.if VAR_TEXT_COLOR != 0 @ SAGA: 0 means that the engine has no such var, and copyvar stops the game on it
 	copyvar VAR_TEXT_COLOR, VAR_PREV_TEXT_COLOR
+	.endif
 	return
 
 Std_PutItemAway::

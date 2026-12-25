@@ -22,7 +22,8 @@ OUT = C / "saga_hoenn_bank.h"
 DEF = re.compile(r"^#define[ \t]+((?:FLAG|VAR|TRAINER)_\w+)[ \t]+(.+?)[ \t]*(?://.*)?$", re.M)
 # Shared engine infrastructure: must stay in the common area.
 SKIP = re.compile(r"_(?:START|END|COUNT)$|UNUSED|^FLAG_TEMP_|^VAR_TEMP_|^VAR_OBJ_GFX|^FLAG_MYSTERY_GIFT|^FLAG_WONDER")
-KEEP = {"TRAINER_REGISTERED_FLAGS_START"}
+# Real flags and vars whose names only look like range markers.
+KEEP = {"TRAINER_REGISTERED_FLAGS_START", "FLAG_SYS_TV_START", "VAR_ASH_GATHER_COUNT", "VAR_CRUISE_STEP_COUNT"}
 
 
 def names(text, prefix):
