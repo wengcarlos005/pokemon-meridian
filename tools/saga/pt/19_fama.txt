@@ -1,0 +1,334 @@
+gFameCheckerFlavorText_ProfOak0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LABORATÓRIO DE PESQUISA POKéMON DO OAK
+gFameCheckerFlavorText_ProfOak1: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Fazer um guia completo de todos os POKéMON do mundo… / Esse era o meu sonho!
+gFameCheckerFlavorText_ProfOak2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O PROF. OAK pode não parecer grande coisa, mas é a maior autoridade em POKéMON. / Muitos TREINADORES têm enorme respeito por ele.
+gFameCheckerFlavorText_ProfOak3: {COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o PROF. OAK mora com os netos, DAISY e {RIVAL}.
+gFameCheckerFlavorText_ProfOak4: {COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ouvi dizer que o OAK se interessa muito por você, criança. / Aquele velhote já foi durão e bonitão. / Mas isso faz décadas. Hoje é uma sombra do que era.
+gFameCheckerFlavorText_ProfOak5: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O PROF. OAK vai ter o próprio programa de rádio em breve. / O programa vai se chamar SEMINÁRIO POKéMON DO PROF. OAK.
+gFameCheckerFlavorText_Daisy0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Se mostrar seu POKéMON à DAISY, ela sabe dizer o quanto ele gosta de você. / Às vezes, ela até escova um POKéMON para você.
+gFameCheckerFlavorText_Daisy1: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Mas a pessoa de quem os POKéMON mais gostam é a DAISY, eu acho.
+gFameCheckerFlavorText_Daisy2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ela escovava os POKéMON com carinho… Era um anjinho. / O nome daquela menina… Acho que era DAISY.
+gFameCheckerFlavorText_Daisy3: {COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que o PROF. OAK mora com os netos, DAISY e {RIVAL}.
+gFameCheckerFlavorText_Daisy4: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Uma moça de PALLET TOWN, a DAISY, toma CHÁ todos os dias. / Ela vai à LOJA DE DEPARTAMENTOS de CELADON para comprar CHÁ.
+gFameCheckerFlavorText_Daisy5: {COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí… / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A Grande Campeã do CONCURSO POKéMON da Primavera é DAISY OAK, de PALLET TOWN!
+gFameCheckerFlavorText_Brock0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LÍDER do GINÁSIO de PEWTER CITY: BROCK, o TREINADOR Firme como Rocha!
+gFameCheckerFlavorText_Brock1: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Minha vontade dura como pedra se vê até nos meus POKéMON. / Todos são duros como rocha e têm garra de verdade. / Isso mesmo: meus POKéMON são todos do tipo PEDRA!
+gFameCheckerFlavorText_Brock2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Não há muitos TREINADORES sérios por aqui. / São todos como os CAÇADORES DE INSETOS, sabe, só por passatempo. / Mas o BROCK, do GINÁSIO de PEWTER, não é assim, nem um pouco.
+gFameCheckerFlavorText_Brock3: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O BROCK é demais. Não é só durão. As pessoas gostam dele e o respeitam. / Quero ser LÍDER DE GINÁSIO como ele.
+gFameCheckerFlavorText_Brock4: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Oi, estou escavando fósseis aqui embaixo do MT. MOON. / Às vezes, o BROCK, do GINÁSIO de PEWTER, me dá uma mão.
+gFameCheckerFlavorText_Brock5: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}BROCK raramente ri, mas dizem que, quando começa, não consegue parar.
+gFameCheckerFlavorText_Misty0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LÍDER do GINÁSIO de CERULEAN CITY: MISTY, a Sereia Moleca!
+gFameCheckerFlavorText_Misty1: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Minha regra é o ataque total com POKéMON do tipo ÁGUA!
+gFameCheckerFlavorText_Misty2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A MISTY é uma TREINADORA que vai continuar melhorando. / Ela não vai perder para alguém como você!
+gFameCheckerFlavorText_Misty3: {COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí… / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}TREINADORES fortes e POKéMON de ÁGUA são comuns por estas bandas. / Dizem que a MISTY, do GINÁSIO de CERULEAN, treina aqui.
+gFameCheckerFlavorText_Misty4: {COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí… / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Este cabo é um famoso ponto de encontro de namorados. / A MISTY, a LÍDER DO GINÁSIO, tem grandes esperanças neste lugar.
+gFameCheckerFlavorText_Misty5: {COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí… / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que MISTY idolatra LORELEI, da ELITE DOS QUATRO.
+gFameCheckerFlavorText_LtSurge0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LÍDER do GINÁSIO de VERMILION CITY: LT. SURGE, o Americano Relâmpago!
+gFameCheckerFlavorText_LtSurge1: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Pois eu lhe digo: POKéMON elétricos me salvaram na guerra!
+gFameCheckerFlavorText_LtSurge2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Quando eu estava no Exército, o LT. SURGE era meu comandante. / Era muito exigente.
+gFameCheckerFlavorText_LtSurge3: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O LT. SURGE sempre foi famoso no Exército por ser cauteloso.
+gFameCheckerFlavorText_LtSurge4: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Foi o próprio LT. SURGE quem instalou as armadilhas do GINÁSIO. / Ele pôs trancas duplas por toda parte.
+gFameCheckerFlavorText_LtSurge5: {COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí… / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que LT. SURGE era piloto quando vivia na América. / Ele usava a eletricidade dos POKéMON para mover seu avião.
+gFameCheckerFlavorText_Erika0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LÍDER do GINÁSIO de CELADON CITY: ERIKA, a Princesa que Ama a Natureza!
+gFameCheckerFlavorText_Erika1: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Estudo a arte dos arranjos de flores. / Meus POKéMON são só do tipo PLANTA.
+gFameCheckerFlavorText_Erika2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nossa LÍDER, ERIKA, pode ser quieta, mas é famosa por aqui.
+gFameCheckerFlavorText_Erika3: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}No nosso GINÁSIO, só usamos POKéMON do tipo PLANTA. / Por quê? Também os usamos para fazer arranjos de flores!
+gFameCheckerFlavorText_Erika4: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu jamais colecionaria POKéMON se não fossem bonitos.
+gFameCheckerFlavorText_Erika5: {COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí… / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que quem espia o GINÁSIO de CELADON costuma ver ERIKA cochilando.
+gFameCheckerFlavorText_Koga0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LÍDER do GINÁSIO de FUCHSIA CITY: KOGA, o Mestre Ninja Venenoso
+gFameCheckerFlavorText_Koga1: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Desespere-se com o horror rastejante dos POKéMON do tipo VENENO!
+gFameCheckerFlavorText_Koga2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Mesmo na derrota, vou continuar treinando segundo os ensinamentos de KOGA, meu mestre ninja.
+gFameCheckerFlavorText_Koga3: {COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Meu pai é o LÍDER DO GINÁSIO desta cidade. / Estou treinando para usar POKéMON de VENENO tão bem quanto ele.
+gFameCheckerFlavorText_Koga4: {COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí… / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que KOGA conhece a fundo os remédios. / Ele até prepara remédios para cuidar dos seus POKéMON.
+gFameCheckerFlavorText_Koga5: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A SAFARI ZONE é enorme, não acha? / KOGA, o LÍDER DO GINÁSIO de FUCHSIA, faz a ronda de vez em quando. / Graças a ele, podemos brincar aqui com segurança.
+gFameCheckerFlavorText_Sabrina0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LÍDER do GINÁSIO de SAFFRON CITY: SABRINA, a Mestra dos POKéMON PSÍQUICOS!
+gFameCheckerFlavorText_Sabrina1: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Conhece a moça que é LÍDER DO GINÁSIO de SAFFRON CITY? / Ela usa POKéMON do tipo PSÍQUICO, não é?
+gFameCheckerFlavorText_Sabrina2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tenho poderes psíquicos desde criança. / Tudo começou quando uma colher que joguei sem querer se entortou.
+gFameCheckerFlavorText_Sabrina3: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Não gosto de batalhar, mas, se assim deseja, mostrarei meus poderes!
+gFameCheckerFlavorText_Sabrina4: {COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí… / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que SABRINA se comunica com seus POKéMON na batalha sem falar.
+gFameCheckerFlavorText_Sabrina5: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A SABRINA acabou de arrasar o MESTRE DE CARATÊ aqui do lado.
+gFameCheckerFlavorText_Blaine0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LÍDER do GINÁSIO de CINNABAR ISLAND: BLAINE, o Esquentado Mestre dos Enigmas!
+gFameCheckerFlavorText_Blaine1: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Meus POKéMON de fogo são brutos e ardem com calor intenso! / Eles incineram todos os desafiantes!
+gFameCheckerFlavorText_Blaine2: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nosso LÍDER, o BLAINE, se perdeu feio nas montanhas. / Já era noite quando apareceu um pássaro POKéMON de fogo. / Com a luz dele, o BLAINE achou o caminho para descer em segurança.
+gFameCheckerFlavorText_Blaine3: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O BLAINE, do GINÁSIO de CINNABAR, é uma figura e tanto. / Mora na ilha desde muito antes de construírem o LABORATÓRIO.
+gFameCheckerFlavorText_Blaine4: {COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}É uma foto de BLAINE com o SR. FUJI. / Estão ombro a ombro, com um sorriso enorme.
+gFameCheckerFlavorText_Blaine5: {COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí… / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dizem que BLAINE só tira os óculos escuros quando está inventando novas perguntas.
+gFameCheckerFlavorText_Lorelei0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Sou LORELEI, da ELITE DOS QUATRO.
+gFameCheckerFlavorText_Lorelei1: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ninguém me vence quando o assunto são POKéMON de gelo.
+gFameCheckerFlavorText_Lorelei2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Onde esta pessoa nasceu? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Uma grande e poderosa TREINADORA cresceu nesta ilha. / Aposto que até você a conhece. É a LORELEI, da ELITE DOS QUATRO!
+gFameCheckerFlavorText_Lorelei3: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Conhecida pelo estilo lógico, calculado e frio de batalhar, LORELEI tem um segredo surpreendente!
+gFameCheckerFlavorText_Lorelei4: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Sabia que a LORELEI tem um montão de bonecos de pelúcia? / Cada vez que ela volta a FOUR ISLAND, a coleção cresce!
+gFameCheckerFlavorText_Lorelei5: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O LAPRAS dela, imagino que seja o que ela conheceu quando criança. / Acho que foi na ICEFALL CAVE que ela o capturou. / Talvez aquele POKéMON esteja com ela desde então.
+gFameCheckerFlavorText_Bruno0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Sou BRUNO, da ELITE DOS QUATRO!
+gFameCheckerFlavorText_Bruno1: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Vivi e treinei junto com meus POKéMON lutadores!
+gFameCheckerFlavorText_Bruno2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Pelo visto, BRUNO entrou para a ELITE DOS QUATRO pelo desejo ardente de enfrentar os melhores TREINADORES.
+gFameCheckerFlavorText_Bruno3: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O BRUNO, que é meu veterano, visita o SPA de vez em quando. / Ele vem tratar as lesões, dele e dos seus POKéMON.
+gFameCheckerFlavorText_Bruno4: {COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí… / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ele é da ELITE DOS QUATRO. O nome dele é BRUNO. / Foi embora desapontado quando soube que as Rage Candybars tinham acabado.
+gFameCheckerFlavorText_Bruno5: {COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Até o BRUNO… Ele já treinou com um sujeito chamado BRAWLY.
+gFameCheckerFlavorText_Agatha0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Sou AGATHA, da ELITE DOS QUATRO.
+gFameCheckerFlavorText_Agatha1: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Os POKéMON do tipo FANTASMA da AGATHA são de dar pavor de tão fortes.
+gFameCheckerFlavorText_Agatha2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Aquela senhora também tem pavio muito curto. / Qualquer coisinha faz aquela mulher assustadora gritar.
+gFameCheckerFlavorText_Agatha3: {COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí… / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Na juventude, AGATHA e o PROF. OAK eram rivais que disputavam o topo entre os TREINADORES.
+gFameCheckerFlavorText_Agatha4: {COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ouvi dizer que o OAK se interessa muito por você, criança. / Aquele velhote já foi durão e bonitão. / Mas isso faz décadas. Hoje é uma sombra do que era.
+gFameCheckerFlavorText_Agatha5: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A AGATHA, por exemplo. / Ela bateu o recorde de pessoa mais velha da história na ELITE DOS QUATRO.
+gFameCheckerFlavorText_Lance0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu lidero a ELITE DOS QUATRO. / Pode me chamar de LANCE, o TREINADOR de dragões.
+gFameCheckerFlavorText_Lance1: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Você sabe que os dragões são POKéMON míticos. / São difíceis de capturar e criar, mas têm poderes superiores. / São quase indestrutíveis. Não há esperteza que resolva.
+gFameCheckerFlavorText_Lance2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ele defende a justiça! É frio, mas apaixonado! O LANCE é o maior!
+gFameCheckerFlavorText_Lance3: {COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí… / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Temos um cliente, o LANCE, que vem de vez em quando. / Ele sempre compra capas. / Fico pensando… Será que tem um monte de capas iguais em casa?
+gFameCheckerFlavorText_Lance4: {COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Acredita-se que o avô de LANCE seja o ancião de um famoso clã de mestres de dragões.
+gFameCheckerFlavorText_Lance5: {COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Pelo que ouvi, o LANCE tem alguém da família que é LÍDER DE GINÁSIO num lugar bem longe.
+gFameCheckerFlavorText_Bill0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Afinal, o BILL é famoso no mundo todo como POKéMANÍACO. / Ele também inventou o Sistema de Armazenamento de POKéMON no PC.
+gFameCheckerFlavorText_Bill1: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O BILL tem muitos POKéMON! E coleciona os raros também!
+gFameCheckerFlavorText_Bill2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}É meu neto! / Sempre gostou de colecionar coisas, desde criança!
+gFameCheckerFlavorText_Bill3: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O BILL é POKéMANÍACO, então adora todo tipo. / Parece que o primeiro que ele capturou foi um ABRA.
+gFameCheckerFlavorText_Bill4: {COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A cidade natal do BILL é GOLDENROD CITY, onde a família dele ainda mora. / Ouvi dizer que é uma cidade muito animada e agitada.
+gFameCheckerFlavorText_Bill5: {COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí… / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Parece que o BILL não suporta leite de jeito nenhum.
+gFameCheckerFlavorText_MrFuji0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ele é muito bondoso. / Cuida de POKéMON abandonados e órfãos.
+gFameCheckerFlavorText_MrFuji1: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Esse velho veio marchando até o nosso ESCONDERIJO. / Aí começou a reclamar que a EQUIPE ROCKET maltrata POKéMON. / Então estamos só conversando, como adultos.
+gFameCheckerFlavorText_MrFuji2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}REVISTA FÃS DE POKéMON Grande Sorteio do Mês! / A ficha de inscrição está… / Sumiu! Foi recortada. Alguém já deve ter se inscrito.
+gFameCheckerFlavorText_MrFuji3: {COLOR BLUE}{SHADOW LIGHT_BLUE}Dizem por aí… / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ouvi dizer que o SR. FUJI também não é daqui.
+gFameCheckerFlavorText_MrFuji4: {COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}É uma foto de BLAINE com o SR. FUJI. / Estão ombro a ombro, com um sorriso enorme.
+gFameCheckerFlavorText_MrFuji5: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Editor: O tímido SR. FUJI recusou nossos pedidos de entrevista. / É um homem bondoso, querido e respeitado em LAVENDER TOWN.
+gFameCheckerFlavorText_Giovanni0: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}A EQUIPE ROCKET captura POKéMON do mundo todo. / São ferramentas importantes para manter nossos negócios criminosos. / Eu sou o líder, GIOVANNI!
+gFameCheckerFlavorText_Giovanni1: {COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Aqueles bandidos que tomaram nosso prédio… / O CHEFE deles disse que procurava POKéMON fortes.
+gFameCheckerFlavorText_Giovanni2: {COLOR BLUE}{SHADOW LIGHT_BLUE}Como é esta pessoa? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O CHEFE da EQUIPE ROCKET é terrivelmente cruel! / Para ele, os POKéMON são só ferramentas.
+gFameCheckerFlavorText_Giovanni3: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bem-vindo ao meu esconderijo! / Será assim até eu devolver à EQUIPE ROCKET sua antiga glória.
+gFameCheckerFlavorText_Giovanni4: {COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Caí para trás! O GIOVANNI era o LÍDER DO GINÁSIO de VIRIDIAN?
+gFameCheckerFlavorText_Giovanni5: {COLOR BLUE}{SHADOW LIGHT_BLUE}Família e amigos? / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Você… Você não tem nada a ver com o filho do GIOVANNI, tem? / Não, não pode ser. O filho do GIOVANNI é ruivo.
+gFameCheckerPersonName_ProfOak: {COLOR BLUE}{SHADOW LIGHT_BLUE}PROF. OAK
+gFameCheckerPersonQuote_ProfOak: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: PROF. OAK Para: {PLAYER} / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Por que os POKéMON competem e batalham tanto por você? / É porque veem o amor e a confiança que você tem por eles. / Nunca se esqueça disso.
+gFameCheckerPersonName_Daisy: {COLOR BLUE}{SHADOW LIGHT_BLUE}DAISY
+gFameCheckerPersonQuote_Daisy: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: DAISY Para: {PLAYER} / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Enquanto eu aproveitava com calma meu chá, você ganhou muita habilidade e força. / Espero que continue sendo um bom rival para o meu irmãozinho.
+gFameCheckerPersonName_Brock: {COLOR BLUE}{SHADOW LIGHT_BLUE}BROCK
+gFameCheckerPersonQuote_Brock: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: BROCK Para: {PLAYER} / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Neste mundo tão grande, deve haver muitos TREINADORES fortes. / Vamos continuar treinando e ficando mais fortes!
+gFameCheckerPersonName_Misty: {COLOR BLUE}{SHADOW LIGHT_BLUE}MISTY
+gFameCheckerPersonQuote_Misty: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: MISTY Para: {PLAYER} / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Vou continuar treinando aqui neste GINÁSIO. / Quando eu melhorar, adoraria pegar a estrada e viajar.
+gFameCheckerPersonName_LtSurge: {COLOR BLUE}{SHADOW LIGHT_BLUE}LT. SURGE
+gFameCheckerPersonQuote_LtSurge: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: LT. SURGE Para: {PLAYER} / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ei, garotada! Você me eletrizou na nossa batalha! / Não sabia que existiam TREINADORES com tanta coragem. / Você me fez mudar de ideia!
+gFameCheckerPersonName_Erika: {COLOR BLUE}{SHADOW LIGHT_BLUE}ERIKA
+gFameCheckerPersonQuote_Erika: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: ERIKA Para: {PLAYER} / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Fico tão feliz que existam TREINADORES fortes como você. / Só de saber disso, já me animo a me esforçar mais. / Venha me visitar de novo. Zzz…
+gFameCheckerPersonName_Koga: {COLOR BLUE}{SHADOW LIGHT_BLUE}KOGA
+gFameCheckerPersonQuote_Koga: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: KOGA Para: {PLAYER} / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Você e eu devemos mirar mais alto e trabalhar para vencer nossos desafios. / Agora, preciso ir treinar minha filha.
+gFameCheckerPersonName_Sabrina: {COLOR BLUE}{SHADOW LIGHT_BLUE}SABRINA
+gFameCheckerPersonQuote_Sabrina: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: SABRINA Para: {PLAYER} / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}O amor que você tem pelos seus POKéMON… / Foi um poder que meu poder psíquico nunca superou.
+gFameCheckerPersonName_Blaine: {COLOR BLUE}{SHADOW LIGHT_BLUE}BLAINE
+gFameCheckerPersonQuote_Blaine: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: BLAINE Para: {PLAYER} / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Meus POKéMON de fogo! Eles vão ficar ainda mais poderosos! / E agora, uma pergunta. Quantas espécies de POKéMON do tipo FOGO existem?
+gFameCheckerPersonName_Lorelei: {COLOR BLUE}{SHADOW LIGHT_BLUE}LORELEI
+gFameCheckerPersonQuote_Lorelei: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: LORELEI Para: {PLAYER} / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Eu precisava agradecer sua ajuda. / Mas isso não tem nada a ver com nossas batalhas. / É melhor tomar cuidado da próxima vez!
+gFameCheckerPersonName_Bruno: {COLOR BLUE}{SHADOW LIGHT_BLUE}BRUNO
+gFameCheckerPersonQuote_Bruno: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: BRUNO Para: {PLAYER} / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Senti na pele o superpoder seu e dos seus POKéMON. / Da próxima vez, talvez eu deva lhe mostrar como treinar o próprio corpo.
+gFameCheckerPersonName_Agatha: {COLOR BLUE}{SHADOW LIGHT_BLUE}AGATHA
+gFameCheckerPersonQuote_Agatha: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: AGATHA Para: {PLAYER} / {FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Quando envelhecer, não ouse amolecer como aquele caduco do OAK! / Seja como eu e continue batalhando!
+gFameCheckerPersonName_Lance: {COLOR BLUE}{SHADOW LIGHT_BLUE}LANCE
+gFameCheckerPersonQuote_Lance: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: LANCE Para: {PLAYER} / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Estou pensando em voltar à minha terra natal. / Quero treinar de novo meus POKéMON do tipo DRAGÃO e fortalecê-los. / Um dia quero convidar você para conhecer minha terra.
+gFameCheckerPersonName_Bill: {COLOR BLUE}{SHADOW LIGHT_BLUE}BILL
+gFameCheckerPersonQuote_Bill: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: BILL Para: {PLAYER} / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Oi! O CELIO só teve elogios para você. / Ouvir isso me deixa feliz. / Quando capturar algum POKéMON raro, venha me mostrar, tá? Promete!
+gFameCheckerPersonName_MrFuji: {COLOR BLUE}{SHADOW LIGHT_BLUE}SR. FUJI
+gFameCheckerPersonQuote_MrFuji: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: SR. FUJI Para: {PLAYER} / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Em vez de querer só a felicidade dos seus POKéMON… / …Posso lhe pedir que deseje a felicidade de todos os POKéMON?
+gFameCheckerPersonName_Giovanni: {COLOR BLUE}{SHADOW LIGHT_BLUE}GIOVANNI
+gFameCheckerPersonQuote_Giovanni: {COLOR BLUE}{SHADOW LIGHT_BLUE}De: GIOVANNI Para: {PLAYER} / {FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Não há nada que eu queira lhe dizer. / Vou me dedicar somente a melhorar a mim mesmo, e a mais ninguém.
+gFameCheckerFlavorTextOriginLocation_ProfOak0: PALLET TOWN
+gFameCheckerFlavorTextOriginLocation_ProfOak1: LABORATÓRIO
+gFameCheckerFlavorTextOriginLocation_ProfOak2: LABORATÓRIO
+gFameCheckerFlavorTextOriginLocation_ProfOak3: VIRIDIAN CITY
+gFameCheckerFlavorTextOriginLocation_ProfOak4: LIGA POKéMON
+gFameCheckerFlavorTextOriginLocation_ProfOak5: LABORATÓRIO
+gFameCheckerFlavorTextOriginLocation_Daisy0: LABORATÓRIO
+gFameCheckerFlavorTextOriginLocation_Daisy1: VERMILION CITY
+gFameCheckerFlavorTextOriginLocation_Daisy2: WATER LABYRINTH
+gFameCheckerFlavorTextOriginLocation_Daisy3: VIRIDIAN CITY
+gFameCheckerFlavorTextOriginLocation_Daisy4: MANSÃO CELADON
+gFameCheckerFlavorTextOriginLocation_Daisy5: FOUR ISLAND
+gFameCheckerFlavorTextOriginLocation_Brock0: PEWTER CITY
+gFameCheckerFlavorTextOriginLocation_Brock1: GINÁSIO DE PEWTER
+gFameCheckerFlavorTextOriginLocation_Brock2: PEWTER CITY
+gFameCheckerFlavorTextOriginLocation_Brock3: ROTA 4
+gFameCheckerFlavorTextOriginLocation_Brock4: MT. MOON
+gFameCheckerFlavorTextOriginLocation_Brock5: MUSEU DE PEWTER
+gFameCheckerFlavorTextOriginLocation_Misty0: CERULEAN CITY
+gFameCheckerFlavorTextOriginLocation_Misty1: GINÁSIO DE CERULEAN
+gFameCheckerFlavorTextOriginLocation_Misty2: GINÁSIO DE CERULEAN
+gFameCheckerFlavorTextOriginLocation_Misty3: SEAFOAM ISLANDS
+gFameCheckerFlavorTextOriginLocation_Misty4: CABO CERULEAN
+gFameCheckerFlavorTextOriginLocation_Misty5: CERULEAN CITY
+gFameCheckerFlavorTextOriginLocation_LtSurge0: VERMILION CITY
+gFameCheckerFlavorTextOriginLocation_LtSurge1: GINÁSIO DE VERMILION
+gFameCheckerFlavorTextOriginLocation_LtSurge2: GINÁSIO DE VERMILION
+gFameCheckerFlavorTextOriginLocation_LtSurge3: GINÁSIO DE VERMILION
+gFameCheckerFlavorTextOriginLocation_LtSurge4: GINÁSIO DE VERMILION
+gFameCheckerFlavorTextOriginLocation_LtSurge5: VERMILION CITY
+gFameCheckerFlavorTextOriginLocation_Erika0: CELADON CITY
+gFameCheckerFlavorTextOriginLocation_Erika1: GINÁSIO DE CELADON
+gFameCheckerFlavorTextOriginLocation_Erika2: GINÁSIO DE CELADON
+gFameCheckerFlavorTextOriginLocation_Erika3: GINÁSIO DE CELADON
+gFameCheckerFlavorTextOriginLocation_Erika4: GINÁSIO DE CELADON
+gFameCheckerFlavorTextOriginLocation_Erika5: MANSÃO CELADON
+gFameCheckerFlavorTextOriginLocation_Koga0: FUCHSIA CITY
+gFameCheckerFlavorTextOriginLocation_Koga1: GINÁSIO DE FUCHSIA
+gFameCheckerFlavorTextOriginLocation_Koga2: GINÁSIO DE FUCHSIA
+gFameCheckerFlavorTextOriginLocation_Koga3: FUCHSIA CITY
+gFameCheckerFlavorTextOriginLocation_Koga4: FUCHSIA CITY
+gFameCheckerFlavorTextOriginLocation_Koga5: SAFARI ZONE
+gFameCheckerFlavorTextOriginLocation_Sabrina0: SAFFRON CITY
+gFameCheckerFlavorTextOriginLocation_Sabrina1: THREE ISLAND
+gFameCheckerFlavorTextOriginLocation_Sabrina2: GINÁSIO DE SAFFRON
+gFameCheckerFlavorTextOriginLocation_Sabrina3: GINÁSIO DE SAFFRON
+gFameCheckerFlavorTextOriginLocation_Sabrina4: SAFFRON CITY
+gFameCheckerFlavorTextOriginLocation_Sabrina5: GINÁSIO DE SAFFRON
+gFameCheckerFlavorTextOriginLocation_Blaine0: CINNABAR ISLAND
+gFameCheckerFlavorTextOriginLocation_Blaine1: GINÁSIO DE CINNABAR
+gFameCheckerFlavorTextOriginLocation_Blaine2: GINÁSIO DE CINNABAR
+gFameCheckerFlavorTextOriginLocation_Blaine3: CINNABAR ISLAND
+gFameCheckerFlavorTextOriginLocation_Blaine4: GINÁSIO DE CINNABAR
+gFameCheckerFlavorTextOriginLocation_Blaine5: RESORT GORGEOUS
+gFameCheckerFlavorTextOriginLocation_Lorelei0: LIGA POKéMON
+gFameCheckerFlavorTextOriginLocation_Lorelei1: LIGA POKéMON
+gFameCheckerFlavorTextOriginLocation_Lorelei2: FOUR ISLAND
+gFameCheckerFlavorTextOriginLocation_Lorelei3: FIVE ISLAND
+gFameCheckerFlavorTextOriginLocation_Lorelei4: FOUR ISLAND
+gFameCheckerFlavorTextOriginLocation_Lorelei5: FOUR ISLAND
+gFameCheckerFlavorTextOriginLocation_Bruno0: LIGA POKéMON
+gFameCheckerFlavorTextOriginLocation_Bruno1: LIGA POKéMON
+gFameCheckerFlavorTextOriginLocation_Bruno2: SAFFRON CITY
+gFameCheckerFlavorTextOriginLocation_Bruno3: EMBER SPA
+gFameCheckerFlavorTextOriginLocation_Bruno4: TWO ISLAND
+gFameCheckerFlavorTextOriginLocation_Bruno5: SEVAULT CANYON
+gFameCheckerFlavorTextOriginLocation_Agatha0: LIGA POKéMON
+gFameCheckerFlavorTextOriginLocation_Agatha1: INDIGO PLATEAU
+gFameCheckerFlavorTextOriginLocation_Agatha2: INDIGO PLATEAU
+gFameCheckerFlavorTextOriginLocation_Agatha3: SEVEN ISLAND
+gFameCheckerFlavorTextOriginLocation_Agatha4: LIGA POKéMON
+gFameCheckerFlavorTextOriginLocation_Agatha5: SIX ISLAND
+gFameCheckerFlavorTextOriginLocation_Lance0: LIGA POKéMON
+gFameCheckerFlavorTextOriginLocation_Lance1: LIGA POKéMON
+gFameCheckerFlavorTextOriginLocation_Lance2: SAFFRON CITY
+gFameCheckerFlavorTextOriginLocation_Lance3: LOJA DE CELADON
+gFameCheckerFlavorTextOriginLocation_Lance4: INDIGO PLATEAU
+gFameCheckerFlavorTextOriginLocation_Lance5: INDIGO PLATEAU
+gFameCheckerFlavorTextOriginLocation_Bill0: CERULEAN CITY
+gFameCheckerFlavorTextOriginLocation_Bill1: CERULEAN CITY
+gFameCheckerFlavorTextOriginLocation_Bill2: FUCHSIA CITY
+gFameCheckerFlavorTextOriginLocation_Bill3: ONE ISLAND
+gFameCheckerFlavorTextOriginLocation_Bill4: ONE ISLAND
+gFameCheckerFlavorTextOriginLocation_Bill5: ONE ISLAND
+gFameCheckerFlavorTextOriginLocation_MrFuji0: LAVENDER TOWN
+gFameCheckerFlavorTextOriginLocation_MrFuji1: POKéMON TOWER
+gFameCheckerFlavorTextOriginLocation_MrFuji2: LAVENDER TOWN
+gFameCheckerFlavorTextOriginLocation_MrFuji3: LAVENDER TOWN
+gFameCheckerFlavorTextOriginLocation_MrFuji4: GINÁSIO DE CINNABAR
+gFameCheckerFlavorTextOriginLocation_MrFuji5: CINNABAR ISLAND
+gFameCheckerFlavorTextOriginLocation_Giovanni0: ESCONDERIJO ROCKET
+gFameCheckerFlavorTextOriginLocation_Giovanni1: SILPH CO.
+gFameCheckerFlavorTextOriginLocation_Giovanni2: SILPH CO.
+gFameCheckerFlavorTextOriginLocation_Giovanni3: GINÁSIO DE VIRIDIAN
+gFameCheckerFlavorTextOriginLocation_Giovanni4: GINÁSIO DE VIRIDIAN
+gFameCheckerFlavorTextOriginLocation_Giovanni5: ARMAZÉM ROCKET
+gFameCheckerFlavorTextOriginObjectName_ProfOak0: PLACA
+gFameCheckerFlavorTextOriginObjectName_ProfOak1: PROF. OAK
+gFameCheckerFlavorTextOriginObjectName_ProfOak2: ASSISTENTE
+gFameCheckerFlavorTextOriginObjectName_ProfOak3: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_ProfOak4: AGATHA
+gFameCheckerFlavorTextOriginObjectName_ProfOak5: ASSISTENTE
+gFameCheckerFlavorTextOriginObjectName_Daisy0: ASSISTENTE
+gFameCheckerFlavorTextOriginObjectName_Daisy1: MULHER
+gFameCheckerFlavorTextOriginObjectName_Daisy2: HOMEM
+gFameCheckerFlavorTextOriginObjectName_Daisy3: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_Daisy4: SENHORA
+gFameCheckerFlavorTextOriginObjectName_Daisy5: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_Brock0: PLACA
+gFameCheckerFlavorTextOriginObjectName_Brock1: BROCK
+gFameCheckerFlavorTextOriginObjectName_Brock2: RAPAZ
+gFameCheckerFlavorTextOriginObjectName_Brock3: MENINO
+gFameCheckerFlavorTextOriginObjectName_Brock4: HOMEM
+gFameCheckerFlavorTextOriginObjectName_Brock5: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_Misty0: PLACA
+gFameCheckerFlavorTextOriginObjectName_Misty1: MISTY
+gFameCheckerFlavorTextOriginObjectName_Misty2: LUIS
+gFameCheckerFlavorTextOriginObjectName_Misty3: RAPAZ
+gFameCheckerFlavorTextOriginObjectName_Misty4: DAMA
+gFameCheckerFlavorTextOriginObjectName_Misty5: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_LtSurge0: PLACA
+gFameCheckerFlavorTextOriginObjectName_LtSurge1: LT. SURGE
+gFameCheckerFlavorTextOriginObjectName_LtSurge2: TUCKER
+gFameCheckerFlavorTextOriginObjectName_LtSurge3: TUCKER
+gFameCheckerFlavorTextOriginObjectName_LtSurge4: DWAYNE
+gFameCheckerFlavorTextOriginObjectName_LtSurge5: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_Erika0: PLACA
+gFameCheckerFlavorTextOriginObjectName_Erika1: ERIKA
+gFameCheckerFlavorTextOriginObjectName_Erika2: LOLA
+gFameCheckerFlavorTextOriginObjectName_Erika3: TAMIA
+gFameCheckerFlavorTextOriginObjectName_Erika4: ERIKA
+gFameCheckerFlavorTextOriginObjectName_Erika5: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_Koga0: PLACA
+gFameCheckerFlavorTextOriginObjectName_Koga1: KOGA
+gFameCheckerFlavorTextOriginObjectName_Koga2: KIRK
+gFameCheckerFlavorTextOriginObjectName_Koga3: CHARINE
+gFameCheckerFlavorTextOriginObjectName_Koga4: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_Koga5: HOMEM
+gFameCheckerFlavorTextOriginObjectName_Sabrina0: PLACA
+gFameCheckerFlavorTextOriginObjectName_Sabrina1: RAPAZ
+gFameCheckerFlavorTextOriginObjectName_Sabrina2: SABRINA
+gFameCheckerFlavorTextOriginObjectName_Sabrina3: SABRINA
+gFameCheckerFlavorTextOriginObjectName_Sabrina4: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_Sabrina5: TYRON
+gFameCheckerFlavorTextOriginObjectName_Blaine0: PLACA
+gFameCheckerFlavorTextOriginObjectName_Blaine1: BLAINE
+gFameCheckerFlavorTextOriginObjectName_Blaine2: DEREK
+gFameCheckerFlavorTextOriginObjectName_Blaine3: MULHER
+gFameCheckerFlavorTextOriginObjectName_Blaine4: FOTO
+gFameCheckerFlavorTextOriginObjectName_Blaine5: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_Lorelei0: LORELEI
+gFameCheckerFlavorTextOriginObjectName_Lorelei1: LORELEI
+gFameCheckerFlavorTextOriginObjectName_Lorelei2: VELHINHO
+gFameCheckerFlavorTextOriginObjectName_Lorelei3: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_Lorelei4: MENININHA
+gFameCheckerFlavorTextOriginObjectName_Lorelei5: SENHORA
+gFameCheckerFlavorTextOriginObjectName_Bruno0: BRUNO
+gFameCheckerFlavorTextOriginObjectName_Bruno1: BRUNO
+gFameCheckerFlavorTextOriginObjectName_Bruno2: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_Bruno3: CRUSHER
+gFameCheckerFlavorTextOriginObjectName_Bruno4: MULHER
+gFameCheckerFlavorTextOriginObjectName_Bruno5: CRUSHER
+gFameCheckerFlavorTextOriginObjectName_Agatha0: AGATHA
+gFameCheckerFlavorTextOriginObjectName_Agatha1: CRUSHER
+gFameCheckerFlavorTextOriginObjectName_Agatha2: CRUSHER
+gFameCheckerFlavorTextOriginObjectName_Agatha3: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_Agatha4: AGATHA
+gFameCheckerFlavorTextOriginObjectName_Agatha5: SENHORA
+gFameCheckerFlavorTextOriginObjectName_Lance0: LANCE
+gFameCheckerFlavorTextOriginObjectName_Lance1: LANCE
+gFameCheckerFlavorTextOriginObjectName_Lance2: MULHER
+gFameCheckerFlavorTextOriginObjectName_Lance3: MENININHA
+gFameCheckerFlavorTextOriginObjectName_Lance4: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_Lance5: RAPAZ
+gFameCheckerFlavorTextOriginObjectName_Bill0: {RIVAL}
+gFameCheckerFlavorTextOriginObjectName_Bill1: MENININHO
+gFameCheckerFlavorTextOriginObjectName_Bill2: VELHINHO
+gFameCheckerFlavorTextOriginObjectName_Bill3: CELIO
+gFameCheckerFlavorTextOriginObjectName_Bill4: CELIO
+gFameCheckerFlavorTextOriginObjectName_Bill5: CELIO
+gFameCheckerFlavorTextOriginObjectName_MrFuji0: MENININHA
+gFameCheckerFlavorTextOriginObjectName_MrFuji1: EQUIPE ROCKET
+gFameCheckerFlavorTextOriginObjectName_MrFuji2: REVISTA
+gFameCheckerFlavorTextOriginObjectName_MrFuji3: HOMEM
+gFameCheckerFlavorTextOriginObjectName_MrFuji4: FOTO
+gFameCheckerFlavorTextOriginObjectName_MrFuji5: REVISTA POKéMON
+gFameCheckerFlavorTextOriginObjectName_Giovanni0: GIOVANNI
+gFameCheckerFlavorTextOriginObjectName_Giovanni1: CIENTISTA
+gFameCheckerFlavorTextOriginObjectName_Giovanni2: CIENTISTA
+gFameCheckerFlavorTextOriginObjectName_Giovanni3: GIOVANNI
+gFameCheckerFlavorTextOriginObjectName_Giovanni4: HOMEM
+gFameCheckerFlavorTextOriginObjectName_Giovanni5: GIDEON
+PokemonJournal_Text_SpecialFeatureBrock: REVISTA POKéMON / Especial: BROCK, LÍDER DO GINÁSIO de PEWTER! / BROCK raramente ri, mas dizem que, quando começa, não consegue parar.
+PokemonJournal_Text_SpecialFeatureMisty: REVISTA POKéMON / Especial: MISTY, LÍDER DO GINÁSIO de CERULEAN! / Dizem que MISTY idolatra LORELEI, da ELITE DOS QUATRO.
+PokemonJournal_Text_SpecialFeatureLtSurge: REVISTA POKéMON / Especial: LT. SURGE, LÍDER DO GINÁSIO de VERMILION! / Dizem que LT. SURGE era piloto quando vivia na América. / Ele usava a eletricidade dos POKéMON para mover seu avião.
+PokemonJournal_Text_SpecialFeatureErika: REVISTA POKéMON / Especial: ERIKA, LÍDER DO GINÁSIO de CELADON! / Dizem que quem espia o GINÁSIO de CELADON costuma ver ERIKA cochilando.
+PokemonJournal_Text_SpecialFeatureKoga: REVISTA POKéMON / Especial: KOGA, LÍDER DO GINÁSIO de FUCHSIA! / Dizem que KOGA conhece a fundo os remédios. / Ele até prepara remédios para cuidar dos seus POKéMON.
+PokemonJournal_Text_SpecialFeatureSabrina: REVISTA POKéMON / Especial: SABRINA, LÍDER DO GINÁSIO de SAFFRON! / Dizem que SABRINA se comunica com seus POKéMON na batalha sem falar.
+PokemonJournal_Text_SpecialFeatureBlaine: REVISTA POKéMON / Especial: BLAINE, LÍDER DO GINÁSIO de CINNABAR! / Dizem que BLAINE só tira os óculos escuros quando está inventando novas perguntas.
+PokemonJournal_Text_SpecialFeatureLorelei: REVISTA POKéMON / Especial: LORELEI, da ELITE DOS QUATRO! / Conhecida pelo estilo lógico, calculado e frio de batalhar, LORELEI tem um segredo surpreendente!
+PokemonJournal_Text_SpecialFeatureBruno: REVISTA POKéMON / Especial: BRUNO, da ELITE DOS QUATRO! / Pelo visto, BRUNO entrou para a ELITE DOS QUATRO pelo desejo ardente de enfrentar os melhores TREINADORES.
+PokemonJournal_Text_SpecialFeatureAgatha: REVISTA POKéMON / Especial: AGATHA, da ELITE DOS QUATRO! / Na juventude, AGATHA e o PROF. OAK eram rivais que disputavam o topo entre os TREINADORES.
+PokemonJournal_Text_SpecialFeatureLance: REVISTA POKéMON / Especial: LANCE, da ELITE DOS QUATRO! / Acredita-se que o avô de LANCE seja o ancião de um famoso clã de mestres de dragões.
+PokemonJournal_Text_SpecialFeatureProfOak: REVISTA POKéMON / Especial: PROF. OAK, o Pesquisador POKéMON! / Dizem que o PROF. OAK mora com os netos, DAISY e {RIVAL}.
+PokemonJournal_Text_SpecialFeatureDaisyOak: É uma REVISTA POKéMON de anos atrás… / Especial CONCURSO POKéMON! / A Grande Campeã do CONCURSO POKéMON da Primavera é DAISY OAK, de PALLET TOWN!
+PokemonJournal_Text_SpecialFeatureMrFuji: REVISTA POKéMON / Especial: SR. FUJI, da CASA POKéMON! / Editor: O tímido SR. FUJI recusou nossos pedidos de entrevista. / É um homem bondoso, querido e respeitado em LAVENDER TOWN.
