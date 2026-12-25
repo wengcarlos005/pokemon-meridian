@@ -161,6 +161,30 @@ static void cross(const char *list, int job, int jobs) {
     printf("job %d: %d crossings good, %d battles\n", job, good, skipped); fflush(stdout);
 }
 
+// LIST: g m x y file   writes what the screen shows there, 240x160 pixels of 4 bytes, for lookcheck.py
+static void shots(const char *list, int job, int jobs) {
+    uint32_t w = sym("GetSagaMapWeather") & ~1; core->rawWrite16(core, w, -1, 0x2000); core->rawWrite16(core, w + 2, -1, 0x4770); // always "no weather": rain and snow would hide the ground
+    char line[400], name[300]; FILE *f = fopen(list, "r"); int n = 0, good = 0; struct GBA *gba = (struct GBA *) core->board;
+    while (fgets(line, sizeof line, f)) {
+        int g, m, x, y; if (sscanf(line, "%d %d %d %d %299s", &g, &m, &x, &y, name) != 5 || n++ % jobs != job) continue;
+        int r = warp(g, m, x, y); if (r) { printf("%d.%d (%d,%d) does not settle: %d\n", g, m, x, y, r); continue; }
+        for (int i = 0; i < 240; i++) frame(0); // the name of the place goes away
+        gba->video.frameskip = 0; gba->video.frameskipCounter = 0; for (int i = 0; i < 3; i++) frame(0); gba->video.frameskip = 1 << 30;
+        FILE *o = fopen(name, "wb"); fwrite(fb, 4, 240 * 160, o); fclose(o); good++;
+    }
+    printf("job %d: %d pictures\n", job, good); fflush(stdout);
+}
+
+// LIST: trainer g m   prints the team that trainer brings on that map, for teams.py
+static void teams(const char *list) {
+    int id, g, m, lg = -1, lm = -1; FILE *f = fopen(list, "r"); uint32_t t = sym("gSagaTestTeam"), v = sym("gSpecialVar_0x8004");
+    while (fscanf(f, "%d %d %d", &id, &g, &m) == 3) {
+        if (g != lg || m != lm) { warp(g, m, 10, 10); lg = g; lm = m; }
+        core->busWrite16(core, v, id); start(sym("Saga_Test_Team")); int r = settle(200, 0); if (r) { printf("TEAM %d FAIL %d\n", id, r); lg = -1; continue; }
+        printf("TEAM %d", id); for (int i = 0; i < 6 * 14; i++) printf(" %d", R16(t + i * 2)); printf("\n");
+    }
+}
+
 int main(int argc, char **argv) {
     setvbuf(stdout, NULL, _IOLBF, 0);
     int jobs = atoi(argv[3]), all = argc > 4 && !strcmp(argv[4], "all"), og = -1, om = -1, g0 = 0, g1 = NGROUPS - 1; if (argc == 5 + all) { if (strchr(argv[4 + all], '-')) sscanf(argv[4 + all], "%d-%d", &g0, &g1); else sscanf(argv[4 + all], "%d.%d", &og, &om); }
@@ -176,11 +200,14 @@ int main(int argc, char **argv) {
     for (int i = 0; i < 6; i++) frame(4);
     for (int i = 0; i < 520; i++) frame(0);
     printf("start: %d\n", settle(1200, 1)); start(sym("Saga_Test_StrongTeam")); printf("team: %d\n", settle(1500, 1));
+    if (argc > 5 && !strcmp(argv[4], "shots")) { start(sym("Saga_Test_Hour12")); settle(600, 1); }
     if (all || (argc > 5 && !strcmp(argv[4], "cross"))) { start(sym("Saga_Test_JohtoBadges")); printf("badges: %d\n", settle(600, 1)); }
     fflush(stdout); base = VFileMemChunk(NULL, 0); mCoreSaveStateNamed(core, base, SAVESTATE_ALL);
     core->busWrite8(core, stopOnAssert, 1); static uint8_t st[1 << 20]; size_t z = base->size(base); base->seek(base, 0, SEEK_SET); base->read(base, st, z);
+    if (argc > 5 && !strcmp(argv[4], "teams")) { teams(argv[5]); return 0; }
     int job = 0; for (int j = 1; j < jobs; j++) if (!fork()) { job = j; break; }
     base = VFileMemChunk(st, z);
+    if (argc > 5 && !strcmp(argv[4], "shots")) { shots(argv[5], job, jobs); if (!job) while (wait(NULL) > 0) {} return 0; }
     if (argc > 5 && !strcmp(argv[4], "cross")) { cross(argv[5], job, jobs); if (!job) while (wait(NULL) > 0) {} return 0; }
     uint32_t groups = sym("gMapGroups"), done[9000]; int nd = 0, n = 0, maps = 0;
     for (int g = 0; g < NGROUPS; g++) { uint32_t grp = R32(groups + g * 4);

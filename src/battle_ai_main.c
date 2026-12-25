@@ -1,4 +1,5 @@
 #include "global.h"
+#include "saga_challenge.h"
 #include "main.h"
 #include "malloc.h"
 #include "battle.h"
@@ -219,7 +220,7 @@ void BattleAI_SetupItems(void)
         {
             if (items[itemIndex] != ITEM_NONE)
             {
-                gBattleHistory->trainerItems[gBattleHistory->itemsNo] = items[itemIndex];
+                gBattleHistory->trainerItems[gBattleHistory->itemsNo] = Saga_GetTrainerBagItem(trainerId, items[itemIndex]);
                 gBattleHistory->itemsNo++;
             }
         }
@@ -283,7 +284,7 @@ u64 GetAiFlags(u16 trainerId, enum BattlerId battler)
         else if (HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_EREADER_TRAINER | BATTLE_TYPE_TRAINER_HILL | BATTLE_TYPE_SECRET_BASE))
             flags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT;
         else
-            flags = GetTrainerAIFlagsFromId(trainerId);
+            flags = Saga_GetTrainerAIFlags(trainerId, GetTrainerAIFlagsFromId(trainerId));
     }
 
     if (IsDoubleBattle() && flags != 0)

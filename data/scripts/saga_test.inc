@@ -343,6 +343,10 @@ Saga_Test_Lorelei::
 	release
 	end
 
+Saga_Test_Team::
+	callnative Saga_Test_DumpTeam
+	end
+
 Saga_Test_Brock::
 	lockall
 	msgbox PewterCity_Gym_Text_BrockIntro, MSGBOX_DEFAULT

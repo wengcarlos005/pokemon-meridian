@@ -1,4 +1,5 @@
 #include "global.h"
+#include "saga_challenge.h"
 #include "data.h"
 #include "main.h"
 #include "battle.h"
@@ -98,7 +99,6 @@ static void RegisterTrainerInMatchCall(void);
 static void HandleRematchVarsOnBattleEnd(void);
 static const u8 *GetIntroSpeechOfApproachingTrainer(void);
 static const u8 *GetTrainerCantBattleSpeech(void);
-static void CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum);
 static void DoTrainerBattle(void);
 
 EWRAM_DATA TrainerBattleParameter gTrainerBattleParameter = {0};
@@ -2266,20 +2266,27 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
     MakeTrainerGenerator(trainerGen, trainer);
     trainerGen->scaledTrainerId = sScaledTrainerId;
     DoTrainerPartyPool(trainer, monIndices, monsCount, gBattleTypeFlags);
+    struct TrainerMon extra[PARTY_SIZE];
+    u32 extraCount = Saga_GetReinforcements(sScaledTrainerId, trainer, extra, max(0, (HasAnyBattleFlags(BATTLE_TYPE_TWO_OPPONENTS) ? PARTY_SIZE / 2 : PARTY_SIZE) - monsCount));
 
     for (i = 0; i < monsCount; i++)
     {
         u32 monIndex = monIndices[i];
         struct TrainerMon swapped;
-        GenerateMonFromTrainerMon(&party[i], Saga_SwapRivalStarter(sScaledTrainerId, &trainer->party[monIndex], &swapped), trainerGen);
+        // Whoever comes along besides the written team stands just before the ace.
+        GenerateMonFromTrainerMon(&party[i == monsCount - 1 ? i + extraCount : i], Saga_SwapRivalStarter(sScaledTrainerId, &trainer->party[monIndex], &swapped), trainerGen);
     }
+    for (i = 0; i < extraCount; i++)
+        GenerateMonFromTrainerMon(&party[monsCount - 1 + i], &extra[i], trainerGen);
+    monsCount += extraCount;
     Free(trainerGen);
 #if !TESTING
     Saga_DressTrainerParty(sScaledTrainerId, party, monsCount);
+    Saga_EquipTrainerParty(sScaledTrainerId, party, monsCount);
 #endif
 }
 
-static void CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
+void CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
 {
     sScaledTrainerId = trainerNum;
     if (!GetTrainerStructFromId(trainerNum)->overrideTrainer)

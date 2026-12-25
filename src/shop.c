@@ -1,4 +1,5 @@
 #include "global.h"
+#include "saga_challenge.h"
 #include "bg.h"
 #include "data.h"
 #include "decompress.h"
@@ -166,6 +167,9 @@ static u32 GetShopPrice(enum Item itemId)
 {
     u32 price = GetItemPrice(itemId) >> IsPokeNewsActive(POKENEWS_SLATEPORT);
 #if IS_SAGA
+    if (itemId == ITEM_RARE_CANDY)
+        price = GetItemPrice(itemId);
+    price = Saga_ScaleShopPrice(itemId, price);
     price -= price * 2 * CountBadgesInRegion(GetCurrentRegion()) / 100;
 #endif
     return price;
@@ -405,6 +409,9 @@ static void SetShopItemsForSale(const u16 *items)
         sMartInfo.itemList = sShopItemsListDummy;
         return;
     }
+
+    if (sMartInfo.martType == MART_TYPE_NORMAL)
+        sMartInfo.itemList = items = Saga_StockShop(items);
 
     // Read items until ITEM_NONE / DECOR_NONE is reached
     while (sMartInfo.itemList[i])

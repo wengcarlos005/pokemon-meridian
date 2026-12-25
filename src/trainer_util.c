@@ -1,4 +1,5 @@
 #include "global.h"
+#include "saga_challenge.h"
 #include "main.h"
 #include "data.h"
 #include "move.h"
@@ -160,6 +161,9 @@ void GenerateMonFromTrainerMon(struct Pokemon *mon, const struct TrainerMon *tra
     SetMonData(mon, MON_DATA_IVS, &trainerMon->iv);
     CustomTrainerPartyAssignMoves(mon, trainerMon);
     SetMonData(mon, MON_DATA_HELD_ITEM, &trainerMon->heldItem);
+
+    if (trainer->scaledTrainerId != TRAINER_NONE)
+        Saga_TrainPokemon(trainer->scaledTrainerId, mon, trainerMon);
 
     bool32 abilitySet = FALSE;
     if (trainerMon->ability)

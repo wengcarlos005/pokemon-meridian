@@ -488,3 +488,9 @@ def choose(sides, biome, used, rng):
 if __name__ == '__main__':
     import os; from mapkit import ROOT
     survey(os.path.join(ROOT, 'tools/saga/art/regiondata/joins.json')); print({k: len(v) for k, v in joins().items()})
+
+def outside(ids):
+    """What a map shows beyond its edge, four metatiles, and whether it is water: more of what stands along that edge."""
+    e = np.concatenate([ids[:2].ravel(), ids[-2:].ravel(), ids[:, :2].ravel(), ids[:, -2:].ravel()]); has = lambda *r: int(np.isin(e, [n for a, b in r for n in range(a, b)]).sum())
+    tree, sea, rock = has((20, 24), (28, 32), (36, 40)), has((272, 274), (280, 282), (299, 300), (459, 461), (464, 465), (466, 469), (473, 474)), has((104, 107), (112, 115), (120, 123))
+    return ([299]*4, True) if sea > max(tree, rock) else ([113]*4, False) if rock > tree else ([28, 29, 20, 21], False)

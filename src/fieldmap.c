@@ -1,4 +1,5 @@
 #include "global.h"
+#include "metatile_behavior.h"
 #include "battle_pyramid.h"
 #include "bg.h"
 #include "fieldmap.h"
@@ -50,9 +51,72 @@ static const struct MapConnection *GetIncomingConnection(enum Connection directi
 static bool8 IsPosInIncomingConnectingMap(enum Connection direction, s32 x, s32 y, const struct MapConnection *connection);
 static bool8 IsCoordInIncomingConnectingMap(s32 coord, s32 srcMax, s32 destMax, s32 offset);
 
+// Beyond the edge of a map of the saga, every side goes on with what stands along it: a forest with trees in
+// step with its own, the sea with sea, a mountain with rock. Anything else falls back to the border of the layout.
+#if IS_SAGA
+static u32 ContinueEdgeCell(const struct MapLayout *mapLayout, s32 edgeX, s32 edgeY, s32 x, s32 y)
+{
+    u32 id, right, low;
+
+    if (edgeX < 0 || edgeX >= mapLayout->width || edgeY < 0 || edgeY >= mapLayout->height)
+        return 0;
+    id = UNPACK_METATILE(mapLayout->map[edgeX + edgeY * mapLayout->width]);
+    switch (id)
+    {
+    case 20 ... 23:
+    case 28 ... 31:
+    case 36 ... 39: // a tree: its left and right halves alternate, and so do its two rows
+        right = ((id & 1) + x - edgeX) & 1;
+        low = ((id < 28) ^ (id >= 36)) ^ ((y - edgeY) & 1);
+        return (low ? 20 : 28) + right;
+    case 104 ... 109:
+    case 112 ... 117:
+    case 130:
+    case 143:
+    case 178 ... 179:
+    case 186 ... 187:
+        return 113;
+    case 120 ... 125: // the foot of a mountain: a wall to its sides, more mountain above it
+        return x != edgeX && y == edgeY ? 121 : 113;
+    }
+    if ((id >= 464 && id <= 466) || (id >= 472 && id <= 474) || (id >= 480 && id <= 482)
+     || id == 530 || id == 531 || id == 538 || id == 539) // the deep sea, darker, and the rocks in it
+        return 473;
+    if (MetatileBehavior_IsSurfableWaterOrUnderwater(GetAttributeByMetatileIdAndMapLayout(id, METATILE_ATTRIBUTE_BEHAVIOR, TRUE)))
+        return 299;
+    return 0;
+}
+
+static u32 ContinueEdge(const struct MapLayout *mapLayout, s32 x, s32 y)
+{
+    s32 edgeX = min(max(x, 0), mapLayout->width - 1), edgeY = min(max(y, 0), mapLayout->height - 1), i;
+    bool32 alongX = edgeX == x; // above or below the map: the neighbours are to the left and right
+    u32 id = ContinueEdgeCell(mapLayout, edgeX, edgeY, x, y);
+
+    // Grass, a fence or a road says nothing: then it is what stands closest to it.
+    for (i = 1; id == 0 && i <= 6; i++)
+    {
+        id = ContinueEdgeCell(mapLayout, edgeX - (alongX ? i : 0), edgeY - (alongX ? 0 : i), x, y);
+        if (id == 0)
+            id = ContinueEdgeCell(mapLayout, edgeX + (alongX ? i : 0), edgeY + (alongX ? 0 : i), x, y);
+    }
+    return id;
+}
+#endif
+
 static inline u16 GetBorderBlockAt(int x, int y)
 {
     const struct MapLayout *mapLayout = gMapHeader.mapLayout;
+
+#if IS_SAGA
+    if (gSaveBlock1Ptr->location.mapGroup >= MAP_GROUP(MAP_JOHTO_NEW_BARK) && mapLayout->isFrlg && IsMapTypeOutdoors(gMapHeader.mapType))
+    {
+        u32 id = ContinueEdge(mapLayout, x - MAP_OFFSET, y - MAP_OFFSET);
+
+        if (id != 0)
+            return id | MAPGRID_COLLISION_MASK;
+    }
+#endif
 
     if (mapLayout->isFrlg)
     {

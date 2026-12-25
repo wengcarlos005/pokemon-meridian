@@ -10959,7 +10959,7 @@
       "border_filepath": "data/layouts/Kalos_Santalune/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Santalune/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Kalos2",
+      "secondary_tileset": "gTileset_Kalos1",
       "layout_version": "frlg"
     },
     {
@@ -11011,7 +11011,7 @@
       "border_filepath": "data/layouts/Kalos_Cyllage/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Cyllage/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Kalos6",
+      "secondary_tileset": "gTileset_Kalos2",
       "layout_version": "frlg"
     },
     {
@@ -11037,7 +11037,7 @@
       "border_filepath": "data/layouts/Kalos_Shalour/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Shalour/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Kalos1",
+      "secondary_tileset": "gTileset_Kalos4",
       "layout_version": "frlg"
     },
     {
@@ -11076,7 +11076,7 @@
       "border_filepath": "data/layouts/Kalos_Rota13/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Rota13/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Kalos9",
+      "secondary_tileset": "gTileset_Kalos8",
       "layout_version": "frlg"
     },
     {
@@ -11102,7 +11102,7 @@
       "border_filepath": "data/layouts/Kalos_Rota14/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Rota14/map.bin",
       "primary_tileset": "gTileset_General_Moss",
-      "secondary_tileset": "gTileset_Kalos10",
+      "secondary_tileset": "gTileset_Kalos9",
       "layout_version": "frlg"
     },
     {
@@ -11154,7 +11154,7 @@
       "border_filepath": "data/layouts/Kalos_Couriway/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Couriway/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Kalos7",
+      "secondary_tileset": "gTileset_Kalos6",
       "layout_version": "frlg"
     },
     {
@@ -11180,7 +11180,7 @@
       "border_filepath": "data/layouts/Kalos_Snowbelle/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Snowbelle/map.bin",
       "primary_tileset": "gTileset_General_Snow",
-      "secondary_tileset": "gTileset_Kalos8",
+      "secondary_tileset": "gTileset_Kalos7",
       "layout_version": "frlg"
     },
     {
@@ -11206,7 +11206,7 @@
       "border_filepath": "data/layouts/Kalos_Liga/border.bin",
       "blockdata_filepath": "data/layouts/Kalos_Liga/map.bin",
       "primary_tileset": "gTileset_General_Bright",
-      "secondary_tileset": "gTileset_Kalos2",
+      "secondary_tileset": "gTileset_Kalos6",
       "layout_version": "frlg"
     },
     {
@@ -12051,7 +12051,7 @@
       "border_filepath": "data/layouts/Galar_Rota9/border.bin",
       "blockdata_filepath": "data/layouts/Galar_Rota9/map.bin",
       "primary_tileset": "gTileset_General_Cool",
-      "secondary_tileset": "gTileset_Galar4",
+      "secondary_tileset": "gTileset_Galar1",
       "layout_version": "frlg"
     },
     {
@@ -12363,7 +12363,7 @@
       "border_filepath": "data/layouts/Paldea_Leste1/border.bin",
       "blockdata_filepath": "data/layouts/Paldea_Leste1/map.bin",
       "primary_tileset": "gTileset_General_Gold",
-      "secondary_tileset": "gTileset_Paldea2",
+      "secondary_tileset": "gTileset_Paldea1",
       "layout_version": "frlg"
     },
     {

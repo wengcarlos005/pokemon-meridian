@@ -1962,17 +1962,6 @@ const struct Tileset gTileset_Kalos9 =
     .callback = NULL,
 };
 
-const struct Tileset gTileset_Kalos10 =
-{
-    .isCompressed = TRUE,
-    .isSecondary = TRUE,
-    .tiles = gTilesetTiles_Kalos10,
-    .palettes = gTilesetPalettes_Kalos10,
-    .metatiles = gMetatiles_Kalos10,
-    .metatileAttributes = gMetatileAttributes_Kalos10,
-    .callback = NULL,
-};
-
 const struct Tileset gTileset_Alola1 =
 {
     .isCompressed = TRUE,

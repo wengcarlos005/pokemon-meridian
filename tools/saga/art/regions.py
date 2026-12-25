@@ -502,9 +502,9 @@ class Region:
         for s in self.sets: s.save()
         for key, m in list(self.m.items())+self.layouts:
             d = f'data/layouts/{self.NAME(key)}'; os.makedirs(p(d), exist_ok=True); v = self.places.get(key) if key in self.m else None
-            if v: extra = dict(primary_tileset=mood_symbol(v.get('mood', self.D['mood'])), secondary_tileset=m.set.symbol, layout_version='frlg'); f = v.get('fill') or self.plan[key].fill if v['t'] != 'town' else v.get('fill', 'T'); fill = [28, 29, 20, 21] if f == 'T' else [299]*4 if f == 'w' else [int(m.id[0, 0])]*4
+            if v: extra = dict(primary_tileset=mood_symbol(v.get('mood', self.D['mood'])), secondary_tileset=m.set.symbol, layout_version='frlg'); f = v.get('fill') or self.plan[key].fill if v['t'] != 'town' else v.get('fill', 'T'); fill, sea = remix.outside(m.id)
             else: extra = dict(primary_tileset=m.src.primary, secondary_tileset=m.src.secondary, layout_version='frlg' if m.src.frlg else 'emerald'); fill = m.src.border
-            el = 1 << 12 if v and f == 'w' else 0
+            el = 1 << 12 if v and sea else 0
             with open(p(d, 'border.bin'), 'wb') as h: h.write(struct.pack('<4H', *[x & 1023 | 1 << 10 | el for x in fill]))
             L['layouts'].append(dict(id=self.LAYOUT(key), name=self.NAME(key)+'_Layout', width=int(m.w), height=int(m.h), border_width=2, border_height=2, border_filepath=d+'/border.bin', blockdata_filepath=d+'/map.bin', **extra))
             with open(p(d, 'map.bin'), 'wb') as h: h.write((m.id | m.col << 10 | m.el << 12).astype('<u2').tobytes())

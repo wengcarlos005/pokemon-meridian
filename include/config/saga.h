@@ -31,6 +31,14 @@
 #define SAGA_ADAPTIVE_DIVISOR       3   // 1/3 of the gap...
 #define SAGA_ADAPTIVE_CAP_PERCENT   6   // ...up to 6% of the trainer's own level
 
+// The strong ones are ahead of the road: leaders, champions and rivals 3% more in the first region
+// and 1.5% more in each of the next ones; veterans half of that.
+#define SAGA_BOSS_LEVEL_PERCENT     3
+#define SAGA_BOSS_LEVEL_CAP         16
+
+// Leveling with money: about two or three battles a level.
+#define SAGA_RARE_CANDY_PRICE       4000
+
 #define SAGA_HARD_LEVEL_PERCENT     5   // Hard: +5%
 #define SAGA_EASY_LEVEL_PERCENT     8   // Easy: -8%
 

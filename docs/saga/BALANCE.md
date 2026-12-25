@@ -31,6 +31,21 @@ O simulador falha se for preciso repetir batalhas (mais de 30% abaixo) ou se nã
 
 ## Oponentes
 
+- Tudo parte de um **grau de 0 a 5** (`src/saga_challenge.c`), que sobe com o nível da jornada e com quem o treinador é: comum, veterano (+1) ou chefe (+2). *Rough* soma 1, *Gentle* tira 1. Antes do nível 20 o grau para em 2.
+
+| Grau | IA | Treino | Itens segurados |
+|---|---|---|---|
+| 0 | evita golpes ruins, procura nocaute | IV 5 | — |
+| 1 | escolhe bem quem entra | IV 12 | — |
+| 2 | supõe os golpes do seu tipo | IV 20, algum EV, golpes escolhidos por cobertura | o ás e 25% dos outros |
+| 3 | troca de Pokémon, supõe golpes de status | IV 31, EV, natureza, golpes de TM e um de apoio | 50% |
+| 4 | conhece a sua equipe | EV máximo | 85% |
+| 5 | conhece os seus golpes e prevê trocas | EV máximo, Full Restore na mochila | todos |
+
+- Chefes ficam à frente da estrada: 3% de nível em Kanto e 1,5% a mais por região, até 16%. Veteranos, metade disso.
+- A partir do nível 100 as equipes crescem dentro do tema do treinador: chefes com 4, 5 e depois 6 Pokémon, veteranos com 3 ou 4, comuns com 2 ou 3.
+- Golpes escritos para os jogos originais (Tackle no nível 120) são trocados. Nada é sorteado: quem perde encontra a mesma equipe na revanche.
+- `tools/saga/teams.py` lê do jogo as equipes prontas de todos os treinadores.
 - Treinadores acompanham 1/3 da vantagem da sua equipe, no máximo +6%. Nunca baixam de nível.
 - Dificuldade na opção *Challenge* da Bússola, a qualquer momento: *Rough* +5%, *Gentle* −8%.
 - A partir da segunda região, Pokémon de treinador que evoluem por nível aparecem evoluídos.
@@ -45,6 +60,9 @@ O simulador falha se for preciso repetir batalhas (mais de 30% abaixo) ou se nã
 4. Permitem que certos lendários abram caminho uma insígnia antes.
 
 ## Economia
+
+- Remédios e Poké Balls custam 15% a mais a cada 100 níveis da jornada.
+- Lojas que vendem Poké Balls ganham uma prateleira que cresce com as insígnias: Rare Candy (4000 cada), itens X, vitaminas, Full Restore e itens de batalha de 20 a 50 mil.
 
 O dinheiro dos treinadores e a perda por derrota usam a escala 1–100, então os preços valem o mesmo em qualquer região. Usos e fontes novos: desejos de Jirachi, pesquisa de lendários e a Meridian Cup.
 

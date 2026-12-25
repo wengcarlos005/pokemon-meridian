@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Playthrough simulation without grinding, for the two playable regions.
+"""Playthrough simulation without grinding, region after region.
 
 Reads the real data: experience tables, trainer parties, species experience, the region
 curve in src/saga_progression.c. Every trainer of the region is fought once, in order of
@@ -15,6 +15,10 @@ MAX = 1250
 exp = G.table("MEDIUM_SLOW", MAX)
 src = (R/"src/saga_progression.c").read_text()
 curve = [tuple(map(int, p)) for p in re.findall(r"\{(\d+), (\d+)\}", re.search(r"sCurve\[\]\[2\] =\s*\{(.*?)\};", src, re.S)[1])]
+cfg = (R/"include/config/saga.h").read_text(); BOSS, CAP = (int(re.search(rf"SAGA_BOSS_LEVEL_{k}\s+(\d+)", cfg)[1]) for k in ("PERCENT", "CAP"))
+def ahead(name, lo, lv):
+    """ScaleTrainerLevel: leaders, champions and rivals are ahead of the road."""
+    return lv + lv*min(BOSS+lo*3//200, CAP)//100 if lv >= 25 and re.search("LEADER|ELITE|CHAMPION|RIVAL|LEAGUE", name) else lv
 def scale(lo, hi, champ, lv):
     x = min(lv*63/champ, 100)
     for (a, b), (c, d) in zip(curve, curve[1:]):
@@ -40,15 +44,15 @@ def formula(foe, me, yield_):
     return int(soft * base * (2*foe+10)**2.5 / (foe+me+10)**2.5) + 1
 def mean_yield(foe):
     return 65 if foe < 15 else 110 if foe < 28 else 150 if foe < 40 else 170 # measured per stage of evolution
-def run(region, lo, hi, champ, path, skip, start, share=0.5, every=1):
-    tr = [p for p in parties(path) if not re.search(skip, p[0])]
+def run(region, lo, hi, champ, path, skip, start, share=0.5, every=1, only=""):
+    tr = [p for p in parties(path) if not re.search(skip, p[0]) and p[0].startswith(only)]
     tr.sort(key=lambda p: max(p[1]))
-    tr = [p for i, p in enumerate(tr) if i % every == 0 or (every > 1 and re.search('LEADER|ELITE|CHAMPION', p[0]))]
+    tr = [p for i, p in enumerate(tr) if i % every == 0 or (every > 1 and re.search('LEADER|ELITE|CHAMPION|LEAGUE', p[0]))]
     team = [exp[start]]*6; worst = 0; best = 0
     print(f"\n{region}: {len(tr)} trainers, start Lv{start}\n  foe   team  gap")
     step = max(1, len(tr)//10)
     for i, (name, lv) in enumerate(tr):
-        lv = [scale(lo, hi, champ, l) for l in lv]
+        lv = [ahead(name, lo, scale(lo, hi, champ, l)) for l in lv]
         avg = sum(level_of(e) for e in team)/6
         if i > 30 and max(lv) > 12: worst = max(worst, (max(lv)-avg)/max(lv)); best = max(best, (avg-max(lv))/max(lv))
         if i % step == 0 or i == len(tr)-1: print(f"  {max(lv):4}  {avg:5.0f}  {avg-max(lv):+4.0f}  {name}")
@@ -67,6 +71,10 @@ KA = (0, 100, 63, "src/data/trainers_frlg.party", S, 5)
 HO = (100, 200, 58, "src/data/trainers.party", S, 77) # arriving as the Champion that Kanto produces
 results = [(n, run(n, *a, every=e)) for n, a, e in (("Kanto, every trainer", KA, 1), ("Kanto, only half", KA, 2),
                                                    ("Hoenn, every trainer", HO, 1), ("Hoenn, only half", HO, 2))]
+team = results[2][1][0] # the regions of the saga, one after the other, arriving with the levels the last one gave
+for r, body in re.findall(r"\[REGION_(\w+)\]\s*= \{([^}]*)\}", src)[3:-1]:
+    lo, hi, champ = (int(x) for x in body.split(','))
+    results.append((r.title(), run(r.title(), lo, hi, champ, "src/data/trainers_saga.party", "DUMMY", team, only=r+"_"))); team = results[-1][1][0]
 for n, (e, w, b) in results:
     if w > .30: bad.append(f"{n}: foes up to {w:.0%} above the team, grinding needed")
     if b > .45: bad.append(f"{n}: team up to {b:.0%} above, no challenge left")

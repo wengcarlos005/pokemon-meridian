@@ -56,7 +56,7 @@ class Sketch(Tileset):
         self.tiles.append(a.copy()); self.seen[a.tobytes()] = len(self.tiles)-1; return self.number(len(self.tiles)-1)
     def number(self, i): return NT+i % 384 | i//384 << 20  # numbers that do not fit in ten bits go on above the palette
     def pixels(self, e): i = (e & 1023)-NT+(e >> 20)*384; return self.tiles[i] if i < len(self.tiles) else self.tiles[0]
-    def opaque(self, e): return bool((self.pixels(e) if (e & 1023) >= NT else shared()[0][e & 1023]).all())
+    def opaque(self, e): return not 508 <= (e & 1023) < 512 and bool((self.pixels(e) if (e & 1023) >= NT else shared()[0][e & 1023]).all())
     def add(self, entries, attr):
         k = (tuple(entries), attr)
         if k not in self.made: self.meta.append(list(entries)); self.attr.append(attr); self.made[k] = len(self.meta)-1+NP

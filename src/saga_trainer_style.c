@@ -17,14 +17,7 @@
 
 #define SHOWY_LEVEL 60 // before this the player has no answer to a Mega Evolution
 
-enum TrainerStanding
-{
-    STANDING_COMMON,
-    STANDING_SKILLED,
-    STANDING_BOSS,
-};
-
-static u32 Hash(u32 trainerId, u32 salt)
+u32 Saga_TrainerHash(u32 trainerId, u32 salt)
 {
     u32 h = (trainerId + 1) * 0x9E3779B1 + salt * 0x85EBCA77;
 
@@ -33,7 +26,7 @@ static u32 Hash(u32 trainerId, u32 salt)
     return h ^ (h >> 13);
 }
 
-static enum TrainerStanding GetStanding(u32 trainerId)
+enum TrainerStanding Saga_GetTrainerStanding(u32 trainerId)
 {
     switch (GetTrainerClassFromId(trainerId))
     {
@@ -72,13 +65,13 @@ static enum TrainerStanding GetStanding(u32 trainerId)
 
 bool32 Saga_IsTrainerMonShiny(u32 trainerId, u32 slot, bool32 isAce)
 {
-    enum TrainerStanding standing = GetStanding(trainerId);
+    enum TrainerStanding standing = Saga_GetTrainerStanding(trainerId);
 
     if (isAce && standing == STANDING_BOSS)
-        return Hash(trainerId, slot + 1) % 6 == 0;
+        return Saga_TrainerHash(trainerId, slot + 1) % 6 == 0;
     if (isAce && standing == STANDING_SKILLED)
-        return Hash(trainerId, slot + 1) % 12 == 0;
-    return Hash(trainerId, slot + 1) % 40 == 0;
+        return Saga_TrainerHash(trainerId, slot + 1) % 12 == 0;
+    return Saga_TrainerHash(trainerId, slot + 1) % 40 == 0;
 }
 
 // Two against two: trainers written that way, everybody when the player asked for it on the ANCHOR
@@ -93,10 +86,10 @@ bool32 Saga_IsDoubleTrainerBattle(u32 trainerId)
         return FALSE;
     if (FlagGet(FLAG_SAGA_DOUBLE_MODE))
         return TRUE;
-    standing = GetStanding(trainerId);
+    standing = Saga_GetTrainerStanding(trainerId);
     if (standing == STANDING_BOSS)
         return FALSE;
-    return Hash(trainerId, 99) % (standing == STANDING_SKILLED ? 4 : 9) == 0;
+    return Saga_TrainerHash(trainerId, 99) % (standing == STANDING_SKILLED ? 4 : 9) == 0;
 }
 
 static enum Item GetMegaStoneFor(enum Species species, u32 hash)
@@ -152,7 +145,7 @@ static bool32 HasShowOfItsOwn(struct Pokemon *mon)
 // Runs over a trainer's team once it is made.
 void Saga_DressTrainerParty(u32 trainerId, struct Pokemon *party, u32 count)
 {
-    u32 i, chance, options = 0, hash = Hash(trainerId, 0);
+    u32 i, chance, options = 0, hash = Saga_TrainerHash(trainerId, 0);
     enum Item stone, crystal;
     struct Pokemon *ace;
     bool32 yes = TRUE, canGigantamax;
@@ -173,7 +166,7 @@ void Saga_DressTrainerParty(u32 trainerId, struct Pokemon *party, u32 count)
         if (HasShowOfItsOwn(&party[i]))
             return;
     }
-    switch (GetStanding(trainerId))
+    switch (Saga_GetTrainerStanding(trainerId))
     {
     case STANDING_BOSS:    chance = 100; break;
     case STANDING_SKILLED: chance = 45;  break;

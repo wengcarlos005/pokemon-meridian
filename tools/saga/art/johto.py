@@ -196,11 +196,11 @@ def build(preview=None):
         os.makedirs(preview, exist_ok=True)
         for k, m in done.items(): m.preview(f'{preview}/johto_{k}.png', 1, dict(Plain='frlg').get(land.mood(k), land.mood(k).lower()))
         land.overview(preview)
-    town_sets.extend(land.sets); moods_.update({k: land.mood(k) for k in done}); fills.update({k: land.places[k].get('fill') or land.plan[k].fill if land.places[k]['t'] != 'town' else land.places[k].get('fill', 'T') for k in done})
+    town_sets.extend(land.sets); moods_.update({k: land.mood(k) for k in done})
     interiors(); halls(preview)
     for w in problems: print('PROBLEM', *w)
     if not problems: emit()
-moods_, fills = {}, {}
+moods_ = {}
 SEA = (22, ('TENTACOOL', 'MANTINE', 'CHINCHOU'), ('MAGIKARP', 'GOLDEEN', 'CORSOLA', 'QWILFISH'))
 
 def legend(k, sp, x, y):
@@ -470,13 +470,14 @@ def section(path, begin, end, body, before=None):
 
 town_sets = []
 def emit():
+    from remix import outside
     for s in town_sets: s.save()
     L = json.loads(read('data/layouts/layouts.json')); L['layouts'] = [l for l in L['layouts'] if not l.get('id', '').startswith('LAYOUT_JOHTO_')]
     mood_symbol = lambda k: 'gTileset_General_Frlg' if k == 'Plain' else f'gTileset_General_{k}'
     for key, m in list(done.items())+layouts:
         d = f'data/layouts/{NAME(key)}'; os.makedirs(p(d), exist_ok=True); sea = 0
         if key in done:
-            extra = dict(primary_tileset=mood_symbol(moods_[key]), secondary_tileset=m.set.symbol, layout_version='frlg'); fill = [28, 29, 20, 21] if fills[key] == 'T' else [299]*4 if fills[key] == 'w' else [int(m.id[0, 0])]*4; sea = (fills[key] == 'w') << 12
+            extra = dict(primary_tileset=mood_symbol(moods_[key]), secondary_tileset=m.set.symbol, layout_version='frlg'); fill, sea = outside(m.id); sea = sea << 12
         else: extra = dict(primary_tileset=m.src.primary, secondary_tileset=m.src.secondary, layout_version='frlg' if m.src.frlg else 'emerald'); fill = m.src.border
         with open(p(d, 'border.bin'), 'wb') as f: f.write(struct.pack('<4H', *[v & 1023 | 1 << 10 | sea for v in fill]))
         with open(p(d, 'map.bin'), 'wb') as f: f.write((m.id | m.col << 10 | m.el << 12).astype('<u2').tobytes())

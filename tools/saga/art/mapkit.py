@@ -51,6 +51,7 @@ class Tileset:
 
     def opaque(self, e):
         n = e & 1023
+        if 508 <= n < 512: return False  # flowers: their picture in the file is a placeholder, the frames that move have holes
         if n >= NT: return bool(self.tiles[n-NT].all())
         if not hasattr(Tileset, 'shared'):
             import io

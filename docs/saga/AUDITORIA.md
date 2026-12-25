@@ -10,6 +10,8 @@ O que foi verificado, o que estava errado, o que foi corrigido e o que ainda fal
 | Passeio no papel: saídas ligadas, portas, pessoas, placas, armadilhas, divisas | `tools/saga/walkaudit.py` | todos os 1.519 mapas |
 | Travessia no jogo real, ida e volta, de cada divisa e porta | `tools/saga/crossings.py > lista` e `sweep ROM SYM 4 cross lista` | 729 travessias da saga, 552 de Kanto e Hoenn |
 | Scripts, treinadores e placas no jogo real | `sweep ROM SYM 4 all 75-84` | todas as regiões novas |
+| O que o jogo desenha contra o que o mapa pede, célula a célula, sem clima | `tools/saga/lookcheck.py` e `sweep ROM SYM 4 shots lista` | todos os mapas externos novos, nenhuma diferença real |
+| O que aparece além da beirada | `tools/saga/borders.py` | mapas externos novos |
 | Imagem de cada mapa externo vista uma a uma | `tools/saga/audit.py` e capturas do jogo | mapas externos novos |
 
 ## Problemas encontrados
@@ -22,6 +24,8 @@ O que foi verificado, o que estava errado, o que foi corrigido e o que ainda fal
 | Sombras cortadas | Ginásios de Goldenrod, Olivine, Mahogany e Blackthorn; salas de Will e Bruno | corrigido |
 | Costuras de terreno, árvores e penhascos cortados, prédios repetidos ou tapados | oito regiões novas | terreno refeito a partir das rotas e cidades originais |
 | Porta tapada | árvore na frente de prédio de enfeite | corrigido |
+| Retalho azul atrás das flores | a ponta de uma árvore sobre flores usava um tile provisório como se fosse chão, em 67 mapas | corrigido na origem |
+| Beirada que não combina | uma única moldura por mapa: mar virava floresta e montanha virava mar além da borda | o motor continua cada lado com o que há nele (`ContinueEdge`) |
 | Geografia | Johto não seguia o mapa real | corrigido |
 
 ## O que ainda não está resolvido

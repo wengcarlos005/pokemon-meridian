@@ -8,7 +8,7 @@ static const u8 sDoorAnimPalettes_Regions_4[] = {12, 12, 12, 12, 12, 12, 12, 12}
 static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
 #else
     {
-        .metatileNum = 0x337,
+        .metatileNum = 0x336,
         .tileset = &gTileset_Orange2,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -16,7 +16,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_0
     },
     {
-        .metatileNum = 0x34A,
+        .metatileNum = 0x349,
         .tileset = &gTileset_Orange2,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -24,7 +24,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_1
     },
     {
-        .metatileNum = 0x30E,
+        .metatileNum = 0x30C,
         .tileset = &gTileset_Orange3,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -32,7 +32,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_2
     },
     {
-        .metatileNum = 0x354,
+        .metatileNum = 0x352,
         .tileset = &gTileset_Sinnoh1,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x1,
@@ -40,7 +40,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_2
     },
     {
-        .metatileNum = 0x3B9,
+        .metatileNum = 0x3B7,
         .tileset = &gTileset_Sinnoh3,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -48,7 +48,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_2
     },
     {
-        .metatileNum = 0x37A,
+        .metatileNum = 0x378,
         .tileset = &gTileset_Sinnoh4,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -56,7 +56,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_3
     },
     {
-        .metatileNum = 0x3A9,
+        .metatileNum = 0x3A7,
         .tileset = &gTileset_Unova1,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x1,
@@ -64,7 +64,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_2
     },
     {
-        .metatileNum = 0x3B7,
+        .metatileNum = 0x3B5,
         .tileset = &gTileset_Unova3,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -72,7 +72,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_4
     },
     {
-        .metatileNum = 0x36A,
+        .metatileNum = 0x368,
         .tileset = &gTileset_Unova3,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -80,7 +80,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_2
     },
     {
-        .metatileNum = 0x3AE,
+        .metatileNum = 0x3AC,
         .tileset = &gTileset_Unova7,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -88,7 +88,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_4
     },
     {
-        .metatileNum = 0x3D1,
+        .metatileNum = 0x3CF,
         .tileset = &gTileset_Kalos4,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -96,7 +96,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_3
     },
     {
-        .metatileNum = 0x37F,
+        .metatileNum = 0x37D,
         .tileset = &gTileset_Kalos5,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -104,7 +104,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_0
     },
     {
-        .metatileNum = 0x3A6,
+        .metatileNum = 0x3A4,
         .tileset = &gTileset_Alola1,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -112,7 +112,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_4
     },
     {
-        .metatileNum = 0x377,
+        .metatileNum = 0x375,
         .tileset = &gTileset_Alola2,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -120,7 +120,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_0
     },
     {
-        .metatileNum = 0x348,
+        .metatileNum = 0x346,
         .tileset = &gTileset_Alola3,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -128,7 +128,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_0
     },
     {
-        .metatileNum = 0x36E,
+        .metatileNum = 0x36C,
         .tileset = &gTileset_Alola5,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -136,7 +136,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_2
     },
     {
-        .metatileNum = 0x381,
+        .metatileNum = 0x37F,
         .tileset = &gTileset_Alola5,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -144,7 +144,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_3
     },
     {
-        .metatileNum = 0x36E,
+        .metatileNum = 0x36C,
         .tileset = &gTileset_Galar3,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -152,7 +152,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_4
     },
     {
-        .metatileNum = 0x3B7,
+        .metatileNum = 0x3B5,
         .tileset = &gTileset_Galar4,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -160,7 +160,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_5
     },
     {
-        .metatileNum = 0x36F,
+        .metatileNum = 0x36D,
         .tileset = &gTileset_Galar4,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x1,
@@ -168,7 +168,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_2
     },
     {
-        .metatileNum = 0x375,
+        .metatileNum = 0x373,
         .tileset = &gTileset_Galar5,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -176,7 +176,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_0
     },
     {
-        .metatileNum = 0x377,
+        .metatileNum = 0x375,
         .tileset = &gTileset_Paldea2,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,
@@ -184,7 +184,7 @@ static const u8 sDoorAnimPalettes_Regions_5[] = {8, 8, 8, 8, 8, 8, 8, 8};
         .palettes = sDoorAnimPalettes_Regions_0
     },
     {
-        .metatileNum = 0x3B5,
+        .metatileNum = 0x3B3,
         .tileset = &gTileset_Paldea3,
         .sound = DOOR_SOUND_NORMAL,
         .size = DOOR_SIZE_1x1,

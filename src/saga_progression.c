@@ -10,6 +10,7 @@
 #include "pokemon.h"
 #include "regions.h"
 #include "saga_progression.h"
+#include "saga_trainer_style.h"
 #include "config/saga.h"
 #include "constants/battle.h"
 #include "constants/form_change_types.h"
@@ -124,6 +125,12 @@ u32 ScaleTrainerLevel(u32 trainerId, u32 dataLevel)
     }
 #endif
     level = RegionScaleLevel(GetTrainerRegion(trainerId), dataLevel);
+    if (level >= 25)
+    {
+        u32 bonus = min(SAGA_BOSS_LEVEL_PERCENT + GetSagaRegionProfile(GetTrainerRegion(trainerId))->minLevel * 3 / 200, SAGA_BOSS_LEVEL_CAP);
+
+        level += level * bonus * Saga_GetTrainerStanding(trainerId) / 200;
+    }
     u32 partyLevel = GetPartyReferenceLevel();
     enum DifficultyLevel difficulty = GetCurrentDifficultyLevel();
 

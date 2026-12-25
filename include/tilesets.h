@@ -74,7 +74,6 @@ extern const struct Tileset gTileset_Kalos6;
 extern const struct Tileset gTileset_Kalos7;
 extern const struct Tileset gTileset_Kalos8;
 extern const struct Tileset gTileset_Kalos9;
-extern const struct Tileset gTileset_Kalos10;
 extern const struct Tileset gTileset_Alola1;
 extern const struct Tileset gTileset_Alola2;
 extern const struct Tileset gTileset_Alola3;
