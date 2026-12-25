@@ -1,0 +1,1379 @@
+Route102_Text_CalvinIntro: Se você tem POKéMON, então é TREINADOR POKéMON oficial! Não pode recusar meu desafio!
+Route102_Text_CalvinDefeated: Arrgh, perdi… Eu devia ter treinado mais os meus…
+Route102_Text_CalvinPostBattle: Escute aqui. Se você é forte, devia ter me avisado antes!
+Route102_Text_CalvinRegister: Venho me esforçando muito desde que vi você. / Quero batalhar de novo. Pode me registrar no POKéNAV?
+Route102_Text_CalvinRegisterShort: Quero batalhar com você de novo. Pode me registrar no POKéNAV?
+Route102_Text_CalvinRematchIntro: Desde que perdi para você, treinei meus POKéMON sem parar. Não pode recusar meu desafio!
+Route102_Text_CalvinRematchDefeated: Arrgh, perdi… Será que meu método de treino está errado?
+Route102_Text_CalvinRematchPostBattle: Se você ficar mais forte, eu também fico.
+Route102_Text_AllenIntro: Você acabou de virar TREINADOR? Somos dois iniciantes!
+Route102_Text_AllenDefeated: Chamei você porque achei que podia vencer…
+Route102_Text_AllenPostBattle: Ainda não ganhei nenhuma vez… Queria ganhar logo…
+Route102_Text_RickIntro: Hahah! Nossos olhares se cruzaram! Vou enfrentar você com meus POKéMON INSETO!
+Route102_Text_RickDefeated: Ai! Fim de jogo!
+Route102_Text_RickPostBattle: Se cruzar o olhar com um TREINADOR, tem que desafiar! É a regra!
+Route102_Text_TianaIntro: Vou continuar vencendo até ser o melhor TREINADOR. / Ajude minha carreira!
+Route102_Text_TianaDefeated: Acabei ajudando a sua carreira…
+Route102_Text_TianaPostBattle: Para continuar vencendo, preciso pegar mais POKéMON.
+Route103_Text_DaisyIntro: Sentiu o chamado do nosso perfume que acalma a alma?
+Route103_Text_DaisyDefeated: Nosso aroma não desviou você…
+Route103_Text_DaisyPostBattle: Aromaterapia é uma cura da mente feita com perfumes.
+Route103_Text_AmyIntro: AMY: Eu sou a AMY. E esta é minha irmãzinha LIV. Batalhamos juntas!
+Route103_Text_AmyDefeated: AMY: Ih, perdemos.
+Route103_Text_AmyPostBattle: AMY: É preciso pensar em muita coisa ao batalhar contra dois TREINADORES.
+Route103_Text_AmyNotEnoughPokemon: AMY: Ih, você só tem um POKéMON. Não dá para nos enfrentar assim.
+Route103_Text_LivIntro: LIV: Batalhamos juntas como um time só.
+Route103_Text_LivDefeated: LIV: Ah, perdemos, maninha…
+Route103_Text_LivPostBattle: LIV: Eu e minha irmã temos um entrosamento perfeito… / Mas perdemos mesmo assim…
+Route103_Text_AmyLivRegister: LIV: Na verdade, somos bem melhores… É sério! Vamos mostrar da próxima vez!
+Route103_Text_LivNotEnoughPokemon: LIV: Para nos enfrentar, precisa de dois POKéMON! Senão não é justo!
+Route103_Text_AmyRematchIntro: AMY: Eu sou a AMY. E esta é minha irmãzinha LIV. Batalhamos juntas!
+Route103_Text_AmyRematchDefeated: AMY: Aah, puxa! Não ganhamos de novo…
+Route103_Text_AmyRematchPostBattle: AMY: É preciso pensar em muita coisa ao batalhar contra dois TREINADORES.
+Route103_Text_AmyRematchNotEnoughPokemon: AMY: Ih, você só tem um POKéMON. Não dá para nos enfrentar assim.
+Route103_Text_LivRematchIntro: LIV: Batalhamos juntas como um time só.
+Route103_Text_LivRematchDefeated: LIV: Aah, perdemos de novo… Maninha…
+Route103_Text_LivRematchPostBattle: LIV: Eu e minha irmã temos um entrosamento perfeito… / Mas por que perdemos de novo?
+Route103_Text_LivRematchNotEnoughPokemon: LIV: Para nos enfrentar, precisa de dois POKéMON! Senão não é justo!
+Route103_Text_AndrewIntro: Gah! Minha linha está toda embolada! Já estou ficando bravo! Chega! Batalhe comigo!
+Route103_Text_AndrewDefeated: Gah! Perdi! Agora estou ainda mais irritado!
+Route103_Text_AndrewPostBattle: Gah, ainda estou fervendo de raiva… Grrrrr…
+Route103_Text_MiguelIntro: Meu POKéMON é uma fofura encantadora! Não se acanhe, eu mostro!
+Route103_Text_MiguelDefeated: Minha nossa! Meu POKéMON querido!
+Route103_Text_MiguelPostBattle: Meu POKéMON encantador fica lindo até desmaiado!
+Route103_Text_MiguelRegister: Vou fazer você vir ver meu POKéMON encantador de novo!
+Route103_Text_MiguelRematchIntro: Oi, você! Meu POKéMON fofo e encantador ficou ainda mais lindo!
+Route103_Text_MiguelRematchDefeated: Oh! Meu POKéMON querido!
+Route103_Text_MiguelRematchPostBattle: Quanto mais tempo passo com ele, mais fofo meu POKéMON fica.
+Route103_Text_PeteIntro: Uma distância dessas… Dá para ir nadando!
+Route103_Text_PeteDefeated: Oh, mandou bem!
+Route103_Text_PetePostBattle: Ah, agora entendi você. / Se eu tivesse um POKéMON tão confiável, também ia querer usar SURF nele!
+Route103_Text_IsabelleIntro: Olhe por onde anda! Vamos bater!
+Route103_Text_IsabelleDefeated: Ugh…
+Route103_Text_IsabellePostBattle: Nado mal, então estava treinando… Desculpe por quase bater em você.
+Route103_Text_RhettIntro: Uou! Como você entrou num espaço tão pequeno?
+Route103_Text_RhettDefeated: Uou! Que criança arretada!
+Route103_Text_RhettPostBattle: Você gosta de lugares apertados assim?
+Route103_Text_MarcosIntro: O som da minha guitarra atraiu você?
+Route103_Text_MarcosDefeated: Meu show solo está arruinado…
+Route103_Text_MarcosPostBattle: Eu tocava onde quase não passa gente, mas juntou um monte de fãs. / Heh, talvez eu deva virar profissional.
+Route104_Text_GinaIntro: GINA: Certo, vamos batalhar com nossos POKéMON!
+Route104_Text_GinaDefeat: GINA: Perder me chateia!
+Route104_Text_GinaPostBattle: GINA: Você é forte! Precisamos treinar muito mais!
+Route104_Text_GinaNotEnoughMons: GINA: Hein? Só um POKéMON? Então não batalhamos com você. / Um POKéMON sozinho fica solitário. Isso não é legal.
+Route104_Text_MiaIntro: MIA: Somos gêmeas, então batalhamos juntas.
+Route104_Text_MiaDefeat: MIA: Batalhamos juntas, mas as duas perderam…
+Route104_Text_MiaPostBattle: MIA: Vamos treinar mais nossos POKéMON e ficar fortes como você.
+Route104_Text_MiaNotEnoughMons: MIA: Quer batalhar com a gente? / Sem dois POKéMON, de jeito nenhum. Somos fortes demais para você!
+Route104_Text_IvanIntro: Para que esconder? Sou o especialista em POKéMON de ÁGUA! / Hein? Não me conhece?
+Route104_Text_IvanDefeat: Eu me achava até bom, modéstia à parte, mas pelo jeito não… Bleh…
+Route104_Text_IvanPostBattle: Me empolguei tanto com a pesca que esqueci de treinar meus POKéMON…
+Route104_Text_BillyIntro: Deixar pegadas na areia é tão divertido!
+Route104_Text_BillyDefeat: Uaah! Entrou areia no meu tênis! Está tudo arranhando!
+Route104_Text_BillyPostBattle: Quero deixar minhas pegadas por toda a areia, mas elas somem rápido…
+Route104_Text_HaleyIntro: Batalho… ou não batalho? / Tudo certo, vou batalhar!
+Route104_Text_HaleyDefeat: Eu não devia ter batalhado…
+Route104_Text_HaleyPostBattle: Se deixar os outros decidirem por você, vai se arrepender, não importa o resultado.
+Route104_Text_HaleyRegister1: Você é forte, mas será que registro você no POKéNAV? Talvez não… / Tudo certo, vou registrar!
+Route104_Text_HaleyRegister2: Você é forte, mas será que registro você no POKéNAV? Talvez não… / Tudo certo, vou registrar!
+Route104_Text_HaleyRematchIntro: Vamos, batalhe comigo!
+Route104_Text_HaleyRematchDefeat: Ohh… Achei que podia vencer…
+Route104_Text_HaleyPostRematch: Fui eu que decidi batalhar, então aceito a derrota com elegância. / Mas ainda estou chateada!
+Route104_Text_WinstonIntro: Ah, claro, aceito seu desafio. Tenho muito dinheiro.
+Route104_Text_WinstonDefeat: Por que não consegui vencer?
+Route104_Text_WinstonPostBattle: Há coisas que o dinheiro não compra. Uma delas são os POKéMON…
+Route104_Text_WinstonRegister1: Hm? Ah, você tem um POKéNAV. / Será um prazer registrar você. Afinal, tenho muito dinheiro.
+Route104_Text_WinstonRegister2: Hm? Ah, você tem um POKéNAV. / Será um prazer registrar você. Afinal, tenho muito dinheiro.
+Route104_Text_WinstonRematchIntro: Depois que perdi para você, aprendi muita coisa sobre POKéMON.
+Route104_Text_WinstonRematchDefeat: Perdi de novo? Por que não consegui vencer?
+Route104_Text_WinstonPostRematch: Sou podre de rico, mas não consigo ganhar nos POKéMON… / Como é profundo o mundo dos POKéMON…
+Route104_Text_CindyIntro: Nosso encontro deve ter sido o destino. Aceita uma batalha?
+Route104_Text_CindyDefeat: Oh, céus!
+Route104_Text_CindyPostBattle: “Olá” é o começo de “adeus”. Espero que nos vejamos de novo.
+Route104_Text_CindyRegister1: Olá, nos encontramos de novo. / Parece que algo nos aproxima. Vamos nos registrar no POKéNAV.
+Route104_Text_CindyRegister2: Devíamos celebrar estes encontros. / Vamos nos registrar no POKéNAV.
+Route104_Text_CindyRematchIntro: Olá, nos encontramos de novo. Aceita uma batalha?
+Route104_Text_CindyRematchDefeat: Oh, céus… Fiz o melhor que pude…
+Route104_Text_CindyPostRematch: “Olá” é o começo de “adeus”. Espero que nos vejamos de novo.
+Route104_Text_DarianIntro: Pesquei um POKéMON com cara de durão! / Tem algo mágico nele! Com certeza é forte, ah, se é!
+Route104_Text_DarianDefeat: Mas o quê…
+Route104_Text_DarianPostBattle: Ei, MAGIKARP, você não faz jus ao nome, hein?
+Route105_Text_FosterIntro: Dizem que há uma pedra mística por aqui. Sabe alguma coisa sobre ela?
+Route105_Text_FosterDefeated: Pensei demais naquela pedra, enquanto meus POKéMON continuavam fracos…
+Route105_Text_FosterPostBattle: Consigo passar horas olhando uma bela pedra sem me cansar.
+Route105_Text_LuisIntro: Ufa! Quando vi você, achei que uma criança estava se afogando. / Parece estar tudo bem, então que tal uma batalha?
+Route105_Text_LuisDefeated: Glub… Glub…
+Route105_Text_LuisPostBattle: Se estiver se afogando, o sinal é acenar com um braço para a praia.
+Route105_Text_DominikIntro: Nadar no mar azul profundo… É a melhor sensação!
+Route105_Text_DominikDefeated: Perdi… Agora quem está azul de tristeza sou eu…
+Route105_Text_DominikPostBattle: Por que o mar é azul? / Aprendi isso no MUSEU de SLATEPORT, mas esqueci.
+Route105_Text_BeverlyIntro: Meu corpo fica mais leve na água. É como se eu emagrecesse!
+Route105_Text_BeverlyDefeated: Estou flutuando…
+Route105_Text_PostBattle: Na água, seu peso cai para um décimo. / Então o meu seria… Opa! Não vou contar meu peso!
+Route105_Text_ImaniIntro: O céu azul… O mar vasto… Que paz…
+Route105_Text_ImaniDefeated: Perdi enquanto relaxava!
+Route105_Text_ImaniPostBattle: Quero ouvir que relaxa ficar perto de mim. Hihihi.
+Route105_Text_AndresIntro: Tenho certeza de que o mar guarda segredos.
+Route105_Text_AndresDefeated: Sim… Não levo jeito para batalhas…
+Route105_Text_AndresPostBattle: Com certeza há muitos segredos nos mares do mundo. / E pretendo achar todos!
+Route105_Text_AndresRegister: Hein? Sou tão fraco, e mesmo assim quer me registrar no POKéNAV?
+Route105_Text_AndresRematchIntro: Eu avisei que sou fraco… Tem certeza de que quer isso?
+Route105_Text_AndresRematchDefeated: Sim… Eu não achava que fosse vencer.
+Route105_Text_AndresRematchPostBattle: Posso ser fraco em batalha, mas ninguém supera minha vontade de explorar. / Vou viajar por todos os mares do mundo!
+Route105_Text_JosueIntro: Nadar me deixou exausto. Não estou acostumado. / Preciso de uma batalha para variar!
+Route105_Text_JosueDefeated: Perdi porque batalhei no mar.
+Route105_Text_JosuePostBattle: É, o céu combina muito mais comigo que o mar.
+Route106_Text_ElliotIntro: O que você prefere, pescar no mar ou no rio?
+Route106_Text_ElliotDefeated: Como na pesca em alto-mar, perdi de forma espetacular!
+Route106_Text_ElliotPostBattle: Pescar é o máximo, no mar ou no rio. Concorda comigo, não é?
+Route106_Text_ElliotRegister: Pescar é ótimo, mas batalhar também. Se não se importar, podemos nos ver de novo?
+Route106_Text_ElliotRematchIntro: Pesquei um monte de POKéMON. Vou mostrar uma batalha impressionante!
+Route106_Text_ElliotRematchDefeated: Perdi de forma espetacular de novo!
+Route106_Text_ElliotRematchPostBattle: Vencendo ou perdendo, os POKéMON são o máximo! Concorda comigo, não é?
+Route106_Text_NedIntro: O que se faz quando dá vontade de ir ao banheiro? / E se um peixão morder minha VARA enquanto eu estiver lá? Não posso ir…
+Route106_Text_NedDefeated: Perdi porque estou segurando para não ir ao banheiro…
+Route106_Text_NedPostBattle: Ah, não! Estou sentindo que vou fisgar um dos grandes!
+Route106_Text_DouglasIntro: Hahahah! Corro muito mal, mas na água você não me pega!
+Route106_Text_DouglasDefeated: Desisto!
+Route106_Text_DouglasPostBattle: Numa corrida a nado eu não perderia…
+Route106_Text_KylaIntro: O mar é meu quintal. Não vou pegar leve só porque você é criança!
+Route106_Text_KylaDefeated: Será que você pegou leve comigo?
+Route106_Text_KylaPostBattle: Boiar ao sabor das ondas… Adoro! Por que não experimenta?
+Route107_Text_DarrinIntro: Uaah… / Devo ter cochilado enquanto boiava nas ondas.
+Route107_Text_DarrinDefeated: Ahaha, perdi… Acho que vou tirar uma soneca…
+Route107_Text_DarrinPostBattle: Flutuar embalado pelas ondas é como dormir numa cama macia e gostosa.
+Route107_Text_TonyIntro: O mar é como meu quintal. Vamos batalhar!
+Route107_Text_TonyDefeated: Perdi em casa… Que choque!
+Route107_Text_TonyPostBattle: Nado pelos mares com o coração cheio de sonhos… / É uma canção! Enfim, vou nadar mais um pouco.
+Route107_Text_TonyRegister: Você me deixou em choque! Bem, para eu não esquecer você…
+Route107_Text_TonyRematchIntro: Nadando neste marzão, meu POKéMON ficou mais forte!
+Route107_Text_TonyRematchDefeated: Que choque! / Meu POKéMON ficou mais forte, mas eu continuei fraco como TREINADOR!
+Route107_Text_TonyRematchPostBattle: O que se aprende em batalha fortalece o TREINADOR. As ondas me ensinaram isso.
+Route107_Text_DeniseIntro: Conhece uma cidadezinha chamada DEWFORD?
+Route107_Text_DeniseDefeated: Odeio isso!
+Route107_Text_DenisePostBattle: Uma expressão esquisita está virando moda no SALÃO DE DEWFORD.
+Route107_Text_BethIntro: Queria batalhar comigo? Claro, vamos lá!
+Route107_Text_BethDefeated: Eu não estava à sua altura.
+Route107_Text_BethPostBattle: Acho que você vai continuar melhorando. Vou me esforçar também!
+Route107_Text_LisaIntro: LISA: Nós, irmã e irmão, desafiamos você!
+Route107_Text_LisaDefeated: LISA: Incrível. Sua força é de outro nível.
+Route107_Text_LisaPostBattle: LISA: Você tem amigos que iriam à praia com você?
+Route107_Text_LisaNotEnoughPokemon: LISA: Se quer batalhar com a gente, traga mais POKéMON.
+Route107_Text_RayIntro: RAY: Eu e minha irmã vivemos batalhando. / Sempre perco, mas em 2 contra 2 a gente vence você!
+Route107_Text_RayDefeated: RAY: Uau, seu nível é mais alto que o nosso!
+Route107_Text_RayPostBattle: RAY: Minha irmã me deu meu POKéMON. Eu o criei, e agora ele é meu grande parceiro!
+Route107_Text_RayNotEnoughPokemon: RAY: Se quer batalhar com a gente, vá buscar mais POKéMON!
+Route107_Text_CamronIntro: Estou no meio de um triatlo, mas nem um pouco cansado!
+Route107_Text_CamronDefeated: Isso me deixou exausto…
+Route107_Text_CamronPostBattle: Depois disso ainda tenho que nadar e correr. / Será que vou aguentar?
+Route108_Text_JeromeIntro: Meu sonho é nadar pelos sete mares!
+Route108_Text_JeromeDefeated: Assim não vou conseguir nadar pelos sete mares…
+Route108_Text_JeromePostBattle: Brincar com POKéMON marinhos é um dos prazeres de nadar!
+Route108_Text_MatthewIntro: Ei, você aí! Também vai ao ABANDONED SHIP?
+Route108_Text_MatthewDefeated: Estou afundando! Glub… Glub…
+Route108_Text_MatthewPostBattle: Tem gente que até entra naquele ABANDONED SHIP.
+Route108_Text_TaraIntro: Meu namorado mentiroso disse que fico ótima de biquíni…
+Route108_Text_TaraDefeated: Aah, puxa!
+Route108_Text_TaraPostBattle: Mesmo sendo mentira, adoro ouvir que estou bonita… Como nós somos complicadas…
+Route108_Text_MissyIntro: Amo o mar! Esqueço todas as preocupações quando nado!
+Route108_Text_MissyDefeated: Quando perco uma batalha, fico toda estressada!
+Route108_Text_MissyPostBattle: Cure o estresse nadando! Faz tão bem!
+Route108_Text_CoryIntro: Amo POKéMON de ÁGUA. E amo os outros POKéMON também!
+Route108_Text_CoryDefeated: Uaaah! Perdi! Uaaah! Uaaah!
+Route108_Text_CoryPostBattle: Gritar me faz bem! Me anima!
+Route108_Text_CoryRegister: Também amo TREINADORES fortes! Me registre no POKéNAV!
+Route108_Text_CoryRematchIntro: Ganhando ou perdendo, amo batalhar no mar!
+Route108_Text_CoryRematchDefeated: Uaaah! Perdi de novo! Uaaah! Uaaah!
+Route108_Text_CoryRematchPostBattle: Se enfrentar uma dificuldade, tente gritar para o mar!
+Route108_Text_CarolinaIntro: Tenho muito orgulho dos meus POKéMON. Vamos mostrar uma batalha veloz!
+Route108_Text_CarolinaDefeated: Isso não foi nada fofo.
+Route108_Text_CarolinaPostBattle: Já que estou no mar, até que eu usaria um maiô rosa cheio de babados…
+Route109_Text_DavidIntro: Hiyah! Olhe meu abdômen esculpido! Isso é que é estar definido!
+Route109_Text_DavidDefeated: Aiyah! Que fiasco!
+Route109_Text_DavidPostBattle: Hiyah! / Meu abdômen esculpido não tem nada a ver com batalhas POKéMON!
+Route109_Text_AliceIntro: Você passou protetor solar direito?
+Route109_Text_AliceDefeated: Ai, ai, ai!
+Route109_Text_AlicePostBattle: As bochechas são as que mais se queimam!
+Route109_Text_HueyIntro: Já ancorei em portos do mundo todo, mas SLATEPORT é o melhor.
+Route109_Text_HueyDefeated: O melhor é você!
+Route109_Text_HueyPostBattle: No melhor porto estava o melhor TREINADOR…
+Route109_Text_EdmondIntro: Urrrrppp… Batalha? Comigo?
+Route109_Text_EdmondDefeated: Urp… Ooooooohhhhhh… Urrrrpppp…
+Route109_Text_EdmondPostBattle: Costumo ser mais forte! É que estou enjoadíssimo! / Sou MARINHEIRO, mas…
+Route109_Text_RickyIntro: Que sede… Uma SODA POP da CASA DA PRAIA cairia bem…
+Route109_Text_RickyDefeated: Ugh…
+Route109_Text_RickyPostBattle: Estou ficando faminta… Minha boia parece uma rosquinha gigante…
+Route109_Text_RickyRegister: Batalha comigo de novo quando eu não estiver com tanta sede?
+Route109_Text_RickyRematchIntro: Estou com fome, mas tenho energia para uma batalha!
+Route109_Text_RickyRematchDefeated: Perdi… É porque estou com fome…
+Route109_Text_RickyRematchPostBattle: Na praia, tudo parece mais gostoso.
+Route109_Text_LolaIntro: Um guarda-sol não parece uma flor gigante?
+Route109_Text_LolaDefeated: Mamãe!
+Route109_Text_LolaPostBattle: Vista do céu, a praia parece um grande jardim florido!
+Route109_Text_LolaRegister: Eu? Estou aqui todo dia!
+Route109_Text_LolaRematchIntro: Não vou perder de novo! Por isso trouxe minha boia!
+Route109_Text_LolaRematchDefeated: Mamãe!
+Route109_Text_LolaRematchPostBattle: Com uma boia, a fofura minha e do meu POKéMON vai lá para cima!
+Route109_Text_AustinaIntro: Não sei nadar sem boia, mas nos POKéMON não perco!
+Route109_Text_AustinaDefeated: Será que perdi porque estou de boia?
+Route109_Text_AustinaPostBattle: Minha boia é um acessório de moda. Não posso ser vista sem ela.
+Route109_Text_GwenIntro: Oi, TREINADOR grandão. Batalha comigo?
+Route109_Text_GwenDefeated: Oh, você é forte.
+Route109_Text_GwenPostBattle: Como você ficou tão forte?
+Route109_Text_CarterIntro: Wahahah! O cara aqui vai fisgar um dos grandes!
+Route109_Text_CarterDefeated: O cara aqui acabou de perder um…
+Route109_Text_CarterPostBattle: O cara aqui acha você um dos grandes. Não, um futuro grande!
+Route109_Text_PaulIntro: PAUL: Bem, isso quebrou o clima. / Preferia que não atrapalhasse nosso momento precioso.
+Route109_Text_PaulDefeated: PAUL: Bem, desisto.
+Route109_Text_PaulPostBattle: PAUL: Bem, não conte a ninguém que estamos aqui. É nosso mundinho particular!
+Route109_Text_PaulNotEnoughPokemon: PAUL: Estamos completamente apaixonados. Por isso nossos POKéMON batalham juntos.
+Route109_Text_MelIntro: MEL: Estamos, tipo, muito apaixonados. Nosso amor aquece toda HOENN!
+Route109_Text_MelDefeated: MEL: Perdemos, e a culpa é minha! O PAUL vai me odiar!
+Route109_Text_MelPostBattle: MEL: Hã, PAUL, você está bravo comigo? Por favor, não fique.
+Route109_Text_MelNotEnoughPokemon: MEL: Estamos, tipo, apaixonados de verdade. Por isso nossos POKéMON batalham juntos.
+Route109_Text_ChandlerIntro: Tcharam! Viu? Minha boia é redonda!
+Route109_Text_ChandlerDefeated: Oh, oh! Que pena!
+Route109_Text_ChandlerPostBattle: E olha que eu ainda mostrei minha boia redonda…
+Route109_Text_HaileyIntro: Não sei nadar, então finjo que estou nadando.
+Route109_Text_HaileyDefeated: Eu sabia! Não achei que fôssemos ganhar.
+Route109_Text_HaileyPostBattle: Quando eu aprender a nadar, acho que meu POKéMON vai ficar mais forte.
+Route109_Text_ElijahIntro: Para um machão como eu, este tipo de POKéMON é perfeito!
+Route109_Text_ElijahDefeated: Sou estiloso até na derrota, hein?
+Route109_Text_ElijahPostBattle: Para um machão como eu, um porto é o cenário perfeito! / Acho que vou para SLATEPORT.
+Route110_Text_JacobIntro: Uou! Cuidado! Pelo jeito você não tem prática em corrida de BICICLETA.
+Route110_Text_JacobDefeated: Uou! Meu freio falhou!
+Route110_Text_JacobPostBattle: Pneu furado e freio ruim causam acidentes sérios! Confira sua BICICLETA!
+Route110_Text_AnthonyIntro: Ei, você! Consegue acompanhar minha velocidade?
+Route110_Text_AnthonyDefeated: Bati feio!
+Route110_Text_AnthonyPostBattle: Só velocidade não me faz ganhar nos POKéMON. Preciso repensar isso…
+Route110_Text_BenjaminIntro: Não entre em pânico se a BICICLETA estiver rápida!
+Route110_Text_BenjaminDefeated: Eu não devia entrar em pânico nas batalhas POKéMON…
+Route110_Text_BenjaminPostBattle: Não precisa de pânico nem estresse. Vá com calma. Há tempo de sobra.
+Route110_Text_BenjaminRegister: Vou seguir pedalando sem estresse. Me chame quando quiser.
+Route110_Text_BenjaminRematchIntro: Não está indo rápido demais? Calma, vamos batalhar.
+Route110_Text_BenjaminRematchDefeated: Não entrei em pânico, mas perdi mesmo assim…
+Route110_Text_BenjaminRematchPostBattle: Não precisa de pânico nem estresse. Vá com calma. Há tempo de sobra.
+Route110_Text_AbigailIntro: O triatlo é duro demais. / É preciso completar três provas: natação, ciclismo e corrida.
+Route110_Text_AbigailDefeated: Batalha POKéMON também é dureza!
+Route110_Text_AbigailPostBattle: Estou exausta, preciso de uma pausa. Descansar bem é importante.
+Route110_Text_AbigailRegister: Sabe, gostei de você! Vamos fazer uma revanche na CICLOVIA.
+Route110_Text_AbigailRematchIntro: Não é legal batalhar pedalando?
+Route110_Text_AbigailRematchDefeated: Uau… Como você pode ser tão forte?
+Route110_Text_AbigailRematchPostBattle: Você estava tentando um recorde? / Desculpe se atrapalhei!
+Route110_Text_JasmineIntro: Venho pedalando sem parar. Minhas coxas parecem pedra!
+Route110_Text_JasmineDefeated: Tenho medo de dar cãibra…
+Route110_Text_JasminePostBattle: Oh, você tem INSÍGNIAS? Não admira que seja tão forte!
+Route110_Text_EdwardIntro: Previ suas intenções! É impossível eu perder!
+Route110_Text_EdwardDefeated: Não consegui prever minha própria derrota!
+Route110_Text_EdwardPostBattle: Vejo seu futuro… / Hmm… Vejo uma luz brilhante…
+Route110_Text_JaclynIntro: Ahahahaha! Vou deslumbrar você com minhas maravilhas!
+Route110_Text_JaclynDefeated: Perdi de forma maravilhosa!
+Route110_Text_JaclynPostBattle: Você só venceu porque foi uma maravilha! Sim, uma maravilha! Não pense que vai ganhar sempre!
+Route110_Text_EdwinIntro: Posso ver seus POKéMON? Só uma olhadinha, por favor?
+Route110_Text_EdwinDefeated: Eu queria completar minha coleção…
+Route110_Text_EdwinPostBattle: Quando vejo um POKéMON que não conheço, minha paixão de colecionador pega fogo!
+Route110_Text_EdwinRegister: Também gosto de colecionar registros do MATCH CALL…
+Route110_Text_EdwinRematchIntro: Oi, pegou algum POKéMON novo? / Posso ver? Só uma olhadinha, por favor?
+Route110_Text_EdwinRematchDefeated: Seus POKéMON… Que inveja.
+Route110_Text_EdwinRematchPostBattle: Ah, como eu queria ter todos os POKéMON raros!
+Route110_Text_DaleIntro: Ei! Não chegue de fininho por trás!
+Route110_Text_DaleDefeated: Perdi! Droga!
+Route110_Text_DalePostBattle: Pescar é pura concentração. É preciso focar na boia.
+Route110_Text_IsabelIntro: Ahahaha! Eu iria a qualquer lugar para exibir meu POKéMON encantador.
+Route110_Text_IsabelDefeated: Ah, puxa, assim não dá.
+Route110_Text_IsabelPostBattle: Em vez de batalhar, talvez eu deva exibir meus POKéMON no FÃ-CLUBE.
+Route110_Text_IsabelRegister: Isso não foi nem de longe tudo o que posso exibir. / Você vai ser minha plateia sempre que possível!
+Route110_Text_IsabelRematchIntro: Ahahahaha! Terei prazer em exibir meu POKéMON quantas vezes quiser!
+Route110_Text_IsabelRematchDefeated: Ah, puxa, assim não dá.
+Route110_Text_IsabelRematchPostBattle: Acho que nunca vou parar de exibir meus POKéMON. / Mas também gosto de batalhar!
+Route110_Text_TimmyIntro: Achei uns POKéMON maneiros no mato por aqui!
+Route110_Text_TimmyDefeated: Ser maneiro não basta para vencer…
+Route110_Text_TimmyPostBattle: É difícil batalhar com POKéMON que você acabou de pegar.
+Route110_Text_AlyssaIntro: Caí da CICLOVIA… / Vou esquecer a vergonha batalhando com você!
+Route110_Text_AlyssaDefeated: Ops! Acabei perdendo!
+Route110_Text_AlyssaPostBattle: Cair… Perder… Que humilhação para mim!
+Route110_Text_JosephIntro: Certo! Hora de acelerar tudo! Quem não entra no ritmo fica para trás!
+Route110_Text_JosephDefeated: Você entrou mesmo no ritmo…
+Route110_Text_JosephPostBattle: Isso não vai me derrubar! Perder fez de mim alguém melhor!
+Route110_Text_KalebIntro: Quando POKéMON fofos se ajudam… Não existe cena mais adorável!
+Route110_Text_KalebDefeated: Você não tem compaixão nem pena?
+Route110_Text_KalebPostBattle: Tudo bem, tudo bem, vocês fizeram o que podiam, meus lindinhos.
+Route111_Text_DrewIntro: Oh, ei! Esses GO-GOGGLES combinam com você. Mas acho que ficam melhores em mim. / Vamos decidir com uma batalha!
+Route111_Text_DrewDefeat: Com os GO-GOGGLES, não vi o que acontecia dos lados.
+Route111_Text_DrewPostBattle: Com os GO-GOGGLES dá para atravessar tempestades de areia. Isso me deixa feliz!
+Route111_Text_HeidiIntro: Estou fazendo piquenique no deserto. / Sempre aparece um TREINADOR, então dá para batalhar aqui também!
+Route111_Text_HeidiDefeat: Ohhh! Que maldade!
+Route111_Text_HeidiPostBattle: Batalhando numa tempestade de areia, fique de olho no HP do seu POKéMON. / Se descuidar, ele pode desmaiar!
+Route111_Text_BeauIntro: Com estes GO-GOGGLES me sinto um super-herói. Agora ninguém me vence!
+Route111_Text_BeauDefeat: Só com garra não dá para vencer…
+Route111_Text_BeauPostBattle: Um dia vou ser um herói de verdade. Vou me esforçar para eu e meu POKéMON ficarmos mais fortes.
+Route111_Text_BeckyIntro: Ouvi dizer que há fósseis no deserto. Onde será que estão?
+Route111_Text_BeckyDefeat: Faltou pouco…
+Route111_Text_BeckyPostBattle: Se há fósseis no deserto, aqui deve ter sido mar.
+Route111_Text_DustyIntro: Há trinta anos procuro ruínas antigas! Então vai me desafiar?
+Route111_Text_DustyDefeat: Procurei ruínas, mas não procurei POKéMON fortes.
+Route111_Text_DustyPostBattle: Há trinta anos procuro ruínas antigas! / Não, espere, foram quarenta? Quantos foram mesmo?
+Route111_Text_DustyRegister: Não ando procurando POKéMON fortes. / Mas, por algum motivo, gosto muito de POKéNAV.
+Route111_Text_DustyRematchIntro: Há trinta anos procuro ruínas antigas! / Não, espere, foram quarenta? Enfim, vai me desafiar?
+Route111_Text_DustyRematchDefeat: Não achei ruínas nem POKéMON fortes…
+Route111_Text_DustyPostRematch: Há trinta anos procuro ruínas antigas! / Não, espere, foram quarenta? / Hmm… Podem ser até cinquenta… Há quanto tempo faço isso?
+Route111_Text_TravisIntro: Estou cheio de energia! E meus POKéMON também!
+Route111_Text_TravisDefeat: Meus POKéMON perderam a energia…
+Route111_Text_TravisPostBattle: Quando vejo um TREINADOR cheio de energia, não consigo deixar de olhar.
+Route111_Text_IreneIntro: Não sei aonde você vai, mas quer batalhar?
+Route111_Text_IreneDefeat: Oh, você é bom demais, que raiva!
+Route111_Text_IrenePostBattle: Estou pensando em ir ao MT. CHIMNEY, mas a vista daqui também é linda.
+Route111_Text_DaisukeIntro: Para treinar, desafio todos que encontro!
+Route111_Text_DaisukeDefeat: Misericórdia! Desisto!
+Route111_Text_DaisukePostBattle: Só me resta treinar até vencer TREINADORES fortes como você.
+Route111_Text_WiltonIntro: Mostre o quanto fortaleceu seus POKéMON.
+Route111_Text_WiltonDefeat: Entendo, você os fortaleceu bastante.
+Route111_Text_WiltonPostBattle: POKéMON e TREINADORES aprendem muito batalhando. / O importante é nunca desistir, mesmo perdendo.
+Route111_Text_WiltonRegister: Há muito a aprender com seu estilo de treino. / Se lhe convier, peço uma revanche.
+Route111_Text_WiltonRematchIntro: Treinamos aqui para subir de nível. Fique e treine conosco!
+Route111_Text_WiltonRematchDefeat: Uuh, você é dos bons!
+Route111_Text_WiltonPostRematch: Se é tão forte, devia mirar na LIGA POKéMON.
+Route111_Text_BrookeIntro: Oh, seus POKéMON parecem coisa séria. Tenho que pedir uma batalha.
+Route111_Text_BrookeDefeat: Não só pareciam fortes: são fortes!
+Route111_Text_BrookePostBattle: Eu achava que criava meus POKéMON com dedicação, mas, ah, ainda há muito a fazer.
+Route111_Text_BrookeRegister: Queria fazer amizade com mais gente forte como você!
+Route111_Text_BrookeRematchIntro: Um POKéMON fica mais forte ou mais fraco conforme os golpes que você ensina. / Que golpes os seus sabem?
+Route111_Text_BrookeRematchDefeat: Você ensinou bons golpes!
+Route111_Text_BrookePostRematch: Talvez eu devesse ter segurado a evolução dos meus POKéMON até aprenderem golpes melhores…
+Route111_Text_CeliaIntro: Eu não devia ter vindo a um lugar destes para um piquenique!
+Route111_Text_CeliaDefeat: Aah! Eu não devia mesmo ter vindo!
+Route111_Text_CeliaPostBattle: Numa tempestade de areia assim, não dá para arrumar o piquenique nem de GO-GOGGLES…
+Route111_Text_BryanIntro: Quanta força você tem? Vamos revelar esse segredo!
+Route111_Text_BryanDefeat: Oh! Sua força! Está envolta em mistério!
+Route111_Text_BryanPostBattle: Este deserto guarda mistérios em suas areias!
+Route111_Text_BrandenIntro: Dou um pedaço do meu sanduíche se você perder.
+Route111_Text_BrandenDefeat: Tch! Achei que um sanduíche bastasse como suborno…
+Route111_Text_BrandenPostBattle: Meu SANDSHREW adora comer meus sanduíches.
+Route111_Text_TyronIntro: Este é meu tipo de POKéMON favorito!
+Route111_Text_TyronDefeat: Espere! Deu uma boa olhada no meu POKéMON?
+Route111_Text_TyronPostBattle: Quando batalho, adoro exibir meus POKéMON. / Aposto que todos se sentem assim numa batalha!
+Route111_Text_CelinaIntro: Me mostre como pôr um pouco de emoção na minha vida.
+Route111_Text_CelinaDefeat: Oh… Céus… Foi emoção demais.
+Route111_Text_CelinaPostBattle: Meu coração ainda está disparado. Você é um TREINADOR fabuloso.
+Route111_Text_HaydenIntro: Para quem está com tanta fome, não há lugar para piedade!
+Route111_Text_HaydenDefeat: Ugh…
+Route111_Text_HaydenPostBattle: Minha barriga está roncando! Talvez eu possa assar umas FRUTAS…
+Route111_Text_BiancaIntro: Você veio de MAUVILLE? Então deve estar cheio de energia!
+Route111_Text_BiancaDefeat: Uh-lalá! Isso foi demais!
+Route111_Text_BiancaPostBattle: Por esta estrada… Ainda tem muito chão pela frente.
+Route112_Text_BriceIntro: Hahahaha! Que tal uma batalha? Você e eu! Hahahaha!
+Route112_Text_BriceDefeat: Perdi! Hahahaha!
+Route112_Text_BricePostBattle: Hahahahaha! Entrou alguma coisa no meu nariz! Hahahaha-atchim!
+Route112_Text_TrentIntro: Minhas pernas são firmes de tanto subir e descer montanhas. / Não vão ceder fácil, amigo!
+Route112_Text_TrentDefeat: Ai! Deu cãibra na perna!
+Route112_Text_TrentPostBattle: Experimente subir estas trilhas com uma mochila pesando dezenas de quilos. / Isso, amigo, deixa o corpo em forma de verdade.
+Route112_Text_TrentRegister: Ai, minhas pernas travaram de cãibra. Pega as ataduras na minha mochila? / Não, isso é meu POKéNAV! Ah, tudo bem, eu registro você.
+Route112_Text_TrentRematchIntro: Mantenho a forma fazendo trilha. Força eu tenho de sobra!
+Route112_Text_TrentRematchDefeat: Perdi em força?
+Route112_Text_TrentRematchPostBattle: Dizem que há TREINADORES muito fortes no topo do MT. CHIMNEY. / Pretendo subir lá e desafiá-los!
+Route112_Text_LarryIntro: Eu sou forte. Não vou chorar se perder.
+Route112_Text_LarryDefeat: Uaaaah!
+Route112_Text_LarryPostBattle: Não estou chorando de saudade da mamãe! Snif…
+Route112_Text_CarolIntro: Num piquenique, é obrigatório cantar! Vamos, cante comigo!
+Route112_Text_CarolDefeat: Oh, você é tão forte!
+Route112_Text_CarolPostBattle: Tanto faz ser bom ou ruim em cantar ou nos POKéMON. / Quem mais se diverte ganha!
+Route112_Text_BryantIntro: Peguei POKéMON quentes na FIERY PATH! Dê uma olhada!
+Route112_Text_BryantDefeat: Que viagem cheia de solavancos!
+Route112_Text_BryantPostBattle: Gosto do jeito como você batalha. Tem estilo.
+Route112_Text_ShaylaIntro: Oh, mas que TREINADOR adorável! Por favor, quero uma batalha romântica! Até que jogo bem!
+Route112_Text_ShaylaDefeat: Oh, que força a sua! Me deu um belo susto!
+Route112_Text_ShaylaPostBattle: Está ocupado agora? Pensei que podíamos fazer uma revanche já… Mas tudo bem se não der.
+Route113_Text_JaylenIntro: Adivinha por que é tão fresquinho por aqui?
+Route113_Text_JaylenDefeat: Eca! Que fedor!
+Route113_Text_JaylenPostBattle: A cinza do vulcão tapa o sol, então não esquenta muito. / Para mim é ótimo: não suporto calor!
+Route113_Text_DillonIntro: A erupção do vulcão é prova de que a Terra está viva.
+Route113_Text_DillonDefeat: Você é forte de um jeito especial!
+Route113_Text_DillonPostBattle: Ai! Aiii! Não enxergo! Caiu cinza nos meus cílios! / Entendeu? Cílios em cinzas! / Certo, essa foi ruim, desculpe…
+Route113_Text_MadelineIntro: Uso esta sombrinha para proteger meu querido NUMEL desta cinza imunda e nojenta.
+Route113_Text_MadelineDefeat: Uf, uf… Estou exausta…
+Route113_Text_MadelinePostBattle: Você é muito bom nisso. Devo dizer que me impressionou!
+Route113_Text_MadelineRegister: Venha, entre embaixo da minha sombrinha. Vou registrar você no meu POKéNAV.
+Route113_Text_MadelineRematchIntro: Oh, olá, há quanto tempo! Aceita uma batalha?
+Route113_Text_MadelineRematchDefeat: Oh, que esplêndido!
+Route113_Text_MadelinePostRematch: Você continua muito bom nisso. Devo dizer que me impressionou!
+Route113_Text_LaoIntro: Das cinzas eu salto! Hiyah! Eu vos desafio!
+Route113_Text_LaoDefeat: Com honra, admito a derrota!
+Route113_Text_LaoPostBattle: Devo refinar a arte de me ocultar. Adeus.
+Route113_Text_LaoRegister: Yiiyaah! Contemple a antiga técnica ninja do registro no POKéNAV!
+Route113_Text_LaoRematchIntro: Das cinzas eu salto! Hiyah! Eu vos desafio!
+Route113_Text_LaoRematchDefeat: Com honra, admito a derrota!
+Route113_Text_LaoPostRematch: Minha ocultação perfeita foi traída por minha imaturidade em batalha… / Adeus.
+Route113_Text_LungIntro: Obrigado por me achar! Mas ainda temos que batalhar!
+Route113_Text_LungDefeat: Vou usar meu ninjutsu em você… “MANTO DE CINZA VULCÂNICA EM ESPIRAL”! / …O quê? Já acabou?
+Route113_Text_LungPostBattle: Sabe o que é ruim em se esconder? É solitário se ninguém aparece.
+Route113_Text_ToriIntro: TORI: Nós duas juntamos cinzas. E também batalhamos.
+Route113_Text_ToriDefeat: TORI: Perdemos… Que chato, vou buscar mais cinzas.
+Route113_Text_ToriPostBattle: TORI: Quanta cinza temos? Tomara que dê para uma WHITE FLUTE.
+Route113_Text_ToriNotEnoughMons: TORI: Queremos batalhar 2 contra 2. Senão a gente perde!
+Route113_Text_TiaIntro: TIA: Nós duas juntamos cinzas. E também batalhamos.
+Route113_Text_TiaDefeat: TIA: Não ganhamos… Que chato, vou buscar mais cinzas.
+Route113_Text_TiaPostBattle: TIA: Temos um monte de cinzas! Acho que dá para uma WHITE FLUTE!
+Route113_Text_TiaNotEnoughMons: TIA: Queremos batalhar 2 contra 2. Senão a gente não ganha!
+Route113_Text_CobyIntro: Pfft, com estas asas afasto você num peteleco!
+Route113_Text_CobyDefeat: O… O quê?
+Route113_Text_CobyPostBattle: Não sei o que dizer quando me vencem tão fácil…
+Route113_Text_SophieIntro: Este calorzinho dá sono. Batalhe comigo para eu ficar acordado.
+Route113_Text_SophieDefeat: Isto é um sonho. Tenho certeza…
+Route113_Text_SophiePostBattle: Perder me deixa queimado… Vou dormir aqui mesmo! Zzz!
+Route113_Text_LawrenceIntro: Será que você estava juntando cinza vulcânica?
+Route113_Text_LawrenceDefeat: Ehehe. Foi uma derrota limpa.
+Route113_Text_LawrencePostBattle: Eu também devia me esconder nas cinzas.
+Route113_Text_WyattIntro: V-você quer batalhar comigo? Mesmo eu tendo acabado de pegar meu POKéMON?
+Route113_Text_WyattDefeat: V-você ficou feliz de vencer? Mesmo sendo só eu?
+Route113_Text_WyattPostBattle: Ah, então agora quer falar com quem perdeu? / Que gracinha, hein? Humpf!
+Route114_Text_LennyIntro: Yodelayhihoo! / … … / Você devia gritar “yodelayhihoo”, já que aqui não tem eco!
+Route114_Text_LennyDefeat: Yodelayhihoo!
+Route114_Text_LennyPostBattle: Quando era pequeno, eu achava que alguém me imitava e respondia “Yodelayhihoo”.
+Route114_Text_LucasIntro: Se não está preparado, não devia subir a montanha!
+Route114_Text_LucasDefeat: A montanha não perdoa…
+Route114_Text_LucasPostBattle: No inverno, a montanha fica mortal, com nevascas e avalanches.
+Route114_Text_ShaneIntro: Acampar é divertido! Dá para pescar, assar marshmallow e contar histórias de terror! / Mas o melhor são as batalhas POKéMON!
+Route114_Text_ShaneDefeat: Forte demais!
+Route114_Text_ShanePostBattle: Acho ótimo poder acampar com meu POKéMON.
+Route114_Text_NancyIntro: Preciso de exercício depois de comer. Vamos batalhar!
+Route114_Text_NancyDefeat: Ah, não!
+Route114_Text_NancyPostBattle: Acabei de comer muito bem. Está me dando sono…
+Route114_Text_SteveIntro: Ufufufufufu… Quer enfrentar meu POKéMON?
+Route114_Text_SteveDefeat: M-meu POKéMON…
+Route114_Text_StevePostBattle: Um corpo enorme, duro e cheio de calombos, chifres gigantes, presas cruéis… / Ufufufufu… Queria ter um POKéMON assim…
+Route114_Text_SteveRegister: Não esqueça o que fez comigo! Vou garantir que não esqueça!
+Route114_Text_SteveRematchIntro: Ufufufufufu… Vamos, enfrente meu POKéMON…
+Route114_Text_SteveRematchDefeat: Que sorte a minha poder ver seu POKéMON…
+Route114_Text_StevePostRematch: Ufufufufufu… / Quando vejo POKéMON batalhando, fico toda arrepiada…
+Route114_Text_BernieIntro: Se for acender uma fogueira, tenha água por perto.
+Route114_Text_BernieDefeat: Obrigado por apagar meu fogo!
+Route114_Text_BerniePostBattle: É preciso ter muito cuidado com fogo na floresta. / Nunca subestime o poder do fogo.
+Route114_Text_BernieRegister: Você acendeu meu espírito. Vamos nos registrar!
+Route114_Text_BernieRematchIntro: Aprendeu a deixar água perto da fogueira?
+Route114_Text_BernieRematchDefeat: Acho que me apagaram antes de eu pegar fogo.
+Route114_Text_BerniePostRematch: É preciso ter muito cuidado com fogo na floresta. / Nunca subestime o poder do fogo.
+Route114_Text_ClaudeIntro: Se fosse pesca, você não teria chance contra mim. Então, mande seus POKéMON!
+Route114_Text_ClaudeDefeat: Se fosse pesca, eu teria vencido…
+Route114_Text_ClaudePostBattle: Acho que vou tentar fisgar um dos grandes em METEOR FALLS. / Deve ter algo lá. Eu sinto.
+Route114_Text_NolanIntro: Gosto de pescar. Mas também gosto de batalhar! / Se me desafiam, eu topo, mesmo pescando.
+Route114_Text_NolanDefeat: Gosto de batalhar, mas isso não quer dizer que eu seja bom…
+Route114_Text_NolanPostBattle: Desta vez eu consigo! / Sempre penso isso, então não largo nem a pesca nem os POKéMON.
+Route114_Text_TyraIntro: TYRA: Bem, claro. Estou a fim. Vou ensinar um pouco sobre POKéMON.
+Route114_Text_TyraDefeat: TYRA: Que estilo de batalha incrível!
+Route114_Text_TyraPostBattle: TYRA: Eu estava ensinando POKéMON à minha caloura IVY.
+Route114_Text_TyraNotEnoughMons: TYRA: Hihihi… Para nos enfrentar, um POKéMON só não basta!
+Route114_Text_IvyIntro: IVY: Quem ensinou você sobre POKéMON?
+Route114_Text_IvyDefeat: IVY: Que estilo de batalha incrível!
+Route114_Text_IvyPostBattle: IVY: Comecei a treinar POKéMON porque a TYRA, minha veterana, me ensinou!
+Route114_Text_IvyNotEnoughMons: IVY: Só tem um POKéMON? Acho que ele deve se sentir só.
+Route114_Text_KaiIntro: Fisguei um dos grandes! Enorme, estou dizendo!
+Route114_Text_KaiDefeat: O que foi isso? O meu perdeu em tamanho?
+Route114_Text_KaiPostBattle: Certo! Então vou pescar um maior!
+Route114_Text_CharlotteIntro: Eu não sou só um rostinho bonito!
+Route114_Text_CharlotteDefeat: Isso não foi nem um pouco fofo!
+Route114_Text_CharlottePostBattle: Não quero um POKéMON que seja só fofo. / Adoro os fofos com uma ou duas esquisitices!
+Route114_Text_AngelinaIntro: Você já fez seu POKéMON evoluir bastante?
+Route114_Text_AngelinaDefeat: Ah, entendo. É bom saber.
+Route114_Text_AngelinaPostBattle: Alguns POKéMON mudam tanto ao evoluir que assusta!
+Route115_Text_TimothyIntro: Hm… Você parece bem capaz… Vou lhe fazer companhia!
+Route115_Text_TimothyDefeat: Você é muito mais forte do que imaginei!
+Route115_Text_TimothyPostBattle: Não existe gênio de nascença. Tudo depende de esforço! É nisso que acredito…
+Route115_Text_TimothyRegister: Hmm… Há muito eu não sofria uma derrota tão completa. / Se permitir, gostaria de outra chance de batalhar.
+Route115_Text_TimothyRematchIntro: Hm… Sua agilidade fala por si, como sempre. Venha, me faça companhia!
+Route115_Text_TimothyRematchDefeat: Forte como sempre!
+Route115_Text_TimothyPostRematch: Só é preciso esforço! / Perdi porque não me esforcei o bastante!
+Route115_Text_KoichiIntro: Você! / Meus MACHOP! / Exigem uma batalha!
+Route115_Text_KoichiDefeat: Ai, ai, ai!
+Route115_Text_KoichiPostBattle: Minha turma de MACHOP! / Enquanto buscarem poder, ficarei forte com eles!
+Route115_Text_NobIntro: Minha maior habilidade é quebrar tijolos com a testa!
+Route115_Text_NobDefeat: Ugwaaaah! Quebrei a cabeça!
+Route115_Text_NobPostBattle: Venho ensinando caratê aos meus POKéMON. / Parece que vão ficar bem melhores que eu. Mal posso esperar.
+Route115_Text_NobRegister: Você me impressiona! Me dê uma revanche depois que eu refizer meu treino!
+Route115_Text_NobRematchIntro: Depois que você me venceu, treinamos muito. Vamos, queremos revanche!
+Route115_Text_NobRematchDefeat: Ugwaaah! Perdemos de novo!
+Route115_Text_NobPostRematch: Meus POKéMON vão ficar mais fortes! Vou treinar em dobro!
+Route115_Text_CyndyIntro: Esta praia é meu lugar secreto de treino! Não venha se meter!
+Route115_Text_CyndyDefeat: Não treinei o bastante!
+Route115_Text_CyndyPostBattle: A areia amortece o impacto e evita lesões. É o lugar perfeito para treinar.
+Route115_Text_CyndyRegister: Tudo bem, pode vir aqui. Em troca, quero batalhar com você de novo.
+Route115_Text_CyndyRematchIntro: Certo, que comece a batalha!
+Route115_Text_CyndyRematchDefeat: Eu sei lutar, mas meus POKéMON…
+Route115_Text_CyndyPostRematch: Mesmo quando perco, eu me divirto. Deve ser porque amo POKéMON.
+Route115_Text_HectorIntro: Tenho um POKéMON raro! Quer que eu mostre?
+Route115_Text_HectorDefeat: Você… Você quer meu POKéMON, não quer?
+Route115_Text_HectorPostBattle: Tenho este POKéMON raro. Isso já me satisfaz.
+Route115_Text_KyraIntro: Vou batalhar correndo! Tente me acompanhar!
+Route115_Text_KyraDefeat: Arf, arf…
+Route115_Text_KyraPostBattle: Errei ao tentar batalhar correndo! / Acho que vou correr para me acalmar…
+Route115_Text_JaidenIntro: Tome essa! Ataque ninja ultra dos POKéMON!
+Route115_Text_JaidenDefeat: Uaaah! Nossa estratégia falhou!
+Route115_Text_JaidenPostBattle: Mas meus POKéMON foram ultra, não foram?
+Route115_Text_HeleneIntro: Meus POKéMON têm força de faixa preta!
+Route115_Text_HeleneDefeat: Que humilhação!
+Route115_Text_HelenePostBattle: Quase nunca encontro alguém melhor que eu… / Já entendi! Você é LÍDER de GINÁSIO, não é?
+Route115_Text_AlixIntro: Nossos olhares se cruzaram! Agora não tem como fugir!
+Route115_Text_AlixDefeat: Gah! Nada mal!
+Route115_Text_AlixPostBattle: Puxa. Acho que vou para casa com TELEPORT.
+Route115_Text_MarleneIntro: Você atrapalhou minha meditação… Vai ser punido por isso.
+Route115_Text_MarleneDefeat: Você quebrou minha concentração!
+Route115_Text_MarlenePostBattle: Eu meditava com meu POKéMON. Mas este lugar não é muito tranquilo…
+Route116_Text_ClarkIntro: Se o túnel não atravessa, então vou por cima mesmo.
+Route116_Text_ClarkDefeat: Arf… Arf… Perder me cansou…
+Route116_Text_ClarkPostBattle: Não ter túnel não é problema. Para um MONTANHISTA, montanha é estrada!
+Route116_Text_JoeyIntro: Meus POKéMON arrasam! Olhe só!
+Route116_Text_JoeyDefeat: Ai! Um arranhão! Preciso de um curativo!
+Route116_Text_JoeyPostBattle: Curativo é sinal de valentia! Agora tenho mais um!
+Route116_Text_JoseIntro: Meus POKéMON INSETO são fortes! Vamos batalhar!
+Route116_Text_JoseDefeat: Perdi! Achei que você já era!
+Route116_Text_JosePostBattle: POKéMON INSETO evoluem rápido. Por isso também ficam fortes rápido.
+Route116_Text_JaniceIntro: Vou lhe mostrar como meu POKéMON fofo é forte!
+Route116_Text_JaniceDefeat: Você está um nível acima de mim…
+Route116_Text_JanicePostBattle: POKéMON fofos e fortes: isso é o ideal, eu acho.
+Route116_Text_JerryIntro: Aprendemos de tudo na ESCOLA DE TREINADORES. / Quero testar para valer!
+Route116_Text_JerryDefeat: Fiz corpo mole na escola… Foi por isso que perdi.
+Route116_Text_JerryPostBattle: Vou ter que repetir umas matérias na ESCOLA. Senão a ROXANNE vai ficar uma fera.
+Route116_Text_JerryRegister1: Aprendi na ESCOLA que o POKéNAV pode registrar TREINADORES. / Não entendi bem o que é isso. Posso experimentar?
+Route116_Text_JerryRegister2: Aprendi na ESCOLA que o POKéNAV pode registrar TREINADORES. / Não entendi bem o que é isso. Posso experimentar?
+Route116_Text_JerryRematchIntro: Venho estudando a sério na ESCOLA. Não vou perder como da outra vez.
+Route116_Text_JerryRematchDefeat: Hein? Mas eu estudei tanto.
+Route116_Text_JerryPostRematch: Vou ter que repetir umas matérias na ESCOLA. Senão a ROXANNE vai ficar uma fera.
+Route116_Text_KarenIntro: Estudo na escola e estudo na volta para casa também!
+Route116_Text_KarenDefeat: Estou em choque: eu perdi?
+Route116_Text_KarenPostBattle: Aah, assim nunca vou ser uma TREINADORA elegante como a ROXANNE!
+Route116_Text_KarenRegister1: Oh, uau! Isso não é um POKéNAV? Também tenho! Por favor, me registre!
+Route116_Text_KarenRegister2: Oh, uau! Isso não é um POKéNAV? Também tenho! Por favor, me registre!
+Route116_Text_KarenRematchIntro: Estudei um monte desde que vi você. Precisa ver meu progresso!
+Route116_Text_KarenRematchDefeat: Estou em choque. Perdi de novo?
+Route116_Text_KarenPostRematch: Você venceu a ROXANNE? Então não consigo vencer você. Ainda não.
+Route116_Text_SarahIntro: Só para você saber, nunca fui superado por ninguém em nada.
+Route116_Text_SarahDefeat: Minha nossa. Esta é uma experiência nova para mim.
+Route116_Text_SarahPostBattle: Minha vida de luxo me dá tudo o que eu poderia desejar. / Porém, quando o assunto é POKéMON, minha riqueza não vale nada.
+Route116_Text_DawsonIntro: Quando vir o pelo deslumbrante dos meus POKéMON, a beleza deles vai deixar você sem ação!
+Route116_Text_DawsonDefeat: Oh, querido, diga que não é verdade!
+Route116_Text_DawsonPostBattle: Ah, não, não, não! Você despenteou meus POKéMON! E estragou meu penteado também! Vou ter que ligar para meu cabeleireiro!
+Route116_Text_DevanIntro: Vamos abalar você!
+Route116_Text_DevanDefeat: Aiaiai! Nem teve graça!
+Route116_Text_DevanPostBattle: Eu devia experimentar outros tipos de POKéMON, é isso.
+Route116_Text_JohnsonIntro: Aqui em cima não tem saída. Estou entediado. Vamos batalhar?
+Route116_Text_JohnsonDefeat: Foi divertido, mesmo perdendo.
+Route116_Text_JohnsonPostBattle: Quer ficar aqui me fazendo companhia?
+Route117_Text_IsaacIntro: Escute, pode enfrentar os POKéMON que estou criando?
+Route117_Text_IsaacDefeat: Você criou os seus de forma esplêndida…
+Route117_Text_IsaacPostBattle: POKéMON não são só poder. / Lapidar um lado único da personalidade é outra forma de curtir os POKéMON.
+Route117_Text_IsaacRegister: Vou treinar em dobro. Você viria nos ver?
+Route117_Text_IsaacRematchIntro: Os POKéMON que crio estão ótimos, como sempre.
+Route117_Text_IsaacRematchDefeat: Você sabe criá-los direito. Talvez leve jeito para a CRECHE…
+Route117_Text_IsaacPostRematch: Seus POKéMON estão crescendo bem! Devia inscrevê-los em CONCURSOS.
+Route117_Text_LydiaIntro: Por favor, permita-me avaliar se criou bem seus POKéMON.
+Route117_Text_LydiaDefeat: Sim, estão crescendo bem.
+Route117_Text_LydiaPostBattle: Tente criar os POKéMON prestando mais atenção à personalidade deles.
+Route117_Text_LydiaRegister: Fico feliz de conhecer um TREINADOR tão bom. Espero ver você de novo.
+Route117_Text_LydiaRematchIntro: Permita-me reavaliar se criou bem seus POKéMON.
+Route117_Text_LydiaRematchDefeat: Estão crescendo de forma admirável.
+Route117_Text_LydiaPostRematch: Os POKéMON parecem gostar de {POKEBLOCK}S diferentes, conforme a natureza.
+Route117_Text_DylanIntro: Estou no meio de um triatlo, mas tanto faz, vamos batalhar!
+Route117_Text_DylanDefeat: Fiquei sem energia!
+Route117_Text_DylanPostBattle: Acho que estraguei tudo… / Posso ter caído para o último lugar durante a batalha…
+Route117_Text_DylanRegister: Os POKéMON também precisam ser fortes? Quero que me treine!
+Route117_Text_DylanRematchIntro: Estou bem no meio de um triatlo, mas com boa vantagem. Que seja rápido!
+Route117_Text_DylanRematchDefeat: Fiquei sem energia de novo!
+Route117_Text_DylanPostRematch: Fui a melhor na natação e no ciclismo, mas nos POKéMON ainda não tenho tanta confiança.
+Route117_Text_MariaIntro: Treino triatlo com meus POKéMON, então confio na minha velocidade.
+Route117_Text_MariaDefeat: Acho que preciso treinar mais.
+Route117_Text_MariaPostBattle: Treino só vale se for constante. / Certo! Vou voltar a treinar! Amanhã!
+Route117_Text_MariaRegister: Você parece treinar direito… Se quiser, batalhamos depois!
+Route117_Text_MariaRematchIntro: Está mantendo o treino? Eu estou! Vou mostrar a prova!
+Route117_Text_MariaRematchDefeat: Acho que preciso treinar mais.
+Route117_Text_MariaPostRematch: Volto a treinar amanhã. Vamos batalhar de novo qualquer hora!
+Route117_Text_DerekIntro: Já fui CAÇADOR DE INSETOS! Agora sou MANÍACO POR INSETOS! / Mas meu amor pelos POKéMON não mudou!
+Route117_Text_DerekDefeat: Minha falta de jeito também não mudou…
+Route117_Text_DerekPostBattle: Só segui meu coração, e agora me chamam de MANÍACO POR INSETOS… / Mas sou especialista em POKéMON INSETO, então é natural.
+Route117_Text_AnnaIntro: ANNA: Estou com minha linda caloura. Tenho que mandar bem!
+Route117_Text_AnnaDefeat: ANNA: Estou com minha linda caloura! Me deixe ganhar!
+Route117_Text_AnnaPostBattle: ANNA: Seus POKéMON têm boas combinações. / Eu diria que só perdem para as nossas!
+Route117_Text_AnnaAndMegRegister: ANNA: Isso não pode ficar assim! Você vai voltar, não vai?
+Route117_Text_AnnaNotEnoughMons: ANNA: Se quer nos enfrentar, traga dois POKéMON.
+Route117_Text_MegIntro: MEG: Vou me juntar à minha superveterana e vencer você!
+Route117_Text_MegDefeat: MEG: Ah, não! Desculpe, ANNA! Decepcionei você…
+Route117_Text_MegPostBattle: MEG: Atrapalhei a ANNA… Se não fosse por mim, ela teria ganhado!
+Route117_Text_MegNotEnoughMons: MEG: Só tem um POKéMON? Então não podemos batalhar com você. / Queremos uma batalha de 2 contra 2.
+Route117_Text_AnnaRematchIntro: ANNA: Não posso ficar perdendo na frente da minha caloura, certo?
+Route117_Text_AnnaRematchDefeat: ANNA: Não consegui entrar no ritmo.
+Route117_Text_AnnaPostRematch: ANNA: Seus POKéMON têm boas combinações. / Eu diria que só perdem para as nossas!
+Route117_Text_AnnaRematchNotEnoughMons: ANNA: Se quer nos enfrentar, traga dois POKéMON.
+Route117_Text_MegRematchIntro: MEG: Vou me juntar à minha veterana e vencer desta vez!
+Route117_Text_MegRematchDefeat: MEG: Forte demais!
+Route117_Text_MegPostRematch: MEG: Batalhei junto com minha veterana, mas perdemos… / Que desânimo…
+Route117_Text_MegRematchNotEnoughMons: MEG: Só tem um POKéMON? Então não podemos batalhar com você. / Queremos uma batalha de 2 contra 2.
+Route117_Text_MelinaIntro: Não é gostoso batalhar olhando lindas flores?
+Route117_Text_MelinaDefeat: Oh, isso é bem impressionante!
+Route117_Text_MelinaPostBattle: É maravilhoso correr olhando as flores.
+Route117_Text_BrandiIntro: Vou demonstrar o poder oculto num POKéMON PSÍQUICO!
+Route117_Text_BrandiDefeat: Espantoso!
+Route117_Text_BrandiPostBattle: POKéMON PSÍQUICO são complexos. Devia capturar alguns.
+Route117_Text_AishaIntro: Concentração total na vitória. É assim que batalho!
+Route117_Text_AishaDefeat: Não perco tempo com raiva de uma derrota. Prefiro treinar.
+Route117_Text_AishaPostBattle: Acho que, se você se preocupa em perder, tem mais chance de perder.
+Route118_Text_RoseIntro: O aroma das flores tem um poder mágico. Purifica corpo e alma.
+Route118_Text_RoseDefeat: Ah, puxa vida. Parece que perdi.
+Route118_Text_RosePostBattle: Flores, POKéMON… Amo tudo o que cheira bem. / Coisas fedidas… Dispenso.
+Route118_Text_RoseRegister: Snif… Esse cheiro: é um POKéNAV! Temos que nos registrar!
+Route118_Text_RoseRematchIntro: O doce aroma atraiu você até aqui?
+Route118_Text_RoseRematchDefeat: O poder do aroma… não pareceu fazer muito efeito.
+Route118_Text_RosePostRematch: Se usar bem um aroma doce, os POKéMON serão atraídos por ele.
+Route118_Text_PerryIntro: POKéMON PÁSSARO que voam com elegância pelo céu… São os melhores!
+Route118_Text_PerryDefeat: Urgh… Despenquei…
+Route118_Text_PerryPostBattle: Seus POKéMON são ótimos. Vou ter que treinar melhor os meus.
+Route118_Text_ChesterIntro: Voem! Meus POKéMON PÁSSARO!
+Route118_Text_ChesterDefeat: Eles voaram mesmo… para longe…
+Route118_Text_ChesterPostBattle: Se ficassem mais fortes, voariam com mais liberdade…
+Route118_Text_BarnyIntro: Sou PESCADOR, mas também TREINADOR. Crio os POKéMON que pesco.
+Route118_Text_BarnyDefeat: Achei que meu treino ia bem…
+Route118_Text_BarnyPostBattle: Não dava para vencer treinando POKéMON enquanto pescava… / Será que eu fazia tudo pela metade?
+Route118_Text_WadeIntro: Para PESCADORES, o equipamento é tudo. / Mas, para TREINADORES, o que conta são os POKéMON e o coração, claro!
+Route118_Text_WadeDefeat: Perdi no coração?
+Route118_Text_WadePostBattle: Pensando bem, pescar é uma batalha entre PESCADOR e POKéMON.
+Route118_Text_DaltonIntro: Que minha melodia abale sua alma!
+Route118_Text_DaltonDefeat: Lá-lalalá…
+Route118_Text_DaltonPostBattle: Uma guitarra elétrica nem sempre precisa fazer barulho… / Dá para dedilhar e tirar esta melodia que toca o coração…
+Route118_Text_DaltonRegister: Quando eu compuser melodias melhores, venha ouvir, tá?
+Route118_Text_DaltonRematchIntro: Uma melodia minha e do meu POKéMON… Que ela chegue à sua alma.
+Route118_Text_DaltonRematchDefeat: Lá-lalalá…
+Route118_Text_DaltonPostRematch: Quando toco, minhas emoções deviam chegar a você pela guitarra…
+Route118_Text_DeandreIntro: Já, já, já! POKéMON 1, 2 e 3!
+Route118_Text_DeandreDefeat: Respondam, POKéMON! Estão bem? POKéMON 1, 2 e 3?!
+Route118_Text_DeandrePostBattle: Não é legal eu ter um esquadrão de POKéMON? / Pode me copiar, eu não ligo!
+Route119_Text_BrentIntro: Somos o CÍRCULO DA IMITAÇÃO! Imitamos o que você faz!
+Route119_Text_BrentDefeat: Opa! Perdi!
+Route119_Text_BrentPostBattle: O que há de tão bom em imitar? / Fufufu… Você nunca vai entender…
+Route119_Text_DonaldIntro: Enfim nos encontramos! Meus POKéMON INSETO vão lhe fazer companhia!
+Route119_Text_DonaldDefeat: Preferia nunca ter encontrado você…
+Route119_Text_DonaldPostBattle: Quero imitar você mais um pouco. Pode andar logo?
+Route119_Text_TaylorIntro: Se você dá um passo, damos um passo. / Se você vira à direita, viramos também…
+Route119_Text_TaylorDefeat: Mas, se você vence, eu perco…
+Route119_Text_TaylorPostBattle: Não consigo imitar sua vitória. É simplesmente impossível… Que raiva…
+Route119_Text_DougIntro: É, enfim você me pegou! Ou estava tentando me evitar?
+Route119_Text_DougDefeat: Uhu, foi uma ótima batalha!
+Route119_Text_DougPostBattle: Somos o CÍRCULO DA IMITAÇÃO! Espero que tenha gostado do espetáculo.
+Route119_Text_GregIntro: Você não sabe quem sou, não é? / Mas eu também não conheço você. Então vamos batalhar!
+Route119_Text_GregDefeat: Você é bem forte!
+Route119_Text_GregPostBattle: Até você ir embora, vamos continuar imitando cada passo seu.
+Route119_Text_KentIntro: O CÍRCULO DA IMITAÇÃO reúne gente que gosta de imitar. / A batalha começa no instante em que nos encontramos!
+Route119_Text_KentDefeat: Desisto!
+Route119_Text_KentPostBattle: Não quer entrar no nosso CÍRCULO DA IMITAÇÃO?
+Route119_Text_JacksonIntro: Quem tem o conhecimento e a técnica para sobreviver? / Os POKéMON RANGERS, claro!
+Route119_Text_JacksonDefeat: Me faltou conhecimento sobre POKéMON…
+Route119_Text_JacksonPostBattle: Deixar a civilização e despertar o espírito selvagem! / Essa é nossa visão.
+Route119_Text_JacksonRegister: Espero que me dê uma revanche sem zombar da minha falta de conhecimento.
+Route119_Text_JacksonRematchIntro: Vou recuperar meu espírito selvagem convivendo com os POKéMON.
+Route119_Text_JacksonRematchDefeat: Você continua forte!
+Route119_Text_JacksonPostRematch: Acredite nos seus POKéMON. Acredite em si. / O caminho vai se revelar.
+Route119_Text_CatherineIntro: Hein? Olhe só. / Para quem está numa aventura, você leva pouquíssima bagagem.
+Route119_Text_CatherineDefeat: Acidentes acontecem com quem não se prepara!
+Route119_Text_CatherinePostBattle: Você leva pouca bagagem, mas tem tudo de que precisa. / Está bem de mente e de corpo também.
+Route119_Text_CatherineRegister: Tem um POKéNAV? É indispensável para qualquer TREINADOR. / Oh, tem sim! Então vamos nos registrar!
+Route119_Text_CatherineRematchIntro: Como vai sua jornada com os POKéMON?
+Route119_Text_CatherineRematchDefeat: Ainda me falta alguma coisa…
+Route119_Text_CatherinePostRematch: Assim como você, TREINADOR, conta com seus POKéMON, eles contam com você.
+Route119_Text_HughIntro: O céu imenso guarda promessas infinitas! / Nada se compara à emoção pura de voar!
+Route119_Text_HughDefeat: Caí!
+Route119_Text_HughPostBattle: Meu POKéMON PÁSSARO realizou meu sonho de voar!
+Route119_Text_PhilIntro: Vou mostrar todo o potencial meu e do meu POKéMON PÁSSARO!
+Route119_Text_PhilDefeat: Nos faltou potencial…
+Route119_Text_PhilPostBattle: Desde pequena, sempre admirei os POKéMON PÁSSARO…
+Route119_Text_YasuIntro: Espreitar nas sombras e viver na escuridão… Esse é meu destino. / Surjo para desafiar você!
+Route119_Text_YasuDefeat: Admito a derrota!
+Route119_Text_YasuPostBattle: O derrotado se recolhe em silêncio às sombras. Isso também é destino…
+Route119_Text_TakashiIntro: Se baixar a guarda, vai doer!
+Route119_Text_TakashiDefeat: Você é surpreendentemente bom!
+Route119_Text_TakashiPostBattle: Meu ataque surpresa fracassou…
+Route119_Text_HideoIntro: Para esconder uma árvore, use a floresta!
+Route119_Text_HideoDefeat: Curvo-me à sua superioridade.
+Route119_Text_HideoPostBattle: Para esconder uma árvore, use a floresta! Para esconder um POKéMON, use um POKéMON! / Não há nenhum sentido profundo nisso.
+Route119_Text_ChrisIntro: Você falou comigo… Então quer me desafiar! / Claro! Vou testar o POKéMON que peguei usando SURF!
+Route119_Text_ChrisDefeat: Não faço ideia do que é preciso para vencer.
+Route119_Text_ChrisPostBattle: Usar SURF no meu POKéMON… / E pescar das costas dele… / É um momento de luxo indescritível!
+Route119_Text_FabianIntro: Solta o som pesado! A vitória é minha! É nossa hora de brilhar, uou, yeah!
+Route119_Text_FabianDefeat: Você mostrou quem manda! A derrota nos desanda, ah, não!
+Route119_Text_FabianPostBattle: Solta mais um som pesado! Me deixe sossegado! Sua vitória é um pecado!
+Route119_Text_DaytonIntro: Hohoho! Gosto de TREINADORES jovens! Vamos a uma boa batalha!
+Route119_Text_DaytonDefeat: Você é incrível! Hohoho!
+Route119_Text_DaytonPostBattle: Hohoho! Vou tentar imitar a energia de TREINADORES jovens como você!
+Route119_Text_RachelIntro: Onde e quando for, sempre tenho minha sombrinha na mão.
+Route119_Text_RachelDefeat: Oh, mas… Isso não é justo.
+Route119_Text_RachelPostBattle: Se minha sombrinha é pesada? Sua BOLSA tem mais tralha do que eu jamais carreguei.
+Route120_Text_ColinIntro: Você tem algum golpe que acerte um POKéMON voando?
+Route120_Text_ColinDefeat: Você voou mais alto que eu!
+Route120_Text_ColinPostBattle: O golpe FLY é prático, não acha? / Enquanto o POKéMON voa, quase nenhum golpe o acerta.
+Route120_Text_RobertIntro: Meu POKéMON é forte! E o seu?
+Route120_Text_RobertDefeat: Seus POKéMON eram mais fortes…
+Route120_Text_RobertPostBattle: Um POKéMON que cresce com constância é um POKéMON em que se pode confiar.
+Route120_Text_RobertRegister: Com certeza você vai melhorar. Quero registrar você no meu POKéNAV!
+Route120_Text_RobertRematchIntro: Um POKéMON que cresce com constância é um POKéMON em que se pode confiar.
+Route120_Text_RobertRematchDefeat: Seus POKéMON são fortes de verdade.
+Route120_Text_RobertPostRematch: Meus POKéMON estão ficando mais fortes. Eu também preciso ficar.
+Route120_Text_LorenzoIntro: Vou conferir se seus POKéMON estão prontos para a vida ao ar livre.
+Route120_Text_LorenzoDefeat: Com POKéMON tão fortes, você não corre risco de precisar de resgate!
+Route120_Text_LorenzoPostBattle: Viajar aonde o coração mandar, com seus POKéMON… Essa é a alegria de ser TREINADOR.
+Route120_Text_JennaIntro: Como está seu preparo físico? Sem ele, as situações críticas ficam difíceis.
+Route120_Text_JennaDefeat: Estou em plena forma, mas…
+Route120_Text_JennaPostBattle: O treino físico faz parte da minha rotina. Sempre corro com meus POKéMON.
+Route120_Text_JeffreyIntro: … … … … … … … … … … … … Quer batalhar?
+Route120_Text_JeffreyDefeat: Perdi…
+Route120_Text_JeffreyPostBattle: … … … … … … … … … … … … Vou me esforçar mais…
+Route120_Text_JeffreyRegister: … … … … … … … … … … … … Você tem um POKéNAV…?
+Route120_Text_JeffreyRematchIntro: … … … … … … … … … … … … Quer batalhar de novo?
+Route120_Text_JeffreyRematchDefeat: … … … … … … Perdi de novo…
+Route120_Text_JeffreyPostRematch: … … … … … … … … … … … … Vou me esforçar mais… Pelos meus preciosos POKéMON INSETO…
+Route120_Text_JenniferIntro: Os POKéMON têm muitas habilidades especiais. Quem quer ser TREINADOR de primeira precisa aprendê-las.
+Route120_Text_JenniferDefeat: Dá para ver que você pensa.
+Route120_Text_JenniferPostBattle: As habilidades especiais dos POKéMON mudam o estilo de batalha.
+Route120_Text_ChipIntro: Quem seria você? / Por acaso procura as ruínas antigas que, segundo a lenda, talvez existam?
+Route120_Text_ChipDefeat: Que revés vergonhoso…
+Route120_Text_ChipPostBattle: Aquela rocha gigante… Gosto de pensar que ela guarda ruínas antigas. Mas não vejo entrada.
+Route120_Text_ClarissaIntro: Por que carrego esta sombrinha? / Eu conto se você me vencer.
+Route120_Text_ClarissaDefeat: Uma sombrinha não protege de ataques POKéMON…
+Route120_Text_ClarissaPostBattle: Não acho que o sol forte faça bem aos meus POKéMON. Por isso os protejo com a sombrinha.
+Route120_Text_AngelicaIntro: Eu, os POKéMON e minha sombrinha… / Se faltar um deles, a imagem da beleza se desfaz.
+Route120_Text_AngelicaDefeat: Você arruinou completamente minha beleza…
+Route120_Text_AngelicaPostBattle: Uma sombrinha não combina nada com você. / Ora, algo assim só atrapalharia.
+Route120_Text_KeigoIntro: Vou adotar os movimentos dos POKéMON e criar novas técnicas ninja.
+Route120_Text_KeigoDefeat: Criar novas técnicas ninja é só um sonho distante…
+Route120_Text_KeigoPostBattle: Talvez eu deva ser aprendiz de um mestre ninja.
+Route120_Text_RileyIntro: Nós, ninjas, nos ocultamos sob mantos de camuflagem. Aposto que não sabia onde eu estava!
+Route120_Text_RileyDefeat: Perdi! Devia camuflar minha vergonha!
+Route120_Text_RileyPostBattle: Nossos mantos de camuflagem são todos feitos à mão.
+Route120_Text_CallieIntro: Se não prestar atenção, pode se machucar!
+Route120_Text_CallieDefeat: Ai! Quem se machucou fui eu.
+Route120_Text_CalliePostBattle: Será… que devo evoluir meus POKéMON? Mas eles são fofos assim como estão.
+Route120_Text_LeonelIntro: Os POKéMON da sua equipe… são de tipos diferentes?
+Route120_Text_LeonelDefeat: Vi sua tática em ação!
+Route120_Text_LeonelPostBattle: Acho incrível você ser tão forte batalhando com seus POKéMON favoritos.
+Route121_Text_VanessaIntro: Quer brincar com meu POKéMON, que é uma lindeza?
+Route121_Text_VanessaDefeat: Não era isso que eu queria!
+Route121_Text_VanessaPostBattle: Vou a um CONCURSO em LILYCOVE. / Meu POKéMON não deve ter problema para varrer a CATEGORIA MASTER.
+Route121_Text_WalterIntro: Com meu POKéMON, viajei pelos quatro cantos do mundo. / Pode-se dizer que confio nas minhas habilidades.
+Route121_Text_WalterDefeat: Ah, boa jogada.
+Route121_Text_WalterPostBattle: Gostaria de dar mais uma volta ao mundo com meu POKéMON.
+Route121_Text_WalterRegister: Seu talento é notável. Permita-me registrar você como lembrança.
+Route121_Text_WalterRematchIntro: Com meu POKéMON, viajei pelos quatro cantos do mundo. / Pode-se dizer que confio nas minhas habilidades.
+Route121_Text_WalterRematchDefeat: Ah, boa jogada.
+Route121_Text_WalterPostRematch: Seus POKéMON e você… / A força de vocês juntos seria respeitada até no exterior.
+Route121_Text_TammyIntro: Há poderes além da nossa compreensão neste mundo…
+Route121_Text_TammyDefeat: Eu perdi…
+Route121_Text_TammyPostBattle: MT. PYRE… Um poder misterioso age por lá…
+Route121_Text_KateIntro: KATE: Juntas, não temos medo! Vamos mostrar como somos fortes!
+Route121_Text_KateDefeat: KATE: Fiz feio na frente da minha caloura…
+Route121_Text_KatePostBattle: KATE: Quando alguém conta comigo, me dá vontade de fazer bonito…
+Route121_Text_KateNotEnoughMons: KATE: Se você só tem um POKéMON, não podemos batalhar. / Seria covardia.
+Route121_Text_JoyIntro: JOY: Juntas, não temos medo! Vamos mostrar como somos fortes!
+Route121_Text_JoyDefeat: JOY: Me perdoe, KATE!
+Route121_Text_JoyPostBattle: JOY: Ehehe, vou ter que treinar de novo com a KATE, minha veterana.
+Route121_Text_JoyNotEnoughMons: JOY: Para nos desafiar, precisa de pelo menos dois POKéMON!
+Route121_Text_JessicaIntro: Pare! Dê uma boa olhada no meu precioso POKéMON!
+Route121_Text_JessicaDefeat: Oh, como ousa! Não leve tão a sério!
+Route121_Text_JessicaPostBattle: Talvez eu vá pegar mais POKéMON no SAFARI.
+Route121_Text_JessicaRegister: Desta vez peguei leve! Da próxima não vai ser assim!
+Route121_Text_JessicaRematchIntro: Meu precioso POKéMON cresceu! Dê uma boa olhada!
+Route121_Text_JessicaRematchDefeat: Oh, como ousa! Ainda não quer pegar leve!
+Route121_Text_JessicaPostRematch: Talvez eu vá pegar mais POKéMON no SAFARI.
+Route121_Text_CristinIntro: Tenho uma rotina: vencer cinco TREINADORES por dia. Adivinha? Você é o número cinco!
+Route121_Text_CristinDefeat: Não! Você é horrível!
+Route121_Text_CristinPostBattle: Não esperava perder tão fácil… Da próxima vez eu venço!
+Route121_Text_CristinRegister: Que humilhação total! Não vou esquecer você… Passe seu POKéNAV!
+Route121_Text_CristinRematchIntro: Tenho uma nova rotina: vencer dez TREINADORES por dia. Adivinha? Você é o número dez!
+Route121_Text_CristinRematchDefeat: Espere! Isso é maldade! Exijo revanche!
+Route121_Text_CristinPostRematch: Um adversário que não consigo vencer… Snif… Não acredito nisso…
+Route121_Text_CaleIntro: Não está vendo que estou cheia de coisas nas mãos? / Mesmo assim insiste em batalhar?
+Route121_Text_CaleDefeat: Claro que perdi! Estou com as duas mãos ocupadas!
+Route121_Text_CalePostBattle: Comprei coisas demais na LOJA DE DEPARTAMENTOS de LILYCOVE. / Fica logo ali na frente. Queria ter uma BOLSA como a sua.
+Route121_Text_MylesIntro: Não há nada que eu ame mais do que ver os POKéMON dos outros!
+Route121_Text_MylesDefeat: Incrível demais!
+Route121_Text_MylesPostBattle: Seus POKéMON são ótimos! Como você cria?
+Route121_Text_PatIntro: Quero que todos vejam os POKéMON que criei!
+Route121_Text_PatDefeat: Uau! Espetacular!
+Route121_Text_PatPostBattle: Crio todos os POKéMON com o mesmo carinho. Não tenho favoritos.
+Route121_Text_MarcelIntro: Meus POKéMON nunca provaram a derrota! Na próxima vitória, vou inscrevê-los em CONCURSOS.
+Route121_Text_MarcelDefeat: Oh, mas o que foi isso?
+Route121_Text_MarcelPostBattle: Talvez eu precise treinar mais minha turma antes de entrar num CONCURSO.
+Route123_Text_WendyIntro: Quer descobrir o quanto você é forte? Eu serei a prova!
+Route123_Text_WendyDefeat: Você passou com louvor!
+Route123_Text_WendyPostBattle: Superar até a mim… Sua força é maravilhosa!
+Route123_Text_BraxtonIntro: Você parece ter uma bela coleção de INSÍGNIAS. / Vou ver se as merece mesmo!
+Route123_Text_BraxtonDefeat: Oh, merece sim!
+Route123_Text_BraxtonPostBattle: Você honrou suas INSÍGNIAS nesta batalha!
+Route123_Text_VioletIntro: Dizem que os bons momentos são cheios de bons aromas.
+Route123_Text_VioletDefeat: Oh… Sinto o cheiro amargo da tristeza…
+Route123_Text_VioletPostBattle: O jardim do MESTRE DAS FRUTAS é cheio de fragrâncias que animam.
+Route123_Text_CameronIntro: Ser psíquico é questão de força de vontade. / Eu me convenci de não perder para ninguém. Isso me faz forte!
+Route123_Text_CameronDefeat: Que tristeza…
+Route123_Text_CameronPostBattle: Ser psíquico é questão de força de vontade. Achei que não fosse perder para você…
+Route123_Text_CameronRegister: Eu sinto! Você e eu vamos batalhar de novo! Só não sei se vou vencer… / Deixe eu ver seu POKéNAV.
+Route123_Text_CameronRematchIntro: Eu me convenci de que não perco mais. Isso me faz forte!
+Route123_Text_CameronRematchDefeat: Que tristeza…
+Route123_Text_CameronPostRematch: Eu devia treinar no MT. PYRE… Assim nunca vou vencer você…
+Route123_Text_JackiIntro: Não comemore demais se seu POKéMON desenvolver poderes psíquicos. / É preciso refiná-los para que sejam úteis.
+Route123_Text_JackiDefeat: Que força esmagadora!
+Route123_Text_JackiPostBattle: Todos nós temos poderes psíquicos. Só esquecemos como usá-los.
+Route123_Text_JackiRegister: Gostaria de enfrentar você de novo. Tudo bem?
+Route123_Text_JackiRematchIntro: Você já despertou o poder psíquico que tem dentro de si?
+Route123_Text_JackiRematchDefeat: Assombroso!
+Route123_Text_JackiPostRematch: Seu poder com os POKéMON… Isso também pode ser um poder psíquico.
+Route123_Text_MiuIntro: MIU: Olá, TREINADOR. Espero que seus POKéMON não chorem quando perderem.
+Route123_Text_MiuDefeat: MIU: Ih, perdemos.
+Route123_Text_MiuPostBattle: MIU: TREINADOR, seus POKéMON são fortes porque vocês são amigos.
+Route123_Text_MiuNotEnoughMons: MIU: Não tem graça batalhar se você não tem dois POKéMON.
+Route123_Text_YukiIntro: YUKI: Certo! Vamos vencer os POKéMON do TREINADOR!
+Route123_Text_YukiDefeat: YUKI: Ih, perdemos.
+Route123_Text_YukiPostBattle: YUKI: Por que você é tão forte? Nunca tínhamos perdido.
+Route123_Text_YukiNotEnoughMons: YUKI: Não tem graça batalhar se você não tem dois POKéMON.
+Route123_Text_KindraIntro: MT. PYRE… Onde dormem os espíritos dos POKéMON… Será que os seus vão dormir?
+Route123_Text_KindraDefeat: Transbordando de vitalidade…
+Route123_Text_KindraPostBattle: MT. PYRE… Onde dormem os espíritos dos POKéMON… / Deve transbordar de um poder que acalma os espíritos…
+Route123_Text_FernandoIntro: Vou apagar você enquanto detono nesta música!
+Route123_Text_FernandoDefeat: Ei, espere aí! Eu ainda estava na introdução!
+Route123_Text_FernandoPostBattle: Você é firme como rocha. Quero escrever uma música sobre você.
+Route123_Text_FernandoRegister: Da próxima vez, ouça a música inteira, tá?
+Route123_Text_FernandoRematchIntro: É hoje! Vou apagar você antes de terminar minha música!
+Route123_Text_FernandoRematchDefeat: Ei, espere aí! Nem cheguei no refrão!
+Route123_Text_FernandoPostRematch: Achei que você ia se encantar tanto com a música que perderia.
+Route123_Text_DavisIntro: Este é meu POKéMON INSETO incrível! Foi meu irmão mais velho que pegou para mim.
+Route123_Text_DavisDefeat: Uaaaah! Que maldade!
+Route123_Text_DavisPostBattle: Não conte ao meu irmão que perdi. É segredo, hein!
+Route123_Text_JazmynIntro: Vencer alguém obviamente forte vai aumentar minha confiança!
+Route123_Text_JazmynDefeat: Lá se foi minha confiança…
+Route123_Text_JazmynPostBattle: Dizem que não se julga ninguém pela aparência. / Mas muitas vezes ela não mente…
+Route123_Text_FrederickIntro: Olá, criança! Tem um tempinho?
+Route123_Text_FrederickDefeat: Ah, que criança capaz! Vou contribuir com sua mesada.
+Route123_Text_FrederickPostBattle: Contribuir com sua mesada? O prêmio não bastou?
+Route123_Text_AlbertoIntro: Tenho que dizer: POKéMON PÁSSARO são minha obsessão! / Pássaros são demais! São os melhores!
+Route123_Text_AlbertoDefeat: Até na derrota, os POKéMON PÁSSARO são demais!
+Route123_Text_AlbertoPostBattle: Junto as penas que os POKéMON PÁSSARO soltam nas batalhas. / Vou fazer um chapéu com elas.
+Route123_Text_EdIntro: Quando não há TREINADORES por perto, deixo meus POKéMON batalharem entre si e fico vendo.
+Route123_Text_EdDefeat: Até que gosto dos seus POKéMON.
+Route123_Text_EdPostBattle: Hehe, vou copiar suas ideias de batalha! Acho que vão me ajudar.
+Route123_Text_JonasIntro: Armei uma emboscada, e um TREINADOR caiu na armadilha!
+Route123_Text_JonasDefeat: Se você não perde, como vou me divertir brincando de ninja?
+Route123_Text_JonasPostBattle: Da próxima vez, vou emboscar um TREINADOR com cara de mais fraco.
+Route123_Text_KayleyIntro: Acabei de comprar esta sombrinha. Minha fofura deve ter subido um terço!
+Route123_Text_KayleyDefeat: Você é umas cinco vezes melhor que eu!
+Route123_Text_KayleyPostBattle: Usar bem os acessórios é o segredo da elegância.
+Route124_Text_SpencerIntro: Ei, você se perdeu no mar? / Se vencer meus POKéMON, posso ser seu guia.
+Route124_Text_SpencerDefeat: Eu me perdi na batalha!
+Route124_Text_SpencerPostBattle: Muita gente se perde no mar. / Se for seu caso, consulte o MAPA do POKéNAV.
+Route124_Text_RolandIntro: Hm! Você vai montado num POKéMON em vez de nadar… / Que inveja!
+Route124_Text_RolandDefeat: Oh! Não consigo…
+Route124_Text_RolandPostBattle: Estou com frio… Fiquei tempo demais na água… / Queria montar num POKéMON como você…
+Route124_Text_JennyIntro: Se você fica boiando no mar assim, os POKéMON vêm brincar.
+Route124_Text_JennyDefeat: Ah, droga. Acabei perdendo.
+Route124_Text_JennyPostBattle: Nadando, notei que alguns POKéMON atacam e outros só olham. / Acho que os POKéMON têm cada um sua personalidade.
+Route124_Text_JennyRegister: É só um capricho, mas talvez eu deixe você me registrar no POKéNAV.
+Route124_Text_JennyRematchIntro: Se você fica boiando no mar assim, os TREINADORES desafiam você!
+Route124_Text_JennyRematchDefeat: Que estranho… Perdi de novo…
+Route124_Text_JennyPostRematch: Não tem nada a ver com o assunto, mas acho que vou visitar a CASA DOS TRUQUES.
+Route124_Text_GraceIntro: Já estou enjoando de nadar… Que tal uma batalha?
+Route124_Text_GraceDefeat: Não fazia ideia de que você era tão forte!
+Route124_Text_GracePostBattle: Todo o seu esforço deve ter feito você tão forte.
+Route124_Text_ChadIntro: Fufufufu… Mergulho fundo para me esconder fundo. As profundezas são minha especialidade!
+Route124_Text_ChadDefeat: Glub, glub, glub… Estou afundando…
+Route124_Text_ChadPostBattle: Sei de fonte segura que há um ponto de DIVE por aqui. / Me dá vontade de ir fundo de novo…
+Route124_Text_LilaIntro: LILA: Aah… / Cá estou no mar, mas com quem? Com meu irmão caçula! / Vamos batalhar para eu esquecer isso!
+Route124_Text_LilaDefeat: LILA: ROY! A culpa é sua! Você vai ver só!
+Route124_Text_LilaPostBattle: LILA: Aah… / Se ao lado estivesse um namorado legal, e não meu irmão caçula…
+Route124_Text_LilaNotEnoughMons: LILA: Quer nos enfrentar? Só se tiver dois POKéMON.
+Route124_Text_RoyIntro: ROY: Minha irmã é fera nos POKéMON! / Não vá chorar quando perder!
+Route124_Text_RoyDefeat: ROY: Ih… Minha irmã vai me dar uma bronca…
+Route124_Text_RoyPostBattle: ROY: Minha irmã dá muito medo quando fica brava. / É por isso que não tem namorado.
+Route124_Text_LilaRoyRegister: ROY: Batalha com a gente de novo? Mas pegue leve da próxima vez, tá?
+Route124_Text_RoyNotEnoughMons: ROY: Queria nos enfrentar? Então traga dois POKéMON.
+Route124_Text_LilaRematchIntro: LILA: Aah… / Cá estou no mar, mas com quem? Com meu irmão caçula! / Ah, oi, há quanto tempo. Vamos batalhar para eu não pensar nisso!
+Route124_Text_LilaRematchDefeat: LILA: ROY! Perdemos de novo por sua culpa! / Mais tarde vamos treinar!
+Route124_Text_LilaPostRematch: LILA: Aah… / Com um namorado legal, venceríamos qualquer um com combinações lindas…
+Route124_Text_LilaRematchNotEnoughMons: LILA: Quer nos enfrentar? Só se tiver dois POKéMON.
+Route124_Text_RoyRematchIntro: ROY: Se a gente perder, eu apanho bronca. Vou dar tudo de mim!
+Route124_Text_RoyRematchDefeat: ROY: Ih… Minha irmã vai me dar bronca de novo.
+Route124_Text_RoyPostRematch: ROY: Minha irmã dá muito medo quando fica brava. / Depois ela vai me fazer treinar pesado com os POKéMON…
+Route124_Text_RoyRematchNotEnoughMons: ROY: Queria nos enfrentar? Então traga dois POKéMON.
+Route124_Text_DeclanIntro: Cá estou eu, nadando sozinho neste mar lindo e imenso. / Não há outra palavra. É patético!
+Route124_Text_DeclanDefeat: Estou triste. Azul como o céu…
+Route124_Text_DeclanPostBattle: Eu devia puxar papo com as NADADORAS e convidá-las para um longo mergulho.
+Route124_Text_IsabellaIntro: Não vou perder para um TREINADOR surfista.
+Route124_Text_IsabellaDefeat: É só suor nos olhos! Não estou chorando!
+Route124_Text_IsabellaPostBattle: Dá para achar por aqui uns fragmentos coloridos bem bonitos.
+Route125_Text_NolenIntro: Ouvi você chegando, então fiquei esperando!
+Route125_Text_NolenDefeat: Eu me rendo!
+Route125_Text_NolenPostBattle: O som viaja mais rápido na água do que no ar.
+Route125_Text_StanIntro: Ei, você! Olhe só meu POKéMON maneiro!
+Route125_Text_StanDefeat: Eu me debati à toa…
+Route125_Text_StanPostBattle: Fiquei encantada com HORSEA e comecei a nadar também.
+Route125_Text_TanyaIntro: Cansei de nadar. Topa uma batalha comigo?
+Route125_Text_TanyaDefeat: Você é demais!
+Route125_Text_TanyaPostBattle: Ufa… Para que lado fica MOSSDEEP CITY?
+Route125_Text_SharonIntro: Que tal enfrentar os POKéMON de ÁGUA que criei?
+Route125_Text_SharonDefeat: Perdi…
+Route125_Text_SharonPostBattle: Seu poder… é de verdade. Que espanto!
+Route125_Text_ErnestIntro: Ahoy! Sou um MARINHEIRO forte e durão! Já enfrentei os mares do mundo!
+Route125_Text_ErnestDefeat: Gwrroooar! Não consegui vencer!
+Route125_Text_ErnestPostBattle: A maré sobe e desce dentro da SHOAL CAVE. / Aliás, da maré alta à baixa são umas seis horas. Sabia?
+Route125_Text_ErnestRegister: Me registre no POKéNAV, e eu conto uma coisa boa.
+Route125_Text_ErnestRematchIntro: Já passou da hora da minha revanche! Vamos, é batalha!
+Route125_Text_ErnestRematchDefeat: Não consegui vencer! Não consegui mesmo!
+Route125_Text_ErnestRematchPostBattle: A SHOAL CAVE… / Conforme a maré, dá ou não dá para chegar a certos lugares. / Aliás, da maré alta à baixa são umas seis horas. Não esqueça!
+Route125_Text_KimIntro: KIM: Me contaram que um velhinho engraçado mora na SHOAL CAVE. Você também vai vê-lo?
+Route125_Text_KimDefeat: KIM: Achei que a gente ia ganhar.
+Route125_Text_KimPostBattle: KIM: Um velhinho engraçado mora na SHOAL CAVE, não é? / Vamos lá ver, IRIS!
+Route125_Text_KimNotEnoughMons: KIM: Não, não, não! Precisa de dois POKéMON, senão não vale!
+Route125_Text_IrisIntro: IRIS: KIM, pode me dizer o que estamos procurando aqui?
+Route125_Text_IrisDefeat: IRIS: Oh, chegamos meio perto.
+Route125_Text_IrisPostBattle: IRIS: KIM, vamos mesmo entrar na SHOAL CAVE? Vamos ficar encharcadas.
+Route125_Text_IrisNotEnoughMons: IRIS: Oh, nós nunca, jamais faríamos uma batalha de 2 contra 1.
+Route125_Text_PresleyIntro: Por que um CRIADOR DE PÁSSAROS como eu viria ao mar?
+Route125_Text_PresleyDefeat: Certo. Vou contar por que estou aqui.
+Route125_Text_PresleyPostBattle: Pus uma mensagem numa garrafa e joguei no mar. / Com certeza uma NADADORA vai encontrar!
+Route125_Text_AuronIntro: Ei! Era você jogando lixo no mar?
+Route125_Text_AuronDefeat: Oh, não era você que jogava lixo no mar.
+Route125_Text_AuronPostBattle: Achei agora há pouco uma garrafa feia boiando nas ondas. / Me dá raiva que alguém polua o mar!
+Route126_Text_BarryIntro: Nadar exercita o corpo todo! Deixa em forma!
+Route126_Text_BarryDefeat: Admito! Você venceu!
+Route126_Text_BarryPostBattle: Graças à natação diária… Olhe! Deslumbre-se com este físico!
+Route126_Text_DeanIntro: Esta montanha branca imensa de rocha é SOOTOPOLIS CITY.
+Route126_Text_DeanDefeat: Acabaram comigo?
+Route126_Text_DeanPostBattle: Não acho a entrada de SOOTOPOLIS. Onde será que fica?
+Route126_Text_NikkiIntro: Ufufufufu! Sou uma sereia!
+Route126_Text_NikkiDefeat: Minha fantasia estourou como bolha! Blub, blub, blub…
+Route126_Text_NikkiPostBattle: Você me arrasou… Quero sumir numa onda de desespero…
+Route126_Text_BrendaIntro: Olá, pequeno! Quer batalhar comigo?
+Route126_Text_BrendaDefeat: Ah, nããão!
+Route126_Text_BrendaPostBattle: Amo brincar no mar com os POKéMON assim!
+Route126_Text_PabloIntro: Olhe este corpo esculpido! Sou mais definido que um FAIXA PRETA!
+Route126_Text_PabloDefeat: Opa! Forte demais! Nada mal! Nada mal mesmo!
+Route126_Text_PabloPostBattle: Perder para você estimulou meus sentidos! Vou treinar mais, eu e meus POKéMON!
+Route126_Text_PabloRegister: É, você não é nada mal! Quero conhecer você melhor!
+Route126_Text_PabloRematchIntro: Olhe este corpo lindo! Sou mais elegante que uma NADADORA!
+Route126_Text_PabloRematchDefeat: Opa! Forte demais mesmo! Nada mal! Nada mal mesmo!
+Route126_Text_PabloPostRematch: Vou treinar ainda mais! Você me motiva muito! Tem que voltar!
+Route126_Text_LeonardoIntro: Ano passado eu nem sabia nadar, e hoje sou um NADADOR decente. / Acho que agora sou capaz de tudo.
+Route126_Text_LeonardoDefeat: Puxa, a ganância não me levou a nada.
+Route126_Text_LeonardoPostBattle: Com treino, você melhora em qualquer coisa. / Você é jovem: não tenha medo de tentar de tudo!
+Route126_Text_IsobelIntro: Quando entra água do mar no nariz, não é horrível?
+Route126_Text_IsobelDefeat: Ack! Ora, seu… Glub!
+Route126_Text_IsobelPostBattle: Ooh, engoli água! É amarga! É salgada!!
+Route126_Text_SiennaIntro: Vou pôr todo o meu coração nisto!
+Route126_Text_SiennaDefeat: Você tinha mais coração!
+Route126_Text_SiennaPostBattle: Preciso me refrescar… Acho que vou dar um mergulho.
+Route127_Text_CamdenIntro: Está na sua cara. Você quer me desafiar.
+Route127_Text_CamdenDefeat: Awawawawawa…
+Route127_Text_CamdenPostBattle: Uma boa batalha me deixa renovado e sereno.
+Route127_Text_DonnyIntro: Você tem um rival para quem detesta perder?
+Route127_Text_DonnyDefeat: Arrrgh! Detesto perder!
+Route127_Text_DonnyPostBattle: Com um rival, não dá a sensação de que é preciso melhorar sempre?
+Route127_Text_JonahIntro: Pela pesca, alcancei um estado de calma e serenidade… / Por favor, permita-me demonstrar…
+Route127_Text_JonahDefeat: Embora eu tenha perdido, meu coração segue calmo…
+Route127_Text_JonahPostBattle: Não importa se nada pesco. A linha continua na água…
+Route127_Text_HenryIntro: Opa! Não me diga que fisguei um POKéMON surfista?
+Route127_Text_HenryDefeat: Não consigo acompanhar!
+Route127_Text_HenryPostBattle: Daria um trabalhão fisgar o seu POKéMON durão!
+Route127_Text_RogerIntro: Ora, ei! É uma batalha entre um fã de POKéMON e um fã de pesca!
+Route127_Text_RogerDefeat: Não! Minha linha embolou toda! A festa acabou!
+Route127_Text_RogerPostBattle: Minha linha está dançando! O tango do embolado! Hahaha!
+Route127_Text_AidanIntro: POKéMON PÁSSARO têm visão excelente. Veem a presa lá do alto.
+Route127_Text_AidanDefeat: Ufa… Desisto.
+Route127_Text_AidanPostBattle: Há muitos pontos de mergulho no mar daqui. / Do céu é fácil vê-los, porque a cor é mais escura.
+Route127_Text_KojiIntro: Corra descalço. Isso fortalece a sola do pé!
+Route127_Text_KojiDefeat: Aiii! Entrou uma pedrinha embaixo da unha!
+Route127_Text_KojiPostBattle: Andar descalço é ótimo. Mas seus TÊNIS DE CORRIDA também são legais.
+Route127_Text_KojiRegister: É isto que faço com quem me vence! Espero que a gente repita.
+Route127_Text_KojiRematchIntro: Ainda corro descalço todo dia. Minhas solas são duras!
+Route127_Text_KojiRematchDefeat: Aiii! Pedrinhas entraram na sola do pé!
+Route127_Text_KojiPostRematch: Quer ficar descalço um pouco? Aí eu experimento seus TÊNIS DE CORRIDA!
+Route127_Text_AthenaIntro: Devíamos ter uma batalha lenta e metódica.
+Route127_Text_AthenaDefeat: Você não me deu chance de montar estratégia.
+Route127_Text_AthenaPostBattle: Cercado pelo azul do mar e do céu, parece que o tempo passa mais devagar.
+Route128_Text_IsaiahIntro: EVER GRANDE CITY ainda está muito longe…
+Route128_Text_IsaiahDefeat: Minha primeira vitória também parece estar muito longe…
+Route128_Text_IsaiahPostBattle: Minha vida toda foi perder, mas nunca vou desistir!
+Route128_Text_IsaiahRegister: Sei que ainda não sou boa, mas acho que um dia venço. / Por favor, me registre no POKéNAV.
+Route128_Text_IsaiahRematchIntro: Ainda me sinto bem. Vou seguir nadando até EVER GRANDE CITY.
+Route128_Text_IsaiahRematchDefeat: Ainda não provei minha primeira vitória…
+Route128_Text_IsaiahPostRematch: Um dia vou chegar a EVER GRANDE CITY, onde um dia vou vencer…
+Route128_Text_KatelynIntro: No triatlo é preciso nadar, pedalar e depois correr. / É uma prova exaustiva de três etapas.
+Route128_Text_KatelynDefeat: Uma batalha POKéMON também é exaustiva…
+Route128_Text_KatelynPostBattle: Agora tenho que ir de BICICLETA, mas… estou quase jogando a toalha…
+Route128_Text_KatelynRegister: Bem, melhor aproveitar. Quero uma revanche qualquer dia.
+Route128_Text_KatelynRematchIntro: O triatlo é longo. Mas o caminho até ser CAMPEÃO POKéMON também é longo e exaustivo.
+Route128_Text_KatelynRematchDefeat: Uma batalha POKéMON é mesmo dura e não perdoa…
+Route128_Text_KatelynPostRematch: Pense seriamente em encarar os desafios da VICTORY ROAD.
+Route128_Text_AlexaIntro: Nos esforçamos tanto para desafiar a LIGA POKéMON… / Não podemos perder agora!
+Route128_Text_AlexaDefeat: Oh! Como isso foi acontecer?!
+Route128_Text_AlexaPostBattle: Depois de tudo o que fiz para chegar aqui, não vou desistir por um tropeço.
+Route128_Text_RubenIntro: Não há TREINADOR mais forte que eu!
+Route128_Text_RubenDefeat: Não pode ser!
+Route128_Text_RubenPostBattle: Provavelmente não há TREINADOR mais forte que você!
+Route128_Text_WayneIntro: Quero ir a EVER GRANDE, então peguei um POKéMON que sabe WATERFALL para subir as cachoeiras.
+Route128_Text_WayneDefeat: Caí cachoeira abaixo!
+Route128_Text_WaynePostBattle: Aah, que droga! / Meu POKéMON sabe WATERFALL, mas não tenho a INSÍGNIA de SOOTOPOLIS!
+Route128_Text_HarrisonIntro: Você parece durão. Será que consigo vencer?
+Route128_Text_HarrisonDefeat: Ai! Acho que era impossível vencer.
+Route128_Text_HarrisonPostBattle: Perto de EVER GRANDE há TREINADORES durões aos montes. / Será que isto é demais para mim?
+Route128_Text_CarleeIntro: O sol parece mais forte nesta área.
+Route128_Text_CarleeDefeat: Não enxerguei direito com o brilho do sol.
+Route128_Text_CarleePostBattle: Devo voltar logo. Preciso passar mais protetor solar.
+Route129_Text_ChaseIntro: É meu primeiro triatlo. Estou todo tenso e nervoso!
+Route129_Text_ChaseDefeat: Wroooaaar! Não consegui vencer!
+Route129_Text_ChasePostBattle: Se eu ficar tenso assim, não vou conseguir dar tudo de mim.
+Route129_Text_AllisonIntro: Estou no meio de um triatlo, mas, claro, por que não batalhar?
+Route129_Text_AllisonDefeat: Eu tinha certeza de que ia vencer!
+Route129_Text_AllisonPostBattle: Sabe o que há de melhor no triatlo? / Testar os limites da sua força e resistência contra a Natureza!
+Route129_Text_ReedIntro: Ei, ei, ei! Vamos logo com isso!
+Route129_Text_ReedDefeat: Vencido, fui vencido. É isso, fim!
+Route129_Text_ReedPostBattle: Quem perde não ganha nada. Hora de ir para casa.
+Route129_Text_TishaIntro: Para que a pressa? Vamos com calma.
+Route129_Text_TishaDefeat: Oh, puxa. Queria relaxar mais um pouco…
+Route129_Text_TishaPostBattle: Não é ruim errar por causa da pressa? / Por isso tento fazer tudo devagar.
+Route129_Text_ClarenceIntro: Surfar não é tão fácil quanto parece, não é?
+Route129_Text_ClarenceDefeat: Vencer não é nada fácil.
+Route129_Text_ClarencePostBattle: Está de olho na LIGA POKéMON? Continue assim!
+Route130_Text_RodneyIntro: Que surpresa! Não esperava ver um TREINADOR no meio do mar. / Acho que devíamos batalhar!
+Route130_Text_RodneyDefeat: Que criança durona…
+Route130_Text_RodneyPostBattle: Seus olhos são de quem enfrentou desafios duros e venceu. Combina com você!
+Route130_Text_KatieIntro: No mar azul profundo, meu coração partido encontra consolo entre as ondas.
+Route130_Text_KatieDefeat: Como o vasto mar azul, o mundo dos POKéMON tem profundezas inacreditáveis.
+Route130_Text_KatiePostBattle: As crianças do mundo sonham em um dia ser CAMPEÃO POKéMON.
+Route130_Text_SantiagoIntro: Boiar em mar aberto assim… Que paz.
+Route130_Text_SantiagoDefeat: Eu precisava de um pouco menos de paz!
+Route130_Text_SantiagoPostBattle: Nadar e batalhar assim… Sou um cara feliz…
+Route131_Text_RichardIntro: O mar está cheio de POKéMON. Não é nada fácil nadar, viu?
+Route131_Text_RichardDefeat: POKéMON criados por TREINADORES são muito fortes…
+Route131_Text_RichardPostBattle: Arf… Arf… Estou acabada… / Ir é fácil. Voltar é que é difícil. / Será que vou ter energia para a volta?
+Route131_Text_HermanIntro: O mar… O mar… O mar… Mar até onde a vista alcança! Estou farto do mar!
+Route131_Text_HermanDefeat: Bleh!
+Route131_Text_HermanPostBattle: O mar me entedia, mas preciso nadar. / Nasci nadador! É isso que sou.
+Route131_Text_SusieIntro: Oi, docinho, espere! Devíamos batalhar, você e eu!
+Route131_Text_SusieDefeat: Você é forte, apesar da aparência!
+Route131_Text_SusiePostBattle: Viu um cara ali reclamando que enjoou do mar? / É só conversa. Ele é perdidamente apaixonado pelo mar!
+Route131_Text_KaraIntro: Por que os homens gostam tanto de maiô? / Todos ficam me olhando!
+Route131_Text_KaraDefeat: Isto é fundo demais para mim!
+Route131_Text_KaraPostBattle: Talvez não seja o maiô que eles olham. Deve ser minha beleza!
+Route131_Text_ReliIntro: RELI: Nós, irmãos, vamos enfrentar você juntos!
+Route131_Text_ReliDefeat: RELI: Não ganhamos, nem trabalhando juntos…
+Route131_Text_ReliPostBattle: RELI: O povo de PACIFIDLOG convive com o mar e os POKéMON desde que nasce.
+Route131_Text_ReliNotEnoughMons: RELI: Não tem dois POKéMON? Então a batalha não tem graça.
+Route131_Text_IanIntro: IAN: Vou dar o melhor de mim com a mana!
+Route131_Text_IanDefeat: IAN: Dei o melhor de mim com a mana, mas não ganhamos…
+Route131_Text_IanPostBattle: IAN: Sabe que PACIFIDLOG é uma cidade flutuante? / Então, onde houver mar, ali é parte de PACIFIDLOG!
+Route131_Text_IanNotEnoughMons: IAN: Se tiver dois POKéMON, enfrentamos você!
+Route131_Text_TaliaIntro: Se me vencer, dou uma ótima informação!
+Route131_Text_TaliaDefeat: Hein? Eu perdi?
+Route131_Text_TaliaPostBattle: Há um lugar estranho aqui perto, com uma torre enorme. Por que não vai dar uma olhada?
+Route131_Text_KevinIntro: O povo de PACIFIDLOG é pacífico. / Nunca se irrita. Eu também não.
+Route131_Text_KevinDefeat: Ops!
+Route131_Text_KevinPostBattle: Tch! …Ah, espere. Não estou irritado. Sério! / Mas, puxa, você é forte! Hahaha!
+Route132_Text_GilbertIntro: Eu vivia resfriada quando criança, mas fiquei em plena forma depois que comecei a nadar.
+Route132_Text_GilbertDefeat: Quero mais poder…
+Route132_Text_GilbertPostBattle: TREINADORES percorrem campos e montanhas, então também devem estar em forma.
+Route132_Text_DanaIntro: Tento não nadar onde a correnteza é forte demais.
+Route132_Text_DanaDefeat: Oh, por favor, não!
+Route132_Text_DanaPostBattle: Se a correnteza me levar, vou perder toda a noção de onde estou…
+Route132_Text_RonaldIntro: Vencer ou perder, só se sabe tentando!
+Route132_Text_RonaldDefeat: Uaah! Afundei na derrota!
+Route132_Text_RonaldPostBattle: Nunca batalho quando sei que vou vencer. Gosto do fio da navalha entre a vitória e a derrota!
+Route132_Text_KiyoIntro: Penso em POKéMON 24 horas por dia. Como você poderia me vencer?
+Route132_Text_KiyoDefeat: Perdi. Admito a derrota.
+Route132_Text_KiyoPostBattle: Urggh… Você é fanático por POKéMON, não é? / Deve pensar neles 24 horas por dia, não?
+Route132_Text_MakaylaIntro: Estou sempre com meu marido, mas consigo vencer sem ele.
+Route132_Text_MakaylaDefeat: Oh, acho que não fui boa o bastante.
+Route132_Text_MakaylaPostBattle: Aquele moço ali é a cara do meu marido quando jovem. / Até fico corada!
+Route132_Text_JonathanIntro: Alguém me observava com atenção. Era você?
+Route132_Text_JonathanDefeat: Uau! Isso é que é força!
+Route132_Text_JonathanPostBattle: Não consigo me livrar da sensação de que alguém me observa. / Não me concentro!
+Route132_Text_PaxtonIntro: Aonde será que minha esposa foi? Estou sempre com ela. Será que venço sozinho?
+Route132_Text_PaxtonDefeat: Ah, vejo que não consegui vencer sozinho, afinal.
+Route132_Text_PaxtonPostBattle: Minha esposa deve estar me procurando. É melhor eu ir encontrá-la já.
+Route132_Text_DarcyIntro: Eu gostava de treinar aqui sozinha. Que horror essa gente toda aparecer!
+Route132_Text_DarcyDefeat: Certo! Não vou reclamar de ter gente aqui.
+Route132_Text_DarcyPostBattle: Acho que posso formar dupla com aquele senhor e desafiar aquela outra dupla.
+Route133_Text_FranklinIntro: A correnteza também trouxe você? Deve ser o destino. Vamos batalhar!
+Route133_Text_FranklinDefeat: Forte! Até demais!
+Route133_Text_FranklinPostBattle: Que azar um TREINADOR durão como você vir parar aqui… Devo ser amaldiçoado…
+Route133_Text_DebraIntro: Minha vida foi de dor e miséria… Fui lançado ao mar e vim parar aqui…
+Route133_Text_DebraDefeat: Mais uma derrota…
+Route133_Text_DebraPostBattle: Uma vida à deriva… Não quero mais isso!
+Route133_Text_LindaIntro: Boas-vindas! Eu esperava você!
+Route133_Text_LindaDefeat: Não! Por favor!
+Route133_Text_LindaPostBattle: Uma criança TREINADORA e forte… Que irritante!
+Route133_Text_WarrenIntro: Quero vencer como todo mundo, mas não vou criar POKéMON como todo mundo.
+Route133_Text_WarrenDefeat: Droga! Meu jeito ainda é frouxo demais!
+Route133_Text_WarrenPostBattle: É bem mais divertido fazer do meu jeito do que ser igual aos outros. É óbvio, né?
+Route133_Text_BeckIntro: Vim até aqui com meu POKéMON PÁSSARO.
+Route133_Text_BeckDefeat: Você… é maneiro de cair o queixo!
+Route133_Text_BeckPostBattle: Gostaria de voltar para FORTREE, mas também me apeguei a este lugar.
+Route133_Text_MollieIntro: Já devo ter batalhado milhares de vezes. Perdi a conta.
+Route133_Text_MollieDefeat: Posso ter perdido milhares de vezes, mas uma derrota ainda dói.
+Route133_Text_MolliePostBattle: Continue assim, jovem. Um dia será como meu marido e eu.
+Route133_Text_ConorIntro: Os jovens só seguem a corrente. Não têm rumo.
+Route133_Text_ConorDefeat: Você tem um propósito firme.
+Route133_Text_ConorPostBattle: Não deixe que os outros o desviem. Não perca o rumo ao envelhecer.
+Route134_Text_JackIntro: Mesmo os POKéMON que nadam são levados pela correnteza.
+Route134_Text_JackDefeat: Aiyeeeeh!
+Route134_Text_JackPostBattle: Acho que os POKéMON gostam da correnteza forte daqui.
+Route134_Text_LaurelIntro: Meus LUVDISC querem uma batalha divertida. Quer participar?
+Route134_Text_LaurelDefeat: Opa!
+Route134_Text_LaurelPostBattle: Há um colecionador atrás das ESCAMAS de LUVDISC.
+Route134_Text_AlexIntro: Certo! Chega de descanso, turma! Hora da batalha!
+Route134_Text_AlexDefeat: Cansados de novo…
+Route134_Text_AlexPostBattle: Meus POKéMON PÁSSARO se cansam rápido depois de um voo longo…
+Route134_Text_HitoshiIntro: Você é TREINADOR POKéMON. Dispensa palavras. Batalhamos agora.
+Route134_Text_HitoshiDefeat: … … … … … … … … … … … …
+Route134_Text_HitoshiPostBattle: Fui eu que desafiei você e, mesmo assim, perdi. Que vergonha profunda…
+Route134_Text_AaronIntro: A maré feroz desta área nos deixa mais fortes do que nunca.
+Route134_Text_AaronDefeat: Admito a derrota de bom grado.
+Route134_Text_AaronPostBattle: Vamos voltar a treinar em METEOR FALLS. / Se quiser, vá também. Com certeza vai fortalecer você!
+Route134_Text_KelvinIntro: N-nosso barco! A maré o levou!
+Route134_Text_KelvinDefeat: Awawawawah! Por favor, pare! Por favor!
+Route134_Text_KelvinPostBattle: Sem SURF, como vamos voltar para casa? / Na verdade, sei que um POKéMON desmaiado ainda usa SURF, mas parece errado.
+Route134_Text_MarleyIntro: Seu POKéMON consegue desviar dos nossos ataques relâmpago?
+Route134_Text_MarleyDefeat: Eu não sabia que existia uma técnica assim! Você nos venceu por completo.
+Route134_Text_MarleyPostBattle: Não perdi minha paixão pela velocidade. Vou me esforçar mais.
+Route134_Text_ReynaIntro: Meus POKéMON não caem fácil!
+Route134_Text_ReynaDefeat: Está brincando! Me explique como eu perdi!
+Route134_Text_ReynaPostBattle: Haha! Você venceu mesmo! / Vou me reerguer enfrentando os TREINADORES que eu encontrar!
+Route134_Text_HudsonIntro: Escute, viu outro MARINHEIRO por aqui?
+Route134_Text_HudsonDefeat: Isso é que é batalha!
+Route134_Text_HudsonPostBattle: Nosso barco foi levado pelo mar. / Meu colega é medroso, então estou preocupado com ele.
+VSSeeker_Text_BatteryNotChargedNeedXSteps: A bateria não está carregada. / Passos necessários para carregar por completo: {STR_VAR_1}{PAUSE_UNTIL_PRESS}
+VSSeeker_Text_NoTrainersWithinRange: Não há TREINADORES por perto que possam batalhar… / O VS SEEKER foi desligado.{PAUSE_UNTIL_PRESS}
+VSSeeker_Text_TrainersNotReady: Os outros TREINADORES não parecem prontos para batalhar. / Vamos esperar mais um pouco.{PAUSE_UNTIL_PRESS}
+Route3_Text_ColtonRematchIntro: Ei! Eu vi você na VIRIDIAN FOREST!
+Route3_Text_BenRematchIntro: Oi! Gosto de shorts! São confortáveis e fáceis de vestir! / Você também devia usar!
+Route3_Text_JaniceRematchIntro: Com licença! Você fica me olhando, não fica?
+Route3_Text_GregRematchIntro: Você é TREINADOR, não é? Vamos começar já!
+Route3_Text_SallyRematchIntro: Esse seu olhar… Me deixa tão intrigada!
+Route3_Text_CalvinRematchIntro: Ei! O que há com você? Ainda não está de shorts!
+Route3_Text_JamesRematchIntro: Vou batalhar com o POKéMON que comecei a criar.
+Route3_Text_RobinRematchIntro: Iik! Você me empurrou?
+Route4_Text_CrissyRematchIntro: Sempre pego POKéMON cogumelo no MT. MOON.
+Route6_Text_RickyRematchIntro: Oh! É você, a criança xereta que ouviu nossa conversa!
+Route6_Text_NancyRematchIntro: Com licença! Eu não disse que esta conversa é particular? / Você não devia ficar ouvindo, que falta de educação!
+Route6_Text_KeigoRematchIntro: Procuro algo bom que não seja um POKéMON INSETO, mas…
+Route6_Text_JeffRematchIntro: Hein? Quer me enfrentar de novo?
+Route6_Text_IsabelleRematchIntro: Eu? Bem, tudo certo. Só desta vez.
+Route6_Text_ElijahRematchIntro: Ei, há quanto tempo! Você melhorou?
+Route8_Text_AidanRematchIntro: Você é bom em POKéMON, mas e sua nota em química?
+Route8_Text_StanRematchIntro: Certo! Vamos jogar outra partida!
+Route8_Text_GlennRematchIntro: É preciso estratégia para vencer batalhas. / Está seguindo meu conselho?
+Route8_Text_PaigeRematchIntro: Juntei muitos NIDORAN. Não quero que evoluam, mas…
+Route8_Text_LeslieRematchIntro: A escola é legal, mas ainda acho os POKéMON mais legais.
+Route8_Text_AndreaRematchIntro: MEOWTH e PERSIAN são tão fofos, miau, miau, miau!
+Route8_Text_MeganRematchIntro: Podemos parecer bobas paradas aqui assim, mas ainda sei batalhar.
+Route8_Text_RichRematchIntro: Sou um jogador errante! E estou numa maré de sorte!
+Route8_Text_JuliaRematchIntro: Qual é o POKéMON fofinho, redondo e peludo? / Você já sabe, não é?
+Route8_Text_RicardoRematchIntro: Minha moto continua dando problema, cara.
+Route8_Text_JarenRematchIntro: Certo, pirralho! Não espere piedade desta vez!
+Route8_Text_EliRematchIntro: ELI: Nosso poder de gêmeas ficou ainda melhor!
+Route8_Text_AnneRematchIntro: ANNE: Nosso poder de gêmeas aumentou!
+Route9_Text_AliciaRematchIntro: Vamos batalhar de novo? Desta vez você é minha presa!
+Route9_Text_ChrisRematchIntro: Não esqueci que você andava com aqueles POKéMON bonitos.
+Route9_Text_DrewRematchIntro: Vou pelo ROCK TUNNEL até LAVENDER… / Mas todo mundo me para no caminho…
+Route9_Text_CaitlinRematchIntro: Nem pense em me subestimar hoje! É para valer!
+Route9_Text_JeremyRematchIntro: Bwahaha! Ótimo! Eu já estava entediado de novo!
+Route9_Text_BriceRematchIntro: Hahaha! Um durãozinho, como sempre!
+Route9_Text_BrentRematchIntro: Acordei cedo todo dia para treinar meus POKéMON desde o casulo!
+Route9_Text_AlanRematchIntro: Hahahaha! Desta vez eu ganho!
+Route9_Text_ConnerRematchIntro: Vão vencer, meus super POKéMON INSETO!
+Route10_Text_MarkRematchIntro: Uau, você voltou? Será que também é POKéMANÍACO? Quer ver minha coleção?
+Route10_Text_ClarkRematchIntro: A-ah-ah-atchim! Não paro de espirrar!
+Route10_Text_HermanRematchIntro: Oi! Já mostrei meu POKéMON para você?
+Route10_Text_HeidiRematchIntro: Fui de novo a um GINÁSIO POKéMON. / …Mas perdi, como sempre.
+Route10_Text_TrentRematchIntro: Ah! Este ar da montanha é uma delícia! Tão bom que não consigo ir embora!
+Route10_Text_CarolRematchIntro: Minha cabeça está começando a girar. Já ando há tempo demais…
+Route11_Text_HugoRematchIntro: Ganhar, perder ou empatar! Vamos à revanche!
+Route11_Text_JasperRematchIntro: Competir é a maior emoção. Ainda não me canso!
+Route11_Text_EddieRematchIntro: Você já sabe, né? Vamos lá, mas sem trapaça!
+Route11_Text_BraxtonRematchIntro: Oi! / Mas cuidado! Ainda estou passando uns cabos!
+Route11_Text_DillonRematchIntro: Virei TREINADOR há um tempo. Mas acho que posso vencer.
+Route11_Text_DirkRematchIntro: Fwahaha! Nunca perdi! / …E, se perdi, já esqueci!
+Route11_Text_DarianRematchIntro: Nunca ganhei antes… / Talvez eu esteja destinado a continuar assim…
+Route11_Text_YasuRematchIntro: Sou o melhor da turma. Treino toda manhã e toda noite!
+Route11_Text_BernieRematchIntro: Cuidado com os fios elétricos!
+Route11_Text_DaveRematchIntro: Criei meus POKéMON com cuidado. Já devem estar prontos. Desta vez também devem vencer.
+Route12_Text_NedRematchIntro: Isso! Mordeu! P-pode ser dos grandes!
+Route12_Text_ChipRematchIntro: Enfim você chegou. Pescar é um jogo de paciência.
+Route12_Text_JustinRematchIntro: Ainda não achei uma MOON STONE… Você achou?
+Route12_Text_LucaRematchIntro: Eletricidade sempre foi minha especialidade. / Mas não sei nada dos POKéMON do mar.
+Route12_Text_HankRematchIntro: O LOUCO POR PESCA contra a CRIANÇA POKéMON! Mais um round, lutem!
+Route12_Text_ElliotRematchIntro: Amo pescar, não me entenda mal. Mas queria ter mais trabalho… …É difícil largar a pesca!
+Route12_Text_AndrewRematchIntro: O que está mordendo? / Só vai saber se me vencer!
+Route12_Text_JesRematchIntro: JES: Hoje vou vencer aqui e pedir a GIA em casamento.
+Route12_Text_GiaRematchIntro: GIA: Ei, JES… Já espero há muito tempo. / Se ganharmos hoje, eu me caso com você!
+Route13_Text_SebastianRematchIntro: Meus POKéMON pássaro lembram de você!
+Route13_Text_SusieRematchIntro: Quero ser o melhor TREINADOR enquanto ainda sou criança!
+Route13_Text_ValerieRematchIntro: Uau! Você ganhou mais INSÍGNIAS legais!
+Route13_Text_GwenRematchIntro: Meus POKéMON cresceram fofinhos e querem rever você.
+Route13_Text_AlmaRematchIntro: Gastei toda a minha poupança e comprei mais CARBOS.
+Route13_Text_PerryRematchIntro: Desta vez não vou perder. O vento está a meu favor!
+Route13_Text_LolaRematchIntro: Ah, você voltou? / Claro, brinco de novo com você, docinho.
+Route13_Text_SheilaRematchIntro: Não consegue esquecer que batalhou comigo?
+Route13_Text_JaredRematchIntro: Tá olhando o quê?
+Route13_Text_RobertRematchIntro: Sempre fico com POKéMON pássaro. Eu me dedico a eles.
+Route14_Text_CarterRematchIntro: Usei TMs para ensinar bons golpes aos meus POKéMON.
+Route14_Text_MitchRematchIntro: Desta vez meus POKéMON pássaro devem estar prontos para a batalha.
+Route14_Text_BeckRematchIntro: Você usa TMs nos POKéMON? Só guardar não adianta nada.
+Route14_Text_MarlonRematchIntro: Já ensinou FLY aos seus POKéMON pássaro? / Dá para subir aos céus com eles! Experimente.
+Route14_Text_DonaldRematchIntro: A lenda das miragens aladas… Você já ouviu, certo?
+Route14_Text_BennyRematchIntro: Não estou muito a fim, mas tudo certo. Vamos lá!
+Route14_Text_LukasRematchIntro: Ei! Lembro de você! / Vamos, vamos. Bora, bora, bora!
+Route14_Text_IsaacRematchIntro: Você aqui de novo? Cale a boca e batalhe.
+Route14_Text_GeraldRematchIntro: Andamos por aqui por causa do espaço aberto.
+Route14_Text_MalikRematchIntro: Batalha POKéMON, né? Legal! Vamos ao pau!
+Route14_Text_KiriRematchIntro: KIRI: JAN, tomara que a gente vença hoje.
+Route14_Text_JanRematchIntro: JAN: KIRI, lá vamos nós! Desta vez vamos ganhar mesmo!
+Route15_Text_KindraRematchIntro: Vou continuar batalhando com os POKéMON que ganhei em trocas.
+Route15_Text_BeckyRematchIntro: Você parece gentil, então acho que consigo vencer. / Vou tentar mais uma vez!
+Route15_Text_EdwinRematchIntro: Quando assobio, os POKéMON pássaro se juntam. / São fofos demais!
+Route15_Text_ChesterRematchIntro: Hmm? Meus pássaros estão tremendo! Espere, você não é aquele TREINADOR…
+Route15_Text_GraceRematchIntro: Oh, que coisinha mais fofa! Parece um POKéMON querido! Agora lembrei de você!
+Route15_Text_OliviaRematchIntro: Crio POKéMON para me proteger porque moro sozinha. / Isso não mudou.
+Route15_Text_ErnestRematchIntro: Ei! Vem cá! Peguei estes de um perdedor!
+Route15_Text_AlexRematchIntro: Quando perder, passe toda a sua grana!
+Route15_Text_CeliaRematchIntro: O que está na moda? Trocar POKéMON, claro.
+Route15_Text_YazminRematchIntro: Quer brincar com meu POKéMON de novo?
+Route15_Text_MyaRematchIntro: MYA: Oi, vivemos nos encontrando, não é? / Me ajuda a treinar meu irmãozinho de novo?
+Route15_Text_RonRematchIntro: RON: Minha irmã ficou mais poderosa…
+Route16_Text_LaoRematchIntro: O que você quer?
+Route16_Text_KojiRematchIntro: Bela BICICLETA! Passe para cá, rápido!
+Route16_Text_LukeRematchIntro: Venha brincar, ratinho. Vou cuidar bem de você!
+Route16_Text_HideoRematchIntro: Ei, espere aí! Não me chame para depois fugir!
+Route16_Text_CamronRematchIntro: Estou com fome e de mau humor! Preciso muito de um saco de pancada!
+Route16_Text_RubenRematchIntro: Ei, você aí! Vamos nos divertir!
+Route16_Text_JedRematchIntro: JED: Veio ver nosso amor, que não tem limites?
+Route16_Text_LeaRematchIntro: LEA: Às vezes, a intensidade do nosso amor me assusta.
+Route17_Text_RaulRematchIntro: Já falei: ninguém fica rico batalhando com criança.
+Route17_Text_IsaiahRematchIntro: Tenho muito orgulho do meu físico, viu? Venha!
+Route17_Text_VirgilRematchIntro: Saiu para passear?
+Route17_Text_BillyRematchIntro: Somos MOTOQUEIROS! Mandamos nas estradas, cara!
+Route17_Text_NikolasRematchIntro: Hoje VOLTORB vai eletrizar você para valer!
+Route17_Text_ZeekRematchIntro: Subi o nível do meu POKéMON, mas ele não evolui de jeito nenhum. Por quê?
+Route17_Text_JamalRematchIntro: Gaah! Preciso mesmo me exercitar e perder uns quilos!
+Route17_Text_CoreyRematchIntro: Seja rebelde!
+Route17_Text_JaxonRematchIntro: É, bela BICICLETA! É boa de andar?
+Route17_Text_WilliamRematchIntro: Suma daqui! Estou acabado!
+Route18_Text_WiltonRematchIntro: Procuro POKéMON novos em cada moita. / Mas nem sempre é fácil…
+Route18_Text_RamiroRematchIntro: Koorukukukoo! Meu canto de pássaro está melhorando?
+Route18_Text_JacobRematchIntro: Já avisei: este é meu território! / Não quero você por aqui.
+Route19_Text_RichardRematchIntro: Estou quase aquecido para nadar.
+Route19_Text_ReeceRematchIntro: Espere! Devagar! E se você tiver um ataque do coração?
+Route19_Text_MatthewRematchIntro: Amo nadar! Já você deve ser do tipo que surfa.
+Route19_Text_DouglasRematchIntro: O que há além do horizonte? Você já viu?
+Route19_Text_DavidRematchIntro: Tentei mergulhar atrás de POKéMON de novo, mas não deu certo, como antes.
+Route19_Text_TonyRematchIntro: Olho o mar para esquecer tudo de ruim que aconteceu. / …Como perder para você da última vez!
+Route19_Text_AnyaRematchIntro: Você sempre vai montado no seu POKéMON… / Parece tão relaxante. Se eu ganhar, posso ficar com ele?
+Route19_Text_AliceRematchIntro: Nadar é ótimo! Queimadura de sol, não!
+Route19_Text_AxleRematchIntro: Estas águas são traiçoeiras! Não devia voltar aqui!
+Route19_Text_ConnieRematchIntro: Vim nadando com meus amigos… Estou cansado… Temos mesmo que batalhar de novo?
+Route19_Text_LiaRematchIntro: LIA: Sabe que meu irmão acabou de virar TREINADOR, né? / Quero que ele melhore, então preciso da sua ajuda de novo.
+Route19_Text_LucRematchIntro: LUC: Minha mana me ensinou tudo sobre POKéMON. / Será que melhorei?
+Route20_Text_BarryRematchIntro: A água é rasa aqui. Há muita gente nadando.
+Route20_Text_ShirleyRematchIntro: Está com inveja das minhas férias em SEAFOAM?
+Route20_Text_TiffanyRematchIntro: Amo boiar com os peixes aqui entre as ondas.
+Route20_Text_IreneRematchIntro: Você também estava de férias?
+Route20_Text_DeanRematchIntro: Olhe meu físico! / Está mais musculoso do que nunca!
+Route20_Text_DarrinRematchIntro: Por que vai montado num POKéMON? Ainda não aprendeu a nadar?
+Route20_Text_RogerRematchIntro: Vim para cá no meu POKéMON pássaro.
+Route20_Text_NoraRematchIntro: Meu namorado me deu pérolas grandes. E elas cresceram!
+Route20_Text_MissyRematchIntro: Vim nadando de CINNABAR ISLAND. Não foi fácil, como eu disse.
+Route20_Text_MelissaRematchIntro: CINNABAR, a oeste, tem um LABORATÓRIO de POKéMON. / Meu papai trabalha lá.
+Route21_North_Text_RonaldRematchIntro: Quer saber se os peixes estão mordendo?
+Route21_North_Text_WadeRematchIntro: Fiz uma bela pesca de novo! Quer tentar mais uma vez?
+Route21_North_Text_SpencerRematchIntro: O mar purifica meu corpo e minha alma!
+Route21_South_Text_JackRematchIntro: Peguei meus POKéMON no mar. E é lá que os treino.
+Route21_South_Text_JeromeRematchIntro: Agora mesmo estou em outra prova de triatlo!
+Route21_South_Text_RolandRematchIntro: Ahh! Sinta o sol e o vento!
+Route21_South_Text_ClaudeRematchIntro: Ei, pare já com isso. Você sempre espanta os peixes!
+Route21_South_Text_NolanRematchIntro: Me faça companhia até um peixe morder.
+Route21_North_Text_LilRematchIntro: LIL: Hein? Batalha de novo? IAN, não pode ir sozinho?
+Route21_North_Text_IanRematchIntro: IAN: Minha mana continua molenga. Me ajude a pôr ela em forma!
+Route25_Text_JoeyRematchIntro: Enquanto eu estiver aqui, não perco!
+Route25_Text_DanRematchIntro: Papai me levou a uma festa ótima no S.S. ANNE, em VERMILION CITY.
+Route25_Text_FlintRematchIntro: Sou um cara legal. Tenho namorada! / Desta vez vou mostrar a ela como sou demais!
+Route25_Text_KelseyRematchIntro: Oi! Meu namorado é demais! Hoje estou em ótima forma!
+Route25_Text_ChadRematchIntro: Eu tinha a sensação… Sabia que ia batalhar com você de novo!
+Route25_Text_HaleyRematchIntro: Minha amiga tem muitos POKéMON fofos. Que inveja!
+Route25_Text_FranklinRematchIntro: Acabei de treinar no MT. MOON, mas ainda tenho gás!
+Route25_Text_NobRematchIntro: Um POKéMANÍACO mora no cabo. Já viu a coleção dele?
+Route25_Text_WayneRematchIntro: Vai ver o BILL de novo? Primeiro, uma batalha!
+Route24_Text_ShaneRematchIntro: Vi sua façanha do meio do mato!
+Route24_Text_EthanRematchIntro: Certo! Vou arrasar você!
+Route24_Text_ReliRematchIntro: Você parece sempre com pressa… Não cansa?
+Route24_Text_TimmyRematchIntro: Você deve amar mesmo vir à NUGGET BRIDGE.
+Route24_Text_AliRematchIntro: Quando batalhamos… / Mesmo sendo o segundo da fila, eu era o melhor, não era?
+Route24_Text_CaleRematchIntro: Chamam aqui de NUGGET BRIDGE! / Você já nos venceu, então não pode repetir o desafio… / …Mas pode batalhar com a gente de novo.
+OneIsland_TreasureBeach_Text_AmaraRematchIntro: Deitado, embalado pelas ondas… Nem noto o tempo passar…
+OneIsland_KindleRoad_Text_MariaRematchIntro: O tempo está lindo! Vou tentar não estragar.
+OneIsland_KindleRoad_Text_AbigailRematchIntro: Minha queimadura de sol está começando a doer…
+OneIsland_KindleRoad_Text_FinnRematchIntro: A montanha do pássaro de fogo faz uma sombra enorme…
+OneIsland_KindleRoad_Text_GarrettRematchIntro: Tenho uma forte sensação de que desta vez eu venço!
+OneIsland_KindleRoad_Text_TommyRematchIntro: Espere! Espere aí! Tenho certeza de que fisguei um dos grandes!
+OneIsland_KindleRoad_Text_SharonRematchIntro: Vai me ajudar no treino de novo?
+OneIsland_KindleRoad_Text_TanyaRematchIntro: Ainda não perdemos um único dia de treino!
+OneIsland_KindleRoad_Text_SheaRematchIntro: Toda manhã, antes do café, nado em volta desta ilha… Três vezes!
+OneIsland_KindleRoad_Text_HughRematchIntro: Vista-se para a batalha! Tire essa roupa frívola, eu disse!
+OneIsland_KindleRoad_Text_BryceRematchIntro: Sabe, tudo fica gostoso quando se está na natureza.
+OneIsland_KindleRoad_Text_ClaireRematchIntro: Comi demais de novo. Batalha com a gente para eu me exercitar?
+OneIsland_KindleRoad_Text_KiaRematchIntro: KIA: Eu e meu irmão somos uma combinação incrível! / Desta vez não vamos perder!
+OneIsland_KindleRoad_Text_MikRematchIntro: MIK: Com a KIA, não temos medo de nada! / Desta vez vamos provar!
+ThreeIsland_BondBridge_Text_NikkiRematchIntro: Vamos batalhar de novo?
+ThreeIsland_BondBridge_Text_VioletRematchIntro: De onde vem e para onde vai?
+ThreeIsland_BondBridge_Text_AmiraRematchIntro: Quero nadar sem boia logo.
+ThreeIsland_BondBridge_Text_AlexisRematchIntro: Oba, oba! POKéMON!
+ThreeIsland_BondBridge_Text_TishaRematchIntro: Ah, não, eu já não disse? Por favor, fique longe de mim!
+ThreeIsland_BondBridge_Text_JoyRematchIntro: JOY: Ficamos mais fortes! Muito, muito mais!
+ThreeIsland_BondBridge_Text_MegRematchIntro: MEG: Hoje você não ganha da gente!
+FiveIsland_WaterLabyrinth_Text_AlizeRematchIntro: Oh, olá! / Está criando seus POKéMON num bom ambiente?
+FiveIsland_ResortGorgeous_Text_DaisyRematchIntro: Com estas mãos, vou criar minha vitória hoje.
+FiveIsland_ResortGorgeous_Text_CelinaRematchIntro: Preciso repetir? Estou tentando pintar. Saia da minha frente, por favor!
+FiveIsland_ResortGorgeous_Text_RaynaRematchIntro: Não fiz nenhum progresso… Ainda não acho o ângulo certo…
+FiveIsland_ResortGorgeous_Text_JackiRematchIntro: Oh, vai me dar outra chance de medir minha astúcia com a sua?
+FiveIsland_ResortGorgeous_Text_GillianRematchIntro: Estão quase terminando a piscina dos meus POKéMON. / Precisa vir nos visitar.
+FiveIsland_ResortGorgeous_Text_DestinRematchIntro: Corro bem. E fiquei ainda mais rápido!
+FiveIsland_ResortGorgeous_Text_TobyRematchIntro: Meu amigo! Vamos aproveitar nosso tempo juntos!
+FiveIsland_MemorialPillar_Text_MiloRematchIntro: Sou o mais velho dos IRMÃOS PÁSSARO. Lembra de mim? / Isso, sou o que ama pássaros pelo bico!
+FiveIsland_MemorialPillar_Text_ChazRematchIntro: Sou o do meio dos IRMÃOS PÁSSARO. / Sou o que ama as asas. Vamos batalhar de novo!
+FiveIsland_MemorialPillar_Text_HaroldRematchIntro: Sou o mais novo dos IRMÃOS PÁSSARO. / Amo pássaros pela penugem. Não achei que veria você de novo!
+SixIsland_OutcastIsland_Text_TylorRematchIntro: Continuo sem sorte nenhuma. Uma batalha seria bom para variar!
+SixIsland_OutcastIsland_Text_MymoRematchIntro: Arf… Arf… / Vim nadando do porto de SIX ISLAND de uma vez só, de novo.
+SixIsland_OutcastIsland_Text_NicoleRematchIntro: Você sempre aparece quando estou nadando.
+SixIsland_OutcastIsland_Text_AvaRematchIntro: AVA: Vamos a outra batalha marinha de dois contra dois!
+SixIsland_OutcastIsland_Text_GebRematchIntro: GEB: Eu e minha mana estamos bem mais fortes que antes!
+SixIsland_GreenPath_Text_JaclynRematchIntro: …Hein? / Penso na minha casa, mas o TELEPORT sempre me traz para cá!
+SixIsland_WaterPath_Text_RoseRematchIntro: Oh, olá. Uma brisa gostosa está soprando de novo.
+SixIsland_WaterPath_Text_EdwardRematchIntro: Hehehe, estou treinando em segredo de novo.
+SixIsland_WaterPath_Text_SamirRematchIntro: O quê, já cansou de ver NADADORES como eu? / Aah, não seja assim! Batalhe comigo de novo.
+SixIsland_WaterPath_Text_DeniseRematchIntro: Aah… Meu namorado está ocupado de novo…
+SixIsland_WaterPath_Text_EarlRematchIntro: Vamos, me diga, onde ficam as montanhas por aqui?
+SixIsland_WaterPath_Text_MiuRematchIntro: MIU: Olá, POKéMON! Hora de brincar de novo!
+SixIsland_WaterPath_Text_MiaRematchIntro: MIA: Olá, POKéMON! Hora de batalhar de novo!
+SixIsland_RuinValley_Text_StanlyRematchIntro: Parece que ainda há muitos segredos sem resposta neste mundo.
+SixIsland_RuinValley_Text_FosterRematchIntro: Oi, já não nos vimos? O que fez você voltar?
+SixIsland_RuinValley_Text_LarryRematchIntro: Dizem que há pedras misteriosas nesta ilha. / Descobriu algo desde a última vez?
+SixIsland_RuinValley_Text_DarylRematchIntro: Uma revanche com você, aqui no alto!
+SixIsland_RuinValley_Text_HectorRematchIntro: Conheço bem estas terras.
+SevenIsland_TrainerTower_Text_DarioRematchIntro: Senti você se aproximar.
+SevenIsland_TrainerTower_Text_RodetteRematchIntro: Em algum lugar desta ilha dormem POKéMON peculiares.
+SevenIsland_SevaultCanyon_Entrance_Text_MiahRematchIntro: Kyahaha! / Voltar não muda nada. Afasto você num peteleco!
+SevenIsland_SevaultCanyon_Entrance_Text_MasonRematchIntro: Olá! Você é do meu fã-clube, não é?
+SevenIsland_SevaultCanyon_Entrance_Text_NicolasRematchIntro: Esta ilha é espalhada demais… Patrulhar tudo isto é um saco…
+SevenIsland_SevaultCanyon_Entrance_Text_MadelineRematchIntro: Não perdoo quem maltrata POKéMON!
+SevenIsland_SevaultCanyon_Entrance_Text_EveRematchIntro: EVE: Vou formar dupla com o JON e batalhar de novo.
+SevenIsland_SevaultCanyon_Entrance_Text_JonRematchIntro: JON: Quando estou com a EVE, parece que nunca, jamais vamos perder.
+SevenIsland_SevaultCanyon_Text_CyndyRematchIntro: Vamos a outra batalha. Estou em ótima forma!
+SevenIsland_SevaultCanyon_Text_EvanRematchIntro: Não importa se você tem os POKéMON mais fortes… / Não vale nada se não souber usá-los!
+SevenIsland_SevaultCanyon_Text_JacksonRematchIntro: Trabalho para proteger o ambiente. Em troca, a natureza me protege!
+SevenIsland_SevaultCanyon_Text_KatelynRematchIntro: Sempre que nos vemos, você está com esses sapatos estilosos.
+SevenIsland_SevaultCanyon_Text_LeroyRematchIntro: Você deve ter ficado mais forte. Me deixe batalhar com você!
+SevenIsland_SevaultCanyon_Text_MichelleRematchIntro: Recebi a melhor educação possível para ficar forte assim. / Desta vez não vou perder. De jeito nenhum!
+SevenIsland_SevaultCanyon_Text_LexRematchIntro: LEX: Minha querida NYA, juntos vamos vencer com certeza!
+SevenIsland_SevaultCanyon_Text_NyaRematchIntro: NYA: Não vou atrapalhar meu mentor LEX! Vamos vencer!
+SevenIsland_TanobyRuins_Text_BrandonRematchIntro: Descobriu algo sobre esta câmara de pedra?
+SevenIsland_TanobyRuins_Text_BenjaminRematchIntro: Dizem que um POKéMON místico dorme aqui dentro.
+SevenIsland_TanobyRuins_Text_EdnaRematchIntro: Meu professor está me ensinando mais sobre pintura.
+SevenIsland_TanobyRuins_Text_CliffordRematchIntro: Hoje, além da aula, viemos ver a câmara de novo.
