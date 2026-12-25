@@ -1,0 +1,253 @@
+# Rotas 5 e 6, Vermilion, S.S. Anne e os professores de golpes do caminho
+DiglettsCave_NorthEntrance_RockTunnelPitchBlack: Entrei no ROCK TUNNEL, mas lá dentro é um breu de dar medo. / Se eu tivesse um POKéMON com FLASH para iluminar…
+DiglettsCave_SouthEntrance_Text_DiglettDugThisTunnel: Ora, que surpresa! DIGLETT cavou este túnel comprido! / Dizem que ele vai direto até VIRIDIAN CITY.
+Route5_Text_UndergroundPathSign: UNDERGROUND PATH CERULEAN CITY - VERMILION CITY
+Route5_PokemonDayCare_Text_WantMeToRaiseMon: Eu cuido da CRECHE POKéMON. / Quer que eu crie um dos seus POKéMON?
+Route5_PokemonDayCare_Text_ComeAgain: Volte sempre.
+Route5_PokemonDayCare_Text_WhichMonShouldIRaise: Qual POKéMON devo criar?
+Route5_PokemonDayCare_Text_ComeAnytimeYouLike: Tudo bem. Venha quando quiser.
+Route5_PokemonDayCare_Text_LookAfterMonForAWhile: Certo, vou cuidar de {STR_VAR_1} por um tempo.
+Route5_PokemonDayCare_Text_ComeSeeMeInAWhile: Venha me ver daqui a um tempo.
+Route5_PokemonDayCare_Text_MonNeedsToSpendMoreTime: Já voltou? / {STR_VAR_1} precisa passar mais um tempinho comigo.
+Route5_PokemonDayCare_Text_OweMeXForMonsReturn: Para levar este POKéMON de volta, são ¥{STR_VAR_2}.
+Route5_PokemonDayCare_Text_ThankYouHeresMon: Agradeço! Aqui está o seu POKéMON.
+Route5_PokemonDayCare_Text_PlayerGotMonBack: {PLAYER} pegou {STR_VAR_1} de volta na CRECHE POKéMON.
+Route5_PokemonDayCare_Text_OnlyHaveOneMonWithYou: Ué? Você só está com um POKéMON.
+Route5_PokemonDayCare_Text_WhatWillYouBattleWith: Se deixar este POKéMON comigo, com qual vai batalhar?
+Route5_PokemonDayCare_Text_MonHasGrownByXLevels: {STR_VAR_1} cresceu bastante. Bastante mesmo. / Deixe eu ver… Subiu {STR_VAR_2} níveis. / Eu não sou demais?
+Route5_PokemonDayCare_Text_YouveGotNoRoomForIt: Não dá para levar o POKéMON de volta sem ter espaço para ele.
+Route5_PokemonDayCare_Text_DontHaveEnoughMoney: Você não tem dinheiro suficiente.
+Route5_SouthEntrance_Text_ThirstyOnGuardDuty: Estou de guarda. Nossa, que sede! / Ah, espere aí, a estrada está fechada.
+Route5_SouthEntrance_Text_ThatTeaLooksTasty: Ah, esse CHÁ… Parece uma delícia…
+Route5_SouthEntrance_Text_ThanksIllShareTeaWithGuards: Hã? Posso beber? Puxa, agradeço! … … Glub, glub… … … Aaah… Se quer ir para SAFFRON CITY… … … Pode passar. / Vou dividir este CHÁ com os outros guardas!
+Route5_SouthEntrance_Text_HiHowsItGoing: Oi, tudo bem?
+Route6_Text_RickyIntro: Quem está aí? Pare de ouvir a nossa conversa!
+Route6_Text_RickyDefeat: Não consigo vencer!
+Route6_Text_RickyPostBattle: Psiu… Psiu…
+Route6_Text_NancyIntro: Com licença! Esta conversa é particular!
+Route6_Text_NancyDefeat: Argh! Odeio perder.
+Route6_Text_NancyPostBattle: Psiu… Psiu…
+Route6_Text_KeigoIntro: Não há muitos insetos por aqui.
+Route6_Text_KeigoDefeat: Não! Você está brincando!
+Route6_Text_KeigoPostBattle: Gosto de insetos, então vou voltar para VIRIDIAN FOREST.
+Route6_Text_JeffIntro: Hã? Quer falar comigo?
+Route6_Text_JeffDefeat: Que droga… Não venci o seu desafio…
+Route6_Text_JeffPostBattle: Eu devia trazer mais POKéMON. Ficaria mais tranquilo.
+Route6_Text_IsabelleIntro: Eu? Bom, tá. Vamos jogar!
+Route6_Text_IsabelleDefeat: Não deu certo…
+Route6_Text_IsabellePostBattle: Quero ficar mais forte. Qual é o seu segredo?
+Route6_Text_ElijahIntro: Nunca vi você por aqui. Você joga bem?
+Route6_Text_ElijahDefeat: Você é demais!
+Route6_Text_ElijahPostBattle: Os meus POKéMON são fracos? Ou o ruim sou eu? O que você acha?
+Route6_Text_UndergroundPathSign: UNDERGROUND PATH CERULEAN CITY - VERMILION CITY
+Route6_NorthEntrance_Text_ThirstyOnGuardDuty: Estou de guarda. Nossa, que sede! / Ah, espere aí, a estrada está fechada.
+Route6_NorthEntrance_Text_ThatTeaLooksTasty: Ah, esse CHÁ… Parece uma delícia…
+Route6_NorthEntrance_Text_ThanksIllShareTeaWithGuards: Hã? Posso beber? Puxa, agradeço! … … Glub, glub… … … Aaah… Se quer ir para SAFFRON CITY… … … Pode passar. / Vou dividir este CHÁ com os outros guardas!
+Route6_NorthEntrance_Text_HiHowsItGoing: Oi, tudo bem?
+UndergroundPath_EastEntrance_Text_DoYouGoToCeladonDeptStore: A LOJA DE DEPARTAMENTOS de CELADON tem muita variedade. / Você vai muito lá?
+UndergroundPath_SouthEntrance_Text_PeopleLoseThingsInTheDarkness: As pessoas vivem perdendo coisas no escuro do UNDERGROUND PATH.
+UndergroundPath_WestEntrance_Text_SleepyMonNearCeladon: Ouvi dizer que um POKéMON dorminhoco apareceu perto de CELADON CITY também.
+VermilionCity_Text_GrimerMultipliesInSludge: Aqui tomamos cuidado com a poluição. / Dizem que GRIMER se multiplica na lama tóxica.
+VermilionCity_Text_DidYouSeeSSAnneInHarbor: Você viu o S.S. ANNE ancorado no porto?
+VermilionCity_Text_SSAnneHasDepartedForYear: Então o S.S. ANNE já partiu? / Ele volta a VERMILION no ano que vem, nesta mesma época.
+VermilionCity_Text_BuildingOnThisLand: Estou construindo um prédio neste terreno. É tudo meu. / O meu POKéMON está socando a terra para fazer o alicerce.
+VermilionCity_Text_Machop: MACHOP: Guoh! Gogogoh!
+VermilionCity_Text_MachopStompingLandFlat: Um MACHOP está pisando a terra para deixá-la plana.
+VermilionCity_Text_SSAnneVisitsOnceAYear: O S.S. ANNE é um cruzeiro de luxo famoso. / Ele visita VERMILION uma vez por ano.
+VermilionCity_Text_CitySign: VERMILION CITY O porto do pôr do sol perfeito
+VermilionCity_Text_SnorlaxBlockingRoute12: AVISO! / A ROTA 12 pode estar bloqueada por um POKéMON dormindo. / Desvie pelo ROCK TUNNEL até LAVENDER TOWN. / POLÍCIA DE VERMILION
+VermilionCity_Text_PokemonFanClubSign: FÃ-CLUBE DE POKéMON Todos os fãs são bem-vindos!
+VermilionCity_Text_GymSign: GINÁSIO POKéMON DE VERMILION CITY LÍDER: LT. SURGE O Relâmpago Americano!
+VermilionCity_Text_VermilionHarbor: PORTO DE VERMILION
+VermilionCity_Text_WelcomeToTheSSAnne: Boas-vindas ao S.S. ANNE!
+VermilionCity_Text_DoYouHaveATicket: Boas-vindas ao S.S. ANNE! / Com licença, você tem um bilhete?
+VermilionCity_Text_FlashedSSTicket: {FONT_NORMAL}{PLAYER} mostrou o S.S. TICKET! / {FONT_MALE}Ótimo! Boas-vindas ao S.S. ANNE!
+VermilionCity_Text_DontHaveNeededSSTicket: {FONT_NORMAL}{PLAYER} não tem o S.S. TICKET. / {FONT_MALE}Sinto muito! / É preciso ter um bilhete para embarcar.
+VermilionCity_Text_TheShipSetSail: O navio partiu.
+VermilionCity_Text_BoardSeagallopTriPass: Ah, você tem um TRI-PASS. / Quer embarcar em uma balsa SEAGALLOP?
+VermilionCity_Text_Seagallop7Departing: Certo, tudo em ordem. / A SEAGALLOP 7 vai partir imediatamente.
+VermilionCity_Text_BoardSeagallopRainbowPass: Ah, você tem um RAINBOW PASS. / Quer embarcar em uma balsa SEAGALLOP?
+VermilionCity_Text_OhMysticTicketTakeYouToNavelRock: Oh! É um MYSTICTICKET! Que coisa rara. / Podemos levar você a NAVEL ROCK quando quiser.
+VermilionCity_Text_OhAuroraTicketTakeYouToBirthIsland: Oh! É um AURORATICKET! Que coisa rara. / Podemos levar você a BIRTH ISLAND quando quiser.
+VermilionCity_Text_BoardSeagallopFerry: Quer embarcar em uma balsa SEAGALLOP?
+VermilionCity_Text_Seagallop10Departing: Certo, tudo em ordem para a balsa especial. / A SEAGALLOP 10 vai partir imediatamente.
+VermilionCity_Text_Seagallop12Departing: Certo, tudo em ordem para a balsa especial. / A SEAGALLOP 12 vai partir imediatamente.
+VermilionCity_Text_Route2AideHasPackageForYou: Ah, olá, {PLAYER}! Como vai? / Sou eu, do laboratório do PROF. OAK. / Você já encontrou o outro ASSISTENTE? / Ele tinha um pacote do PROF. OAK para você, {PLAYER}. / Disse que ia procurar você perto da ROTA 2. / Se passar por lá, procure por ele.
+VermilionCity_Gym_Text_LtSurgeIntro: Ei, baby! O que pensa que está fazendo aqui? / Com essa forcinha, você não dura nada em combate! / Os POKéMON elétricos salvaram a minha vida na guerra! / Eles deram choques que paralisaram os inimigos! / É o que eu vou fazer com você!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}
+VermilionCity_Gym_Text_LtSurgePostBattle: Um conselho! / A eletricidade é poderosa, sem dúvida! / Mas não serve para nada contra POKéMON do tipo GROUND!
+VermilionCity_Gym_Text_ExplainThunderBadgeTakeThis: A THUNDERBADGE turbina a VELOCIDADE dos seus POKéMON! / E deixa eles usarem FLY a qualquer hora, rápidos como um raio! / Você é especial! Tome isto!
+VermilionCity_Gym_Text_ReceivedTM34FromLtSurge: {PLAYER} recebeu a TM34 de LT. SURGE.
+VermilionCity_Gym_Text_ExplainTM34: A TM34 contém SHOCK WAVE! / Ensine a um POKéMON do tipo ELECTRIC!
+VermilionCity_Gym_Text_MakeRoomInYourBag: Ei, abra espaço na BOLSA!
+VermilionCity_Gym_Text_LtSurgeDefeat: Essa foi chocante! / Você é fera de verdade! / Então tome, leve a THUNDERBADGE!
+VermilionCity_Gym_Text_TuckerIntro: No Exército, LT. SURGE era o meu comandante, e dos rígidos. / Ele não dava moleza.
+VermilionCity_Gym_Text_TuckerDefeat: Pare! Você é muito bom nisso!
+VermilionCity_Gym_Text_TuckerPostBattle: Não é fácil abrir aquela porta. / No Exército, LT. SURGE sempre foi conhecido por ser cauteloso.
+VermilionCity_Gym_Text_BailyIntro: Sou peso leve, mas mando bem na eletricidade! / Foi por isso que entrei neste GINÁSIO.
+VermilionCity_Gym_Text_BailyDefeat: Torrei!
+VermilionCity_Gym_Text_BailyPostBattle: Tá, eu falo! / LT. SURGE disse que escondeu os interruptores da porta dentro de alguma coisa.
+VermilionCity_Gym_Text_DwayneIntro: Aqui não é lugar de criança! Nem que ela jogue bem!
+VermilionCity_Gym_Text_DwayneDefeat: Uau! Que surpresa!
+VermilionCity_Gym_Text_DwaynePostBattle: Foi o próprio LT. SURGE que instalou as armadilhas do GINÁSIO. / Há trancas duplas por toda parte. Vou dar uma dica. / Quando você abre a primeira tranca, a segunda está bem ao lado.
+VermilionCity_Gym_Text_GymGuyAdvice: Opa! Aí vem um futuro CAMPEÃO! / LT. SURGE tem um apelido: Relâmpago Americano! / Ele é especialista em POKéMON elétricos. / Os tipos FLYING e WATER levam a pior contra o tipo ELECTRIC. / E cuidado com a paralisia. / LT. SURGE é muito cauteloso. / Ele se trancou lá dentro, então não vai ser fácil chegar até ele.
+VermilionCity_Gym_Text_GymGuyPostVictory: Ufa! Que batalha eletrizante!
+VermilionCity_Gym_Text_GymStatue: GINÁSIO POKéMON DE VERMILION LÍDER: LT. SURGE / QUEM JÁ VENCEU: {RIVAL}
+VermilionCity_Gym_Text_GymStatuePlayerWon: GINÁSIO POKéMON DE VERMILION LÍDER: LT. SURGE / QUEM JÁ VENCEU: {RIVAL}, {PLAYER}
+VermilionCity_Gym_Text_NopeOnlyTrashHere: Não! Aqui só tem lixo.
+VermilionCity_Gym_Text_SwitchUnderTrashFirstLockOpened: Ei! Tem um interruptor embaixo do lixo! Ligar! / A primeira tranca elétrica abriu!
+VermilionCity_Gym_Text_SecondLockOpened: A segunda tranca elétrica abriu! A porta motorizada se abriu!
+VermilionCity_Gym_Text_OnlyTrashLocksWereReset: Não! Aqui só tem lixo. / Ei! As trancas elétricas foram fechadas de novo!
+VermilionCity_House1_Text_ImFishingGuruDoYouLikeToFish: Eu sou o GURU DA PESCA! / Eu simplesmente aaamo pescar! Não vivo sem isso. / Diga, você gosta de pescar?
+VermilionCity_House1_Text_TakeThisAndFish: Esplêndido! Gostei do seu estilo. Acho que vamos ser amigos. / Tome isto e vá pescar!
+VermilionCity_House1_Text_ReceivedOldRodFromFishingGuru: {PLAYER} recebeu uma OLD ROD do GURU DA PESCA.
+VermilionCity_House1_Text_FishingIsAWayOfLife: Pescar é um modo de vida! É como a mais fina poesia. / Do mar aos rios, vá atrás do peixe dos seus sonhos.
+VermilionCity_House1_Text_OhThatsSoDisappointing: Ah… Que decepção…
+VermilionCity_House1_Text_HowAreTheFishBiting: Olá, {PLAYER}! / Os peixes estão mordendo a isca?
+VermilionCity_House1_Text_NoRoomForNiceGift: Ah, não! / Eu tinha um belo presente, mas você não tem espaço!
+VermilionCity_House2_Text_DoYouHaveMonWantToTradeForMyMon: Oi! Você tem um {STR_VAR_1}? / Quer trocar pelo meu {STR_VAR_2}?
+VermilionCity_House2_Text_ThatsTooBad: Que pena.
+VermilionCity_House2_Text_ThisIsNoMon: …Isto não é um {STR_VAR_1}. / Se conseguir um, troque comigo!
+VermilionCity_House2_Text_ThankYou: Agradeço!
+VermilionCity_House2_Text_HowIsMyOldMon: Como vai o meu antigo {STR_VAR_2}? / O meu {STR_VAR_1} está ótimo!
+VermilionCity_House3_Text_PidgeyFlyLetterToSaffron: Estou mandando o meu PIDGEY levar uma carta a SAFFRON, no norte.
+VermilionCity_House3_Text_Pidgey: PIDGEY: Kurukkoo!
+VermilionCity_House3_Text_DearPippiLetter: PIPPI, espero ver você em breve. / Ouvi dizer que SAFFRON está com problemas com a EQUIPE ROCKET. / VERMILION parece segura.
+VermilionCity_House3_Text_SendMyPidgeyToUnionRoom: Quero trocar CARTAS com todo tipo de gente. / Mando o meu PIDGEY a uma UNION ROOM para trocá-las por mim.
+VermilionCity_Mart_Text_TeamRocketAreWickedPeople: Existe gente má, que usa POKéMON para cometer crimes. / A EQUIPE ROCKET, por exemplo, contrabandeia POKéMON raros. / E abandona os que considera impopulares ou inúteis. / É esse tipo de gente horrível que eles são.
+VermilionCity_Mart_Text_MonsGoodOrBadDependingOnTrainer: Acho que os POKéMON podem ser bons ou maus. Depende do TREINADOR.
+VermilionCity_PokemonCenter_1F_Text_TrainerMonsStrongerThanWild: Mesmo no mesmo nível, dois POKéMON podem ter atributos e habilidades bem diferentes. / Um POKéMON criado por um TREINADOR é mais forte que um selvagem.
+VermilionCity_PokemonCenter_1F_Text_PoisonedMonFaintedWhileWalking: O meu POKéMON foi envenenado! Ele desmaiou no meio do caminho!
+VermilionCity_PokemonCenter_1F_Text_AllMonWeakToSpecificTypes: É verdade que um POKéMON de nível mais alto é mais poderoso… / Mas todos têm fraqueza contra certos tipos. / Pelo jeito, não existe um POKéMON forte contra tudo.
+VermilionCity_PokemonCenter_1F_Text_UrgeToBattleSomeoneAgain: A vontade de enfrentar de novo alguém com quem você já batalhou… / Já sentiu isso? Aposto que sim. / Eu também queria enfrentar certas pessoas muitas e muitas vezes. / Por isso estou distribuindo isto. Fique com um!
+VermilionCity_PokemonCenter_1F_Text_UseDeviceForRematches: Com esse aparelho, você acha TREINADORES que querem revanche. / Mas é preciso carregar a bateria antes de usar.
+VermilionCity_PokemonCenter_1F_Text_ExplainVSSeeker: Como se usa o VS SEEKER? É muito fácil. / Ele faz bip-bip-bip, e os TREINADORES em volta percebem. / Se alguém quiser revanche, ele avisa na hora. / Carregue a bateria e use quando estiver em uma rota.
+VermilionCity_PokemonFanClub_Text_AdmirePikachusTail: Não quer admirar o rabinho adorável do meu PIKACHU?
+VermilionCity_PokemonFanClub_Text_PikachuTwiceAsCute: Hunf! / O meu PIKACHU é duas vezes mais fofo que aquele!
+VermilionCity_PokemonFanClub_Text_AdoreMySeel: Eu adoro o meu SEEL! Ele é tão querido! / Quando eu o abraço, ele faz “Kyuuuh”!
+VermilionCity_PokemonFanClub_Text_SeelFarMoreAttractive: Ora essa! / O meu SEEL é muito mais bonito. O dobro, eu diria.
+VermilionCity_PokemonFanClub_Text_Pikachu: PIKACHU: Chu! Pikachu!
+VermilionCity_PokemonFanClub_Text_Seel: SEEL: Kyuoo!
+VermilionCity_PokemonFanClub_Text_DidYouComeToHearAboutMyMons: Eu presido o Fã-Clube de POKéMON! / Crio mais de cem POKéMON! / E sou muito exigente quando o assunto é POKéMON! Ah, se sou! / Então… / Você veio ouvir sobre os meus POKéMON?
+VermilionCity_PokemonFanClub_Text_ChairmansStory: Ótimo! Então escute! / O meu RAPIDASH favorito… / É…fofo…lindo…esperto… e…incrível…você não acha?… ah, sim…é…deslumbrante… gentil…uma graça! / Abraçar…quando…dorme…quentinho e macio…espetacular… arrebatador… …Opa! Olha a hora! Prendi você tempo demais! / Agradeço por me ouvir! Quero que fique com isto!
+VermilionCity_PokemonFanClub_Text_ReceivedBikeVoucherFromChairman: {PLAYER} recebeu um BIKE VOUCHER do PRESIDENTE.
+VermilionCity_PokemonFanClub_Text_ExplainBikeVoucher: Leve esse BIKE VOUCHER à LOJA DE BICICLETAS de CERULEAN CITY. / Troque por uma BICICLETA, de graça! / Não se preocupe: o meu FEAROW favorito me leva com FLY aonde eu quiser. / Então não preciso de BICICLETA. / Espero que você goste de pedalar!
+VermilionCity_PokemonFanClub_Text_ComeBackToHearStory: Ah. Volte quando quiser ouvir a minha história!
+VermilionCity_PokemonFanClub_Text_DidntComeToSeeAboutMonsAgain: Olá, {PLAYER}! / Veio ouvir de novo sobre os meus POKéMON? / Não? Que pena!
+VermilionCity_PokemonFanClub_Text_MakeRoomForThis: Abra espaço para isto!
+VermilionCity_PokemonFanClub_Text_ChairmanVeryVocalAboutPokemon: O nosso PRESIDENTE fala muito sobre POKéMON.
+VermilionCity_PokemonFanClub_Text_ListenPolitelyToOtherTrainers: Vamos ouvir os outros TREINADORES com educação!
+VermilionCity_PokemonFanClub_Text_SomeoneBragsBragBack: Se alguém se gabar, gabe-se também!
+VermilionCity_PokemonFanClub_Text_ChairmanReallyAdoresHisMons: O nosso PRESIDENTE adora mesmo os POKéMON dele. / Mas acho que a pessoa de quem os POKéMON mais gostam é a DAISY.
+Text_DreamEaterTeach: Uaah! Devo ter cochilado no sol. / Tive um sonho esquisito com um DROWZEE comendo o meu sonho. / E… aprendi a comer sonhos… / Uuh, que arrepio! / Deixe eu ensinar isso a um POKéMON, para eu poder esquecer!
+Text_DreamEaterDeclined: …Zzz…
+Text_DreamEaterWhichMon: Qual POKéMON quer aprender DREAM EATER?
+Text_DreamEaterTaught: …ZZZ… Não…consigo…comer mais…
+Text_SeismicTossTeach: Os segredos do espaço… Os mistérios da terra… / Sabemos tão pouco sobre tanta coisa. / Mas isso deve nos fazer estudar mais, e não jogar tudo para o alto. / A única coisa que você deve jogar para o alto… / Bom, que tal com SEISMIC TOSS? Quer que eu ensine a um POKéMON?
+Text_SeismicTossDeclined: É mesmo? Tenho certeza de que você vai voltar.
+Text_SeismicTossWhichMon: Qual POKéMON quer aprender SEISMIC TOSS?
+Text_SeismicTossTaught: Espero que você não jogue tudo para o alto. Continue assim.
+Text_MegaPunchTeach: Um soco de ferocidade estrondosa! / Carregado de poder destrutivo! / Na hora do aperto, MEGA PUNCH é o ataque supremo! Concorda? / Pois então! Vou ensinar ao seu POKéMON!
+Text_MegaPunchDeclined: Você vai voltar quando entender o valor do MEGA PUNCH.
+Text_MegaPunchWhichMon: Certo! Qual POKéMON vai aprender?
+Text_MegaPunchTaught: Agora estamos juntos no caminho do soco! / Vá antes que aquele tolo que só treina chutes ali veja você.
+Text_MegaKickTeach: Um chute de ferocidade brutal! / Carregado de poder destrutivo! / No fim das contas, MEGA KICK é o ataque supremo! Não acha? / Certo! Vou ensinar ao seu POKéMON!
+Text_MegaKickDeclined: Você vai voltar correndo quando perceber o valor do MEGA KICK.
+Text_MegaKickWhichMon: Muito bem! Qual POKéMON quer aprender?
+Text_MegaKickTaught: Agora somos almas gêmeas no caminho do chute! / Corra antes que aquele iludido que só treina socos ali veja você.
+SSAnne_1F_Corridor_Text_LeStrongSilentType: Bonjour! Eu sou le garçom deste navio! / Terei prazer em servir o que você desejar! / … … … Ah! Do tipo forte e calado!
+SSAnne_1F_Corridor_Text_PassengersAreRestless: Os passageiros estão inquietos com a viagem longa. / Os mais entediados podem desafiar você!
+SSAnne_1F_Room1_Text_ImAGlobalPoliceAgent: Shh…! Sou agente da POLÍCIA GLOBAL. / Estou no rastro da EQUIPE ROCKET. Eles estão aprontando alguma!
+SSAnne_1F_Room2_Text_TylerIntro: Eu amo POKéMON! E você?
+SSAnne_1F_Room2_Text_TylerDefeat: Uau! Você é demais!
+SSAnne_1F_Room2_Text_TylerPostBattle: Ei, ei! Vamos ser amigos? / Aí a gente pode trocar POKéMON e tudo mais.
+SSAnne_1F_Room2_Text_AnnIntro: Reuni estes POKéMON do mundo inteiro!
+SSAnne_1F_Room2_Text_AnnDefeat: Ah, não! Dei a volta ao mundo por eles!
+SSAnne_1F_Room2_Text_AnnPostBattle: Você machucou os meus pobres POKéMON! / Exijo que os cure em um CENTRO POKéMON!
+SSAnne_1F_Room2_Text_CruisingAroundWorld: Estamos dando a volta ao mundo de navio, os meus filhos e eu.
+SSAnne_1F_Room3_Text_CruiseIsElegantAndCozy: Um cruzeiro pelo mundo é tão elegante e tão aconchegante!
+SSAnne_1F_Room3_Text_AlwaysTravelWithWigglytuff: Sempre viajo com WIGGLYTUFF. Nunca saio de casa sem ele.
+SSAnne_1F_Room3_Text_Wigglytuff: WIGGLYTUFF: Puup pupuu!
+SSAnne_1F_Room4_Text_WaiterCherryPiePlease: Garçom, uma torta de cereja, por favor!
+SSAnne_1F_Room4_Text_WaitressCherryPiePlease: Garçonete, uma torta de cereja, por favor!
+SSAnne_1F_Room5_Text_ArthurIntro: Que insolência! Como se atreve a ir entrando assim!
+SSAnne_1F_Room5_Text_ArthurDefeat: Hunf! Que falta de educação!
+SSAnne_1F_Room5_Text_ArthurPostBattle: Quero ficar em paz! Saia!
+SSAnne_1F_Room6_Text_TakeAShortRest: Você parece com cansaço. Quer descansar um pouco?
+SSAnne_1F_Room6_Text_GladEveryoneIsRefreshed: Que bom ver todo mundo descansado e animado.
+SSAnne_1F_Room6_Text_SorryYouLookLikeMyBrother: Ah, desculpe o exagero. Você se parece com o meu irmãozinho…
+SSAnne_1F_Room6_Text_SorryYouLookLikeMySister: Ah, desculpe o exagero. Você se parece com a minha irmãzinha…
+SSAnne_1F_Room7_Text_ThomasIntro: Sou apenas um viajante solitário… / Os meus únicos companheiros são os POKéMON que capturei nas viagens…
+SSAnne_1F_Room7_Text_ThomasDefeat: M-meus amigos…
+SSAnne_1F_Room7_Text_ThomasPostBattle: Trate bem os seus amigos!
+SSAnne_2F_Corridor_Text_ThisShipIsLuxuryLiner: Este navio é um cruzeiro de luxo para TREINADORES do mundo todo! / Em cada porto, damos festas com TREINADORES convidados.
+SSAnne_2F_Corridor_Text_RivalIntro: {RIVAL}: Bonjour, {PLAYER}! / Você por aqui! Será que foi mesmo convidado, {PLAYER}? / E como vai a sua POKéDEX? / Eu já capturei 40 espécies. Há POKéMON diferentes por toda parte. / Vasculhe a grama alta e procure bem.
+SSAnne_2F_Corridor_Text_RivalDefeat: Hunf! / Pelo menos você está criando os seus POKéMON!
+SSAnne_2F_Corridor_Text_RivalPostBattle: {RIVAL}: Ouvi dizer que havia um mestre do CUT a bordo. / Mas era só um velho enjoado! / O CUT é bem útil. É, vai vir a calhar. / Você devia ir falar com ele também. Fui!
+SSAnne_2F_Room1_Text_SleepingMonLookedLikeThis: Já viajei por todo lado, mas nunca vi um POKéMON dormir como este! / Era mais ou menos assim!
+SSAnne_2F_Room2_Text_BrooksIntro: Competir com gente jovem me mantém jovem.
+SSAnne_2F_Room2_Text_BrooksDefeat: Boa batalha! Ah, sinto-me jovem de novo!
+SSAnne_2F_Room2_Text_BrooksPostBattle: Quinze anos atrás, eu teria vencido!
+SSAnne_2F_Room2_Text_DaleIntro: Olha só o que eu pesquei!
+SSAnne_2F_Room2_Text_DaleDefeat: Acabaram os meus!
+SSAnne_2F_Room2_Text_DalePostBattle: Festa? / A festa do navio já deve ter acabado.
+SSAnne_2F_Room3_Text_SeenMonsFerryPeople: Ah, sim, já vi POKéMON levando gente pela água!
+SSAnne_2F_Room3_Text_SomeTreesCanBeCutDown: Dá para cortar árvores pequenas com o golpe CUT. / Mas lembre-se: CUT é uma técnica de HM. / Depois de aprendida, não é tão fácil de esquecer.
+SSAnne_2F_Room4_Text_LamarIntro: O que vale mais: um POKéMON forte ou um raro?
+SSAnne_2F_Room4_Text_LamarDefeat: Meus cumprimentos!
+SSAnne_2F_Room4_Text_LamarPostBattle: Eu, pessoalmente, prefiro os fortes e raros.
+SSAnne_2F_Room4_Text_DawnIntro: Acho que não vi você na festa…
+SSAnne_2F_Room4_Text_DawnDefeat: Pega leve!
+SSAnne_2F_Room4_Text_DawnPostBattle: Ah, adorei os seus POKéMON fortes! Que inveja!
+SSAnne_2F_Room5_Text_HaveYouGoneToSafariZone: Você já foi à SAFARI ZONE, em FUCHSIA CITY? / Há muitas espécies raras de POKéMON.
+SSAnne_2F_Room5_Text_WeThinkSafariZoneIsAwesome: Eu e o papai achamos a SAFARI ZONE incrível! Queria voltar lá.
+SSAnne_2F_Room6_Text_CaptainIsAwfullySick: O CAPITÃO disse que está passando muito mal. Estava todo pálido.
+SSAnne_2F_Room6_Text_ManyPeopleGetSeasick: Dizem que muita gente enjoa no mar.
+SSAnne_3F_Corridor_Text_CaptainTeachesCutToMons: O nosso CAPITÃO é um mestre da espada. Ele é incrível com o CUT. / Dizem que até ensina CUT aos POKéMON!
+SSAnne_B1F_Room1_Text_PhillipIntro: Se perder, vai andar na prancha!
+SSAnne_B1F_Room1_Text_PhillipDefeat: Arrr! Perdi para uma criança!
+SSAnne_B1F_Room1_Text_PhillipPostBattle: Em alto-mar, às vezes passam POKéMON água-viva boiando.
+SSAnne_B1F_Room1_Text_BarnyIntro: Olá, gente nova! / Não sei se você vem do mar ou da montanha, mas pare e converse. / Todos os meus POKéMON são do mar.
+SSAnne_B1F_Room1_Text_BarnyDefeat: Droga! Deixei esse escapar!
+SSAnne_B1F_Room1_Text_BarnyPostBattle: E eu ia chamar você para trabalhar comigo!
+SSAnne_B1F_Room2_Text_HueyIntro: Nós, marinheiros, também temos POKéMON!
+SSAnne_B1F_Room2_Text_HueyDefeat: Tá, você não joga mal.
+SSAnne_B1F_Room2_Text_HueyPostBattle: Capturamos todos os nossos POKéMON em alto-mar.
+SSAnne_B1F_Room3_Text_DylanIntro: Gosto de gente valente como você!
+SSAnne_B1F_Room3_Text_DylanDefeat: Arrr! Perdi!
+SSAnne_B1F_Room3_Text_DylanPostBattle: Os POKéMON do mar vivem no fundo. É preciso uma VARA para pescá-los!
+SSAnne_B1F_Room4_Text_LeonardIntro: Você sabe o que dizem dos marinheiros e das batalhas!
+SSAnne_B1F_Room4_Text_LeonardDefeat: Isso! Boa batalha!
+SSAnne_B1F_Room4_Text_LeonardPostBattle: Hahaha! Quer vir para o mar com a gente?
+SSAnne_B1F_Room4_Text_DuncanIntro: Pode vir! O meu orgulho de marinheiro está em jogo!
+SSAnne_B1F_Room4_Text_DuncanDefeat: A sua garra me afundou!
+SSAnne_B1F_Room4_Text_DuncanPostBattle: Você viu o GURU DA PESCA em VERMILION CITY?
+SSAnne_B1F_Room5_Text_MachokeHasStrengthToMoveRocks: O meu parceiro MACHOKE é superforte! / Com STRENGTH, ele move até rochas enormes!
+SSAnne_B1F_Room5_Text_Machoke: MACHOKE: Gwoh! Goggoh!
+SSAnne_CaptainsOffice_Text_CaptainIFeelSeasick: CAPITÃO: Uuurgh… Estou péssimo… Urp! Que enjoo…
+SSAnne_CaptainsOffice_Text_RubbedCaptainsBack: {PLAYER} fez massagem nas costas do CAPITÃO! / Esfrega, esfrega… Esfrega, esfrega…
+SSAnne_CaptainsOffice_Text_ThankYouHaveHMForCut: CAPITÃO: Ufa! Agradeço! Já estou bem melhor. / Quer ver a minha técnica secreta de CUT? / Eu mostraria o meu precioso CUT se não estivesse tão mal… / Já sei! Fique com isto! Esta MÁQUINA OCULTA! / Ensine CUT ao seu POKéMON e veja o corte quando quiser!
+SSAnne_CaptainsOffice_Text_ObtainedHM01FromCaptain: {PLAYER} recebeu a HM01 do CAPITÃO!
+SSAnne_CaptainsOffice_Text_ExplainCut: Com CUT, dá para cortar árvores pequenas. / Que tal testar nas árvores perto de VERMILION CITY?
+SSAnne_CaptainsOffice_Text_SSAnneWillSetSailSoon: CAPITÃO: …Ufa! / Agora que o enjoo passou, acho que está na hora. / O S.S. ANNE vai zarpar em breve! / Adeus, até a nossa volta a VERMILION CITY!
+SSAnne_CaptainsOffice_Text_YouHaveNoRoomForThis: Ah, não! Você não tem espaço para isto!
+SSAnne_CaptainsOffice_Text_YuckShouldntHaveLooked: Eca! Melhor não ter olhado!
+SSAnne_CaptainsOffice_Text_HowToConquerSeasickness: Como Vencer o Enjoo no Mar… O CAPITÃO está lendo isto!
+SSAnne_Deck_Text_ShipDepartingSoon: A festa acabou. O navio vai partir em breve.
+SSAnne_Deck_Text_ScrubbingDecksHardWork: Ufa! Esfregar o convés dá trabalho!
+SSAnne_Deck_Text_FeelSeasick: Urf… Estou mal… / Enjoei, então saí para tomar um ar…
+SSAnne_Deck_Text_EdmondIntro: Ei, você aí! / Vamos dançar um pouquinho!
+SSAnne_Deck_Text_EdmondDefeat: Você impressiona!
+SSAnne_Deck_Text_EdmondPostBattle: Quantas espécies de POKéMON você acha que há neste mundão?
+SSAnne_Deck_Text_TrevorIntro: Olá, marujada! Está com enjoo?
+SSAnne_Deck_Text_TrevorDefeat: Foi só descuido meu!
+SSAnne_Deck_Text_TrevorPostBattle: O meu pai disse que existem 100 espécies de POKéMON. Eu acho que são mais.
+SSAnne_Kitchen_Text_BusyOutOfTheWay: Você, mon petit! Estamos ocupados! Saia da frente!
+SSAnne_Kitchen_Text_SawOddBerryInTrash: Vi uma BERRY estranha no lixo. O que será que era?
+SSAnne_Kitchen_Text_SoBusyImDizzy: Estou com tanto trabalho que fico tonto! Abra espaço!
+SSAnne_Kitchen_Text_PeelSpudsEveryDay: Hum-hum-hum… / Descasco batatas todo dia! Hum-hum…
+SSAnne_Kitchen_Text_HearAboutSnorlaxItsAGlutton: Já ouviu falar do SNORLAX? É um comilão. / Nenhum outro POKéMON come e dorme como ele!
+SSAnne_Kitchen_Text_OnlyGetToPeelOnions: Snif… Snif… / Só me deixam descascar cebolas… Snif…
+SSAnne_Kitchen_Text_IAmLeChefMainCourseIs: Hã-ham! Oui, eu sou le CHEF! / Le prato principal é
+SSAnne_Kitchen_Text_SalmonDuSalad: Salada du Salmão! / Mas les convidados podem reclamar que é peixe de novo!
+SSAnne_Kitchen_Text_EelsAuBarbecue: Enguias au Churrasco! / Receio que les convidados façam um motim.
+SSAnne_Kitchen_Text_PrimeBeefsteak: Bife de Primeira! / Mas será que tenho filés du boi suficientes?

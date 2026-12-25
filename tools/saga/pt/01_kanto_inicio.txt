@@ -1,0 +1,232 @@
+# Abertura, Pallet, Rota 1 e Viridian
+gOakSpeech_Text_WelcomeToTheWorld: Olá! Que bom ver você por aqui! / Boas-vindas ao mundo dos POKéMON! / Meu nome é OAK. / Mas todos me chamam, com carinho, de PROFESSOR POKéMON. /
+gOakSpeech_Text_ThisWorld: Este mundo…
+gOakSpeech_Text_IsInhabitedFarAndWide: …é habitado, de ponta a ponta, por criaturas chamadas POKéMON. /
+gOakSpeech_Text_IStudyPokemon: Para alguns, os POKéMON são companheiros. Outros os usam em batalhas. / Quanto a mim… / Eu estudo os POKéMON. É a minha profissão. /
+gOakSpeech_Text_TellMeALittleAboutYourself: Mas, primeiro, me conte um pouco sobre você. /
+gOakSpeech_Text_YourNameWhatIsIt: Vamos começar pelo seu nome. Qual é? /
+gOakSpeech_Text_SoYourNameIsPlayer: Certo… Então seu nome é {PLAYER}.
+gOakSpeech_Text_WhatWasHisName: Este é o meu neto. / Vocês são rivais desde bebês. / …Hum, como era mesmo o nome dele?
+gOakSpeech_Text_YourRivalsNameWhatWasIt: Qual era mesmo o nome do seu rival?
+gOakSpeech_Text_ConfirmRivalName: …Ah, seria {RIVAL}?
+gOakSpeech_Text_RememberRivalsName: Isso mesmo! Agora lembrei! O nome dele é {RIVAL}! /
+gOakSpeech_Text_LetsGo: {PLAYER}! / A sua própria lenda POKéMON está prestes a começar! / Um mundo de sonhos e aventuras espera por você! Vamos lá!
+gOakSpeech_Text_AskPlayerGender: Agora me diga: você é menino ou menina?
+gControlsGuide_Text_Intro[220]: Os botões serão explicados por ordem de importância.
+gControlsGuide_Text_DPad[180]: Move o personagem. Também serve para escolher opções.
+gControlsGuide_Text_AButton[180]: Confirma uma escolha, examina coisas, conversa e avança o texto.
+gControlsGuide_Text_BButton[180]: Sai, cancela uma escolha ou um modo.
+gControlsGuide_Text_StartButton[180]: Abre o MENU.
+gControlsGuide_Text_SelectButton[180]: Move itens e usa o item registrado.
+gControlsGuide_Text_LRButtons[180]: Se precisar de ajuda para jogar, aperte o botão L ou R.
+gPikachuIntro_Text_Page1[200]: No mundo em que você está prestes a entrar, uma grande aventura espera por você.  Fale com as pessoas e examine tudo em cidades, rotas e cavernas. Junte informações e pistas por onde passar.
+gPikachuIntro_Text_Page2[200]: Novos caminhos se abrirão quando você ajudar os outros, vencer desafios e resolver mistérios.  Às vezes, você será desafiado ou atacado por criaturas selvagens. Tenha coragem e siga em frente.
+gPikachuIntro_Text_Page3[200]: Ao longo da aventura, esperamos que você conheça todo tipo de gente e cresça com isso. Esse é o nosso maior objetivo.  Aperte o botão A e deixe a sua aventura começar!
+gOtherText_NewName: NOVO NOME
+PalletTown_Text_OakDontGoOut: OAK: Ei! Espere! Não saia!
+PalletTown_Text_OakGrassUnsafeNeedMon: OAK: É perigoso! POKéMON selvagens vivem na grama alta! / Você precisa do seu próprio POKéMON para se proteger. / Já sei! Venha comigo!
+PalletTown_Text_RaisingMonsToo: Eu também estou criando POKéMON. / Quando ficarem fortes, eles vão poder me proteger.
+PalletTown_Text_CanStoreItemsAndMonsInPC: A tecnologia é incrível! / Agora dá para guardar e retirar itens e POKéMON como dados, pelo PC.
+PalletTown_Text_OakPokemonResearchLab: LABORATÓRIO DE PESQUISA POKéMON DO OAK
+PalletTown_Text_PlayersHouse: Casa de {PLAYER}
+PalletTown_Text_RivalsHouse: Casa de {RIVAL}
+PalletTown_Text_TownSign: PALLET TOWN As cores da sua jornada esperam por você!
+PalletTown_Text_OakLetMeSeePokedex: OAK: Ah, {PLAYER}! Já de volta? / Quanto você já completou da POKéDEX? / Posso dar uma olhada? / Vejamos…
+PalletTown_Text_CaughtXPuttingInHonestEffort: Você capturou {STR_VAR_2}… / Hum, parece que está se esforçando de verdade. / Quando completar mais um pouco, venha me mostrar.
+PalletTown_Text_CaughtXImpressiveFollowMe: Você capturou… {STR_VAR_2}!? Isso, sim, é impressionante! / Tem uma coisa que eu queria pedir a você, {PLAYER}. / Venha comigo.
+PalletTown_Text_OakYouEnjoyingTraveling: OAK: Ah, {PLAYER}! Parece que você está gostando de viajar. / Conhecendo você, já imagino que vai para lugares ainda mais exóticos. / Que bom, que bom. Hohoho.
+PalletTown_Text_HmmIsThatRight: Hum… Será mesmo…
+PalletTown_Text_OhLookLook: Ah! Olhe, olhe!
+PalletTown_Text_ReadItReadIt: Leia, leia!
+PalletTown_Text_PressStartToOpenMenu: DICAS DE TREINADOR / Aperte START para abrir o MENU!
+PalletTown_Text_SignsAreUsefulArentThey: Placas são úteis, não acha?
+PalletTown_Text_LookCopiedTrainerTipsSign: Olhe, olhe! / Copiei o que dizia uma daquelas placas de DICAS DE TREINADOR!
+PalletTown_Text_PressStartToOpenMenuCopy: DICAS DE TREINADOR! / Aperte START para abrir o MENU!
+PalletTown_PlayersHouse_1F_Text_AllBoysLeaveOakLookingForYou: MÃE: …Pois é. Todo menino sai de casa um dia. Disseram na TV. / Ah, é. O PROF. OAK, aqui do lado, estava procurando você.
+PalletTown_PlayersHouse_1F_Text_AllGirlsLeaveOakLookingForYou: MÃE: …Pois é. Toda menina sonha em viajar. Disseram na TV. / Ah, é. O PROF. OAK, aqui do lado, estava procurando você.
+PalletTown_PlayersHouse_1F_Text_YouShouldTakeQuickRest: MÃE: {PLAYER}! Descanse um pouquinho.
+PalletTown_PlayersHouse_1F_Text_LookingGreatTakeCare: MÃE: Que bom! Você e seus POKéMON estão ótimos. Cuidem-se!
+PalletTown_PlayersHouse_1F_Text_MovieOnTVFourBoysOnRailroad: Está passando um filme na TV. Quatro garotos andam pelos trilhos de um trem. / …É melhor eu ir também.
+PalletTown_PlayersHouse_1F_Text_MovieOnTVGirlOnBrickRoad: Está passando um filme na TV. Uma menina de tranças anda por uma estrada de tijolos. / …É melhor eu ir também.
+PalletTown_PlayersHouse_1F_Text_OopsWrongSide: Opa, lado errado…
+PalletTown_PlayersHouse_2F_Text_PlayedWithNES: {PLAYER} jogou no NES. / …Pronto! Hora de ir!
+PalletTown_PlayersHouse_2F_Text_PressLRForHelp: É um aviso… / Se tiver alguma dúvida, peça AJUDA! Aperte o botão L ou R!
+PalletTown_ProfessorOaksLab_Text_RivalGrampsIsntAround: {RIVAL}: Ah, é só você, {PLAYER}? O vovô não está.
+PalletTown_ProfessorOaksLab_Text_RivalFedUpWithWaiting: {RIVAL}: Vovô! Cansei de esperar!
+PalletTown_ProfessorOaksLab_Text_RivalNoFairWhatAboutMe: {RIVAL}: Ei! Vovô! Não é justo! E eu?
+PalletTown_ProfessorOaksLab_Text_RivalGoChoosePlayer: {RIVAL}: Hah, não preciso ter tanta pressa quanto você. Já cresci! / Pode escolher primeiro, {PLAYER}!
+PalletTown_ProfessorOaksLab_Text_RivalIllTakeThisOneThen: {RIVAL}: Então eu fico com este!
+PalletTown_ProfessorOaksLab_Text_RivalReceivedMonFromOak: {RIVAL} recebeu {STR_VAR_1} do PROF. OAK!
+PalletTown_ProfessorOaksLab_Text_RivalMyMonLooksTougher: {RIVAL}: Meu POKéMON parece bem mais forte que o seu.
+PalletTown_ProfessorOaksLab_Text_RivalLetsCheckOutMons: {RIVAL}: Espere, {PLAYER}! Vamos testar os nossos POKéMON! / Venha, eu enfrento você!
+PalletTown_ProfessorOaksLab_Text_RivalDefeat: O QUÊ? Inacreditável! Escolhi o POKéMON errado!
+Text_RivalVictory: {RIVAL}: Isso! Eu sou demais ou não sou?
+PalletTown_ProfessorOaksLab_Text_RivalGoToughenMyMon: {RIVAL}: Certo! Vou fazer meu POKéMON lutar até ficar mais forte! / {PLAYER}! Vovô! Fui!
+PalletTown_ProfessorOaksLab_Text_RivalGramps: {RIVAL}: Vovô!
+PalletTown_ProfessorOaksLab_Text_RivalWhatDidYouCallMeFor: {RIVAL}: Já ia me esquecendo! Por que o senhor me chamou?
+PalletTown_ProfessorOaksLab_Text_RivalLeaveItToMeGramps: {RIVAL}: Beleza, vovô! Deixe tudo comigo!
+PalletTown_ProfessorOaksLab_Text_RivalTellSisNotToGiveYouMap: {PLAYER}, detesto dizer isso, mas não vamos precisar de você. / Já sei! Vou pegar um TOWN MAP emprestado com a minha irmã! / E vou pedir para ela não dar nenhum a você, {PLAYER}! Hahaha! / Nem adianta passar lá em casa depois!
+PalletTown_ProfessorOaksLab_Text_OakThreeMonsChooseOne: OAK: {RIVAL}? Deixe-me pensar… / Ah, é verdade, eu mandei você vir! Só um instante! / Aqui, {PLAYER}. / Há três POKéMON aqui. / Haha! / Eles estão dentro destas POKé BALLS. / Quando eu era jovem, era um TREINADOR POKéMON dos sérios. / Agora, na velhice, só me restam estes três. / Você pode ficar com um. Vamos, escolha!
+PalletTown_ProfessorOaksLab_Text_OakBePatientRival: OAK: Tenha paciência, {RIVAL}. Você também vai ganhar um!
+PalletTown_ProfessorOaksLab_Text_OakWhichOneWillYouChoose: OAK: Então, {PLAYER}. / Dentro daquelas três POKé BALLS há POKéMON. / Qual deles você vai escolher?
+PalletTown_ProfessorOaksLab_Text_OakHeyDontGoAwayYet: OAK: Ei! Não vá embora ainda!
+PalletTown_ProfessorOaksLab_Text_OakChoosingCharmander: Ah! Você escolheu CHARMANDER. É preciso criá-lo com paciência. / Então, {PLAYER}, vai ficar com o POKéMON de FOGO CHARMANDER?
+PalletTown_ProfessorOaksLab_Text_OakChoosingSquirtle: Hum! Você escolheu SQUIRTLE. Vale a pena criá-lo. / Então, {PLAYER}, vai ficar com o POKéMON de ÁGUA SQUIRTLE?
+PalletTown_ProfessorOaksLab_Text_OakChoosingBulbasaur: Entendo! Você escolheu BULBASAUR. É muito fácil de criar. / Então, {PLAYER}, vai ficar com o POKéMON de PLANTA BULBASAUR?
+PalletTown_ProfessorOaksLab_Text_OakThisMonIsEnergetic: Este POKéMON é cheio de energia!
+PalletTown_ProfessorOaksLab_Text_ReceivedMonFromOak: {PLAYER} recebeu {STR_VAR_1} do PROF. OAK!
+PalletTown_ProfessorOaksLab_Text_OakCanReachNextTownWithMon: OAK: Se aparecer um POKéMON selvagem, o seu pode enfrentá-lo. / Com ele ao seu lado, você consegue chegar à próxima cidade.
+PalletTown_ProfessorOaksLab_Text_OakBattleMonForItToGrow: OAK: {PLAYER}, coloque seu POKéMON para batalhar. / É batalhando que ele cresce.
+PalletTown_ProfessorOaksLab_Text_OakHaveSomethingForMe: OAK: Ah, {PLAYER}! Como vai o meu velho POKéMON? / Parece que ele está se apegando a você. / Você deve ter talento para TREINADOR POKéMON. / O quê? Tem uma coisa para mim?
+PalletTown_ProfessorOaksLab_Text_DeliveredOaksParcel: {PLAYER} entregou a OAK'S PARCEL.
+PalletTown_ProfessorOaksLab_Text_OakCustomBallIOrdered: Ah! É a POKé BALL personalizada! / Eu a tinha encomendado. Obrigado!
+PalletTown_ProfessorOaksLab_Text_OakHaveRequestForYouTwo: OAK: Ah, é! Tenho um pedido para vocês dois.
+PalletTown_ProfessorOaksLab_Text_OakPokedexOnDesk: Em cima da mesa está a minha invenção, a POKéDEX! / Ela registra sozinha os dados dos POKéMON que você viu ou capturou. / É uma enciclopédia de alta tecnologia!
+PalletTown_ProfessorOaksLab_Text_OakTakeTheseWithYou: OAK: {PLAYER} e {RIVAL}. Levem isto com vocês.
+PalletTown_ProfessorOaksLab_Text_ReceivedPokedexFromOak: {PLAYER} recebeu a POKéDEX do PROF. OAK.
+PalletTown_ProfessorOaksLab_Text_OakCatchMonsForDataTakeThese: OAK: Só ver um POKéMON não basta para obter dados detalhados. / É preciso capturá-lo para ter os dados completos. / Por isso, aqui estão ferramentas para capturar POKéMON selvagens.
+PalletTown_ProfessorOaksLab_Text_ReceivedFivePokeBalls: {PLAYER} recebeu cinco POKé BALLS.
+PalletTown_ProfessorOaksLab_Text_OakExplainCatching: Se aparecer um POKéMON selvagem, vale tentar. / É só jogar uma POKé BALL nele! / Mas nem sempre funciona. / Um POKéMON saudável pode escapar. É preciso ter sorte!
+PalletTown_ProfessorOaksLab_Text_OakCompleteMonGuideWasMyDream: Fazer um guia completo de todos os POKéMON do mundo… / Esse era o meu sonho! / Mas estou velho demais para isso. / Então quero que vocês dois realizem esse sonho por mim. / Vamos, os dois, em frente! / Este é um grande feito na história dos POKéMON!
+PalletTown_ProfessorOaksLab_Text_OakMonsAroundWorldWait: POKéMON do mundo inteiro esperam por você, {PLAYER}!
+PalletTown_ProfessorOaksLab_Text_OakAddedNothingToPokedex: Ah, {PLAYER}! Como anda a sua POKéDEX? / {RIVAL} já capturou alguns POKéMON e registrou os dados. / Vamos ver a sua, {PLAYER}. / …O que houve? Você não registrou nada de novo. / Tome isto e tente se esforçar mais um pouco.
+PalletTown_ProfessorOaksLab_Text_OakComeSeeMeSometime: OAK: Venha me visitar de vez em quando. / Afinal, quero saber como vai a sua POKéDEX.
+PalletTown_ProfessorOaksLab_Text_BlankEncyclopedia: Parece uma enciclopédia, mas as páginas estão em branco.
+PalletTown_ProfessorOaksLab_Text_ThoseArePokeBalls: São POKé BALLS. Há POKéMON dentro delas!
+PalletTown_ProfessorOaksLab_Text_OaksLastMon: É o último POKéMON do PROF. OAK.
+PalletTown_ProfessorOaksLab_Text_PressStartToOpenMenu: Aperte START para abrir o MENU!
+PalletTown_ProfessorOaksLab_Text_SaveOptionInMenu: A opção SALVAR fica no MENU. Use sempre.
+PalletTown_ProfessorOaksLab_Text_AllMonTypesHaveStrongAndWeakPoints: Todo tipo de POKéMON tem pontos fortes e fracos contra os outros.
+PalletTown_ProfessorOaksLab_Text_EmailMessage: Há um e-mail aqui. / … / Finalmente! Os maiores TREINADORES da LIGA POKéMON estão prontos para enfrentar qualquer um! / Traga seus melhores POKéMON e descubra o seu valor! / SEDE DA LIGA POKéMON INDIGO PLATEAU / PROF. OAK, venha nos visitar! …
+PalletTown_ProfessorOaksLab_Text_StudyAsOaksAide: Eu estudo POKéMON como AJUDANTE do PROF. OAK.
+PalletTown_ProfessorOaksLab_Text_DaisyWillGroomMons: Oi, {PLAYER}. Aposto que você já fez amizade com seus POKéMON. / Aliás, já ouviu falar da DAISY? / Se mostrar um POKéMON a ela, ela diz o quanto ele gosta de você. / Às vezes, ela até escova um POKéMON seu. / É segredo, então não conte a ninguém.
+PalletTown_ProfessorOaksLab_Text_OakIsGoingToHaveRadioShow: O PROF. OAK vai ter um programa de rádio em breve. / Vai se chamar SEMINÁRIO POKéMON DO PROF. OAK.
+PalletTown_ProfessorOaksLab_Text_OakIsAuthorityOnMons: O PROF. OAK pode não parecer, mas é a maior autoridade em POKéMON. / Muitos TREINADORES têm grande respeito por ele.
+PalletTown_ProfessorOaksLab_Text_OakFavorToAskYouPlayer: Ah, isto é excelente! / {PLAYER}, tenho outro favor importante para pedir. / Ouça com atenção.
+PalletTown_ProfessorOaksLab_Text_OakSightingsOfRareMons: Ultimamente, muitas espécies raras de POKéMON têm sido avistadas. / São POKéMON que nunca foram vistos em KANTO. / Eu adoraria ver com meus próprios olhos, mas estou velho demais. / Como não posso ir, {PLAYER}, gostaria que você fosse no meu lugar.
+PalletTown_ProfessorOaksLab_Text_RivalJustLetMeHandleEverything: {RIVAL}: Ei, eu ouvi isso! / Vovô, por que sempre {PLAYER} em vez de mim? / Eu juntei mais POKéMON, e mais rápido. / Deixe tudo comigo.
+PalletTown_ProfessorOaksLab_Text_OakNeedYourHelpTooNeedToSeePokedexes: OAK: Eu sei, eu sei. Claro que também preciso da sua ajuda. / Agora, preciso ver a POKéDEX de vocês dois.
+PalletTown_ProfessorOaksLab_Text_OakTookBothPokedexUnits: O PROF. OAK pegou as duas POKéDEX.
+PalletTown_ProfessorOaksLab_Text_OakNowTheseUnitsCanRecordMoreData: … … …  … … … / … … …  … … … / …E pronto! / Agora elas podem registrar muito mais POKéMON.
+PalletTown_ProfessorOaksLab_Text_PlayersPokedexWasUpgraded: A POKéDEX de {PLAYER} foi atualizada!
+PalletTown_ProfessorOaksLab_Text_OakMustReallyWorkToFillPokedex: Agora, {PLAYER} e {RIVAL}! / Desta vez, esforcem-se de verdade para completar a POKéDEX. / Façam a melhor e mais completa de todos os tempos! / Este é mesmo um feito monumental na história dos POKéMON!
+PalletTown_ProfessorOaksLab_Text_RivalIllCompleteThePokedex: {RIVAL}: Calma, vovô. Não se empolgue tanto. / Eu completo a POKéDEX, não se preocupe com nada. / Acho que vou começar pela ONE ISLAND… / Bom, fui!
+PalletTown_RivalsHouse_Text_HiBrothersAtLab: DAISY: Oi, {PLAYER}! / Meu irmão, {RIVAL}, está no LABORATÓRIO do vovô.
+PalletTown_RivalsHouse_Text_HeardYouBattledRival: DAISY: {PLAYER}, soube que você batalhou contra {RIVAL}. / Queria ter visto isso!
+PalletTown_RivalsHouse_Text_ErrandForGrandpaThisWillHelp: O vovô pediu um favor a você? / Nossa, que preguiçoso. Tome, isto vai ajudar.
+PalletTown_RivalsHouse_Text_ReceivedTownMapFromDaisy: {PLAYER} recebeu um TOWN MAP da DAISY.
+PalletTown_RivalsHouse_Text_DontHaveSpaceForThis: Não há espaço para isto na sua BOLSA.
+PalletTown_RivalsHouse_Text_ExplainTownMap: O TOWN MAP mostra onde você está e o nome dos lugares.
+PalletTown_RivalsHouse_Text_PleaseGiveMonsRest: DAISY: Assim como as pessoas, os POKéMON são seres vivos. / Quando eles se cansarem, deixe que descansem.
+PalletTown_RivalsHouse_Text_ItsBigMapOfKanto: É um mapa grande da região de KANTO. Isto, sim, seria útil!
+PalletTown_RivalsHouse_Text_ShelvesCrammedFullOfBooks: As estantes estão lotadas de livros sobre POKéMON.
+PalletTown_RivalsHouse_Text_LikeMeToGroomMon: DAISY: Oi, {PLAYER}! Chegou bem na hora. / Eu ia tomar um chá. Quer me acompanhar? / Ah, mas veja. Seus POKéMON estão meio sujinhos. / Quer que eu escove um deles?
+PalletTown_RivalsHouse_Text_DontNeedAnyGrooming: Não quer que eu escove? Tudo bem, vamos só tomar chá.
+PalletTown_RivalsHouse_Text_GroomWhichOne: Qual deles devo escovar?
+PalletTown_RivalsHouse_Text_LookingNiceInNoTime: DAISY: Certo, vou deixá-lo lindo rapidinho.
+PalletTown_RivalsHouse_Text_CantGroomAnEgg: Ah, desculpe. Não dá para escovar um OVO.
+PalletTown_RivalsHouse_Text_MayISeeFirstMon: DAISY: Os POKéMON passam a amar você se forem criados com amor. / Por exemplo, {PLAYER}, posso ver o seu primeiro POKéMON?
+PalletTown_RivalsHouse_Text_CouldntLoveYouMore: Impossível ele amar você mais do que já ama. / Seu POKéMON está feliz demais, não há palavras.
+PalletTown_RivalsHouse_Text_ItLooksVeryHappy: Ele parece muito feliz. / Queria que {RIVAL} visse isso e aprendesse um pouco.
+PalletTown_RivalsHouse_Text_ItsQuiteFriendly: Ele gosta bastante de você. Continue cuidando bem dele!
+PalletTown_RivalsHouse_Text_ItsWarmingUpToYou: Ele está se acostumando com você. A confiança deve estar crescendo.
+PalletTown_RivalsHouse_Text_NotFamiliarWithYouYet: Ele ainda não se acostumou com você. / Todo POKéMON fica desconfiado no começo.
+PalletTown_RivalsHouse_Text_DontLikeWayItGlaresAtYou: {PLAYER}, não gosto do jeito que ele encara você. / Que tal tratá-lo com um pouco mais de carinho?
+PalletTown_RivalsHouse_Text_WhyWouldMonHateYouSoMuch: …Olhe, não é fácil dizer isto, mas… / Há algum motivo para o seu POKéMON odiar tanto você?
+PalletTown_RivalsHouse_Text_LovelyAndSweetClefairy: “A doce e adorável CLEFAIRY”
+Route1_Text_WorkAtPokeMartTakeSample: Oi! Eu trabalho numa LOJA POKéMON. / É uma rede prática que vende todo tipo de item. / Venha nos visitar em VIRIDIAN CITY. / Já sei, vou dar uma amostra grátis. Aqui está!
+Route1_Text_ComeSeeUsIfYouNeedPokeBalls: Passe na loja se precisar de POKé BALLS para capturar POKéMON.
+Route1_Text_PutPotionAway: {PLAYER} guardou a POTION no bolso ITENS da BOLSA.
+Route1_Text_CanJumpFromLedges: Está vendo esses barrancos na estrada? / Dá um pouco de medo, mas você pode pular deles. / Assim dá para voltar mais rápido a PALLET TOWN.
+Route1_Text_RouteSign: ROTA 1 PALLET TOWN - VIRIDIAN CITY
+ViridianCity_Text_CanCarryMonsAnywhere: Essas POKé BALLS na sua cintura! Você tem POKéMON, não tem? / É ótimo poder levar e usar POKéMON a qualquer hora, em qualquer lugar.
+ViridianCity_Text_GymClosedWonderWhoLeaderIs: Este GINÁSIO POKéMON está sempre fechado. / Quem será o LÍDER?
+ViridianCity_Text_ViridiansGymLeaderReturned: O LÍDER do GINÁSIO de VIRIDIAN voltou!
+ViridianCity_Text_WantToKnowAboutCaterpillarMons: Quer saber sobre os dois tipos de POKéMON lagarta?
+ViridianCity_Text_OhOkayThen: Ah, tudo bem, então!
+ViridianCity_Text_ExplainCaterpieWeedle: CATERPIE não tem veneno, mas WEEDLE tem. / Cuidado para ele não acertar seus POKéMON com POISON STING.
+ViridianCity_Text_GrandpaHasntHadCoffeeYet: Ai, vovô! Não seja tão malvado! / Me desculpe. É que ele ainda não tomou café.
+ViridianCity_Text_GoShoppingInPewterOccasionally: De vez em quando faço compras em PEWTER CITY. / Para chegar lá, preciso passar pela trilha da VIRIDIAN FOREST.
+ViridianCity_Text_ThisIsPrivateProperty: Você está terminantemente proibido de passar por aqui! / É propriedade particular!
+ViridianCity_Text_ShowYouHowToCatchMons: Pronto, tomei meu café. Era disso que eu precisava! / Hum? O que é essa caixa vermelha? / Ah, então você está completando a POKéDEX. / Pois ouça um conselho. / Sempre que você captura um POKéMON, a POKéDEX se atualiza sozinha. / …O quê? Você não sabe capturar um POKéMON? / Então é melhor eu mostrar!
+ViridianCity_Text_ThatWasEducationalTakeThis: Pronto! Diga lá: foi instrutivo, não foi? / E tome, leve isto também.
+ViridianCity_Text_WatchThatToLearnBasics: Se houver algo que você não entenda, assista a isso. / Ensina o básico para ser um TREINADOR POKéMON.
+ViridianCity_Text_WeakenMonsFirstToCatch: Pronto, tomei meu café. Era disso que eu precisava! / Mas fiz forte demais. Fiquei com dor de cabeça… / Aliás, está completando a POKéDEX? / No começo, enfraqueça o POKéMON antes de tentar capturá-lo.
+ViridianCity_Text_HowsTeachyTVHelping: Pronto, tomei meu café. Era disso que eu precisava! / Mas fiz forte demais. Fiquei com dor de cabeça… / Aliás, a minha velha TEACHY TV está ajudando?
+ViridianCity_Text_MyGrandsonOnTheShow: Hahaha! É o meu neto que aparece no programa! / Com ele ensinando, você vai aprender com certeza.
+ViridianCity_Text_TooBusyForTeachyTV: Hum… Não tem tempo nem para a TEACHY TV… / Tempo é dinheiro, e nenhum dos dois deve ser desperdiçado…
+ViridianCity_Text_CitySign: VIRIDIAN CITY  O Paraíso Sempre Verde
+ViridianCity_Text_CatchMonsForEasierBattles: DICAS DE TREINADOR / Capture POKéMON e aumente a sua coleção. / Quanto mais você tiver, mais fácil será batalhar.
+ViridianCity_Text_MovesLimitedByPP: DICAS DE TREINADOR / O uso dos golpes é limitado pelos PONTOS DE PODER, os PP. / Para recuperar os PP, descanse seus POKéMON num CENTRO POKéMON.
+ViridianCity_Text_GymSign: GINÁSIO POKéMON DE VIRIDIAN CITY
+ViridianCity_Text_GymDoorsAreLocked: As portas do GINÁSIO de VIRIDIAN estão trancadas…
+ViridianCity_House_Text_NicknamingIsFun: Inventar apelidos é divertido, mas não é tão fácil. / Nomes criativos são legais, mas os simples são mais fáceis de lembrar.
+ViridianCity_House_Text_MyDaddyLovesMonsToo: Meu papai também adora POKéMON.
+ViridianCity_House_Text_Speary: SPEARY: Piu-piu!
+ViridianCity_House_Text_SpearowNameSpeary: SPEAROW Nome: SPEARY
+ViridianCity_Mart_Text_YouCameFromPallet: Ei! Você veio de PALLET TOWN?
+ViridianCity_Mart_Text_TakeThisToProfOak: Você conhece o PROF. OAK, certo? / Chegou a encomenda dele. Pode levar para mim?
+ViridianCity_Mart_Text_ReceivedOaksParcelFromClerk: {PLAYER} recebeu a OAK'S PARCEL do vendedor da LOJA POKéMON.
+ViridianCity_Mart_Text_SayHiToOakForMe: Certo, obrigado! E mande um oi para o PROF. OAK por mim.
+ViridianCity_Mart_Text_ShopDoesGoodBusinessInAntidotes: Ouvi dizer que esta loja vende muito ANTIDOTE.
+ViridianCity_Mart_Text_GotToBuySomePotions: Preciso comprar umas POTIONS. / Nunca se sabe quando um POKéMON vai precisar de uma cura rápida.
+ViridianCity_PokemonCenter_1F_Text_FeelFreeToUsePC: Fique à vontade para usar o PC ali no canto. / Foi a recepcionista que me disse. Que gentil!
+ViridianCity_PokemonCenter_1F_Text_PokeCenterInEveryTown: Há um CENTRO POKéMON em cada cidade daqui para a frente. / Eles não cobram nada, então não tenha vergonha de curar seus POKéMON.
+ViridianCity_PokemonCenter_1F_Text_PokeCentersHealMons: Os CENTROS POKéMON curam POKéMON cansados, feridos ou desmaiados. / Eles saem de lá novinhos em folha.
+ViridianCity_School_Text_TryingToMemorizeNotes: Ufa! Estou tentando decorar todas as minhas anotações.
+ViridianCity_School_Text_ReadBlackboardCarefully: Certo! / Leia com atenção o que está no quadro!
+ViridianCity_School_Text_NotebookFirstPage: Vamos ver o caderno. / Primeira página… / POKé BALLS servem para capturar POKéMON. / Você pode levar até seis na equipe. / Quem cria POKéMON e batalha com eles se chama TREINADOR.
+ViridianCity_School_Text_NotebookSecondPage: Segunda página… / É difícil capturar um POKéMON saudável, então enfraqueça-o antes. / Veneno, queimadura e outros problemas ajudam a enfraquecer.
+ViridianCity_School_Text_NotebookThirdPage: Terceira página… / TREINADORES procuram outros para batalhar. / Para eles, o gosto da vitória é doce. / Nos GINÁSIOS POKéMON, há batalhas o tempo todo.
+ViridianCity_School_Text_NotebookFourthPage: Quarta página… / O maior objetivo de todo TREINADOR é simples: / derrotar os oito LÍDERES DE GINÁSIO. / Assim, ganha-se o direito de enfrentar… / A ELITE DOS QUATRO da LIGA POKéMON!
+ViridianCity_School_Text_TurnThePage: Virar a página?
+ViridianCity_School_Text_HeyDontLookAtMyNotes: MENINA: Ei! Não olhe as minhas anotações!
+ViridianCity_School_Text_BlackboardListsStatusProblems: O quadro mostra os problemas de STATUS que afetam os POKéMON.
+ViridianCity_School_Text_ReadWhichTopic: Sobre qual assunto quer ler?
+ViridianCity_School_Text_ExplainSleep: Um POKéMON que dorme não pode atacar. / Ele continua dormindo mesmo depois da batalha. / Use AWAKENING para acordá-lo.
+ViridianCity_School_Text_ExplainBurn: A queimadura reduz o ATAQUE e tira HP aos poucos. / Ela continua depois da batalha. Use BURN HEAL para curar.
+ViridianCity_School_Text_ExplainPoison: Um POKéMON envenenado perde HP sem parar. / O veneno continua depois da batalha. Use ANTIDOTE para curar!
+ViridianCity_School_Text_ExplainFreeze: Um POKéMON congelado não consegue se mexer. / Ele continua congelado mesmo depois da batalha. / Use ICE HEAL para descongelá-lo.
+ViridianCity_School_Text_ExplainParalysis: A paralisia reduz a VELOCIDADE e pode impedir o POKéMON de agir. / Ela continua depois da batalha. Use PARLYZ HEAL para tratar.
+Text_WelcomeWantToHealPkmn_Frlg: Boas-vindas ao nosso CENTRO POKéMON! / Quer que eu cure os seus POKéMON?
+Text_TakeYourPkmnForFewSeconds_Frlg: Certo, vou ficar com seus POKéMON por alguns segundos.
+Text_WeHopeToSeeYouAgain_Frlg: Esperamos ver você de novo!
+Text_RestoredPkmnToFullHealth_Frlg: Obrigada por esperar. Seus POKéMON estão completamente curados.
+gText_ObtainedTheItem: Você obteve: {STR_VAR_2}!
+gText_TheBagIsFull: A BOLSA está cheia…
+gText_PutItemInPocket: {PLAYER} guardou {STR_VAR_2} no bolso {STR_VAR_3}.
+gText_PlayerFoundOneItem: {PLAYER} encontrou {STR_VAR_2}!
+gText_TooBadBagIsFull: Que pena! A BOLSA está cheia…
+gText_PlayerPutItemInBag: {PLAYER} guardou {STR_VAR_2} na BOLSA.
+gText_ObtainedTheDecor: Você obteve: {STR_VAR_2}!
+gText_NoRoomLeftForAnother: Que pena! Não há espaço para mais: {STR_VAR_2}…
+gText_TheDecorWasTransferredToThePC: {STR_VAR_2} foi para o PC.
+gText_ObtainedTheItems: Você obteve: {STR_VAR_1} {STR_VAR_2}!
+gText_PlayerFoundItems: {PLAYER} encontrou {STR_VAR_1} {STR_VAR_2}!
+gText_PutCoinsAwayInCoinCase: {PLAYER} guardou as FICHAS no COIN CASE.
+gText_FoundXCoins: {PLAYER} encontrou {STR_VAR_1} {STR_VAR_2}!
+gText_FoundXItems: {PLAYER} encontrou {STR_VAR_1} {STR_VAR_2}!
+gText_CoinCaseIsFull: Que pena! O COIN CASE está cheio…
+gText_NothingToPutThemIn: Que pena! Não há onde guardá-las…
+Text_BootUpPC: {PLAYER} ligou o PC.
+gText_WhichPCShouldBeAccessed: Qual PC deseja acessar?
+gText_AccessedSomeonesPC: Você acessou o PC de ALGUÉM.
+gText_StorageSystemOpened: O Sistema de Armazenamento POKéMON foi aberto.
+gText_AccessedPlayersPC: Você acessou o PC de {PLAYER}.
+gText_AccessedLanettesPC: Você acessou o PC da LANETTE.
+gText_AccessedBillsPC: Você acessou o PC do BILL.
+gText_PkmnTransferredSomeonesPC: {STR_VAR_2} foi para o PC de ALGUÉM. / Está na CAIXA “{STR_VAR_1}”.
+gText_PkmnTransferredSomeonesPCBoxFull: A CAIXA “{STR_VAR_3}” do PC de ALGUÉM estava cheia. / {STR_VAR_2} foi para a CAIXA “{STR_VAR_1}”.
+gText_PlayerObtainedTheMon: {PLAYER} obteve {STR_VAR_1}!
+gText_NoMoreRoomForPokemon: Não há mais espaço para POKéMON! / As CAIXAS estão cheias e não cabe mais nenhum!
+gText_NicknameThisPokemon: Quer dar um apelido a {STR_VAR_1}?
+gText_WouldYouLikeToRestYourPkmn: Olá! Boas-vindas ao CENTRO POKéMON. / Aqui curamos completamente os seus POKéMON. / Quer deixá-los descansar?
+gText_IllTakeYourPkmn: Certo, vou ficar com seus POKéMON por alguns segundos.
+gText_RestoredPkmnToFullHealth: Obrigada por esperar. / Seus POKéMON estão completamente curados.
+gText_WeHopeToSeeYouAgain: Esperamos ver você de novo!
+gText_WelcomeCutShort: Olá! Boas-vindas ao CENTRO POKéMON. / Aqui curamos completamente os seus POKéMON. / Quer deixá-los…
+gText_NoticesGoldCard: E-esse cartão… Será que é… O CARTÃO DOURADO?! / Ah, que dourado brilhante! As quatro estrelas parecem cintilar! / Já vi TREINADORES com o CARTÃO PRATEADO, mas, {PLAYER}, você é a primeira pessoa que vejo com o DOURADO! / Certo, {PLAYER}, será uma honra cuidar dos seus POKéMON!
+gText_YouWantTheUsual: Que alegria ver você, {PLAYER}! O de sempre, certo?
+gText_IllTakeYourPkmn2: Certo, vou ficar com seus POKéMON por alguns segundos.
+gText_ThankYouForWaiting: Obrigada por esperar.
+gText_WeHopeToSeeYouAgain2: Esperamos ver você de novo!

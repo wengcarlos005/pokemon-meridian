@@ -6,8 +6,7 @@ Johto_Route42_EventScript_Sign1::
 	end
 
 Johto_Route42_EventScript_Sign1_Text::
-	.string "ROUTE 42\n"
-	.string "ECRUTEAK CITY - MAHOGANY TOWN$"
+	.string "ROTA 42 ECRUTEAK CITY - MAHOGANY TOWN$"
 
 Johto_Route42_EventScript_Route42_1::
 	trainerbattle_single TRAINER_JOHTO_ROUTE42_1, Johto_Route42_EventScript_Route42_1_Intro, Johto_Route42_EventScript_Route42_1_Lose
@@ -15,13 +14,13 @@ Johto_Route42_EventScript_Route42_1::
 	end
 
 Johto_Route42_EventScript_Route42_1_Intro::
-	.string "This mountain moved a step!$"
+	.string "Esta montanha deu um passo!$"
 
 Johto_Route42_EventScript_Route42_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route42_EventScript_Route42_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route42_EventScript_Route42_2::
 	trainerbattle_single TRAINER_JOHTO_ROUTE42_2, Johto_Route42_EventScript_Route42_2_Intro, Johto_Route42_EventScript_Route42_2_Lose
@@ -29,13 +28,14 @@ Johto_Route42_EventScript_Route42_2::
 	end
 
 Johto_Route42_EventScript_Route42_2_Intro::
-	.string "My instruments all point east!$"
+	.string "Meus aparelhos apontam todos para o\n"
+	.string "leste!$"
 
 Johto_Route42_EventScript_Route42_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route42_EventScript_Route42_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route42_EventScript_Route42_3::
 	trainerbattle_single TRAINER_JOHTO_ROUTE42_3, Johto_Route42_EventScript_Route42_3_Intro, Johto_Route42_EventScript_Route42_3_Lose
@@ -43,13 +43,13 @@ Johto_Route42_EventScript_Route42_3::
 	end
 
 Johto_Route42_EventScript_Route42_3_Intro::
-	.string "The north wind walks on water!$"
+	.string "O vento norte anda sobre a água!$"
 
 Johto_Route42_EventScript_Route42_3_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route42_EventScript_Route42_3_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route42_EventScript_Item::
 	finditem ITEM_MAX_POTION
@@ -90,8 +90,8 @@ Johto_Route42_EventScript_Suicune_Asleep::
 	end
 
 Johto_Route42_EventScript_Suicune_Text::
-	.string "It looks through you, listening to\n"
-	.string "something far away.\p"
-	.string "Perhaps with 4 JOHTO BADGES it\n"
-	.string "would notice you.$"
+	.string "Ele olha através de você, ouvindo algo\n"
+	.string "muito distante.\p"
+	.string "Talvez com 4 INSÍGNIAS DE JOHTO ele\n"
+	.string "note você.$"
 

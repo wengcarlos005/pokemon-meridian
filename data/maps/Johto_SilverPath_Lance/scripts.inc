@@ -13,17 +13,18 @@ Johto_SilverPath_Lance_EventScript_LANCE_JOHTO::
 	goto Johto_EventScript_HallOfFame
 
 Johto_SilverPath_Lance_EventScript_LANCE_JOHTO_Intro::
-	.string "I've been waiting for you.\p"
-	.string "KANTO knows your name. HOENN knows\n"
-	.string "your name. I wanted to be sure.\p"
-	.string "As CHAMPION of JOHTO, I accept your\n"
-	.string "challenge!$"
+	.string "Eu estava esperando por você.\p"
+	.string "KANTO conhece o seu nome. HOENN\n"
+	.string "conhece o seu nome. Eu queria ter\l"
+	.string "certeza.\p"
+	.string "Como CAMPEÃO de JOHTO, aceito o seu\n"
+	.string "desafio!$"
 
 Johto_SilverPath_Lance_EventScript_LANCE_JOHTO_Lose::
-	.string "…It's over. But it's an odd feeling.\n"
-	.string "I'm not angry that I lost.$"
+	.string "…Acabou. Que sensação estranha. Não\n"
+	.string "estou com raiva por ter perdido.$"
 
 Johto_SilverPath_Lance_EventScript_LANCE_JOHTO_After::
-	.string "Three regions, and the MERIDIANS\n"
-	.string "still lead farther.$"
+	.string "Três regiões, e os MERIDIANOS ainda\n"
+	.string "levam mais longe.$"
 

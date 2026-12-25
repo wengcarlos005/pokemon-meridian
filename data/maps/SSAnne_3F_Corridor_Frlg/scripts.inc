@@ -6,8 +6,7 @@ SSAnne_3F_Corridor_EventScript_Sailor::
 	end
 
 SSAnne_3F_Corridor_Text_CaptainTeachesCutToMons::
-	.string "Our CAPTAIN is a sword master.\n"
-	.string "He's awesome at using CUT.\p"
-	.string "They say he even teaches CUT\n"
-	.string "to POKéMON!$"
+	.string "O nosso CAPITÃO é um mestre da espada.\n"
+	.string "Ele é incrível com o CUT.\p"
+	.string "Dizem que até ensina CUT aos POKéMON!$"
 

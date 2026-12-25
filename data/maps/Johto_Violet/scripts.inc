@@ -6,43 +6,42 @@ Johto_Violet_EventScript_Sign1::
 	end
 
 Johto_Violet_EventScript_Sign1_Text::
-	.string "VIOLET CITY\n"
-	.string "The city of nostalgic scents.$"
+	.string "VIOLET CITY A cidade dos aromas\n"
+	.string "nostálgicos.$"
 
 Johto_Violet_EventScript_Sign2::
 	msgbox Johto_Violet_EventScript_Sign2_Text, MSGBOX_SIGN
 	end
 
 Johto_Violet_EventScript_Sign2_Text::
-	.string "VIOLET CITY GYM\n"
-	.string "LEADER: FALKNER\p"
-	.string "The elegant master of flying\n"
-	.string "POKéMON!$"
+	.string "GINÁSIO DE VIOLET CITY LÍDER: FALKNER\p"
+	.string "O elegante mestre dos POKéMON\n"
+	.string "voadores!$"
 
 Johto_Violet_EventScript_Sign3::
 	msgbox Johto_Violet_EventScript_Sign3_Text, MSGBOX_SIGN
 	end
 
 Johto_Violet_EventScript_Sign3_Text::
-	.string "SPROUT TOWER\n"
-	.string "Closed for prayer: the great pillar\p"
-	.string "stopped swaying when the MERIDIANS\n"
-	.string "went quiet.$"
+	.string "SPROUT TOWER Fechada para orações: o\n"
+	.string "grande pilar parou de balançar quando\l"
+	.string "os MERIDIANOS se calaram.$"
 
 Johto_Violet_EventScript_GateW::
 	msgbox Johto_Violet_EventScript_GateW_Text, MSGBOX_NPC
 	end
 
 Johto_Violet_EventScript_GateW_Text::
-	.string "Sorry! The road ahead shook apart last\n"
-	.string "night. The crew only lets strong\p"
-	.string "TRAINERS through: 1 JOHTO BADGE.$"
+	.string "Desculpe! A estrada se partiu com o\n"
+	.string "tremor de ontem.\p"
+	.string "Só passam TREINADORES fortes: 1\n"
+	.string "INSÍGNIA DE JOHTO.$"
 
 Johto_Violet_EventScript_Npc1::
 	msgbox Johto_Violet_EventScript_Npc1_Text, MSGBOX_NPC
 	end
 
 Johto_Violet_EventScript_Npc1_Text::
-	.string "FALKNER lets no one past until they\n"
-	.string "show they can read the wind.$"
+	.string "FALKNER só deixa passar quem mostra\n"
+	.string "que sabe ler o vento.$"
 

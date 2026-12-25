@@ -7,13 +7,13 @@ Johto_Olivine_Gym_EventScript_Olivine_Gym_1::
 	end
 
 Johto_Olivine_Gym_EventScript_Olivine_Gym_1_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Olivine_Gym_EventScript_Olivine_Gym_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Olivine_Gym_EventScript_Olivine_Gym_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Olivine_Gym_EventScript_Olivine_Gym_2::
 	trainerbattle_single TRAINER_JOHTO_OLIVINE_GYM_2, Johto_Olivine_Gym_EventScript_Olivine_Gym_2_Intro, Johto_Olivine_Gym_EventScript_Olivine_Gym_2_Lose
@@ -21,13 +21,13 @@ Johto_Olivine_Gym_EventScript_Olivine_Gym_2::
 	end
 
 Johto_Olivine_Gym_EventScript_Olivine_Gym_2_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Olivine_Gym_EventScript_Olivine_Gym_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Olivine_Gym_EventScript_Olivine_Gym_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Olivine_Gym_EventScript_JASMINE::
 	lock
@@ -51,20 +51,19 @@ Johto_Olivine_Gym_EventScript_JASMINE_Beaten::
 	end
 
 Johto_Olivine_Gym_EventScript_JASMINE_Intro::
-	.string "…I'm JASMINE. I use the clang!\n"
-	.string "steel type.\p"
-	.string "The light of our lighthouse never\n"
-	.string "goes out. Neither will I.$"
+	.string "…Eu sou JASMINE. Uso o tipo aço. Clang!\p"
+	.string "A luz do nosso farol nunca se apaga. Eu\n"
+	.string "também não.$"
 
 Johto_Olivine_Gym_EventScript_JASMINE_Lose::
-	.string "…You are better than me, in both\n"
-	.string "skill and kindness.$"
+	.string "…Você me supera em talento e em\n"
+	.string "gentileza.$"
 
 Johto_Olivine_Gym_EventScript_JASMINE_After::
-	.string "Um… I don't know how to say this,\n"
-	.string "but good luck. East of ECRUTEAK…$"
+	.string "Hum… Não sei bem como dizer isto, mas\n"
+	.string "boa sorte. A leste de ECRUTEAK…$"
 
 Johto_Olivine_Gym_EventScript_JASMINE_Badge::
-	.string "{PLAYER} received the MINERALBADGE\n"
-	.string "from JASMINE!$"
+	.string "{PLAYER} recebeu a MINERALBADGE de\n"
+	.string "JASMINE!$"
 

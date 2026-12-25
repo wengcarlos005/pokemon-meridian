@@ -241,7 +241,7 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 22,
+      "x": 24,
       "y": 3,
       "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",

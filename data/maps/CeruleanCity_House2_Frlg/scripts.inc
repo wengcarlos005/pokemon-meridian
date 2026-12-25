@@ -23,24 +23,23 @@ CeruleanCity_House2_EventScript_WallHole::
 	end
 
 CeruleanCity_House2_Text_RocketsStoleTMForDig::
-	.string "Those miserable ROCKETS!\p"
-	.string "Look what they've done to my\n"
-	.string "house!\p"
-	.string "They stole a TM for teaching\n"
-	.string "POKéMON how to DIG holes!\p"
-	.string "I was going to use it on a\n"
-	.string "MANKEY or a SANDSHREW…\p"
-	.string "That cost me a bundle, it did!$"
+	.string "Aqueles ROCKETS miseráveis!\p"
+	.string "Veja o que fizeram com a minha casa!\p"
+	.string "Roubaram a TM que ensina os POKéMON a\n"
+	.string "cavar com DIG!\p"
+	.string "Eu ia usar em um MANKEY ou em um\n"
+	.string "SANDSHREW…\p"
+	.string "Aquilo me custou uma fortuna!$"
 
 CeruleanCity_House2_Text_TeachDiglettDigWithoutTM::
-	.string "I figure what's lost is lost.\p"
-	.string "I decided to teach DIGLETT how to\n"
-	.string "DIG without a TM.$"
+	.string "O que está perdido, está perdido.\p"
+	.string "Decidi ensinar DIG ao DIGLETT sem TM\n"
+	.string "mesmo.$"
 
 CeruleanCity_House2_Text_TeamRocketTryingToDigIntoNoGood::
-	.string "TEAM ROCKET must be trying to DIG\n"
-	.string "their way into no good!$"
+	.string "A EQUIPE ROCKET deve estar cavando\n"
+	.string "mais uma maldade!$"
 
 CeruleanCity_House2_Text_TeamRocketLeftWayOut::
-	.string "TEAM ROCKET left a way out!$"
+	.string "A EQUIPE ROCKET deixou uma saída!$"
 

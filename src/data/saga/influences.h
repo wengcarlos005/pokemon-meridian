@@ -7,8 +7,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_KANTO,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Ice Path"),
-        .description = COMPOUND_STRING("Freezes water into a path. No SURF\nneeded, and nothing attacks you on\lthe ice."),
+        .name = COMPOUND_STRING("Caminho de Gelo"),
+        .description = COMPOUND_STRING("Congela a água à frente: atravessa\nsem Surf e uma insígnia antes do\lnormal, e nenhum POKéMON selvagem\lataca sobre o gelo."),
     },
     [INFLUENCE_ZAPDOS] =
     {
@@ -16,8 +16,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_KANTO,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Hidden Pulse"),
-        .description = COMPOUND_STRING("A pulse that senses every item\nhidden in the area and points to\lthe nearest."),
+        .name = COMPOUND_STRING("Pulso Oculto"),
+        .description = COMPOUND_STRING("Um pulso revela quantos itens\nescondidos restam no mapa e a\ldireção do mais próximo."),
     },
     [INFLUENCE_MOLTRES] =
     {
@@ -25,8 +25,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_KANTO,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Guiding Flame"),
-        .description = COMPOUND_STRING("Dark caves are fully lit as long as\nit travels with you."),
+        .name = COMPOUND_STRING("Chama Guia"),
+        .description = COMPOUND_STRING("Toda caverna escura fica iluminada,\nsem Flash."),
     },
     [INFLUENCE_MEWTWO] =
     {
@@ -34,8 +34,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_KANTO,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Psychic Barrier"),
-        .description = COMPOUND_STRING("Raises or drops a barrier that\nkeeps all wild POKéMON away."),
+        .name = COMPOUND_STRING("Barreira Psíquica"),
+        .description = COMPOUND_STRING("Liga e desliga uma barreira que\nimpede qualquer encontro selvagem."),
     },
     [INFLUENCE_MEW] =
     {
@@ -43,8 +43,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_KANTO,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Every Move"),
-        .description = COMPOUND_STRING("It can perform any field move you\nhave the BADGE for, without knowing\lit."),
+        .name = COMPOUND_STRING("Todos os Golpes"),
+        .description = COMPOUND_STRING("Mew executa qualquer golpe de campo\ncuja insígnia você já tenha, sem\locupar espaço de golpe."),
     },
     [INFLUENCE_RAIKOU] =
     {
@@ -52,8 +52,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_JOHTO,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Thunder Trail"),
-        .description = COMPOUND_STRING("Feels where the roaming POKéMON of\nthe region are right now."),
+        .name = COMPOUND_STRING("Rastro do Trovão"),
+        .description = COMPOUND_STRING("Sente onde estão os POKéMON\nerrantes da região."),
     },
     [INFLUENCE_ENTEI] =
     {
@@ -61,8 +61,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_JOHTO,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Volcanic Roar"),
-        .description = COMPOUND_STRING("Its roar stirs the wild: for 200\nsteps, more and stronger\lencounters."),
+        .name = COMPOUND_STRING("Rugido Vulcânico"),
+        .description = COMPOUND_STRING("O rugido agita a fauna: por 200\npassos os encontros dobram e vêm\lmais fortes."),
     },
     [INFLUENCE_SUICUNE] =
     {
@@ -70,8 +70,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_JOHTO,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Pure Waters"),
-        .description = COMPOUND_STRING("Walking beside it slowly cures the\nstatus problems of your team."),
+        .name = COMPOUND_STRING("Águas Puras"),
+        .description = COMPOUND_STRING("Cura aos poucos os problemas de\nstatus da equipe enquanto você\lcaminha."),
     },
     [INFLUENCE_LUGIA] =
     {
@@ -79,8 +79,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_JOHTO,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Lord of Currents"),
-        .description = COMPOUND_STRING("Sea currents no longer drag you,\nand you can climb waterfalls one\lBADGE early."),
+        .name = COMPOUND_STRING("Senhor das Correntes"),
+        .description = COMPOUND_STRING("Correntes marítimas não arrastam\nmais você, e cachoeiras podem ser\lsubidas sem Waterfall e uma\linsígnia antes do normal."),
     },
     [INFLUENCE_HO_OH] =
     {
@@ -88,8 +88,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_JOHTO,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Rebirth"),
-        .description = COMPOUND_STRING("Every 128 steps, one fainted team\nmember returns to life."),
+        .name = COMPOUND_STRING("Renascimento"),
+        .description = COMPOUND_STRING("A cada 128 passos, um POKéMON\ndesmaiado da equipe revive com 1/4\ldo HP."),
     },
     [INFLUENCE_CELEBI] =
     {
@@ -97,8 +97,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_JOHTO,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Breath of Time"),
-        .description = COMPOUND_STRING("Once a day, every berry you planted\ngrows a whole day at once."),
+        .name = COMPOUND_STRING("Sopro do Tempo"),
+        .description = COMPOUND_STRING("Uma vez por dia, avança 24 horas em\ntodas as plantações de berries."),
     },
     [INFLUENCE_REGIROCK] =
     {
@@ -106,8 +106,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_HOENN,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Ancient Fist"),
-        .description = COMPOUND_STRING("Shatters cracked rocks without ROCK\nSMASH, one BADGE early."),
+        .name = COMPOUND_STRING("Punho Ancestral"),
+        .description = COMPOUND_STRING("Quebra pedras rachadas sem Rock\nSmash e uma insígnia antes do\lnormal."),
     },
     [INFLUENCE_REGICE] =
     {
@@ -115,8 +115,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_HOENN,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Glacial Step"),
-        .description = COMPOUND_STRING("Ice floors no longer make you\nslide."),
+        .name = COMPOUND_STRING("Passo Glacial"),
+        .description = COMPOUND_STRING("Pisos de gelo não fazem mais você\ndeslizar."),
     },
     [INFLUENCE_REGISTEEL] =
     {
@@ -124,8 +124,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_HOENN,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Magnetic Anchor"),
-        .description = COMPOUND_STRING("Spinning floors and conveyors can\nno longer move you."),
+        .name = COMPOUND_STRING("Âncora Magnética"),
+        .description = COMPOUND_STRING("Pisos giratórios e esteiras deixam\nde empurrar você."),
     },
     [INFLUENCE_LATIAS] =
     {
@@ -133,8 +133,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_HOENN,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Feather Veil"),
-        .description = COMPOUND_STRING("TRAINERS do not notice you. They\nbattle only if you talk to them."),
+        .name = COMPOUND_STRING("Véu de Penas"),
+        .description = COMPOUND_STRING("Treinadores não percebem você; só\nbatalham se você falar com eles."),
     },
     [INFLUENCE_LATIOS] =
     {
@@ -142,8 +142,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_HOENN,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Sky Route"),
-        .description = COMPOUND_STRING("Flies you out from anywhere, even\nfrom the depths of a cave."),
+        .name = COMPOUND_STRING("Rota Aérea"),
+        .description = COMPOUND_STRING("Voa de qualquer lugar, até do fundo\nde cavernas, sem Fly."),
     },
     [INFLUENCE_KYOGRE] =
     {
@@ -151,8 +151,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_HOENN,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Deluge"),
-        .description = COMPOUND_STRING("Calls heavy rain over the area.\nBattles there begin in the rain."),
+        .name = COMPOUND_STRING("Dilúvio"),
+        .description = COMPOUND_STRING("Chama chuva forte no mapa atual; as\nbatalhas ali começam sob chuva."),
     },
     [INFLUENCE_GROUDON] =
     {
@@ -160,8 +160,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_HOENN,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Scorched Land"),
-        .description = COMPOUND_STRING("Calls harsh sunlight over the area.\nBattles there begin in the sun."),
+        .name = COMPOUND_STRING("Terra Seca"),
+        .description = COMPOUND_STRING("Chama sol intenso no mapa atual; as\nbatalhas ali começam sob sol."),
     },
     [INFLUENCE_RAYQUAZA] =
     {
@@ -169,8 +169,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_HOENN,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Clear Skies"),
-        .description = COMPOUND_STRING("Clears any weather: fog, sandstorm,\nrain or falling ash."),
+        .name = COMPOUND_STRING("Céu Limpo"),
+        .description = COMPOUND_STRING("Dissipa qualquer clima do mapa:\nneblina, tempestade de areia, chuva\lou cinzas."),
     },
     [INFLUENCE_JIRACHI] =
     {
@@ -178,8 +178,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_HOENN,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Wish"),
-        .description = COMPOUND_STRING("Grants one wish a day: health,\nfortune or a rare gift."),
+        .name = COMPOUND_STRING("Desejo"),
+        .description = COMPOUND_STRING("Um pedido por dia: curar toda a\nequipe, dinheiro para a viagem ou\lum item raro."),
     },
     [INFLUENCE_DEOXYS] =
     {
@@ -187,8 +187,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_HOENN,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Genetic Anomaly"),
-        .description = COMPOUND_STRING("The next encounter in the grass\nwill be the rarest species of the\larea."),
+        .name = COMPOUND_STRING("Anomalia Genética"),
+        .description = COMPOUND_STRING("O próximo encontro na grama será a\nespécie mais rara do local."),
     },
     [INFLUENCE_UXIE] =
     {
@@ -196,8 +196,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_SINNOH,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Living Memory"),
-        .description = COMPOUND_STRING("Reads any ancient writing and\nexplains the riddles of ruins."),
+        .name = COMPOUND_STRING("Memória Viva"),
+        .description = COMPOUND_STRING("Decifra inscrições e braille:\nruínas passam a dar a solução de\lseus enigmas."),
     },
     [INFLUENCE_MESPRIT] =
     {
@@ -205,8 +205,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_SINNOH,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Empathy"),
-        .description = COMPOUND_STRING("People open their hearts and share\nstories they never told."),
+        .name = COMPOUND_STRING("Empatia"),
+        .description = COMPOUND_STRING("NPCs marcados contam a história\npessoal que escondem, cada uma com\luma pequena missão."),
     },
     [INFLUENCE_AZELF] =
     {
@@ -214,8 +214,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_SINNOH,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Willpower"),
-        .description = COMPOUND_STRING("After losing a key battle, you may\nstand up and try again at once."),
+        .name = COMPOUND_STRING("Força de Vontade"),
+        .description = COMPOUND_STRING("Permite repetir na hora, sem perder\ndinheiro, uma batalha importante\lperdida."),
     },
     [INFLUENCE_DIALGA] =
     {
@@ -223,8 +223,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_SINNOH,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Stopped Clock"),
-        .description = COMPOUND_STRING("Lets you choose the time of day of\nthe world around you."),
+        .name = COMPOUND_STRING("Relógio Parado"),
+        .description = COMPOUND_STRING("Escolhe a hora do dia: muda\nencontros, lojas e eventos ligados\lao horário."),
     },
     [INFLUENCE_PALKIA] =
     {
@@ -232,8 +232,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_SINNOH,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Spatial Fold"),
-        .description = COMPOUND_STRING("Marks one spot and returns to it\nfrom anywhere in the region."),
+        .name = COMPOUND_STRING("Dobra Espacial"),
+        .description = COMPOUND_STRING("Marca um ponto e retorna a ele de\nqualquer lugar da mesma região."),
     },
     [INFLUENCE_GIRATINA] =
     {
@@ -241,8 +241,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_SINNOH,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Distortion"),
-        .description = COMPOUND_STRING("Crosses reflections into the\ndistorted side of certain places."),
+        .name = COMPOUND_STRING("Mundo Distorcido"),
+        .description = COMPOUND_STRING("Atravessa espelhos d'água para a\nversão distorcida de certos mapas,\lcom POKéMON e itens próprios."),
     },
     [INFLUENCE_HEATRAN] =
     {
@@ -250,8 +250,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_SINNOH,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Magma Shell"),
-        .description = COMPOUND_STRING("Lets you walk across lava, cooled\nunder its steps."),
+        .name = COMPOUND_STRING("Couraça de Magma"),
+        .description = COMPOUND_STRING("Caminha sobre lava resfriada em\nmapas vulcânicos."),
     },
     [INFLUENCE_REGIGIGAS] =
     {
@@ -259,8 +259,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_SINNOH,
         .active = TRUE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Colossal Force"),
-        .description = COMPOUND_STRING("Pushes boulders without STRENGTH,\none BADGE early."),
+        .name = COMPOUND_STRING("Força Colossal"),
+        .description = COMPOUND_STRING("Empurra rochedos sem Strength e uma\ninsígnia antes do normal."),
     },
     [INFLUENCE_CRESSELIA] =
     {
@@ -268,8 +268,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_SINNOH,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Lucid Dream"),
-        .description = COMPOUND_STRING("Resting in a bed opens the dreams\nof the people nearby."),
+        .name = COMPOUND_STRING("Sonho Lúcido"),
+        .description = COMPOUND_STRING("Dormir em uma cama leva a um sonho\njogável com memórias de NPCs."),
     },
     [INFLUENCE_DARKRAI] =
     {
@@ -277,8 +277,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_SINNOH,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Nightmare"),
-        .description = COMPOUND_STRING("Turns a cleared dungeon into its\nnightmare, harder and richer."),
+        .name = COMPOUND_STRING("Pesadelo"),
+        .description = COMPOUND_STRING("Versão pesadelo de masmorras\nvencidas: inimigos mais fortes e\ltesouro único."),
     },
     [INFLUENCE_MANAPHY] =
     {
@@ -286,8 +286,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_SINNOH,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Tidal Bond"),
-        .description = COMPOUND_STRING("Wild sea POKéMON trade gifts with\nyou instead of attacking."),
+        .name = COMPOUND_STRING("Laço das Marés"),
+        .description = COMPOUND_STRING("POKéMON aquáticos selvagens\nconversam: indicam rotas e trocam\litens em vez de atacar."),
     },
     [INFLUENCE_PHIONE] =
     {
@@ -295,8 +295,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_SINNOH,
         .active = FALSE,
         .needsParty = FALSE,
-        .name = COMPOUND_STRING("Sea Nursery"),
-        .description = COMPOUND_STRING("EGGS you carry hatch in half the\nsteps."),
+        .name = COMPOUND_STRING("Berçário Marinho"),
+        .description = COMPOUND_STRING("Ovos chocam na metade dos passos."),
     },
     [INFLUENCE_SHAYMIN] =
     {
@@ -304,8 +304,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_SINNOH,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Gratitude"),
-        .description = COMPOUND_STRING("Dead clearings bloom again and new\nPOKéMON settle there."),
+        .name = COMPOUND_STRING("Jardim da Gratidão"),
+        .description = COMPOUND_STRING("Replanta clareiras mortas: surgem\nnovos pontos de encontro e flores."),
     },
     [INFLUENCE_ARCEUS] =
     {
@@ -313,8 +313,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_SINNOH,
         .active = FALSE,
         .needsParty = FALSE,
-        .name = COMPOUND_STRING("Creator's Mark"),
-        .description = COMPOUND_STRING("Any legend you completed can be\nlived again from its other side."),
+        .name = COMPOUND_STRING("Assinatura do Criador"),
+        .description = COMPOUND_STRING("Reativa um evento lendário já\nconcluído para reviver a história\lpor outro ponto de vista."),
     },
     [INFLUENCE_VICTINI] =
     {
@@ -322,8 +322,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_UNOVA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Victory Star"),
-        .description = COMPOUND_STRING("Against LEADERS, the first move of\nyour team never misses."),
+        .name = COMPOUND_STRING("Estrela da Vitória"),
+        .description = COMPOUND_STRING("Golpes da equipe nunca erram o\nprimeiro turno de batalhas contra\llíderes."),
     },
     [INFLUENCE_COBALION] =
     {
@@ -331,8 +331,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_UNOVA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Safe Conduct"),
-        .description = COMPOUND_STRING("Hurt wild POKéMON come to you for\nhelp, and remember it."),
+        .name = COMPOUND_STRING("Salvo-Conduto"),
+        .description = COMPOUND_STRING("POKéMON selvagens feridos pedem\najuda; socorrê-los rende amizade e\litens."),
     },
     [INFLUENCE_TERRAKION] =
     {
@@ -340,8 +340,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_UNOVA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Siege"),
-        .description = COMPOUND_STRING("Charges through weak walls and\nleaves a shortcut forever."),
+        .name = COMPOUND_STRING("Investida"),
+        .description = COMPOUND_STRING("Abre paredes frágeis marcadas,\ncriando atalhos permanentes."),
     },
     [INFLUENCE_VIRIZION] =
     {
@@ -349,8 +349,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_UNOVA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Living Trail"),
-        .description = COMPOUND_STRING("Trees that block the road step\naside for you."),
+        .name = COMPOUND_STRING("Trilha Viva"),
+        .description = COMPOUND_STRING("Mato e árvores cortáveis se afastam\nsozinhos ao toque."),
     },
     [INFLUENCE_KELDEO] =
     {
@@ -358,8 +358,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_UNOVA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Swordsman"),
-        .description = COMPOUND_STRING("Win one-on-one duels and your team\nlearns sword techniques."),
+        .name = COMPOUND_STRING("Aprendiz de Espadachim"),
+        .description = COMPOUND_STRING("Ensina à equipe um golpe de espada\napós vencer duelos um contra um."),
     },
     [INFLUENCE_TORNADUS] =
     {
@@ -367,8 +367,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_UNOVA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Tailwind"),
-        .description = COMPOUND_STRING("Running and cycling outdoors become\nfaster."),
+        .name = COMPOUND_STRING("Vento de Cauda"),
+        .description = COMPOUND_STRING("Corridas e bicicleta ficam mais\nrápidas ao ar livre."),
     },
     [INFLUENCE_THUNDURUS] =
     {
@@ -376,8 +376,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_UNOVA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Live Wire"),
-        .description = COMPOUND_STRING("Powers up dead trains, lifts and\ndrawbridges."),
+        .name = COMPOUND_STRING("Raio Condutor"),
+        .description = COMPOUND_STRING("Energiza trens, elevadores e pontes\ndesligados."),
     },
     [INFLUENCE_LANDORUS] =
     {
@@ -385,8 +385,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_UNOVA,
         .active = FALSE,
         .needsParty = FALSE,
-        .name = COMPOUND_STRING("Fertile Soil"),
-        .description = COMPOUND_STRING("Every berry tree gives twice the\nharvest."),
+        .name = COMPOUND_STRING("Solo Fértil"),
+        .description = COMPOUND_STRING("Cada berry colhida rende o dobro."),
     },
     [INFLUENCE_RESHIRAM] =
     {
@@ -394,8 +394,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_UNOVA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Flame of Truth"),
-        .description = COMPOUND_STRING("You can tell when someone lies, and\ncall them out."),
+        .name = COMPOUND_STRING("Chama da Verdade"),
+        .description = COMPOUND_STRING("Mostra quando um NPC mente; abre\numa segunda resposta em diálogos-\lchave."),
     },
     [INFLUENCE_ZEKROM] =
     {
@@ -403,8 +403,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_UNOVA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Ideal Thunder"),
-        .description = COMPOUND_STRING("Your ideals can turn certain\nenemies into allies."),
+        .name = COMPOUND_STRING("Trovão do Ideal"),
+        .description = COMPOUND_STRING("Convence rivais e membros de vilões\na mudar de lado em certos momentos."),
     },
     [INFLUENCE_KYUREM] =
     {
@@ -412,8 +412,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_UNOVA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Frozen Age"),
-        .description = COMPOUND_STRING("Opens chambers that ice kept\nuntouched for ages."),
+        .name = COMPOUND_STRING("Era Congelada"),
+        .description = COMPOUND_STRING("Congela um inimigo do mapa e abre\ncâmaras preservadas no gelo."),
     },
     [INFLUENCE_MELOETTA] =
     {
@@ -421,8 +421,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_UNOVA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Relic Song"),
-        .description = COMPOUND_STRING("Plays songs learned at monuments.\nEach changes a town's mood."),
+        .name = COMPOUND_STRING("Canção Antiga"),
+        .description = COMPOUND_STRING("Toca músicas aprendidas em\nmonumentos; cada uma muda o humor\lde uma cidade."),
     },
     [INFLUENCE_GENESECT] =
     {
@@ -430,8 +430,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_UNOVA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Override"),
-        .description = COMPOUND_STRING("Unlocks card doors and the files of\nsealed labs."),
+        .name = COMPOUND_STRING("Invasão de Sistema"),
+        .description = COMPOUND_STRING("Abre portas de cartão e\ncomputadores de laboratórios."),
     },
     [INFLUENCE_XERNEAS] =
     {
@@ -439,8 +439,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_KALOS,
         .active = FALSE,
         .needsParty = FALSE,
-        .name = COMPOUND_STRING("Gift of Life"),
-        .description = COMPOUND_STRING("Places the story destroyed slowly\ncome back to life."),
+        .name = COMPOUND_STRING("Dom da Vida"),
+        .description = COMPOUND_STRING("Áreas destruídas pela história\nvoltam a ter vida, com população\lprópria."),
     },
     [INFLUENCE_YVELTAL] =
     {
@@ -448,8 +448,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_KALOS,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Life Harvest"),
-        .description = COMPOUND_STRING("Drains a wild encounter to restore\nthe HP of your team."),
+        .name = COMPOUND_STRING("Colheita Vital"),
+        .description = COMPOUND_STRING("Pode absorver um encontro selvagem\npara curar o HP da equipe."),
     },
     [INFLUENCE_ZYGARDE] =
     {
@@ -457,8 +457,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_KALOS,
         .active = FALSE,
         .needsParty = FALSE,
-        .name = COMPOUND_STRING("Cell Network"),
-        .description = COMPOUND_STRING("Cells hide in every region. Gather\nthem to complete its form."),
+        .name = COMPOUND_STRING("Rede de Células"),
+        .description = COMPOUND_STRING("Células espalhadas por todas as\nregiões viram coleção que melhora a\lforma de Zygarde."),
     },
     [INFLUENCE_DIANCIE] =
     {
@@ -466,8 +466,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_KALOS,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Gem Eye"),
-        .description = COMPOUND_STRING("Evolution stones glitter in cave\nwalls for you to pick."),
+        .name = COMPOUND_STRING("Olho de Gema"),
+        .description = COMPOUND_STRING("Pedras evolutivas e gemas aparecem\ncomo brilhos nas paredes de\lcavernas."),
     },
     [INFLUENCE_HOOPA] =
     {
@@ -475,8 +475,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_KALOS,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Ring Portal"),
-        .description = COMPOUND_STRING("Its rings call a legend from far\naway once a week."),
+        .name = COMPOUND_STRING("Anel Dimensional"),
+        .description = COMPOUND_STRING("Anéis trazem um lendário de outra\nregião para uma batalha por semana."),
     },
     [INFLUENCE_VOLCANION] =
     {
@@ -484,8 +484,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_KALOS,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("High Pressure"),
-        .description = COMPOUND_STRING("Steam turns old valves and opens\nhot springs for training."),
+        .name = COMPOUND_STRING("Alta Pressão"),
+        .description = COMPOUND_STRING("Vapor aciona válvulas e abre termas\nque fortalecem EVs."),
     },
     [INFLUENCE_TYPE_NULL] =
     {
@@ -493,8 +493,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = FALSE,
-        .name = COMPOUND_STRING("Sealed File"),
-        .description = COMPOUND_STRING("Researchers now pay for the data of\neach type you catch."),
+        .name = COMPOUND_STRING("Projeto Arquivado"),
+        .description = COMPOUND_STRING("Pesquisadores compram dados: cada\ntipo capturado vira pagamento por\lpesquisa."),
     },
     [INFLUENCE_SILVALLY] =
     {
@@ -502,8 +502,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("RKS Memory"),
-        .description = COMPOUND_STRING("Shifts its type to answer altars of\nevery element."),
+        .name = COMPOUND_STRING("Memória RKS"),
+        .description = COMPOUND_STRING("Muda o tipo de Silvally no mapa,\ncom resposta diferente em altares\lde cada tipo."),
     },
     [INFLUENCE_TAPU_KOKO] =
     {
@@ -511,8 +511,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Island Spark"),
-        .description = COMPOUND_STRING("Outdoors, your team cannot be put\nto sleep."),
+        .name = COMPOUND_STRING("Terreno Elétrico Vivo"),
+        .description = COMPOUND_STRING("Mantém a equipe acordada: sono não\nfunciona em batalhas fora de\lcavernas."),
     },
     [INFLUENCE_TAPU_LELE] =
     {
@@ -520,8 +520,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Butterfly Dust"),
-        .description = COMPOUND_STRING("Its scales restore a little PP as\nyou walk."),
+        .name = COMPOUND_STRING("Pó de Borboleta"),
+        .description = COMPOUND_STRING("Restaura um pouco de PP a cada 256\npassos."),
     },
     [INFLUENCE_TAPU_BULU] =
     {
@@ -529,8 +529,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Guardian Roots"),
-        .description = COMPOUND_STRING("Grows tall grass on barren soil for\na while."),
+        .name = COMPOUND_STRING("Raízes Guardiãs"),
+        .description = COMPOUND_STRING("Cria mato alto temporário em solo\nárido para encontrar POKéMON."),
     },
     [INFLUENCE_TAPU_FINI] =
     {
@@ -538,8 +538,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Revealing Mist"),
-        .description = COMPOUND_STRING("Its mist shows the footprints of\nthose who passed by."),
+        .name = COMPOUND_STRING("Névoa Reveladora"),
+        .description = COMPOUND_STRING("A névoa mostra pegadas de quem\npassou: segue NPCs até\lesconderijos."),
     },
     [INFLUENCE_COSMOG] =
     {
@@ -547,8 +547,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = FALSE,
-        .name = COMPOUND_STRING("Stardust"),
-        .description = COMPOUND_STRING("The region map marks where unknown\nlegends still echo."),
+        .name = COMPOUND_STRING("Poeira Estelar"),
+        .description = COMPOUND_STRING("Mapa celeste: marca no mapa da\nregião onde há ressonâncias não\ldescobertas."),
     },
     [INFLUENCE_COSMOEM] =
     {
@@ -556,8 +556,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Immovable"),
-        .description = COMPOUND_STRING("Its impossible weight presses\nplates nothing else can."),
+        .name = COMPOUND_STRING("Massa Imóvel"),
+        .description = COMPOUND_STRING("Peso absurdo: ativa placas de\npressão e balanças antigas."),
     },
     [INFLUENCE_SOLGALEO] =
     {
@@ -565,8 +565,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Sun Gate"),
-        .description = COMPOUND_STRING("By day, opens wormholes to the\nworlds of the ULTRA BEASTS."),
+        .name = COMPOUND_STRING("Portal do Sol"),
+        .description = COMPOUND_STRING("Abre Ultra Wormholes de dia, para\nmundos de Ultra Beasts."),
     },
     [INFLUENCE_LUNALA] =
     {
@@ -574,8 +574,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Moon Passage"),
-        .description = COMPOUND_STRING("At night, you can walk through\nwalls that bear the moon."),
+        .name = COMPOUND_STRING("Travessia Lunar"),
+        .description = COMPOUND_STRING("À noite, atravessa paredes marcadas\ncom a lua."),
     },
     [INFLUENCE_NECROZMA] =
     {
@@ -583,8 +583,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Prism"),
-        .description = COMPOUND_STRING("Takes the light of a place and\nbends it through old mirrors."),
+        .name = COMPOUND_STRING("Prisma"),
+        .description = COMPOUND_STRING("Rouba a luz do mapa e a devolve em\nfeixes que resolvem enigmas de\lespelho."),
     },
     [INFLUENCE_MAGEARNA] =
     {
@@ -592,8 +592,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Clockmaker"),
-        .description = COMPOUND_STRING("Repairs old automatons, who stay as\nshops and guides."),
+        .name = COMPOUND_STRING("Relojoeira"),
+        .description = COMPOUND_STRING("Conserta autômatos quebrados, que\nviram lojistas e guias permanentes."),
     },
     [INFLUENCE_MARSHADOW] =
     {
@@ -601,8 +601,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Shadow Step"),
-        .description = COMPOUND_STRING("Hides in a shadow to hear what\npeople say when alone."),
+        .name = COMPOUND_STRING("Passo na Sombra"),
+        .description = COMPOUND_STRING("Copia a sombra de um NPC para ouvir\no que ele diz quando você não está."),
     },
     [INFLUENCE_ZERAORA] =
     {
@@ -610,8 +610,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Mag Leap"),
-        .description = COMPOUND_STRING("Leaps between magnetic rails over\nbottomless gaps."),
+        .name = COMPOUND_STRING("Impulso Magnético"),
+        .description = COMPOUND_STRING("Salta entre trilhos magnéticos\nsobre abismos."),
     },
     [INFLUENCE_MELTAN] =
     {
@@ -619,8 +619,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = FALSE,
-        .name = COMPOUND_STRING("Metal Hunger"),
-        .description = COMPOUND_STRING("Turns the scrap you find into POKé\nBALLS."),
+        .name = COMPOUND_STRING("Fome de Metal"),
+        .description = COMPOUND_STRING("Come sucata: transforma itens\nmetálicos sem uso em Poké Balls."),
     },
     [INFLUENCE_MELMETAL] =
     {
@@ -628,8 +628,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_ALOLA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Living Forge"),
-        .description = COMPOUND_STRING("Reforges a common held item into a\nbetter one."),
+        .name = COMPOUND_STRING("Forja Viva"),
+        .description = COMPOUND_STRING("Refaz um item segurado comum em sua\nversão superior."),
     },
     [INFLUENCE_ZACIAN] =
     {
@@ -637,8 +637,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Royal Blade"),
-        .description = COMPOUND_STRING("Cuts the energy barriers that seal\nDYNAMAX dens."),
+        .name = COMPOUND_STRING("Lâmina Real"),
+        .description = COMPOUND_STRING("Corta barreiras de energia Dynamax\nque fecham Dens."),
     },
     [INFLUENCE_ZAMAZENTA] =
     {
@@ -646,8 +646,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Royal Shield"),
-        .description = COMPOUND_STRING("In LEADER battles, the first of\nyour team to fall holds on."),
+        .name = COMPOUND_STRING("Escudo Real"),
+        .description = COMPOUND_STRING("O primeiro POKéMON a cair em cada\nbatalha de líder resiste com 1 HP."),
     },
     [INFLUENCE_ETERNATUS] =
     {
@@ -655,8 +655,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Darkest Day"),
-        .description = COMPOUND_STRING("Lets your team DYNAMAX anywhere in\nthe world."),
+        .name = COMPOUND_STRING("Noite Mais Escura"),
+        .description = COMPOUND_STRING("Permite Dynamax em qualquer lugar\ndo mundo."),
     },
     [INFLUENCE_KUBFU] =
     {
@@ -664,8 +664,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Disciple"),
-        .description = COMPOUND_STRING("Traveling to new places deepens the\nbond of the whole team."),
+        .name = COMPOUND_STRING("Discípulo"),
+        .description = COMPOUND_STRING("Treino conjunto: metas de caminhada\nelevam a amizade da equipe toda."),
     },
     [INFLUENCE_URSHIFU] =
     {
@@ -673,8 +673,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Two Towers"),
-        .description = COMPOUND_STRING("Dojos of every region accept your\nchallenge for their secrets."),
+        .name = COMPOUND_STRING("Mestre das Duas Torres"),
+        .description = COMPOUND_STRING("Desafia dojôs de toda região por\ntítulos e golpes exclusivos."),
     },
     [INFLUENCE_REGIELEKI] =
     {
@@ -682,8 +682,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("High Voltage"),
-        .description = COMPOUND_STRING("Instantly recharges key items that\nneed time to rest."),
+        .name = COMPOUND_STRING("Alta Voltagem"),
+        .description = COMPOUND_STRING("Recarrega itens-chave de uso\nlimitado na hora."),
     },
     [INFLUENCE_REGIDRAGO] =
     {
@@ -691,8 +691,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Dragon's Jaw"),
-        .description = COMPOUND_STRING("Wild dragons respect you, and are\neasier to catch."),
+        .name = COMPOUND_STRING("Mandíbula de Dragão"),
+        .description = COMPOUND_STRING("POKéMON dragão selvagens se curvam:\naparecem e aceitam captura com mais\lfacilidade."),
     },
     [INFLUENCE_GLASTRIER] =
     {
@@ -700,8 +700,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("White Ride"),
-        .description = COMPOUND_STRING("Rides across deep snow that stops\neveryone else."),
+        .name = COMPOUND_STRING("Cavalgada Branca"),
+        .description = COMPOUND_STRING("Monta e atravessa neve funda, onde\nnormalmente não se corre."),
     },
     [INFLUENCE_SPECTRIER] =
     {
@@ -709,8 +709,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Ghost Ride"),
-        .description = COMPOUND_STRING("Spirits in towers and graveyards\nbecome visible and speak."),
+        .name = COMPOUND_STRING("Cavalgada Espectral"),
+        .description = COMPOUND_STRING("Vê e conversa com espíritos em\ncemitérios e torres."),
     },
     [INFLUENCE_CALYREX] =
     {
@@ -718,8 +718,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = FALSE,
-        .name = COMPOUND_STRING("Harvest King"),
-        .description = COMPOUND_STRING("A village rebuilds its shrine and\nsends you gifts each week."),
+        .name = COMPOUND_STRING("Rei da Colheita"),
+        .description = COMPOUND_STRING("Uma vila devolve seu templo; a cada\nsemana entrega berries e cenouras\lraras."),
     },
     [INFLUENCE_ZARUDE] =
     {
@@ -727,8 +727,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Pack Vine"),
-        .description = COMPOUND_STRING("Swings to the treetops, where nests\nand items are kept."),
+        .name = COMPOUND_STRING("Cipó da Matilha"),
+        .description = COMPOUND_STRING("Balança em cipós para copas de\nárvores com ninhos e itens."),
     },
     [INFLUENCE_ENAMORUS] =
     {
@@ -736,8 +736,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Spring of Love"),
-        .description = COMPOUND_STRING("At the DAY CARE, pairs that never\ngot along now do."),
+        .name = COMPOUND_STRING("Primavera do Amor"),
+        .description = COMPOUND_STRING("Casais de POKéMON no Day Care\naceitam pares normalmente\lincompatíveis."),
     },
     [INFLUENCE_ARTICUNO_GALAR] =
     {
@@ -745,8 +745,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Freezing Glare"),
-        .description = COMPOUND_STRING("Roaming POKéMON freeze under its\nstare and cannot flee."),
+        .name = COMPOUND_STRING("Olhar Gélido"),
+        .description = COMPOUND_STRING("Selvagens errantes ficam\nparalisados de medo e não fogem."),
     },
     [INFLUENCE_ZAPDOS_GALAR] =
     {
@@ -754,8 +754,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Thunder Legs"),
-        .description = COMPOUND_STRING("Jumps ledges in the wrong\ndirection."),
+        .name = COMPOUND_STRING("Pernas de Trovão"),
+        .description = COMPOUND_STRING("Salta barrancos no sentido\ncontrário."),
     },
     [INFLUENCE_MOLTRES_GALAR] =
     {
@@ -763,8 +763,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_GALAR,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Dark Aura"),
-        .description = COMPOUND_STRING("Ordinary TRAINERS may pay you just\nto be left alone."),
+        .name = COMPOUND_STRING("Aura Nefasta"),
+        .description = COMPOUND_STRING("Intimida: treinadores comuns\noferecem dinheiro para não lutar."),
     },
     [INFLUENCE_WO_CHIEN] =
     {
@@ -772,8 +772,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_PALDEA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Grudge Tablets"),
-        .description = COMPOUND_STRING("Corrupted plants part and show what\nthe tablets recorded."),
+        .name = COMPOUND_STRING("Tábua dos Rancores"),
+        .description = COMPOUND_STRING("Vegetação corrompida abre passagem\ne revela a história gravada nas\ltábuas."),
     },
     [INFLUENCE_CHIEN_PAO] =
     {
@@ -782,7 +782,7 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .active = FALSE,
         .needsParty = TRUE,
         .name = COMPOUND_STRING("Avalanche"),
-        .description = COMPOUND_STRING("Brings snow down slopes to build\nnew ways up."),
+        .description = COMPOUND_STRING("Desaba neve de encostas para criar\nrampas e novos caminhos."),
     },
     [INFLUENCE_TING_LU] =
     {
@@ -790,8 +790,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_PALDEA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Fissure Gate"),
-        .description = COMPOUND_STRING("Splits cave floors to reach the\nlevel nobody mapped."),
+        .name = COMPOUND_STRING("Fenda"),
+        .description = COMPOUND_STRING("Abre crateras que levam a andares\nocultos de cavernas."),
     },
     [INFLUENCE_CHI_YU] =
     {
@@ -799,8 +799,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_PALDEA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Burning Greed"),
-        .description = COMPOUND_STRING("Secret merchants smell treasure and\ncome looking for you."),
+        .name = COMPOUND_STRING("Cobiça Incandescente"),
+        .description = COMPOUND_STRING("Vendedores raros sentem o tesouro e\naparecem com estoque especial."),
     },
     [INFLUENCE_KORAIDON] =
     {
@@ -808,8 +808,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_PALDEA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Ancient Climb"),
-        .description = COMPOUND_STRING("Climbs sheer rock walls."),
+        .name = COMPOUND_STRING("Escalada Ancestral"),
+        .description = COMPOUND_STRING("Escala paredões rochosos."),
     },
     [INFLUENCE_MIRAIDON] =
     {
@@ -817,8 +817,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_PALDEA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Glide"),
-        .description = COMPOUND_STRING("Glides from high places to far\npoints of the same area."),
+        .name = COMPOUND_STRING("Voo Planado"),
+        .description = COMPOUND_STRING("Plana de lugares altos até pontos\ndistantes do mesmo mapa."),
     },
     [INFLUENCE_OKIDOGI] =
     {
@@ -826,8 +826,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_PALDEA,
         .active = FALSE,
         .needsParty = FALSE,
-        .name = COMPOUND_STRING("Chain of Might"),
-        .description = COMPOUND_STRING("Porters on the S.S. MERIDIAN fetch\nwhat you left behind."),
+        .name = COMPOUND_STRING("Corrente de Força"),
+        .description = COMPOUND_STRING("Descobre-se seu lado da lenda;\ncarregadores levam mais itens para\lvocê no navio."),
     },
     [INFLUENCE_MUNKIDORI] =
     {
@@ -835,8 +835,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_PALDEA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Chain of Mind"),
-        .description = COMPOUND_STRING("Trades the ailments of your team\nfor medicine."),
+        .name = COMPOUND_STRING("Corrente da Mente"),
+        .description = COMPOUND_STRING("Pergunta e resposta: troca\nproblemas de status por itens\lcurativos."),
     },
     [INFLUENCE_FEZANDIPITI] =
     {
@@ -844,8 +844,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_PALDEA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Chain of Charm"),
-        .description = COMPOUND_STRING("Charmed people offer you unusual\ntrades."),
+        .name = COMPOUND_STRING("Corrente do Encanto"),
+        .description = COMPOUND_STRING("NPCs trocam POKéMON com você por\nespécies incomuns."),
     },
     [INFLUENCE_OGERPON] =
     {
@@ -853,8 +853,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_PALDEA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Four Masks"),
-        .description = COMPOUND_STRING("Each mask opens a different shrine\nand a different role."),
+        .name = COMPOUND_STRING("Quatro Máscaras"),
+        .description = COMPOUND_STRING("Cada máscara dá um papel diferente\nem festivais e santuários."),
     },
     [INFLUENCE_TERAPAGOS] =
     {
@@ -862,8 +862,8 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_PALDEA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Stellar Crystal"),
-        .description = COMPOUND_STRING("Crystal formations can rewrite the\nTERA TYPE of your team."),
+        .name = COMPOUND_STRING("Cristal Estelar"),
+        .description = COMPOUND_STRING("Recarrega a Terastalização e muda o\nTera Type da equipe em cristais."),
     },
     [INFLUENCE_PECHARUNT] =
     {
@@ -871,7 +871,7 @@ static const struct Influence sInfluences[INFLUENCE_COUNT] =
         .region = REGION_PALDEA,
         .active = FALSE,
         .needsParty = TRUE,
-        .name = COMPOUND_STRING("Binding Mochi"),
-        .description = COMPOUND_STRING("One bite, and a guard opens a door\nthat was never to open."),
+        .name = COMPOUND_STRING("Mochi de Controle"),
+        .description = COMPOUND_STRING("Um NPC enfeitiçado revela segredos\nou abre uma porta proibida."),
     },
 };

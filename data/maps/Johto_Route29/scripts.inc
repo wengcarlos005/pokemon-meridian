@@ -6,8 +6,8 @@ Johto_Route29_EventScript_Sign1::
 	end
 
 Johto_Route29_EventScript_Sign1_Text::
-	.string "ROUTE 29\n"
-	.string "CHERRYGROVE CITY - NEW BARK TOWN$"
+	.string "ROTA 29 CHERRYGROVE CITY - NEW BARK\n"
+	.string "TOWN$"
 
 Johto_Route29_EventScript_Route29_1::
 	trainerbattle_single TRAINER_JOHTO_ROUTE29_1, Johto_Route29_EventScript_Route29_1_Intro, Johto_Route29_EventScript_Route29_1_Lose
@@ -15,14 +15,14 @@ Johto_Route29_EventScript_Route29_1::
 	end
 
 Johto_Route29_EventScript_Route29_1_Intro::
-	.string "My RATICATE is different from\n"
-	.string "regular RATICATE. Top percentage!$"
+	.string "Meu RATICATE não é um RATICATE\n"
+	.string "qualquer. É da elite!$"
 
 Johto_Route29_EventScript_Route29_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route29_EventScript_Route29_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route29_EventScript_Item::
 	finditem ITEM_ULTRA_BALL

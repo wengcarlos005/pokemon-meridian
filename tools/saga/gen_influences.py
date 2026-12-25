@@ -45,12 +45,12 @@ h += "".join(f"#define INFLUENCE_{r['id']:<20} {i}\n" for i, r in enumerate(rows
 h += f"\n#define INFLUENCE_COUNT {len(rows)}\n#define INFLUENCE_NONE 0xFF\n\n#endif\n"
 c = GEN + "static const struct Influence sInfluences[INFLUENCE_COUNT] =\n{\n"
 for r in rows:
-    lines = textwrap.wrap(r["text"], 35)
+    lines = textwrap.wrap(r["efeito"].replace("Pokémon", "POKéMON") + ".", 35)
     txt = lines[0] + "".join(("\\n" if i == 0 else "\\l") + l for i, l in enumerate(lines[1:]))
     c += (f"    [INFLUENCE_{r['id']}] =\n    {{\n        .species = SPECIES_{r['species'].split(',')[0]},\n"
           f"        .region = REGION_{r['region']},\n        .active = {'TRUE' if r['status']=='ON' else 'FALSE'},\n"
           f"        .needsParty = {'TRUE' if r['needs']=='PARTY' else 'FALSE'},\n"
-          f"        .name = COMPOUND_STRING(\"{r['name']}\"),\n        .description = COMPOUND_STRING(\"{txt}\"),\n    }},\n")
+          f"        .name = COMPOUND_STRING(\"{r['nome']}\"),\n        .description = COMPOUND_STRING(\"{txt}\"),\n    }},\n")
 c += "};\n"
 on = [r for r in rows if r["status"] == "ON"]
 title = lambda s: s.replace("_GALAR", " de Galar").replace("_", " ").title().replace("De", "de")

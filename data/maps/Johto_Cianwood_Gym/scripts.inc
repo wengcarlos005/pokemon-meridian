@@ -7,13 +7,13 @@ Johto_Cianwood_Gym_EventScript_Cianwood_Gym_1::
 	end
 
 Johto_Cianwood_Gym_EventScript_Cianwood_Gym_1_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Cianwood_Gym_EventScript_Cianwood_Gym_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Cianwood_Gym_EventScript_Cianwood_Gym_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Cianwood_Gym_EventScript_Cianwood_Gym_2::
 	trainerbattle_single TRAINER_JOHTO_CIANWOOD_GYM_2, Johto_Cianwood_Gym_EventScript_Cianwood_Gym_2_Intro, Johto_Cianwood_Gym_EventScript_Cianwood_Gym_2_Lose
@@ -21,13 +21,13 @@ Johto_Cianwood_Gym_EventScript_Cianwood_Gym_2::
 	end
 
 Johto_Cianwood_Gym_EventScript_Cianwood_Gym_2_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Cianwood_Gym_EventScript_Cianwood_Gym_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Cianwood_Gym_EventScript_Cianwood_Gym_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Cianwood_Gym_EventScript_CHUCK::
 	lock
@@ -50,19 +50,19 @@ Johto_Cianwood_Gym_EventScript_CHUCK_Beaten::
 	end
 
 Johto_Cianwood_Gym_EventScript_CHUCK_Intro::
-	.string "WAHAHAH! So you've come this far!\p"
-	.string "I crush boulders before breakfast!\n"
-	.string "I train under a waterfall!\p"
-	.string "It has nothing to do with POKéMON!$"
+	.string "HUAHAHAH! Então você chegou até aqui!\p"
+	.string "Eu esmago rochas antes do café! Treino\n"
+	.string "debaixo de uma cachoeira!\p"
+	.string "Não tem nada a ver com POKéMON!$"
 
 Johto_Cianwood_Gym_EventScript_CHUCK_Lose::
-	.string "Wha? Huh? I lost?$"
+	.string "Quê? Hã? Eu perdi?$"
 
 Johto_Cianwood_Gym_EventScript_CHUCK_After::
-	.string "WAHAHAH! I enjoyed that!\n"
-	.string "Tell JASMINE you have my respect.$"
+	.string "HUAHAHAH! Eu adorei! Diga a JASMINE que\n"
+	.string "você tem o meu respeito.$"
 
 Johto_Cianwood_Gym_EventScript_CHUCK_Badge::
-	.string "{PLAYER} received the STORMBADGE\n"
-	.string "from CHUCK!$"
+	.string "{PLAYER} recebeu a STORMBADGE de\n"
+	.string "CHUCK!$"
 

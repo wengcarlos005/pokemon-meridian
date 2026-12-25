@@ -126,40 +126,43 @@ Johto_EventScript_NoRoom::
 	end
 
 Johto_Text_NotYet::
-	.string "You carry too few JOHTO BADGES for\n"
-	.string "me. Follow the road, then return.$"
+	.string "Você tem poucas INSÍGNIAS DE JOHTO\n"
+	.string "para me enfrentar. Siga a estrada e\l"
+	.string "volte depois.$"
 
 Johto_Text_NeedBadges::
-	.string "WILL: Only a TRAINER with all eight\n"
-	.string "JOHTO BADGES may stand here.$"
+	.string "WILL: Só um TREINADOR com as oito\n"
+	.string "INSÍGNIAS DE JOHTO pode estar aqui.$"
 
 Johto_Text_HallOfFame::
-	.string "LANCE: {PLAYER}, CHAMPION of JOHTO!\p"
-	.string "Your name and your POKéMON will be\n"
-	.string "remembered in this hall forever.$"
+	.string "LANCE: {PLAYER}, CAMPEÃO de JOHTO!\p"
+	.string "O seu nome e os seus POKéMON serão\n"
+	.string "lembrados neste salão para sempre.$"
 
 Johto_Text_Boat::
-	.string "The S.S. MERIDIAN is anchored in the\n"
-	.string "bay. Shall I row you out?$"
+	.string "O S.S. MERIDIAN está ancorado na baía.\n"
+	.string "Quer que eu leve você até lá?$"
 
 Johto_Text_ToCianwood::
-	.string "I sail to CIANWOOD, across the sea.\n"
-	.string "Coming aboard?$"
+	.string "Eu navego até CIANWOOD, do outro lado\n"
+	.string "do mar. Vem a bordo?$"
 
 Johto_Text_ToOlivine::
-	.string "Back to OLIVINE before the tide\n"
-	.string "turns?$"
+	.string "Voltamos para OLIVINE antes que a maré\n"
+	.string "vire?$"
 
 Johto_Text_Elm::
-	.string "ELM: Oh! You're the one LINDEN wrote\n"
-	.string "about! KANTO, then HOENN…\p"
-	.string "Since the MERIDIANS shook, JOHTO's\n"
-	.string "radios play a song nobody wrote.\p"
-	.string "TEAM ROCKET is behind it, I'm sure.\n"
-	.string "Please, take a partner from here.$"
+	.string "ELM: Ah! É de você que LINDEN escreveu!\n"
+	.string "KANTO, depois HOENN…\p"
+	.string "Desde que os MERIDIANOS tremeram, os\n"
+	.string "rádios de JOHTO tocam uma música que\l"
+	.string "ninguém compôs.\p"
+	.string "A EQUIPE ROCKET está por trás disso,\n"
+	.string "tenho certeza. Por favor, leve um\l"
+	.string "parceiro daqui.$"
 
 Johto_Text_ElmChoose::
-	.string "ELM: Which one will go with you?$"
+	.string "ELM: Qual deles vai com você?$"
 
 Johto_Text_Chikorita::
 	.string "CHIKORITA$"
@@ -171,14 +174,14 @@ Johto_Text_Totodile::
 	.string "TOTODILE$"
 
 Johto_Text_GotStarter::
-	.string "It jumped into your arms!$"
+	.string "Ele pulou nos seus braços!$"
 
 Johto_Text_ElmAfter::
-	.string "ELM: Go west through CHERRYGROVE to\n"
-	.string "VIOLET. Eight GYMS open the road\p"
-	.string "to LANCE.$"
+	.string "ELM: Vá para o oeste, por CHERRYGROVE,\n"
+	.string "até VIOLET. Oito GINÁSIOS abrem o\l"
+	.string "caminho até LANCE.$"
 
 Johto_Text_NoRoom::
-	.string "ELM: You have no room left for\n"
-	.string "another POKéMON!$"
+	.string "ELM: Você não tem espaço para outro\n"
+	.string "POKéMON!$"
 

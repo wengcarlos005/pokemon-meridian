@@ -1,12 +1,22 @@
 #include "global.h"
 #include "difficulty.h"
 #include "event_data.h"
+#include "item.h"
+#include "overworld.h"
+#include "pokedex.h"
+#include "random.h"
+#include "rtc.h"
+#include "string_util.h"
 #include "pokemon.h"
 #include "regions.h"
 #include "saga_progression.h"
 #include "config/saga.h"
 #include "constants/battle.h"
+#include "constants/form_change_types.h"
 #include "constants/opponents.h"
+#include "constants/items.h"
+#include "constants/game_stat.h"
+#include "constants/weather.h"
 
 // Level bands. See docs/saga/BALANCE.md. Adding a region = filling one line.
 static const struct SagaRegionProfile sRegionProfiles[REGIONS_COUNT] =
@@ -174,3 +184,141 @@ u32 CountBadgesInRegion(enum Region region)
         count += FlagGetInRegion(region, FLAG_BADGE01_GET + i);
     return count;
 }
+
+// ---------------------------------------------------------------- the sky
+
+// The weather of the open air changes every three hours of the journey, the same over the whole region.
+u32 GetSagaMapWeather(void)
+{
+#if IS_SAGA && !TESTING
+    if (gMapHeader.weather == WEATHER_SUNNY && MapHasNaturalLight(gMapHeader.mapType) && FlagGet(FLAG_SYS_POKEDEX_GET))
+    {
+        u32 hash;
+
+        RtcCalcLocalTime();
+        hash = ISO_RANDOMIZE1(((u32)gLocalTime.days * 8 + gLocalTime.hours / 3) * 9 + GetCurrentRegion());
+        hash = (hash >> 16) % 16;
+        if (hash < 3 && gLocalTime.hours >= 3 && gLocalTime.hours < 9)
+            return WEATHER_FOG_HORIZONTAL;
+        if (hash < 11) // not WEATHER_SUNNY_CLOUDS: its clouds are only drawn to be seen in water
+            return WEATHER_SUNNY;
+        if (hash < 14)
+            return WEATHER_RAIN;
+        return hash == 14 ? WEATHER_SHADE : WEATHER_RAIN_THUNDERSTORM;
+    }
+#endif
+    return gMapHeader.weather;
+}
+
+// ---------------------------------------------------------------- rewards of the journey
+
+struct Reward
+{
+    u16 goal;
+    u16 item;
+    u16 count;
+};
+
+static const struct Reward sCatchRewards[] =
+{
+    {5, ITEM_GREAT_BALL, 5}, {10, ITEM_QUICK_BALL, 5}, {20, ITEM_RARE_CANDY, 3}, {30, ITEM_ULTRA_BALL, 10},
+    {40, ITEM_EXP_CANDY_M, 5}, {50, ITEM_LUCKY_EGG, 1}, {60, ITEM_RARE_CANDY, 5}, {75, ITEM_PP_MAX, 2},
+    {90, ITEM_EXP_CANDY_L, 5}, {100, ITEM_MASTER_BALL, 1}, {125, ITEM_BEAST_BALL, 5}, {150, ITEM_SHINY_CHARM, 1},
+    {175, ITEM_EXP_CANDY_XL, 5}, {200, ITEM_MASTER_BALL, 1},
+};
+
+static const struct Reward sBattleRewards[] =
+{
+    {5, ITEM_SUPER_POTION, 3}, {10, ITEM_EXP_CANDY_S, 5}, {20, ITEM_REVIVE, 3}, {35, ITEM_RARE_CANDY, 3},
+    {50, ITEM_AMULET_COIN, 1}, {75, ITEM_EXP_CANDY_M, 5}, {100, ITEM_NUGGET, 3}, {125, ITEM_MAX_REVIVE, 3},
+    {150, ITEM_EXP_CANDY_L, 5}, {200, ITEM_ABILITY_CAPSULE, 1}, {250, ITEM_BIG_NUGGET, 2}, {300, ITEM_ABILITY_PATCH, 1},
+};
+
+// After the last line, one every 50, forever.
+static struct Reward GetReward(const struct Reward *table, u32 count, u32 given)
+{
+    struct Reward reward = {0};
+
+    if (given < count)
+        return table[given];
+    reward.goal = table[count - 1].goal + 50 * (given - count + 1);
+    reward.item = (given - count) % 2 ? ITEM_EXP_CANDY_XL : ITEM_RARE_CANDY;
+    reward.count = 5;
+    return reward;
+}
+
+// Called now and then while walking. Returns the script that hands over the next reward, if one was earned.
+const u8 *SagaProgression_TryReward(void)
+{
+#if IS_SAGA && !TESTING
+    static EWRAM_DATA u16 sFullBagMap = 0;
+    u32 map = (gSaveBlock1Ptr->location.mapGroup << 8 | (u8)gSaveBlock1Ptr->location.mapNum) + 1;
+    struct Reward reward;
+
+    if (map == sFullBagMap || !FlagGet(FLAG_SYS_POKEDEX_GET))
+        return NULL;
+
+    reward = GetReward(sCatchRewards, ARRAY_COUNT(sCatchRewards), VarGet(VAR_SAGA_CATCH_REWARDS));
+    gSpecialVar_0x8006 = VAR_SAGA_CATCH_REWARDS;
+    if (GetNationalPokedexCount(FLAG_GET_CAUGHT) < reward.goal)
+    {
+        reward = GetReward(sBattleRewards, ARRAY_COUNT(sBattleRewards), VarGet(VAR_SAGA_BATTLE_REWARDS));
+        gSpecialVar_0x8006 = VAR_SAGA_BATTLE_REWARDS;
+        if (GetGameStat(GAME_STAT_TRAINER_BATTLES) < reward.goal)
+            return NULL;
+    }
+    if (!CheckBagHasSpace(reward.item, reward.count))
+    {
+        sFullBagMap = map; // tries again somewhere else
+        return NULL;
+    }
+    ConvertIntToDecimalStringN(gStringVar1, reward.goal, STR_CONV_MODE_LEFT_ALIGN, 5);
+    gSpecialVar_0x8004 = reward.item;
+    gSpecialVar_0x8005 = reward.count;
+    VarSet(gSpecialVar_0x8006, VarGet(gSpecialVar_0x8006) + 1);
+    return gSpecialVar_0x8006 == VAR_SAGA_CATCH_REWARDS ? Saga_EventScript_CatchReward : Saga_EventScript_BattleReward;
+#else
+    return NULL;
+#endif
+}
+
+// ---------------------------------------------------------------- services of the S.S. Meridian
+
+// VAR_0x8004 = party slot. RESULT: 0 the species has no Gigantamax form, 1 it does, 2 it can already use it
+void Saga_CanGigantamax(void)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004];
+    const struct FormChange *forms = GetSpeciesFormChanges(GetMonData(mon, MON_DATA_SPECIES_OR_EGG));
+    u32 i;
+
+    GetMonData(mon, MON_DATA_NICKNAME, gStringVar1);
+    StringGet_Nickname(gStringVar1);
+    gSpecialVar_Result = 0;
+    for (i = 0; forms != NULL && forms[i].method != FORM_CHANGE_TERMINATOR; i++)
+    {
+        if (forms[i].method == FORM_CHANGE_BATTLE_GIGANTAMAX)
+            gSpecialVar_Result = GetMonData(mon, MON_DATA_GIGANTAMAX_FACTOR) ? 2 : 1;
+    }
+}
+
+// VAR_0x8004 = party slot, VAR_0x8005 = line of the menu, which has every type but the mystery one
+void Saga_SetTeraType(void)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004];
+    enum Type type = TYPE_NORMAL + gSpecialVar_0x8005;
+
+    if (type >= TYPE_MYSTERY)
+        type++;
+    GetMonData(mon, MON_DATA_NICKNAME, gStringVar1);
+    StringGet_Nickname(gStringVar1);
+    SetMonData(mon, MON_DATA_TERA_TYPE, &type);
+}
+
+#if IS_SAGA && !defined(NDEBUG)
+void Saga_Test_DropItem(void)
+{
+    enum Item none = ITEM_NONE;
+
+    SetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_HELD_ITEM, &none);
+}
+#endif

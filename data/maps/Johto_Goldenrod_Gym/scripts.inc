@@ -7,13 +7,13 @@ Johto_Goldenrod_Gym_EventScript_Goldenrod_Gym_1::
 	end
 
 Johto_Goldenrod_Gym_EventScript_Goldenrod_Gym_1_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Goldenrod_Gym_EventScript_Goldenrod_Gym_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Goldenrod_Gym_EventScript_Goldenrod_Gym_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Goldenrod_Gym_EventScript_Goldenrod_Gym_2::
 	trainerbattle_single TRAINER_JOHTO_GOLDENROD_GYM_2, Johto_Goldenrod_Gym_EventScript_Goldenrod_Gym_2_Intro, Johto_Goldenrod_Gym_EventScript_Goldenrod_Gym_2_Lose
@@ -21,13 +21,13 @@ Johto_Goldenrod_Gym_EventScript_Goldenrod_Gym_2::
 	end
 
 Johto_Goldenrod_Gym_EventScript_Goldenrod_Gym_2_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Goldenrod_Gym_EventScript_Goldenrod_Gym_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Goldenrod_Gym_EventScript_Goldenrod_Gym_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Goldenrod_Gym_EventScript_WHITNEY::
 	lock
@@ -51,19 +51,20 @@ Johto_Goldenrod_Gym_EventScript_WHITNEY_Beaten::
 	end
 
 Johto_Goldenrod_Gym_EventScript_WHITNEY_Intro::
-	.string "Hi! I'm WHITNEY! Everyone was into\n"
-	.string "POKéMON, so I got into it too!\p"
-	.string "POKéMON are super cute! And I'm\n"
-	.string "good!$"
+	.string "Oi! Eu sou WHITNEY! Todo mundo gostava\n"
+	.string "de POKéMON, então entrei na onda!\p"
+	.string "POKéMON são fofos demais! E eu sou boa\n"
+	.string "nisso!$"
 
 Johto_Goldenrod_Gym_EventScript_WHITNEY_Lose::
-	.string "Sob… Waaaaah! You're mean!$"
+	.string "Snif… Buáááá! Que maldade!$"
 
 Johto_Goldenrod_Gym_EventScript_WHITNEY_After::
-	.string "I'm not crying! …ECRUTEAK is up\n"
-	.string "north. Tell MORTY I'm not crying.$"
+	.string "Eu não estou chorando! …ECRUTEAK fica\n"
+	.string "ao norte. Diga ao MORTY que não estou\l"
+	.string "chorando.$"
 
 Johto_Goldenrod_Gym_EventScript_WHITNEY_Badge::
-	.string "{PLAYER} received the PLAINBADGE\n"
-	.string "from WHITNEY!$"
+	.string "{PLAYER} recebeu a PLAINBADGE de\n"
+	.string "WHITNEY!$"
 

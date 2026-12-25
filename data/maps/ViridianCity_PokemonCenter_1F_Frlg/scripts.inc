@@ -27,20 +27,19 @@ ViridianCity_PokemonCenter_1F_EventScript_Youngster::
 	end
 
 ViridianCity_PokemonCenter_1F_Text_FeelFreeToUsePC::
-	.string "Please feel free to use that PC in\n"
-	.string "the corner.\p"
-	.string "The receptionist told me so.\n"
-	.string "It's so kind of her!$"
+	.string "Fique à vontade para usar o PC ali no\n"
+	.string "canto.\p"
+	.string "Foi a recepcionista que me disse. Que\n"
+	.string "gentil!$"
 
 ViridianCity_PokemonCenter_1F_Text_PokeCenterInEveryTown::
-	.string "There's a POKéMON CENTER in every\n"
-	.string "town ahead.\p"
-	.string "They charge no money, so don't\n"
-	.string "be shy about healing POKéMON.$"
+	.string "Há um CENTRO POKéMON em cada cidade\n"
+	.string "daqui para a frente.\p"
+	.string "Eles não cobram nada, então não tenha\n"
+	.string "vergonha de curar seus POKéMON.$"
 
 ViridianCity_PokemonCenter_1F_Text_PokeCentersHealMons::
-	.string "POKéMON CENTERS heal your tired,\n"
-	.string "hurt, or fainted POKéMON.\p"
-	.string "They make all POKéMON completely\n"
-	.string "healthy.$"
+	.string "Os CENTROS POKéMON curam POKéMON\n"
+	.string "cansados, feridos ou desmaiados.\p"
+	.string "Eles saem de lá novinhos em folha.$"
 

@@ -165,67 +165,61 @@ PalletTown_RivalsHouse_EventScript_Picture::
 	end
 
 PalletTown_RivalsHouse_Text_HiBrothersAtLab::
-	.string "DAISY: Hi, {PLAYER}!\p"
-	.string "My brother, {RIVAL}, is out at\n"
-	.string "Grandpa's LAB.$"
+	.string "DAISY: Oi, {PLAYER}!\p"
+	.string "Meu irmão, {RIVAL}, está no\n"
+	.string "LABORATÓRIO do vovô.$"
 
 PalletTown_RivalsHouse_Text_HeardYouBattledRival::
-	.string "DAISY: {PLAYER}, I heard you had\n"
-	.string "a battle against {RIVAL}.\p"
-	.string "I wish I'd seen that!$"
+	.string "DAISY: {PLAYER}, soube que você\n"
+	.string "batalhou contra {RIVAL}.\p"
+	.string "Queria ter visto isso!$"
 
 PalletTown_RivalsHouse_Text_ErrandForGrandpaThisWillHelp::
-	.string "Grandpa asked you to run an\n"
-	.string "errand?\p"
-	.string "Gee, that's lazy of him.\n"
-	.string "Here, this will help you.$"
+	.string "O vovô pediu um favor a você?\p"
+	.string "Nossa, que preguiçoso. Tome, isto vai\n"
+	.string "ajudar.$"
 
 PalletTown_RivalsHouse_Text_ReceivedTownMapFromDaisy::
-	.string "{PLAYER} received a TOWN MAP\n"
-	.string "from DAISY.$"
+	.string "{PLAYER} recebeu um TOWN MAP da DAISY.$"
 
 PalletTown_RivalsHouse_Text_DontHaveSpaceForThis::
-	.string "You don't have space for this in\n"
-	.string "your BAG.$"
+	.string "Não há espaço para isto na sua BOLSA.$"
 
 PalletTown_RivalsHouse_Text_ExplainTownMap::
-	.string "You can use the TOWN MAP to find\n"
-	.string "out where you are, or check the\l"
-	.string "names of places.$"
+	.string "O TOWN MAP mostra onde você está e o\n"
+	.string "nome dos lugares.$"
 
 PalletTown_RivalsHouse_Text_PleaseGiveMonsRest::
-	.string "DAISY: Just like people, POKéMON\n"
-	.string "are living things.\p"
-	.string "When they get tired, please give\n"
-	.string "them a rest.$"
+	.string "DAISY: Assim como as pessoas, os\n"
+	.string "POKéMON são seres vivos.\p"
+	.string "Quando eles se cansarem, deixe que\n"
+	.string "descansem.$"
 
 PalletTown_RivalsHouse_Text_ItsBigMapOfKanto::
-	.string "It's a big map of the KANTO region.\n"
-	.string "Now this would be useful!$"
+	.string "É um mapa grande da região de KANTO.\n"
+	.string "Isto, sim, seria útil!$"
 
 PalletTown_RivalsHouse_Text_ShelvesCrammedFullOfBooks::
-	.string "The shelves are crammed full of\n"
-	.string "books on POKéMON.$"
+	.string "As estantes estão lotadas de livros\n"
+	.string "sobre POKéMON.$"
 
 PalletTown_RivalsHouse_Text_LikeMeToGroomMon::
-	.string "DAISY: Hi, {PLAYER}!\n"
-	.string "Good timing.\p"
-	.string "I'm about to have some tea.\n"
-	.string "Would you like to join me?\p"
-	.string "Oh, but look.\n"
-	.string "Your POKéMON are a little dirty.\p"
-	.string "Would you like me to groom one?$"
+	.string "DAISY: Oi, {PLAYER}! Chegou bem na hora.\p"
+	.string "Eu ia tomar um chá. Quer me acompanhar?\p"
+	.string "Ah, mas veja. Seus POKéMON estão meio\n"
+	.string "sujinhos.\p"
+	.string "Quer que eu escove um deles?$"
 
 PalletTown_RivalsHouse_Text_DontNeedAnyGrooming::
-	.string "You don't need any grooming done?\n"
-	.string "Okay, we'll just have tea.$"
+	.string "Não quer que eu escove? Tudo bem,\n"
+	.string "vamos só tomar chá.$"
 
 PalletTown_RivalsHouse_Text_GroomWhichOne::
-	.string "Which one should I groom?$"
+	.string "Qual deles devo escovar?$"
 
 PalletTown_RivalsHouse_Text_LookingNiceInNoTime::
-	.string "DAISY: Okay, I'll get it looking\n"
-	.string "nice in no time.$"
+	.string "DAISY: Certo, vou deixá-lo lindo\n"
+	.string "rapidinho.$"
 
 PalletTown_RivalsHouse_Text_ThereYouGoAllDone::
 #ifdef BUGFIX @ The localizers missed what should be a textcolor change in the localizations.
@@ -240,53 +234,50 @@ PalletTown_RivalsHouse_Text_ThereYouGoAllDone::
 	.string "It's such a cute POKéMON.$"
 
 PalletTown_RivalsHouse_Text_CantGroomAnEgg::
-	.string "Oh, sorry. I honestly can't\n"
-	.string "groom an EGG.$"
+	.string "Ah, desculpe. Não dá para escovar um\n"
+	.string "OVO.$"
 
 PalletTown_RivalsHouse_Text_MayISeeFirstMon::
-	.string "DAISY: Your POKéMON grow to love\n"
-	.string "you if you raise them with love.\p"
-	.string "For example, {PLAYER}, may I see\n"
-	.string "your first POKéMON?$"
+	.string "DAISY: Os POKéMON passam a amar você\n"
+	.string "se forem criados com amor.\p"
+	.string "Por exemplo, {PLAYER}, posso ver o seu\n"
+	.string "primeiro POKéMON?$"
 
 PalletTown_RivalsHouse_Text_CouldntLoveYouMore::
-	.string "It couldn't possibly love you\n"
-	.string "any more than it does now.\p"
-	.string "Your POKéMON is happy beyond\n"
-	.string "words.$"
+	.string "Impossível ele amar você mais do que já\n"
+	.string "ama.\p"
+	.string "Seu POKéMON está feliz demais, não há\n"
+	.string "palavras.$"
 
 PalletTown_RivalsHouse_Text_ItLooksVeryHappy::
-	.string "It looks very happy.\p"
-	.string "I wish {RIVAL} could see this and\n"
-	.string "learn something from it.$"
+	.string "Ele parece muito feliz.\p"
+	.string "Queria que {RIVAL} visse isso e\n"
+	.string "aprendesse um pouco.$"
 
 PalletTown_RivalsHouse_Text_ItsQuiteFriendly::
-	.string "It's quite friendly with you.\n"
-	.string "Keep being good to it!$"
+	.string "Ele gosta bastante de você. Continue\n"
+	.string "cuidando bem dele!$"
 
 PalletTown_RivalsHouse_Text_ItsWarmingUpToYou::
-	.string "It's warming up to you.\n"
-	.string "Trust must be growing between you.$"
+	.string "Ele está se acostumando com você. A\n"
+	.string "confiança deve estar crescendo.$"
 
 PalletTown_RivalsHouse_Text_NotFamiliarWithYouYet::
-	.string "It's not quite familiar with you\n"
-	.string "yet.\p"
-	.string "POKéMON are all quite wary when\n"
-	.string "you first get them.$"
+	.string "Ele ainda não se acostumou com você.\p"
+	.string "Todo POKéMON fica desconfiado no\n"
+	.string "começo.$"
 
 PalletTown_RivalsHouse_Text_DontLikeWayItGlaresAtYou::
-	.string "{PLAYER}, I don't like the way it\n"
-	.string "glares at you.\p"
-	.string "Could you try being a little nicer\n"
-	.string "to it?$"
+	.string "{PLAYER}, não gosto do jeito que ele\n"
+	.string "encara você.\p"
+	.string "Que tal tratá-lo com um pouco mais de\n"
+	.string "carinho?$"
 
 PalletTown_RivalsHouse_Text_WhyWouldMonHateYouSoMuch::
-	.string "…Um, it's not easy for me to say\n"
-	.string "this, but…\p"
-	.string "Is there some reason why your\n"
-	.string "POKéMON would hate you so much?$"
+	.string "…Olhe, não é fácil dizer isto, mas…\p"
+	.string "Há algum motivo para o seu POKéMON\n"
+	.string "odiar tanto você?$"
 
 PalletTown_RivalsHouse_Text_LovelyAndSweetClefairy::
-	.string "“The lovely and sweet\n"
-	.string "CLEFAIRY”$"
+	.string "“A doce e adorável CLEFAIRY”$"
 

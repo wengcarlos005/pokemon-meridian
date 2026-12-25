@@ -268,3 +268,87 @@ Saga_Test_HoennChampion::
 	warp MAP_SS_MERIDIAN_DECK, 10, 9
 	waitstate
 	end
+
+Saga_Test_Hour6::
+	fwdtime 6, 20
+	end
+
+Saga_Test_Hour12::
+	fwdtime 12, 20
+	end
+
+Saga_Test_Hour19::
+	fwdtime 19, 20
+	end
+
+Saga_Test_Hour23::
+	fwdtime 23, 20
+	end
+
+@ What the masters of the deck ask for, and who can use it
+Saga_Test_PowerNpcs::
+	setflag FLAG_SYS_POKEMON_GET
+	setflag FLAG_SYS_POKEDEX_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	addmoney 200000
+	givemon SPECIES_CHARIZARD, 60, ITEM_NORMALIUM_Z
+	setmonmove 0, 0, MOVE_BODY_SLAM
+	setmonmove 0, 1, MOVE_FLAMETHROWER
+	setflag FLAG_SYS_GAME_CLEAR
+	warp MAP_SS_MERIDIAN_DECK, 4, 10
+	waitstate
+	end
+
+Saga_Test_ShipDynamax::
+	warp MAP_SS_MERIDIAN_DECK, 15, 8
+	waitstate
+	end
+
+Saga_Test_ShipTera::
+	warp MAP_SS_MERIDIAN_DECK, 14, 10
+	waitstate
+	end
+
+Saga_Test_WildSnorlax::
+	setwildbattle SPECIES_SNORLAX, 70
+	dowildbattle
+	release
+	end
+
+@ A Z-Crystal in hand rules out the other powers
+Saga_Test_EmptyHand::
+	callnative Saga_Test_DropItem
+	end
+
+Saga_Test_WinFive::
+	incrementgamestat GAME_STAT_TRAINER_BATTLES
+	incrementgamestat GAME_STAT_TRAINER_BATTLES
+	incrementgamestat GAME_STAT_TRAINER_BATTLES
+	incrementgamestat GAME_STAT_TRAINER_BATTLES
+	incrementgamestat GAME_STAT_TRAINER_BATTLES
+	end
+
+Saga_Test_ThreeHours::
+	addtime 0, 3, 0
+	warp MAP_JOHTO_ROUTE29, 20, 14
+	waitstate
+	end
+
+Saga_Test_Lorelei::
+	setflag FLAG_SAGA_GOT_DYNAMAX_BAND
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_LORELEI, Saga_Test_Text
+	msgbox PewterCity_Gym_Text_BrockDefeat, MSGBOX_DEFAULT
+	release
+	end
+
+Saga_Test_Brock::
+	lockall
+	msgbox PewterCity_Gym_Text_BrockIntro, MSGBOX_DEFAULT
+	msgbox PewterCity_Gym_Text_BrockDefeat, MSGBOX_DEFAULT
+	releaseall
+	end
+
+Saga_Test_Text:
+	.string "Fim.$"

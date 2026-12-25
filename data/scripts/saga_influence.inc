@@ -330,20 +330,19 @@ Saga_EventScript_LastDiary::
 
 @ ---------------------------------------------------------------- text
 Saga_Text_Diary1:
-	.string "MEW floats up to a bookshelf and\n"
-	.string "blows on it. A page unburns itself.$"
+	.string "MEW flutua até uma estante e sopra. Uma\n"
+	.string "página se desqueima sozinha.$"
 Saga_Text_Diary2:
-	.string "“SEPT. 2. We asked it for a child\n"
-	.string "stronger than any other.\p"
-	.string "“It gave us an eyelash, and looked at\n"
-	.string "us as if it was sorry for us.\p"
-	.string "“If MEWTWO ever reads this: you were\n"
-	.string "not made. You were given.”\p"
-	.string "Something golden was tucked between\n"
-	.string "the pages.$"
+	.string "“2 DE SETEMBRO. Pedimos a ele um filho\n"
+	.string "mais forte que qualquer outro.\p"
+	.string "“Ele nos deu um cílio e nos olhou como\n"
+	.string "se tivesse pena de nós.\p"
+	.string "“Se MEWTWO um dia ler isto: você não foi\n"
+	.string "fabricado. Você foi um presente.”\p"
+	.string "Havia algo dourado entre as páginas.$"
 Saga_Text_NewInfluence:
-	.string "The ANCHOR COMPASS turns on its own.\n"
-	.string "It has found a new north: {STR_VAR_1}!$"
+	.string "A BÚSSOLA ÂNCORA gira sozinha. Ela\n"
+	.string "achou um novo norte: {STR_VAR_1}!$"
 Saga_Text_InfluenceDescription:
 Saga_Text_InfluenceEntry:
 	.string "{STR_VAR_1}: {STR_VAR_2}\p"
@@ -351,47 +350,47 @@ Saga_Text_InfluenceEntry:
 Saga_Text_InfluenceSleeping:
 	.string "{STR_VAR_1}: {STR_VAR_2}\p"
 	.string "{STR_VAR_3}\p"
-	.string "But its power still sleeps. Perhaps\n"
-	.string "its homeland will wake it.$"
+	.string "Mas o poder dele ainda dorme. Talvez a\n"
+	.string "terra natal o acorde.$"
 Saga_Text_CompassTrembles:
-	.string "The ANCHOR COMPASS trembles!\n"
-	.string "Something here answers your legends.$"
+	.string "A BÚSSOLA ÂNCORA treme! Algo aqui\n"
+	.string "responde às suas lendas.$"
 Saga_Text_CompassMenu:
-	.string "ANCHOR COMPASS\n"
-	.string "Legends found: {STR_VAR_1} of {STR_VAR_2}$"
+	.string "BÚSSOLA ÂNCORA Lendas encontradas:\n"
+	.string "{STR_VAR_1} de {STR_VAR_2}$"
 Saga_Text_OptListen:
-	.string "Listen here$"
+	.string "Escutar$"
 Saga_Text_OptPowers:
-	.string "Powers$"
+	.string "Poderes$"
 Saga_Text_OptArchive:
-	.string "Archive$"
+	.string "Arquivo$"
 Saga_Text_OptChallenge:
-	.string "Challenge$"
+	.string "Desafio$"
 Saga_Text_ChallengeAsk:
-	.string "How rough should the road be?\n"
-	.string "It changes the level of TRAINERS.$"
+	.string "Quão dura deve ser a estrada? Isso\n"
+	.string "muda o nível dos TREINADORES.$"
 Saga_Text_Easy:
-	.string "Gentle$"
+	.string "Suave$"
 Saga_Text_Normal:
-	.string "Balanced$"
+	.string "Equilibrada$"
 Saga_Text_Hard:
-	.string "Rough$"
+	.string "Dura$"
 Saga_Text_ChallengeSet:
-	.string "The needle settles. You can change\n"
-	.string "your mind at any time.$"
+	.string "A agulha se acalma. Você pode mudar de\n"
+	.string "ideia quando quiser.$"
 Saga_Text_OptExit:
-	.string "Exit$"
+	.string "Sair$"
 Saga_Text_NothingHere:
-	.string "You listen closely…\n"
-	.string "The needle does not move.$"
+	.string "Você escuta com atenção… A agulha não\n"
+	.string "se move.$"
 Saga_Text_LegendLeft:
-	.string "It vanished, but the needle still\n"
-	.string "points here. It will come back.$"
+	.string "Ele sumiu, mas a agulha ainda aponta\n"
+	.string "para cá. Ele vai voltar.$"
 Saga_Text_NoPowers:
-	.string "No legend traveling with you has a\n"
-	.string "power to call upon.$"
+	.string "Nenhuma lenda que viaja com você tem um\n"
+	.string "poder para usar agora.$"
 Saga_Text_ArchiveRegion:
-	.string "Which region?$"
+	.string "Qual região?$"
 Saga_Text_Kanto:
 	.string "KANTO$"
 Saga_Text_Johto:
@@ -411,96 +410,98 @@ Saga_Text_Galar:
 Saga_Text_Paldea:
 	.string "PALDEA$"
 Saga_Text_EntryUnknown:
-	.string "The page is blank. Only a legend can\n"
-	.string "write on it.$"
+	.string "A página está em branco. Só uma lenda\n"
+	.string "pode escrever nela.$"
 Saga_Text_EntrySeen:
-	.string "{STR_VAR_1} has been seen, but it does\n"
-	.string "not trust you with its power yet.$"
+	.string "{STR_VAR_1} já foi visto, mas ainda não\n"
+	.string "confia o seu poder a você.$"
 Saga_Text_PulseFound:
-	.string "The pulse bounces back!\n"
-	.string "Hidden items around here: {STR_VAR_1}\p"
-	.string "The nearest is about {STR_VAR_3} steps\n"
-	.string "away, to the {STR_VAR_2}.$"
+	.string "O pulso volta! Itens escondidos por\n"
+	.string "aqui: {STR_VAR_1}\p"
+	.string "O mais próximo está a uns {STR_VAR_3}\n"
+	.string "passos, na direção {STR_VAR_2}.$"
 Saga_Text_PulseNothing:
-	.string "The pulse fades away.\n"
-	.string "Nothing is hidden here.$"
+	.string "O pulso se perde. Não há nada escondido\n"
+	.string "aqui.$"
 Saga_Text_BarrierUp:
-	.string "MEWTWO raised a psychic barrier!\n"
-	.string "No wild POKéMON will come near.$"
+	.string "MEWTWO ergueu uma barreira psíquica!\n"
+	.string "Nenhum POKéMON selvagem vai chegar\l"
+	.string "perto.$"
 Saga_Text_BarrierDown:
-	.string "MEWTWO lowered the barrier.$"
+	.string "MEWTWO baixou a barreira.$"
 Saga_Text_TrailFound:
-	.string "Thunder rolls far away…\n"
-	.string "{STR_VAR_1} is near {STR_VAR_2}!$"
+	.string "Um trovão ecoa ao longe… {STR_VAR_1}\n"
+	.string "está perto de {STR_VAR_2}!$"
 Saga_Text_TrailNothing:
-	.string "RAIKOU listens to the clouds, but\n"
-	.string "nobody is running tonight.$"
+	.string "RAIKOU escuta as nuvens, mas ninguém\n"
+	.string "corre esta noite.$"
 Saga_Text_Roar:
-	.string "The roar wakes everything around!\n"
-	.string "Strong wild POKéMON are drawn in!$"
+	.string "O rugido acorda tudo ao redor! POKéMON\n"
+	.string "selvagens fortes se aproximam!$"
 Saga_Text_BreathOfTime:
-	.string "A day goes by for every berry you\n"
-	.string "planted, all in one breath.$"
+	.string "Um dia passa para cada berry que você\n"
+	.string "plantou, tudo num só fôlego.$"
 Saga_Text_Resting:
-	.string "It already used its power today.\n"
-	.string "Let it rest until tomorrow.$"
+	.string "Ele já usou o poder hoje. Deixe-o\n"
+	.string "descansar até amanhã.$"
 Saga_Text_NotHere:
-	.string "There is no open sky here.$"
+	.string "Não há céu aberto aqui.$"
 Saga_Text_Deluge:
-	.string "The clouds obey KYOGRE!$"
+	.string "As nuvens obedecem a KYOGRE!$"
 Saga_Text_ScorchedLand:
-	.string "The sunlight obeys GROUDON!$"
+	.string "O sol obedece a GROUDON!$"
 Saga_Text_ClearSkies:
-	.string "RAYQUAZA tears the clouds apart!$"
+	.string "RAYQUAZA rasga as nuvens!$"
 Saga_Text_Anomaly:
-	.string "The grass around you flickers.\n"
-	.string "Something rare has changed places…$"
+	.string "A grama ao redor tremula. Algo raro\n"
+	.string "trocou de lugar…$"
 Saga_Text_WishAsk:
-	.string "JIRACHI opens its third eye.\n"
-	.string "What do you wish for?$"
+	.string "JIRACHI abre o terceiro olho. O que\n"
+	.string "você deseja?$"
 Saga_Text_WishHealth:
-	.string "Health$"
+	.string "Saúde$"
 Saga_Text_WishFortune:
-	.string "Fortune$"
+	.string "Fortuna$"
 Saga_Text_WishGift:
-	.string "A gift$"
+	.string "Um presente$"
 Saga_Text_WishHealthDone:
-	.string "Your team feels better than ever!$"
+	.string "Sua equipe nunca se sentiu tão bem!$"
 Saga_Text_WishFortuneDone:
-	.string "¥{STR_VAR_1} fell from the sky!$"
+	.string "¥{STR_VAR_1} caíram do céu!$"
 Saga_Text_Past1:
-	.string "CELEBI touches the burnt wall.\n"
-	.string "The soot begins to fall upward…$"
+	.string "CELEBI toca a parede queimada. A\n"
+	.string "fuligem começa a cair para cima…$"
 Saga_Text_Past2:
-	.string "The mansion is whole. It smells of\n"
-	.string "varnish and coffee.\p"
-	.string "MAN: Oh! A visitor? Forgive the mess.\n"
-	.string "I am FUJI. We came back from GUYANA\l"
-	.string "with… well, with a friend.\p"
-	.string "He holds a single eyelash inside a\n"
-	.string "glass tube, as if it were alive.$"
+	.string "A mansão está inteira. Cheira a verniz e\n"
+	.string "café.\p"
+	.string "HOMEM: Ah! Uma visita? Perdoe a\n"
+	.string "bagunça. Eu sou FUJI. Voltamos da\l"
+	.string "GUIANA com… bem, com um amigo.\p"
+	.string "Ele segura um único cílio num tubo de\n"
+	.string "vidro, como se estivesse vivo.$"
 Saga_Text_PastQuestion:
-	.string "FUJI: Tell me honestly. If you could\n"
-	.string "make life from this… would you?$"
+	.string "FUJI: Diga com sinceridade. Se você\n"
+	.string "pudesse criar vida a partir disto…\l"
+	.string "criaria?$"
 Saga_Text_PastTell:
-	.string "Tell him the future$"
+	.string "Contar o futuro$"
 Saga_Text_PastSilent:
-	.string "Stay silent$"
+	.string "Ficar em silêncio$"
 Saga_Text_PastTold:
-	.string "You tell him about the fire, and of\n"
-	.string "the one who woke up alone.\p"
-	.string "FUJI: …Then, if I am too weak to\n"
-	.string "stop, let me at least be sorry.\p"
-	.string "One day I will take care of every\n"
-	.string "POKéMON nobody wants.$"
+	.string "Você conta do incêndio, e daquele que\n"
+	.string "acordou sozinho.\p"
+	.string "FUJI: …Então, se sou fraco demais para\n"
+	.string "parar, que ao menos eu me arrependa.\p"
+	.string "Um dia vou cuidar de todos os POKéMON\n"
+	.string "que ninguém quer.$"
 Saga_Text_PastKept:
-	.string "FUJI studies your face.\p"
-	.string "FUJI: I see. So it does happen, and\n"
-	.string "you came all this way not to say it.$"
+	.string "FUJI estuda o seu rosto.\p"
+	.string "FUJI: Entendo. Então acontece mesmo, e\n"
+	.string "você veio até aqui para não me dizer.$"
 Saga_Text_PastReturn:
-	.string "Soot. Silence. Broken glass.\p"
-	.string "Something is in your hand: a tube\n"
-	.string "with a label in FUJI's writing.\l"
-	.string "“For whoever forgives me.”$"
+	.string "Fuligem. Silêncio. Vidro quebrado.\p"
+	.string "Há algo na sua mão: um tubo com a letra\n"
+	.string "de FUJI na etiqueta. “Para quem me\l"
+	.string "perdoar.”$"
 
 	.align 2

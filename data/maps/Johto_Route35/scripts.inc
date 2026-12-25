@@ -6,8 +6,8 @@ Johto_Route35_EventScript_Sign1::
 	end
 
 Johto_Route35_EventScript_Sign1_Text::
-	.string "ILEX FOREST\n"
-	.string "The trees here are older than JOHTO.$"
+	.string "ILEX FOREST As árvores daqui são mais\n"
+	.string "velhas que JOHTO.$"
 
 Johto_Route35_EventScript_Route35_1::
 	trainerbattle_single TRAINER_JOHTO_ROUTE35_1, Johto_Route35_EventScript_Route35_1_Intro, Johto_Route35_EventScript_Route35_1_Lose
@@ -15,13 +15,13 @@ Johto_Route35_EventScript_Route35_1::
 	end
 
 Johto_Route35_EventScript_Route35_1_Intro::
-	.string "The shrine? I never found it twice.$"
+	.string "O santuário? Nunca o achei duas vezes.$"
 
 Johto_Route35_EventScript_Route35_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route35_EventScript_Route35_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route35_EventScript_Route35_2::
 	trainerbattle_single TRAINER_JOHTO_ROUTE35_2, Johto_Route35_EventScript_Route35_2_Intro, Johto_Route35_EventScript_Route35_2_Lose
@@ -29,13 +29,13 @@ Johto_Route35_EventScript_Route35_2::
 	end
 
 Johto_Route35_EventScript_Route35_2_Intro::
-	.string "Shh! They're listening!$"
+	.string "Psiu! Eles estão ouvindo!$"
 
 Johto_Route35_EventScript_Route35_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route35_EventScript_Route35_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route35_EventScript_Route35_3::
 	trainerbattle_single TRAINER_JOHTO_ROUTE35_3, Johto_Route35_EventScript_Route35_3_Intro, Johto_Route35_EventScript_Route35_3_Lose
@@ -43,14 +43,14 @@ Johto_Route35_EventScript_Route35_3::
 	end
 
 Johto_Route35_EventScript_Route35_3_Intro::
-	.string "The forest is off limits while the\n"
-	.string "tower learns to sing!$"
+	.string "A floresta está fechada enquanto a\n"
+	.string "torre aprende a cantar!$"
 
 Johto_Route35_EventScript_Route35_3_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route35_EventScript_Route35_3_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route35_EventScript_Item::
 	finditem ITEM_LEAF_STONE
@@ -91,8 +91,8 @@ Johto_Route35_EventScript_Celebi_Asleep::
 	end
 
 Johto_Route35_EventScript_Celebi_Text::
-	.string "It looks through you, listening to\n"
-	.string "something far away.\p"
-	.string "Perhaps with 8 JOHTO BADGES it\n"
-	.string "would notice you.$"
+	.string "Ele olha através de você, ouvindo algo\n"
+	.string "muito distante.\p"
+	.string "Talvez com 8 INSÍGNIAS DE JOHTO ele\n"
+	.string "note você.$"
 

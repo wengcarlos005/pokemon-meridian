@@ -6,8 +6,7 @@ Johto_Route37_EventScript_Sign1::
 	end
 
 Johto_Route37_EventScript_Sign1_Text::
-	.string "ROUTE 37\n"
-	.string "ECRUTEAK CITY to the north$"
+	.string "ROTA 37 ECRUTEAK CITY ao norte$"
 
 Johto_Route37_EventScript_Route37_1::
 	trainerbattle_single TRAINER_JOHTO_ROUTE37_1, Johto_Route37_EventScript_Route37_1_Intro, Johto_Route37_EventScript_Route37_1_Lose
@@ -15,13 +14,13 @@ Johto_Route37_EventScript_Route37_1::
 	end
 
 Johto_Route37_EventScript_Route37_1_Intro::
-	.string "I foresaw your defeat!$"
+	.string "Eu previ a sua derrota!$"
 
 Johto_Route37_EventScript_Route37_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route37_EventScript_Route37_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route37_EventScript_Route37_2::
 	trainerbattle_single TRAINER_JOHTO_ROUTE37_2, Johto_Route37_EventScript_Route37_2_Intro, Johto_Route37_EventScript_Route37_2_Lose
@@ -29,13 +28,13 @@ Johto_Route37_EventScript_Route37_2::
 	end
 
 Johto_Route37_EventScript_Route37_2_Intro::
-	.string "The fire never forgets!$"
+	.string "O fogo nunca esquece!$"
 
 Johto_Route37_EventScript_Route37_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route37_EventScript_Route37_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route37_EventScript_Item::
 	finditem ITEM_MOON_STONE

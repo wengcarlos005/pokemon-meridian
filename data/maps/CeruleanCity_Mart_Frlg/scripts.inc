@@ -35,16 +35,16 @@ CeruleanCity_Mart_Items::
 	end
 
 CeruleanCity_Mart_Text_RepelWorksOnWeakMons::
-	.string "REPEL not only keeps bugs away,\n"
-	.string "it also works on weak POKéMON.\p"
-	.string "Put your strongest POKéMON at the\n"
-	.string "left of the POKéMON LIST.\p"
-	.string "If your first POKéMON is strong,\n"
-	.string "REPEL's effect is boosted.$"
+	.string "REPEL não espanta só insetos: funciona\n"
+	.string "com POKéMON fracos também.\p"
+	.string "Coloque o seu POKéMON mais forte à\n"
+	.string "esquerda na LISTA.\p"
+	.string "Quanto mais forte o primeiro, melhor o\n"
+	.string "efeito do REPEL.$"
 
 CeruleanCity_Mart_Text_DoYouKnowAboutRareCandy::
-	.string "Do you know about RARE CANDY?\n"
-	.string "They don't sell it in shops.\p"
-	.string "I think it makes POKéMON grow\n"
-	.string "very quickly all of a sudden.$"
+	.string "Conhece o RARE CANDY? Ele não é\n"
+	.string "vendido em lojas.\p"
+	.string "Acho que faz o POKéMON crescer de uma\n"
+	.string "hora para outra.$"
 

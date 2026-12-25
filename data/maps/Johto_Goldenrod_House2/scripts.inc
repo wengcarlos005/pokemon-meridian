@@ -6,6 +6,6 @@ Johto_Goldenrod_House2_EventScript_Resident::
 	end
 
 Johto_Goldenrod_House2_EventScript_Resident_Text::
-	.string "WHITNEY's MILTANK rolled over my\n"
-	.string "lemonade stand. Twice.$"
+	.string "O MILTANK da WHITNEY rolou por cima da\n"
+	.string "minha barraca de limonada. Duas vezes.$"
 

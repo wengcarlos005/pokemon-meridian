@@ -6,8 +6,7 @@ Johto_Route44_EventScript_Sign1::
 	end
 
 Johto_Route44_EventScript_Sign1_Text::
-	.string "ICE PATH\n"
-	.string "Watch your step.$"
+	.string "ICE PATH Cuidado onde pisa.$"
 
 Johto_Route44_EventScript_Route44_1::
 	trainerbattle_single TRAINER_JOHTO_ROUTE44_1, Johto_Route44_EventScript_Route44_1_Intro, Johto_Route44_EventScript_Route44_1_Lose
@@ -15,13 +14,13 @@ Johto_Route44_EventScript_Route44_1::
 	end
 
 Johto_Route44_EventScript_Route44_1_Intro::
-	.string "I froze waiting for you!$"
+	.string "Congelei esperando você!$"
 
 Johto_Route44_EventScript_Route44_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route44_EventScript_Route44_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route44_EventScript_Route44_2::
 	trainerbattle_single TRAINER_JOHTO_ROUTE44_2, Johto_Route44_EventScript_Route44_2_Intro, Johto_Route44_EventScript_Route44_2_Lose
@@ -29,13 +28,13 @@ Johto_Route44_EventScript_Route44_2::
 	end
 
 Johto_Route44_EventScript_Route44_2_Intro::
-	.string "Cold hands, cold tactics!$"
+	.string "Mãos frias, táticas frias!$"
 
 Johto_Route44_EventScript_Route44_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route44_EventScript_Route44_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route44_EventScript_Route44_3::
 	trainerbattle_single TRAINER_JOHTO_ROUTE44_3, Johto_Route44_EventScript_Route44_3_Intro, Johto_Route44_EventScript_Route44_3_Lose
@@ -43,13 +42,13 @@ Johto_Route44_EventScript_Route44_3::
 	end
 
 Johto_Route44_EventScript_Route44_3_Intro::
-	.string "The boss will hear our signal!$"
+	.string "O chefe vai ouvir o nosso sinal!$"
 
 Johto_Route44_EventScript_Route44_3_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route44_EventScript_Route44_3_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route44_EventScript_Item::
 	finditem ITEM_ICE_STONE
@@ -90,8 +89,8 @@ Johto_Route44_EventScript_Entei_Asleep::
 	end
 
 Johto_Route44_EventScript_Entei_Text::
-	.string "It looks through you, listening to\n"
-	.string "something far away.\p"
-	.string "Perhaps with 4 JOHTO BADGES it\n"
-	.string "would notice you.$"
+	.string "Ele olha através de você, ouvindo algo\n"
+	.string "muito distante.\p"
+	.string "Talvez com 4 INSÍGNIAS DE JOHTO ele\n"
+	.string "note você.$"
 

@@ -132,62 +132,90 @@ Saga_EventScript_StartEpisode::
 	end
 
 Saga_Text_Linden1:
-	.string "WOMAN: Wait! Don't step on the line!\p"
-	.string "…Oh. You can't see it. Nobody can.\n"
-	.string "But it moved when you walked in!\p"
-	.string "I'm PROF. LINDEN. I study MERIDIANS:\n"
-	.string "the threads that tie the regions.\p"
-	.string "Each one hangs from a legendary\n"
-	.string "POKéMON. And they're coming loose.\p"
-	.string "This needle has never pointed at a\n"
-	.string "person before. Please, take it.$"
+	.string "MULHER: Espere! Não pise na linha!\p"
+	.string "…Ah. Você não vê. Ninguém vê. Mas ela se\n"
+	.string "mexeu quando você entrou!\p"
+	.string "Sou PROF. LINDEN. Estudo os\n"
+	.string "MERIDIANOS: os fios que unem as\l"
+	.string "regiões.\p"
+	.string "Cada um está preso a um POKéMON\n"
+	.string "lendário. E eles estão se soltando.\p"
+	.string "Esta agulha nunca apontou para uma\n"
+	.string "pessoa antes. Por favor, fique com ela.$"
 Saga_Text_Linden2:
-	.string "LINDEN: Befriend a legend and the\n"
-	.string "COMPASS will tell you what changes.\p"
-	.string "Oh, and this. Your team will need to\n"
-	.string "grow together.$"
+	.string "LINDEN: Faça amizade com uma lenda e a\n"
+	.string "BÚSSOLA dirá o que muda.\p"
+	.string "Ah, e isto. A sua equipe vai precisar\n"
+	.string "crescer junta.$"
 Saga_Text_Linden3:
-	.string "LINDEN: People in gray coats went\n"
-	.string "into MT. MOON, carrying a map.\p"
-	.string "They call themselves CARTOGRAPHERS.\n"
-	.string "Be careful on the other side.$"
+	.string "LINDEN: Pessoas de casaco cinza\n"
+	.string "entraram no MT. MOON com um mapa.\p"
+	.string "Elas se chamam CARTÓGRAFOS. Tenha\n"
+	.string "cuidado do outro lado.$"
 Saga_Text_VesperMoon1:
-	.string "???: That needle… So LINDEN finally\n"
-	.string "found somebody to carry it.\p"
-	.string "I'm VESPER. I draw maps of places\n"
-	.string "that are going to disappear.\p"
-	.string "I won't take it from you. I just want\n"
-	.string "to see if you deserve it.$"
+	.string "???: Essa agulha… Então LINDEN enfim\n"
+	.string "achou alguém para carregá-la.\p"
+	.string "Eu sou VESPER. Desenho mapas de\n"
+	.string "lugares que vão desaparecer.\p"
+	.string "Não vou tomá-la de você. Só quero ver\n"
+	.string "se você a merece.$"
 Saga_Text_VesperMoonLose:
-	.string "VESPER: Hm. It wasn't pointing at you\n"
-	.string "by mistake.$"
+	.string "VESPER: Hum. Ela não apontava para você\n"
+	.string "por engano.$"
 Saga_Text_VesperMoon2:
-	.string "VESPER: Legends hold the world up,\n"
-	.string "she told you. Did she tell you what\l"
-	.string "happens when one lets go?\p"
-	.string "Ask her about the town of HOLLOW.\n"
-	.string "It isn't on any map. I checked.$"
+	.string "VESPER: As lendas sustentam o mundo,\n"
+	.string "ela disse. Ela contou o que acontece\l"
+	.string "quando uma delas solta?\p"
+	.string "Pergunte sobre a cidade de HOLLOW. Não\n"
+	.string "está em nenhum mapa. Eu verifiquei.$"
 Saga_Text_VesperHarbor1:
-	.string "LINDEN: VESPER, stop! That is only\n"
-	.string "a kid with a compass!$"
+	.string "LINDEN: VESPER, pare! É só uma criança\n"
+	.string "com uma bússola!$"
 Saga_Text_VesperHarborLose:
-	.string "VESPER: …You fight like someone who\n"
-	.string "still expects to win.$"
+	.string "VESPER: …Você luta como quem ainda\n"
+	.string "espera vencer.$"
 Saga_Text_VesperHarbor2:
-	.string "VESPER: We will cut the lines before\n"
-	.string "they snap, one region at a time.\p"
-	.string "Nobody else will fall with them. If\n"
-	.string "you have a better idea, hurry up.$"
+	.string "VESPER: Vamos cortar as linhas antes\n"
+	.string "que arrebentem, uma região por vez.\p"
+	.string "Ninguém mais vai cair com elas. Se tiver\n"
+	.string "uma ideia melhor, ande logo.$"
 Saga_Text_LindenHarbor:
-	.string "LINDEN: She was my best student.\n"
-	.string "HOLLOW was her home.\p"
-	.string "I built a ship to follow the lines.\n"
-	.string "Come aboard the S.S. MERIDIAN!$"
+	.string "LINDEN: Ela foi a minha melhor aluna.\n"
+	.string "HOLLOW era o lar dela.\p"
+	.string "Construí um navio para seguir as linhas.\n"
+	.string "Suba a bordo do S.S. MERIDIAN!$"
 Saga_Text_LindenWarns:
-	.string "LINDEN: That's VESPER over there…\n"
-	.string "Please, talk to her.$"
+	.string "LINDEN: Aquela ali é VESPER… Por favor,\n"
+	.string "fale com ela.$"
+Saga_EventScript_CatchReward::
+	lockall
+	playfanfare MUS_LEVEL_UP
+	message Saga_Text_CatchReward
+	waitmessage
+	waitfanfare
+	goto Saga_EventScript_GiveReward
+
+Saga_EventScript_BattleReward::
+	lockall
+	playfanfare MUS_LEVEL_UP
+	message Saga_Text_BattleReward
+	waitmessage
+	waitfanfare
+Saga_EventScript_GiveReward::
+	waitbuttonpress
+	giveitem VAR_0x8004, VAR_0x8005
+	closemessage
+	releaseall
+	end
+
+Saga_Text_CatchReward:
+	.string "MARCO DA JORNADA!\n"
+	.string "Espécies capturadas: {STR_VAR_1}!$"
+Saga_Text_BattleReward:
+	.string "MARCO DA JORNADA!\n"
+	.string "Batalhas de TREINADOR: {STR_VAR_1}!$"
 Saga_Text_Board:
-	.string "The S.S. MERIDIAN is at anchor.\n"
-	.string "Want to come aboard?$"
+	.string "O S.S. MERIDIAN está ancorado. Quer\n"
+	.string "subir a bordo?$"
 
 	.align 2

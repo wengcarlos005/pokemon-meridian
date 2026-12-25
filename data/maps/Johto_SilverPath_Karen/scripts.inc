@@ -16,13 +16,13 @@ Johto_SilverPath_Karen_EventScript_KAREN::
 	end
 
 Johto_SilverPath_Karen_EventScript_KAREN_Intro::
-	.string "Strong POKéMON. Weak POKéMON. That\n"
-	.string "is only the selfish perception of\p"
-	.string "people. Win with your favorites!$"
+	.string "POKéMON fortes. POKéMON fracos. Isso é\n"
+	.string "só egoísmo das pessoas.\p"
+	.string "Vença com os seus favoritos!$"
 
 Johto_SilverPath_Karen_EventScript_KAREN_Lose::
-	.string "You understand what's important.$"
+	.string "Você entende o que importa.$"
 
 Johto_SilverPath_Karen_EventScript_KAREN_After::
-	.string "Go on. The CHAMPION is waiting.$"
+	.string "Vá. O CAMPEÃO está esperando.$"
 

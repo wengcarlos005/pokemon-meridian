@@ -36,8 +36,8 @@ Johto_Ecruteak_Tin_EventScript_Ho_Oh_Asleep::
 	end
 
 Johto_Ecruteak_Tin_EventScript_Ho_Oh_Text::
-	.string "It looks through you, listening to\n"
-	.string "something far away.\p"
-	.string "Perhaps with 8 JOHTO BADGES it\n"
-	.string "would notice you.$"
+	.string "Ele olha através de você, ouvindo algo\n"
+	.string "muito distante.\p"
+	.string "Talvez com 8 INSÍGNIAS DE JOHTO ele\n"
+	.string "note você.$"
 

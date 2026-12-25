@@ -7,13 +7,13 @@ Johto_Goldenrod_Radio_EventScript_Goldenrod_Radio_1::
 	end
 
 Johto_Goldenrod_Radio_EventScript_Goldenrod_Radio_1_Intro::
-	.string "Stay out! We're on the air!$"
+	.string "Fique fora! Estamos no ar!$"
 
 Johto_Goldenrod_Radio_EventScript_Goldenrod_Radio_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Goldenrod_Radio_EventScript_Goldenrod_Radio_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Goldenrod_Radio_EventScript_Goldenrod_Radio_2::
 	trainerbattle_single TRAINER_JOHTO_GOLDENROD_RADIO_2, Johto_Goldenrod_Radio_EventScript_Goldenrod_Radio_2_Intro, Johto_Goldenrod_Radio_EventScript_Goldenrod_Radio_2_Lose
@@ -21,13 +21,13 @@ Johto_Goldenrod_Radio_EventScript_Goldenrod_Radio_2::
 	end
 
 Johto_Goldenrod_Radio_EventScript_Goldenrod_Radio_2_Intro::
-	.string "The song calls the sleeping ones!$"
+	.string "A música chama os que dormem!$"
 
 Johto_Goldenrod_Radio_EventScript_Goldenrod_Radio_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Goldenrod_Radio_EventScript_Goldenrod_Radio_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Goldenrod_Radio_EventScript_Archer::
 	lock
@@ -47,16 +47,16 @@ Johto_Goldenrod_Radio_EventScript_Archer::
 	end
 
 Johto_Goldenrod_Radio_EventScript_Archer_Intro::
-	.string "GIOVANNI left us. So we built a\n"
-	.string "voice he cannot ignore.\p"
-	.string "Three years ago KANTO shook. We\n"
-	.string "recorded it. Now JOHTO sings along!$"
+	.string "GIOVANNI nos deixou. Então criamos uma\n"
+	.string "voz que ele não pode ignorar.\p"
+	.string "Há três anos, KANTO tremeu. Nós\n"
+	.string "gravamos. Agora JOHTO canta junto!$"
 
 Johto_Goldenrod_Radio_EventScript_Archer_Lose::
-	.string "The transmitter… it's calling them\n"
-	.string "all, not just him…$"
+	.string "O transmissor… está chamando todos\n"
+	.string "eles, não só o chefe…$"
 
 Johto_Goldenrod_Radio_EventScript_Archer_After::
-	.string "ARCHER: You felt it too, didn't you?\n"
-	.string "They heard. They are awake now.$"
+	.string "ARCHER: Você também sentiu, não foi?\n"
+	.string "Eles ouviram. Agora estão acordados.$"
 

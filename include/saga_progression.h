@@ -21,4 +21,10 @@ u32 ScaleWildLevel(u32 dataLevel);
 u32 GetPartyReferenceLevel(void);
 u32 CountBadgesInRegion(enum Region region);
 
+u32 GetSagaMapWeather(void);
+const u8 *SagaProgression_TryReward(void);
+
+extern const u8 Saga_EventScript_CatchReward[];
+extern const u8 Saga_EventScript_BattleReward[];
+
 #endif // GUARD_SAGA_PROGRESSION_H

@@ -18,14 +18,15 @@ Johto_SilverPath_Will_EventScript_WILL::
 	end
 
 Johto_SilverPath_Will_EventScript_WILL_Intro::
-	.string "I am WILL. I trained around the\n"
-	.string "world, making psychic POKéMON\p"
-	.string "stronger. I cannot lose now!$"
+	.string "Eu sou WILL. Treinei pelo mundo todo\n"
+	.string "para fortalecer meus POKéMON\l"
+	.string "psíquicos.\p"
+	.string "Não posso perder agora!$"
 
 Johto_SilverPath_Will_EventScript_WILL_Lose::
-	.string "I… I can't believe it…$"
+	.string "Eu… Eu não acredito…$"
 
 Johto_SilverPath_Will_EventScript_WILL_After::
-	.string "Even though I lost, my path stays.\n"
-	.string "Walk on.$"
+	.string "Mesmo derrotado, meu caminho continua.\n"
+	.string "Siga em frente.$"
 

@@ -10,21 +10,45 @@
 
 static void FakeRtc_CalcTimeDifference(struct Time *result, struct SiiRtcInfo *t1, struct Time *t2);
 
+#if OW_USE_FAKE_RTC
+#define CLOCK (gSaveBlock3Ptr->episode.clock)
+
+STATIC_ASSERT(offsetof(struct SiiRtcInfo, alarmMinute) + 1 == sizeof(CLOCK), JourneyClockFits);
+
+// Aligned copy of the bytes in the save
+static EWRAM_DATA struct SiiRtcInfo sClock = {0};
+
+static void StoreClock(void)
+{
+    memcpy(CLOCK, &sClock, sizeof(CLOCK));
+}
+#endif
+
 void FakeRtc_Reset(void)
 {
 #if OW_USE_FAKE_RTC
-    memset(&gSaveBlock3Ptr->fakeRTC, 0, sizeof(gSaveBlock3Ptr->fakeRTC));
-    gSaveBlock3Ptr->fakeRTC.year = 0; // offset by gGen3Epoch.year
-    gSaveBlock3Ptr->fakeRTC.month = gGen3Epoch.month;
-    gSaveBlock3Ptr->fakeRTC.day = gGen3Epoch.day;
-    gSaveBlock3Ptr->fakeRTC.dayOfWeek = gGen3Epoch.dayOfWeek;
+    memset(&sClock, 0, sizeof(sClock));
+    sClock.year = 0; // offset by gGen3Epoch.year
+    sClock.month = gGen3Epoch.month;
+    sClock.day = gGen3Epoch.day;
+    sClock.dayOfWeek = gGen3Epoch.dayOfWeek;
+    StoreClock();
 #endif
 }
 
 struct SiiRtcInfo *FakeRtc_GetCurrentTime(void)
 {
 #if OW_USE_FAKE_RTC
-    return &gSaveBlock3Ptr->fakeRTC;
+    // The first save made with a journey clock starts at ten in the morning of its last known day.
+    if (CLOCK[offsetof(struct SiiRtcInfo, month)] == 0)
+    {
+        s32 days = gSaveBlock2Ptr->lastBerryTreeUpdate.days;
+
+        FakeRtc_Reset();
+        RtcCalcLocalTimeOffset((days >= 0 && days < 10000) ? days : 0, 10, 0, 0);
+    }
+    memcpy(&sClock, CLOCK, sizeof(CLOCK));
+    return &sClock;
 #else
     return NULL;
 #endif
@@ -62,6 +86,9 @@ void FakeRtc_AdvanceTimeBy(u32 days, u32 hours, u32 minutes, u32 seconds)
     DateTime_AddHours(&dateTime, hours);
     DateTime_AddDays(&dateTime, days);
     ConvertDateTimeToRtc(rtc, &dateTime);
+#if OW_USE_FAKE_RTC
+    StoreClock();
+#endif
 }
 
 void FakeRtc_ForwardTimeTo(u32 hour, u32 minute, u32 second)

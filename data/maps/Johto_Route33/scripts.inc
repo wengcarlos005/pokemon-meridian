@@ -6,8 +6,7 @@ Johto_Route33_EventScript_Sign1::
 	end
 
 Johto_Route33_EventScript_Sign1_Text::
-	.string "ROUTE 33\n"
-	.string "AZALEA TOWN to the south$"
+	.string "ROTA 33 AZALEA TOWN ao sul$"
 
 Johto_Route33_EventScript_Route33_1::
 	trainerbattle_single TRAINER_JOHTO_ROUTE33_1, Johto_Route33_EventScript_Route33_1_Intro, Johto_Route33_EventScript_Route33_1_Lose
@@ -15,13 +14,13 @@ Johto_Route33_EventScript_Route33_1::
 	end
 
 Johto_Route33_EventScript_Route33_1_Intro::
-	.string "Rain or rockfall, I stand!$"
+	.string "Com chuva ou avalanche, fico de pé!$"
 
 Johto_Route33_EventScript_Route33_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route33_EventScript_Route33_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route33_EventScript_Route33_2::
 	trainerbattle_single TRAINER_JOHTO_ROUTE33_2, Johto_Route33_EventScript_Route33_2_Intro, Johto_Route33_EventScript_Route33_2_Lose
@@ -29,13 +28,13 @@ Johto_Route33_EventScript_Route33_2::
 	end
 
 Johto_Route33_EventScript_Route33_2_Intro::
-	.string "I'm lost, so let's battle!$"
+	.string "Eu me perdi, então vamos batalhar!$"
 
 Johto_Route33_EventScript_Route33_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route33_EventScript_Route33_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route33_EventScript_Route33_3::
 	trainerbattle_single TRAINER_JOHTO_ROUTE33_3, Johto_Route33_EventScript_Route33_3_Intro, Johto_Route33_EventScript_Route33_3_Lose
@@ -43,13 +42,13 @@ Johto_Route33_EventScript_Route33_3::
 	end
 
 Johto_Route33_EventScript_Route33_3_Intro::
-	.string "The fish bite when the rock hums!$"
+	.string "O peixe morde quando a pedra zumbe!$"
 
 Johto_Route33_EventScript_Route33_3_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route33_EventScript_Route33_3_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route33_EventScript_Item::
 	finditem ITEM_REVIVE

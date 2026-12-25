@@ -6,35 +6,35 @@ Johto_Azalea_EventScript_Sign1::
 	end
 
 Johto_Azalea_EventScript_Sign1_Text::
-	.string "AZALEA TOWN\n"
-	.string "POKéMON and people in happy harmony.$"
+	.string "AZALEA TOWN POKéMON e pessoas em feliz\n"
+	.string "harmonia.$"
 
 Johto_Azalea_EventScript_Sign2::
 	msgbox Johto_Azalea_EventScript_Sign2_Text, MSGBOX_SIGN
 	end
 
 Johto_Azalea_EventScript_Sign2_Text::
-	.string "AZALEA TOWN GYM\n"
-	.string "LEADER: BUGSY\p"
-	.string "The walking bug POKéMON\n"
-	.string "encyclopedia!$"
+	.string "GINÁSIO DE AZALEA TOWN LÍDER: BUGSY\p"
+	.string "A enciclopédia ambulante dos POKéMON\n"
+	.string "inseto!$"
 
 Johto_Azalea_EventScript_GateW::
 	msgbox Johto_Azalea_EventScript_GateW_Text, MSGBOX_NPC
 	end
 
 Johto_Azalea_EventScript_GateW_Text::
-	.string "Sorry! The road ahead shook apart last\n"
-	.string "night. The crew only lets strong\p"
-	.string "TRAINERS through: 2 JOHTO BADGES.$"
+	.string "Desculpe! A estrada se partiu com o\n"
+	.string "tremor de ontem.\p"
+	.string "Só passam TREINADORES fortes: 2\n"
+	.string "INSÍGNIAS DE JOHTO.$"
 
 Johto_Azalea_EventScript_Npc1::
 	msgbox Johto_Azalea_EventScript_Npc1_Text, MSGBOX_NPC
 	end
 
 Johto_Azalea_EventScript_Npc1_Text::
-	.string "The SLOWPOKE all looked up at once.\n"
-	.string "They never do anything at once!$"
+	.string "Os SLOWPOKE olharam para cima todos\n"
+	.string "juntos. Eles nunca fazem nada juntos!$"
 
 Johto_Azalea_EventScript_Npc2::
 	msgbox Johto_Azalea_EventScript_Npc2_Text, MSGBOX_NPC

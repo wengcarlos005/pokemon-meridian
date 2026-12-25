@@ -1,0 +1,298 @@
+# Johto, S.S. Meridian e a história da saga
+= You're the real thing! => Você é para valer!
+= The road ahead is yours. => A estrada à frente é sua.
+= The LEADER is just ahead. First, me! => O LÍDER está logo ali. Primeiro, eu!
+= It looks through you, listening to something far away. / Perhaps with 8 JOHTO BADGES it would notice you. => Ele olha através de você, ouvindo algo muito distante. / Talvez com 8 INSÍGNIAS DE JOHTO ele note você.
+= It looks through you, listening to something far away. / Perhaps with 4 JOHTO BADGES it would notice you. => Ele olha através de você, ouvindo algo muito distante. / Talvez com 4 INSÍGNIAS DE JOHTO ele note você.
+= Sorry! The road ahead shook apart last night. The crew only lets strong / TRAINERS through: 1 JOHTO BADGE. => Desculpe! A estrada se partiu com o tremor de ontem. / Só passam TREINADORES fortes: 1 INSÍGNIA DE JOHTO.
+= Sorry! The road ahead shook apart last night. The crew only lets strong / TRAINERS through: 2 JOHTO BADGES. => Desculpe! A estrada se partiu com o tremor de ontem. / Só passam TREINADORES fortes: 2 INSÍGNIAS DE JOHTO.
+= Sorry! The road ahead shook apart last night. The crew only lets strong / TRAINERS through: 3 JOHTO BADGES. => Desculpe! A estrada se partiu com o tremor de ontem. / Só passam TREINADORES fortes: 3 INSÍGNIAS DE JOHTO.
+= Sorry! The road ahead shook apart last night. The crew only lets strong / TRAINERS through: 4 JOHTO BADGES. => Desculpe! A estrada se partiu com o tremor de ontem. / Só passam TREINADORES fortes: 4 INSÍGNIAS DE JOHTO.
+= Sorry! The road ahead shook apart last night. The crew only lets strong / TRAINERS through: 6 JOHTO BADGES. => Desculpe! A estrada se partiu com o tremor de ontem. / Só passam TREINADORES fortes: 6 INSÍGNIAS DE JOHTO.
+= Sorry! The road ahead shook apart last night. The crew only lets strong / TRAINERS through: 7 JOHTO BADGES. => Desculpe! A estrada se partiu com o tremor de ontem. / Só passam TREINADORES fortes: 7 INSÍGNIAS DE JOHTO.
+= Sorry! The road ahead shook apart last night. The crew only lets strong / TRAINERS through: 8 JOHTO BADGES. => Desculpe! A estrada se partiu com o tremor de ontem. / Só passam TREINADORES fortes: 8 INSÍGNIAS DE JOHTO.
+Johto_Azalea_EventScript_Sign1_Text: AZALEA TOWN POKéMON e pessoas em feliz harmonia.
+Johto_Azalea_EventScript_Sign2_Text: GINÁSIO DE AZALEA TOWN LÍDER: BUGSY / A enciclopédia ambulante dos POKéMON inseto!
+Johto_Azalea_EventScript_Npc1_Text: Os SLOWPOKE olharam para cima todos juntos. Eles nunca fazem nada juntos!
+Johto_Azalea_EventScript_Npc2_Text: SLOWPOKE: … / … / …Yado?
+Johto_Azalea_Gym_EventScript_BUGSY_Intro: Eu sou BUGSY! Ninguém conhece POKéMON inseto como eu. / Minha pesquisa vai fazer de mim a maior autoridade. Venha, seja meus dados!
+Johto_Azalea_Gym_EventScript_BUGSY_Lose: Uau, incrível! Você entende de POKéMON!
+Johto_Azalea_Gym_EventScript_BUGSY_After: Os insetos da ILEX FOREST olham todos para o mesmo lado. Para o oeste. Para a torre.
+Johto_Azalea_Gym_EventScript_BUGSY_Badge: {PLAYER} recebeu a HIVEBADGE de BUGSY!
+Johto_Azalea_House_EventScript_Resident_Text: KURT está no poço, escutando. Ele diz que as pedras guardam melodias.
+Johto_Blackthorn_EventScript_Sign1_Text: GINÁSIO DE BLACKTHORN CITY LÍDER: CLAIR / A abençoada mestra dos POKéMON dragão!
+Johto_Blackthorn_EventScript_Sign2_Text: BLACKTHORN CITY Um refúgio tranquilo na montanha.
+Johto_Blackthorn_EventScript_Npc1_Text: Vença CLAIR e a estrada a leste de NEW BARK se abre. Ela termina na LIGA.
+Johto_Blackthorn_Gym_EventScript_CLAIR_Intro: Eu sou CLAIR, a melhor mestra de dragões do mundo. / Ainda quer me enfrentar? Muito bem. Sem dó!
+Johto_Blackthorn_Gym_EventScript_CLAIR_Lose: Eu perdi? Não acredito. Deve haver algum engano…
+Johto_Blackthorn_Gym_EventScript_CLAIR_After: …Está bem. Você mereceu. Meu primo LANCE espera no fim da SILVER PATH, a leste de NEW BARK.
+Johto_Blackthorn_Gym_EventScript_CLAIR_Badge: {PLAYER} recebeu a RISINGBADGE de CLAIR!
+Johto_Blackthorn_House_EventScript_Resident_Text: CLAIR treina sozinha atrás do GINÁSIO. Antes, LANCE treinava com ela.
+Johto_Cherrygrove_EventScript_Sign1_Text: CHERRYGROVE CITY A cidade das flores lindas e perfumadas.
+Johto_Cherrygrove_EventScript_Npc1_Text: Eu guio os recém-chegados! Ao norte fica VIOLET, onde FALKNER cuida do primeiro GINÁSIO.
+Johto_Cherrygrove_EventScript_Npc2_Text: Um garoto ruivo passou correndo por mim. Nem pediu desculpas.
+Johto_Cherrygrove_EventScript_Silver_Intro: …O que está olhando? / A EQUIPE ROCKET caiu porque gente fraca se escondia no bando. Eu ando só. / Saia da frente.
+Johto_Cherrygrove_EventScript_Silver_Lose: …Hunf. POKéMON inúteis.
+Johto_Cherrygrove_EventScript_Silver_After: SILVER: Eu vou ser o mais forte. Você é só uma pedra no caminho.
+Johto_Cianwood_EventScript_Sign1_Text: GINÁSIO DE CIANWOOD CITY LÍDER: CHUCK / Os punhos dele falam por si!
+Johto_Cianwood_EventScript_Sign2_Text: CIANWOOD CITY Um porto cercado por mares bravios.
+Johto_Cianwood_Gym_EventScript_CHUCK_Intro: HUAHAHAH! Então você chegou até aqui! / Eu esmago rochas antes do café! Treino debaixo de uma cachoeira! / Não tem nada a ver com POKéMON!
+Johto_Cianwood_Gym_EventScript_CHUCK_Lose: Quê? Hã? Eu perdi?
+Johto_Cianwood_Gym_EventScript_CHUCK_After: HUAHAHAH! Eu adorei! Diga a JASMINE que você tem o meu respeito.
+Johto_Cianwood_Gym_EventScript_CHUCK_Badge: {PLAYER} recebeu a STORMBADGE de CHUCK!
+Johto_Ecruteak_EventScript_Sign1_Text: TIN TOWER Um pássaro de sete cores já pousou no telhado.
+Johto_Ecruteak_EventScript_Sign2_Text: GINÁSIO DE ECRUTEAK CITY LÍDER: MORTY / O vidente místico do futuro!
+Johto_Ecruteak_EventScript_Sign3_Text: ECRUTEAK CITY Onde o passado encontra o presente.
+Johto_Ecruteak_EventScript_Npc1_Text: Duas torres, dois pássaros. Uma queimou. Os três que morreram lá ainda correm.
+Johto_Ecruteak_EventScript_Silver_Intro: Você de novo. Essa música na torre… meu pai cantarolava isso. / Esqueça o que eu disse. Batalha!
+Johto_Ecruteak_EventScript_Silver_Lose: Por quê? Eu exigi tanto deles…
+Johto_Ecruteak_EventScript_Silver_After: SILVER: Um homem de capa disse que não amo os meus POKéMON. / O que ele sabe disso?
+Johto_Ecruteak_Gym_EventScript_MORTY_Intro: Que bom que veio. / Aqui veneramos um pássaro arco-íris que espera por um TREINADOR verdadeiro. / Quero ver se ele espera por você.
+Johto_Ecruteak_Gym_EventScript_MORTY_Lose: Ainda não sou bom o bastante…
+Johto_Ecruteak_Gym_EventScript_MORTY_After: Eu vi: você, no telhado da TIN TOWER. Complete as suas INSÍGNIAS. / Siga pela estrada do oeste e depois pelo mar.
+Johto_Ecruteak_Gym_EventScript_MORTY_Badge: {PLAYER} recebeu a FOGBADGE de MORTY!
+Johto_Ecruteak_House_EventScript_Resident_Text: Trovão, fogo, vento norte. Três POKéMON que o pássaro arco-íris reergueu. / Procure na ROTA 38, na ICE PATH e na ROTA 42.
+Johto_Goldenrod_EventScript_Sign1_Text: GOLDENROD CITY A cidade festiva de charme e luxo.
+Johto_Goldenrod_EventScript_Sign2_Text: GINÁSIO DE GOLDENROD CITY LÍDER: WHITNEY / A garota incrivelmente linda!
+Johto_Goldenrod_EventScript_Sign3_Text: TORRE DE RÁDIO DE GOLDENROD
+Johto_Goldenrod_EventScript_Npc1_Text: O rádio toca a mesma música o dia todo. Ela dá arrepios nos meus POKéMON.
+Johto_Goldenrod_EventScript_Npc2_Text: Homens de preto entraram na TORRE DE RÁDIO. Nenhum deles saiu.
+Johto_Goldenrod_EventScript_Npc3_Text: A TORRE DE RÁDIO está, hã, sendo pintada. Vá embora!
+Johto_Goldenrod_Gym_EventScript_WHITNEY_Intro: Oi! Eu sou WHITNEY! Todo mundo gostava de POKéMON, então entrei na onda! / POKéMON são fofos demais! E eu sou boa nisso!
+Johto_Goldenrod_Gym_EventScript_WHITNEY_Lose: Snif… Buáááá! Que maldade!
+Johto_Goldenrod_Gym_EventScript_WHITNEY_After: Eu não estou chorando! …ECRUTEAK fica ao norte. Diga ao MORTY que não estou chorando.
+Johto_Goldenrod_Gym_EventScript_WHITNEY_Badge: {PLAYER} recebeu a PLAINBADGE de WHITNEY!
+Johto_Goldenrod_House_EventScript_Resident_Text: A MIRACLE CYCLE fechou. Agora todos andam a pé. Assim a gente conhece mais pessoas!
+Johto_Goldenrod_House2_EventScript_Resident_Text: O MILTANK da WHITNEY rolou por cima da minha barraca de limonada. Duas vezes.
+Johto_Goldenrod_Radio_EventScript_Goldenrod_Radio_1_Intro: Fique fora! Estamos no ar!
+Johto_Goldenrod_Radio_EventScript_Goldenrod_Radio_2_Intro: A música chama os que dormem!
+Johto_Goldenrod_Radio_EventScript_Archer_Intro: GIOVANNI nos deixou. Então criamos uma voz que ele não pode ignorar. / Há três anos, KANTO tremeu. Nós gravamos. Agora JOHTO canta junto!
+Johto_Goldenrod_Radio_EventScript_Archer_Lose: O transmissor… está chamando todos eles, não só o chefe…
+Johto_Goldenrod_Radio_EventScript_Archer_After: ARCHER: Você também sentiu, não foi? Eles ouviram. Agora estão acordados.
+Johto_Goldenrod_Tower_EventScript_Resident_Text: O MAGNET TRAIN ainda vai voltar a correr. Novas estradas pedem paciência.
+Johto_Mahogany_EventScript_Sign1_Text: GINÁSIO DE MAHOGANY TOWN LÍDER: PRYCE / O mestre da dureza do inverno!
+Johto_Mahogany_EventScript_Sign2_Text: MAHOGANY TOWN Lar dos ninjas.
+Johto_Mahogany_EventScript_Npc1_Text: GYARADOS ficou vermelho no lago. O mesmo sinal do rádio!
+Johto_Mahogany_Gym_EventScript_PRYCE_Intro: Vivo com POKéMON desde antes de você nascer. / Eu, o TREINADOR do inverno, vou mostrar o que é experiência.
+Johto_Mahogany_Gym_EventScript_PRYCE_Lose: Ah, o seu talento me impressiona.
+Johto_Mahogany_Gym_EventScript_PRYCE_After: O lago chorou e eu não fiz nada. Obrigado por correr aonde eu não pude.
+Johto_Mahogany_Gym_EventScript_PRYCE_Badge: {PLAYER} recebeu a GLACIERBADGE de PRYCE!
+Johto_NewBark_EventScript_Sign1_Text: NEW BARK TOWN A cidade onde os ventos começam.
+Johto_NewBark_EventScript_Npc2_Text: O vento do mar tem cheiro de outra terra. Foi você que trouxe?
+Johto_NewBark_EventScript_Npc3_Text: Três anos de silêncio, e então os MERIDIANOS tremeram sob JOHTO também.
+Johto_Olivine_EventScript_Sign1_Text: OLIVINE CITY O porto mais perto de terras distantes.
+Johto_Olivine_EventScript_Sign2_Text: GINÁSIO DE OLIVINE CITY LÍDER: JASMINE / A garota da defesa de aço!
+Johto_Olivine_EventScript_Npc2_Text: JASMINE só recebe quem já passou pelo teste de CHUCK, de CIANWOOD.
+Johto_Olivine_Gym_EventScript_JASMINE_Intro: …Eu sou JASMINE. Uso o tipo aço. Clang! / A luz do nosso farol nunca se apaga. Eu também não.
+Johto_Olivine_Gym_EventScript_JASMINE_Lose: …Você me supera em talento e em gentileza.
+Johto_Olivine_Gym_EventScript_JASMINE_After: Hum… Não sei bem como dizer isto, mas boa sorte. A leste de ECRUTEAK…
+Johto_Olivine_Gym_EventScript_JASMINE_Badge: {PLAYER} recebeu a MINERALBADGE de JASMINE!
+Johto_Olivine_House_EventScript_Resident_Text: Uma forma prateada circula CIANWOOD em noites sem lua. Eu remo mais rápido.
+Johto_Route29_EventScript_Sign1_Text: ROTA 29 CHERRYGROVE CITY - NEW BARK TOWN
+Johto_Route29_EventScript_Route29_1_Intro: Meu RATICATE não é um RATICATE qualquer. É da elite!
+Johto_Route31_EventScript_Sign1_Text: ROTA 31 VIOLET CITY à frente
+Johto_Route31_EventScript_Route31_1_Intro: Peguei todos ao amanhecer!
+Johto_Route31_EventScript_Route31_2_Intro: O chão daqui zumbe à noite!
+Johto_Route33_EventScript_Sign1_Text: ROTA 33 AZALEA TOWN ao sul
+Johto_Route33_EventScript_Route33_1_Intro: Com chuva ou avalanche, fico de pé!
+Johto_Route33_EventScript_Route33_2_Intro: Eu me perdi, então vamos batalhar!
+Johto_Route33_EventScript_Route33_3_Intro: O peixe morde quando a pedra zumbe!
+Johto_Route35_EventScript_Sign1_Text: ILEX FOREST As árvores daqui são mais velhas que JOHTO.
+Johto_Route35_EventScript_Route35_1_Intro: O santuário? Nunca o achei duas vezes.
+Johto_Route35_EventScript_Route35_2_Intro: Psiu! Eles estão ouvindo!
+Johto_Route35_EventScript_Route35_3_Intro: A floresta está fechada enquanto a torre aprende a cantar!
+Johto_Route37_EventScript_Sign1_Text: ROTA 37 ECRUTEAK CITY ao norte
+Johto_Route37_EventScript_Route37_1_Intro: Eu previ a sua derrota!
+Johto_Route37_EventScript_Route37_2_Intro: O fogo nunca esquece!
+Johto_Route38_EventScript_Sign1_Text: ROTA 38 OLIVINE CITY - ECRUTEAK CITY
+Johto_Route38_EventScript_Route38_1_Intro: Eu fico enjoado em terra firme!
+Johto_Route38_EventScript_Route38_2_Intro: Um trovão correu ao meu lado!
+Johto_Route38_EventScript_Route38_3_Intro: Brilhe bastante, meu bem!
+Johto_Route42_EventScript_Sign1_Text: ROTA 42 ECRUTEAK CITY - MAHOGANY TOWN
+Johto_Route42_EventScript_Route42_1_Intro: Esta montanha deu um passo!
+Johto_Route42_EventScript_Route42_2_Intro: Meus aparelhos apontam todos para o leste!
+Johto_Route42_EventScript_Route42_3_Intro: O vento norte anda sobre a água!
+Johto_Route44_EventScript_Sign1_Text: ICE PATH Cuidado onde pisa.
+Johto_Route44_EventScript_Route44_1_Intro: Congelei esperando você!
+Johto_Route44_EventScript_Route44_2_Intro: Mãos frias, táticas frias!
+Johto_Route44_EventScript_Route44_3_Intro: O chefe vai ouvir o nosso sinal!
+Johto_Route45_EventScript_Sign1_Text: ROTA 45 Estrada da montanha para NEW BARK
+Johto_Route45_EventScript_Route45_1_Intro: Uma estrada só, e só descida!
+Johto_Route45_EventScript_Route45_2_Intro: A montanha é a minha mestra!
+Johto_Route45_EventScript_Route45_3_Intro: Só os melhores descem por aqui!
+Johto_SilverPath_EventScript_Sign1_Text: LIGA DE JOHTO Oito insígnias, uma estrada e um só rumo: em frente.
+Johto_SilverPath_EventScript_Silver_Intro: Não vim impedir você. Vim ver se confiar neles funciona. / Meus POKéMON estão prontos. Todos nós.
+Johto_SilverPath_EventScript_Silver_Lose: …Então é assim que se perde sem sentir raiva.
+Johto_SilverPath_EventScript_Silver_After: SILVER: Vá. LANCE está esperando. Eu alcanço você.
+Johto_SilverPath_EventScript_SilverPath_1_Intro: A LIGA acaba com sonhos fracos!
+Johto_SilverPath_EventScript_SilverPath_2_Intro: Mostre as suas oito insígnias!
+Johto_SilverPath_EventScript_SilverPath_3_Intro: Sonhei com um dragão à espera.
+Johto_SilverPath_Bruno_EventScript_BRUNO_Intro: Ainda treino até o limite, porque acredito no nosso potencial. / Hu-hah!
+Johto_SilverPath_Bruno_EventScript_BRUNO_Lose: Por quê? Como pudemos perder?
+Johto_SilverPath_Bruno_EventScript_BRUNO_After: Perdi, então não tenho o direito de falar. Vá enfrentar o seu desafio!
+Johto_SilverPath_Karen_EventScript_KAREN_Intro: POKéMON fortes. POKéMON fracos. Isso é só egoísmo das pessoas. / Vença com os seus favoritos!
+Johto_SilverPath_Karen_EventScript_KAREN_Lose: Você entende o que importa.
+Johto_SilverPath_Karen_EventScript_KAREN_After: Vá. O CAMPEÃO está esperando.
+Johto_SilverPath_Koga_EventScript_KOGA_Intro: Fuahahaha! Nos vemos de novo, criança de KANTO. FUCHSIA foi uma lição. / Esta é a prova!
+Johto_SilverPath_Koga_EventScript_KOGA_Lose: Ah! Você provou o seu valor!
+Johto_SilverPath_Koga_EventScript_KOGA_After: Vá para a próxima sala. Ponha as suas habilidades à prova!
+Johto_SilverPath_Lance_EventScript_LANCE_JOHTO_Intro: Eu estava esperando por você. / KANTO conhece o seu nome. HOENN conhece o seu nome. Eu queria ter certeza. / Como CAMPEÃO de JOHTO, aceito o seu desafio!
+Johto_SilverPath_Lance_EventScript_LANCE_JOHTO_Lose: …Acabou. Que sensação estranha. Não estou com raiva por ter perdido.
+Johto_SilverPath_Lance_EventScript_LANCE_JOHTO_After: Três regiões, e os MERIDIANOS ainda levam mais longe.
+Johto_SilverPath_Will_EventScript_WILL_Intro: Eu sou WILL. Treinei pelo mundo todo para fortalecer meus POKéMON psíquicos. / Não posso perder agora!
+Johto_SilverPath_Will_EventScript_WILL_Lose: Eu… Eu não acredito…
+Johto_SilverPath_Will_EventScript_WILL_After: Mesmo derrotado, meu caminho continua. Siga em frente.
+Johto_Violet_EventScript_Sign1_Text: VIOLET CITY A cidade dos aromas nostálgicos.
+Johto_Violet_EventScript_Sign2_Text: GINÁSIO DE VIOLET CITY LÍDER: FALKNER / O elegante mestre dos POKéMON voadores!
+Johto_Violet_EventScript_Sign3_Text: SPROUT TOWER Fechada para orações: o grande pilar parou de balançar quando os MERIDIANOS se calaram.
+Johto_Violet_EventScript_Npc1_Text: FALKNER só deixa passar quem mostra que sabe ler o vento.
+Johto_Violet_Gym_EventScript_FALKNER_Intro: Eu sou FALKNER, do GINÁSIO de VIOLET CITY! / Dizem que um choque corta as asas de qualquer pássaro. Não admito esse insulto!
+Johto_Violet_Gym_EventScript_FALKNER_Lose: Os pássaros queridos do meu pai… no chão?
+Johto_Violet_Gym_EventScript_FALKNER_After: O vento mudou quando você chegou. A oeste fica a ROTA 33. Vá com elegância.
+Johto_Violet_Gym_EventScript_FALKNER_Badge: {PLAYER} recebeu a ZEPHYRBADGE de FALKNER!
+Johto_Violet_House_EventScript_Resident_Text: O pilar da torre balança para salvá-la dos terremotos. Parou de se mexer na noite em que o rádio mudou.
+Johto_Text_NotYet: Você tem poucas INSÍGNIAS DE JOHTO para me enfrentar. Siga a estrada e volte depois.
+Johto_Text_NeedBadges: WILL: Só um TREINADOR com as oito INSÍGNIAS DE JOHTO pode estar aqui.
+Johto_Text_HallOfFame: LANCE: {PLAYER}, CAMPEÃO de JOHTO! / O seu nome e os seus POKéMON serão lembrados neste salão para sempre.
+Johto_Text_Boat: O S.S. MERIDIAN está ancorado na baía. Quer que eu leve você até lá?
+Johto_Text_ToCianwood: Eu navego até CIANWOOD, do outro lado do mar. Vem a bordo?
+Johto_Text_ToOlivine: Voltamos para OLIVINE antes que a maré vire?
+Johto_Text_Elm: ELM: Ah! É de você que LINDEN escreveu! KANTO, depois HOENN… / Desde que os MERIDIANOS tremeram, os rádios de JOHTO tocam uma música que ninguém compôs. / A EQUIPE ROCKET está por trás disso, tenho certeza. Por favor, leve um parceiro daqui.
+Johto_Text_ElmChoose: ELM: Qual deles vai com você?
+Johto_Text_GotStarter: Ele pulou nos seus braços!
+Johto_Text_ElmAfter: ELM: Vá para o oeste, por CHERRYGROVE, até VIOLET. Oito GINÁSIOS abrem o caminho até LANCE.
+Johto_Text_NoRoom: ELM: Você não tem espaço para outro POKéMON!
+SSMeridian_Text_JohtoLocked: CAPITÃO: JOHTO segue as tradições. Lá só recebem um CAMPEÃO de HOENN. Vença aquela LIGA primeiro.
+SSMeridian_Text_JohtoFirstTime: CAPITÃO: Duas coroas! JOHTO mandou uma carta assim que soube. / O PROF. ELM espera em NEW BARK. Ele diz que os rádios estão cantando…
+SSMeridian_Text_Beyond: ALÉM DO MAPA
+SSMeridian_Text_BeyondLocked: CAPITÃO: Depois de JOHTO só há papel em branco. / LINDEN não traça mais uma linha até você ser CAMPEÃO das duas regiões.
+SSMeridian_Text_Beyond1: CAPITÃO: CAMPEÃO de três regiões! O novo mapa leva a SINNOH. / É uma viagem só de ida. Termine o que quiser aqui e depois salve o jogo. / O EPISÓDIO 2 vai reconhecer o seu save, e toda a sua equipe vai junto!
+SSMeridian_Text_NoPortYet: CAPITÃO: O porto de SINNOH ainda não está no mapa. Dê um tempo a LINDEN.
+SSMeridian_Text_WhereTo: CAPITÃO: O S.S. MERIDIAN vai para onde a agulha for. Qual é o rumo?
+SSMeridian_Text_SetSail: CAPITÃO: Certo! Segure o chapéu!
+SSMeridian_Text_HoennLocked: CAPITÃO: HOENN é mar bravo. / Os treinadores de lá começam onde a LIGA DE KANTO termina. Vença-a primeiro.
+SSMeridian_Text_HoennFirstTime: CAPITÃO: Então é verdade! O CAMPEÃO de KANTO, no meu convés! / PROF. LINDEN perdeu contato com um amigo em HOENN, o PROF. BIRCH. / Ele seguia a mesma linha que VESPER procura. Partimos quando você quiser.
+SSMeridian_Text_LindenNoLegends: LINDEN: O mundo está preso a linhas que ninguém vê. As lendas as seguram. / Cada uma que você conquistar vai mudar o que você pode fazer, e onde. / Dizem que ainda cai gelo no verão dentro das SEAFOAM ISLANDS.
+SSMeridian_Text_LindenCount: LINDEN: Deixe-me ver a BÚSSOLA… {STR_VAR_1} de {STR_VAR_2} lendas encontradas!
+SSMeridian_Text_LindenHint: LINDEN: Olhe a agulha! Com os amigos que você tem agora, ela aponta para… / {STR_VAR_1}! Vá até lá e escute.
+SSMeridian_Text_LindenNoHint: LINDEN: A agulha está quieta hoje. Novos amigos vão fazê-la se mexer.
+SSMeridian_Text_Medic: MÉDICA: Todos bem com o balanço do mar? Deixe-me ver os seus POKéMON.
+SSMeridian_Text_MedicDone: MÉDICA: Novinhos em folha!
+SSMeridian_Text_Sailor: Os CARTÓGRAFOS compraram todos os mapas de VERMILION no mês passado. / Depois queimaram tudo. “Desatualizados”, disseram. Desatualizados até quando?
+SSMeridian_Text_Vesper: VESPER: Não me olhe assim. Só vim ver quem venceu LANCE. / Nós dois queremos que o mundo aguente. Você confia isso às lendas. / Eu também já confiei. Minha cidade ficava bem em cima de uma linha.
+SSMeridian_Text_Pilgrim: Eu sonhei com você. A sua sombra tinha asas demais.
+SSMeridian_Text_PilgrimBirds: Gelo, trovão, fogo. As gaivotas não pousam mais neste navio. / Elas se curvam e dão a volta.
+SSMeridian_Text_PilgrimTower: Na minha cidade, uma torre tocou os sinos ontem à noite. Todos eles. / Aquela torre não tem sinos há cento e cinquenta anos.
+SSMeridian_Text_PilgrimWeather: Parou de chover em todo lugar ao mesmo tempo. Você sentiu? / Como se o céu esperasse que você dissesse algo.
+SSMeridian_Text_CupClosed: A COPA MERIDIAN recebe apenas CAMPEÕES. Esperaremos por você.
+SSMeridian_Text_CupOffer: Boas-vindas à COPA MERIDIAN! Três batalhas, sem descanso entre elas. / Os rivais crescem com você. Títulos até agora: {STR_VAR_1}. Vamos começar?
+SSMeridian_Text_CupRound1: Primeira rodada: ORIN, que luta na chuva!
+SSMeridian_Text_CupLose1: ORIN: Até a chuva está do seu lado!
+SSMeridian_Text_CupRound2: Segunda rodada: TAMSIN, que trouxe o sol com ela!
+SSMeridian_Text_CupLose2: TAMSIN: Então é assim que é a sombra.
+SSMeridian_Text_CupRound3: E a final… Hã? A finalista pediu para ser anunciada apenas como VESPER.
+SSMeridian_Text_CupLose3: VESPER: Bom. Eu precisava saber que não foi sorte.
+SSMeridian_Text_StoneCutter: Eu lapido as pedras que caíram dos MERIDIANOS quando eles tremeram. / Um POKéMON com a pedra certa pode MEGAEVOLUIR durante uma batalha. / Ela responde ao laço de vocês, não a mim. Use este anel.
+SSMeridian_Text_StoneShop: Uma pedra para cada parceiro. Qual delas chama por você?
+SSMeridian_Text_StoneBye: Na batalha, aperte START antes de escolher o golpe.
+SSMeridian_Text_CupWon: CAMPEÃO outra vez! Títulos: {STR_VAR_1}. Um prêmio para você!
+Text_WantToCut: Parece que dá para CORTAR esta árvore! / Quer usar CUT?
+Text_MonUsedFieldMove: {STR_VAR_1} usou {STR_VAR_2}!
+Text_CantCut: Parece que dá para CORTAR esta árvore!
+Text_WantToSmash: Parece que dá para quebrar esta pedra. Quer usar ROCK SMASH?
+Text_CantSmash: É uma pedra dura, mas um POKéMON talvez consiga quebrá-la.
+Text_WantToStrength: É uma rocha grande, mas um POKéMON talvez consiga empurrá-la. / Quer usar STRENGTH?
+Text_MonUsedStrength: {STR_VAR_1} usou STRENGTH! / Agora dá para empurrar as rochas!
+Text_CantStrength: É uma rocha grande, mas um POKéMON talvez consiga empurrá-la.
+Text_StrengthActivated: Com STRENGTH, dá para empurrar as rochas.
+Text_CantWaterfall: Uma parede de água despenca com um rugido poderoso.
+Text_WantToWaterfall: É uma cachoeira enorme. Quer usar WATERFALL?
+Text_MonUsedWaterfall: {STR_VAR_1} usou WATERFALL.
+Text_CantDive: O mar é fundo aqui. Um POKéMON talvez consiga mergulhar.
+Text_WantToDive: O mar é fundo aqui. Quer usar DIVE?
+Text_MonUsedDive: {STR_VAR_1} usou DIVE.
+Text_CantSurface: A luz desce lá de cima. Um POKéMON talvez consiga subir à superfície.
+Text_WantToSurface: A luz desce lá de cima. Quer usar DIVE?
+Text_FailSweetScent: Parece que não há nada aqui…
+Text_WantToRockClimb: O penhasco é íngreme. Quer usar Rock Climb?
+Text_MonUsedRockClimb: {STR_VAR_1} usou Rock Climb!
+Text_CantRockClimb: O penhasco é íngreme. Um Pokémon talvez consiga escalá-lo.
+gText_HowMayIServeYou: Boas-vindas! / Em que posso ajudar?
+gText_PleaseComeAgain: Volte sempre!
+gText_PlayerWhatCanIDoForYou: Boas-vindas, {PLAYER}! / Em que posso ajudar?
+Text_SprayWoreOff: O efeito de {STR_VAR_1} passou…
+Text_SprayWoreOffAskUseAnother: O efeito de {STR_VAR_1} passou! Usar outro?
+Text_SprayWoreOffAskUseX: O efeito de {STR_VAR_1} passou… Usar {STR_VAR_2}?
+Text_SprayWoreOffUseX: {PLAYER} usou {STR_VAR_2}.
+Saga_Text_Diary1: MEW flutua até uma estante e sopra. Uma página se desqueima sozinha.
+Saga_Text_Diary2: “2 DE SETEMBRO. Pedimos a ele um filho mais forte que qualquer outro. / “Ele nos deu um cílio e nos olhou como se tivesse pena de nós. / “Se MEWTWO um dia ler isto: você não foi fabricado. Você foi um presente.” / Havia algo dourado entre as páginas.
+Saga_Text_NewInfluence: A BÚSSOLA ÂNCORA gira sozinha. Ela achou um novo norte: {STR_VAR_1}!
+Saga_Text_InfluenceSleeping: {STR_VAR_1}: {STR_VAR_2} / {STR_VAR_3} / Mas o poder dele ainda dorme. Talvez a terra natal o acorde.
+Saga_Text_CompassTrembles: A BÚSSOLA ÂNCORA treme! Algo aqui responde às suas lendas.
+Saga_Text_CompassMenu: BÚSSOLA ÂNCORA Lendas encontradas: {STR_VAR_1} de {STR_VAR_2}
+Saga_Text_OptListen: Escutar
+Saga_Text_OptPowers: Poderes
+Saga_Text_OptArchive: Arquivo
+Saga_Text_OptChallenge: Desafio
+Saga_Text_ChallengeAsk: Quão dura deve ser a estrada? Isso muda o nível dos TREINADORES.
+Saga_Text_Easy: Suave
+Saga_Text_Normal: Equilibrada
+Saga_Text_Hard: Dura
+Saga_Text_ChallengeSet: A agulha se acalma. Você pode mudar de ideia quando quiser.
+Saga_Text_OptExit: Sair
+Saga_Text_NothingHere: Você escuta com atenção… A agulha não se move.
+Saga_Text_LegendLeft: Ele sumiu, mas a agulha ainda aponta para cá. Ele vai voltar.
+Saga_Text_NoPowers: Nenhuma lenda que viaja com você tem um poder para usar agora.
+Saga_Text_ArchiveRegion: Qual região?
+Saga_Text_EntryUnknown: A página está em branco. Só uma lenda pode escrever nela.
+Saga_Text_EntrySeen: {STR_VAR_1} já foi visto, mas ainda não confia o seu poder a você.
+Saga_Text_PulseFound: O pulso volta! Itens escondidos por aqui: {STR_VAR_1} / O mais próximo está a uns {STR_VAR_3} passos, na direção {STR_VAR_2}.
+Saga_Text_PulseNothing: O pulso se perde. Não há nada escondido aqui.
+Saga_Text_BarrierUp: MEWTWO ergueu uma barreira psíquica! Nenhum POKéMON selvagem vai chegar perto.
+Saga_Text_BarrierDown: MEWTWO baixou a barreira.
+Saga_Text_TrailFound: Um trovão ecoa ao longe… {STR_VAR_1} está perto de {STR_VAR_2}!
+Saga_Text_TrailNothing: RAIKOU escuta as nuvens, mas ninguém corre esta noite.
+Saga_Text_Roar: O rugido acorda tudo ao redor! POKéMON selvagens fortes se aproximam!
+Saga_Text_BreathOfTime: Um dia passa para cada berry que você plantou, tudo num só fôlego.
+Saga_Text_Resting: Ele já usou o poder hoje. Deixe-o descansar até amanhã.
+Saga_Text_NotHere: Não há céu aberto aqui.
+Saga_Text_Deluge: As nuvens obedecem a KYOGRE!
+Saga_Text_ScorchedLand: O sol obedece a GROUDON!
+Saga_Text_ClearSkies: RAYQUAZA rasga as nuvens!
+Saga_Text_Anomaly: A grama ao redor tremula. Algo raro trocou de lugar…
+Saga_Text_WishAsk: JIRACHI abre o terceiro olho. O que você deseja?
+Saga_Text_WishHealth: Saúde
+Saga_Text_WishFortune: Fortuna
+Saga_Text_WishGift: Um presente
+Saga_Text_WishHealthDone: Sua equipe nunca se sentiu tão bem!
+Saga_Text_WishFortuneDone: ¥{STR_VAR_1} caíram do céu!
+Saga_Text_Past1: CELEBI toca a parede queimada. A fuligem começa a cair para cima…
+Saga_Text_Past2: A mansão está inteira. Cheira a verniz e café. / HOMEM: Ah! Uma visita? Perdoe a bagunça. Eu sou FUJI. Voltamos da GUIANA com… bem, com um amigo. / Ele segura um único cílio num tubo de vidro, como se estivesse vivo.
+Saga_Text_PastQuestion: FUJI: Diga com sinceridade. Se você pudesse criar vida a partir disto… criaria?
+Saga_Text_PastTell: Contar o futuro
+Saga_Text_PastSilent: Ficar em silêncio
+Saga_Text_PastTold: Você conta do incêndio, e daquele que acordou sozinho. / FUJI: …Então, se sou fraco demais para parar, que ao menos eu me arrependa. / Um dia vou cuidar de todos os POKéMON que ninguém quer.
+Saga_Text_PastKept: FUJI estuda o seu rosto. / FUJI: Entendo. Então acontece mesmo, e você veio até aqui para não me dizer.
+Saga_Text_PastReturn: Fuligem. Silêncio. Vidro quebrado. / Há algo na sua mão: um tubo com a letra de FUJI na etiqueta. “Para quem me perdoar.”
+Saga_Text_Linden1: MULHER: Espere! Não pise na linha! / …Ah. Você não vê. Ninguém vê. Mas ela se mexeu quando você entrou! / Sou PROF. LINDEN. Estudo os MERIDIANOS: os fios que unem as regiões. / Cada um está preso a um POKéMON lendário. E eles estão se soltando. / Esta agulha nunca apontou para uma pessoa antes. Por favor, fique com ela.
+Saga_Text_Linden2: LINDEN: Faça amizade com uma lenda e a BÚSSOLA dirá o que muda. / Ah, e isto. A sua equipe vai precisar crescer junta.
+Saga_Text_Linden3: LINDEN: Pessoas de casaco cinza entraram no MT. MOON com um mapa. / Elas se chamam CARTÓGRAFOS. Tenha cuidado do outro lado.
+Saga_Text_VesperMoon1: ???: Essa agulha… Então LINDEN enfim achou alguém para carregá-la. / Eu sou VESPER. Desenho mapas de lugares que vão desaparecer. / Não vou tomá-la de você. Só quero ver se você a merece.
+Saga_Text_VesperMoonLose: VESPER: Hum. Ela não apontava para você por engano.
+Saga_Text_VesperMoon2: VESPER: As lendas sustentam o mundo, ela disse. Ela contou o que acontece quando uma delas solta? / Pergunte sobre a cidade de HOLLOW. Não está em nenhum mapa. Eu verifiquei.
+Saga_Text_VesperHarbor1: LINDEN: VESPER, pare! É só uma criança com uma bússola!
+Saga_Text_VesperHarborLose: VESPER: …Você luta como quem ainda espera vencer.
+Saga_Text_VesperHarbor2: VESPER: Vamos cortar as linhas antes que arrebentem, uma região por vez. / Ninguém mais vai cair com elas. Se tiver uma ideia melhor, ande logo.
+Saga_Text_LindenHarbor: LINDEN: Ela foi a minha melhor aluna. HOLLOW era o lar dela. / Construí um navio para seguir as linhas. Suba a bordo do S.S. MERIDIAN!
+Saga_Text_LindenWarns: LINDEN: Aquela ali é VESPER… Por favor, fale com ela.
+Saga_Text_Board: O S.S. MERIDIAN está ancorado. Quer subir a bordo?
+gText_ConfirmSave: Quer salvar o jogo?
+gText_AlreadySavedFile: Já existe um jogo salvo. Quer salvar por cima?
+gText_SavingDontTurnOff: SALVANDO… NÃO DESLIGUE O APARELHO.
+gText_PlayerSavedGame: {PLAYER} salvou o jogo.
+gText_DifferentSaveFile: ATENÇÃO! / Já existe outro jogo salvo aqui. / Se salvar agora, a outra aventura, com itens e POKéMON, será perdida para sempre. / Quer mesmo salvar por cima do outro jogo?
+gText_SaveError: Erro ao salvar. / Troque a memória do cartucho.
+gText_SavingDontTurnOffPower: SALVANDO… NÃO DESLIGUE O APARELHO.
+gText_WantToUseSurf: A água é de um azul profundo… Quer usar SURF?
+gText_PlayerUsedSurf: {STR_VAR_1} usou SURF!
+Text_CurrentTooFast: A correnteza é forte demais! Não dá para usar SURF aqui…

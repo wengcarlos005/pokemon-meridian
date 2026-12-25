@@ -8,4 +8,8 @@
 // Kanto's rival counters VAR_STARTER_MON, so Birch's gift is kept apart from Oak's.
 #define VAR_SAGA_HOENN_STARTER_MON          (SAGA_VARS_START + 0x04)
 
+// Rewards of the journey already given, see src/saga_progression.c
+#define VAR_SAGA_CATCH_REWARDS              (SAGA_VARS_START + 0x05)
+#define VAR_SAGA_BATTLE_REWARDS             (SAGA_VARS_START + 0x06)
+
 #define SAGA_VARS_COUNT                     0x20

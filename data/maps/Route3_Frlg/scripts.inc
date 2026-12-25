@@ -10,106 +10,95 @@ Route3_EventScript_RouteSign::
 	end
 
 Route3_Text_TunnelFromCeruleanTiring::
-	.string "Whew… I better take a rest…\n"
-	.string "Groan…\p"
-	.string "That tunnel from CERULEAN takes a\n"
-	.string "lot out of you!$"
+	.string "Ufa… Melhor eu descansar… Ai, ai…\p"
+	.string "Aquele túnel que vem de CERULEAN cansa\n"
+	.string "muito!$"
 
 Route3_Text_ColtonIntro::
-	.string "Hey!\n"
-	.string "I saw you in VIRIDIAN FOREST!$"
+	.string "Ei! Eu vi você em VIRIDIAN FOREST!$"
 
 Route3_Text_ColtonDefeat::
-	.string "You beat me again!$"
+	.string "Perdi de novo!$"
 
 Route3_Text_ColtonPostBattle::
-	.string "There are other kinds of POKéMON\n"
-	.string "than the ones you find in forests.$"
+	.string "Existem outros POKéMON além dos que\n"
+	.string "vivem nas florestas.$"
 
 Route3_Text_BenIntro::
-	.string "Hi!\n"
-	.string "I like shorts!\p"
-	.string "They're delightfully comfy and\n"
-	.string "easy to wear!$"
+	.string "Oi! Eu gosto de shorts!\p"
+	.string "São confortáveis e fáceis de usar!$"
 
 Route3_Text_BenDefeat::
-	.string "I don't believe it!$"
+	.string "Não acredito!$"
 
 Route3_Text_BenPostBattle::
-	.string "Are you using a POKéMON CENTER's\n"
-	.string "PC for storing your POKéMON?\p"
-	.string "Each BOX can hold up to\n"
-	.string "30 POKéMON.$"
+	.string "Você guarda os seus POKéMON no PC dos\n"
+	.string "CENTROS POKéMON?\p"
+	.string "Cada CAIXA guarda até 30 POKéMON.$"
 
 Route3_Text_JaniceIntro::
-	.string "Excuse me!\n"
-	.string "You looked at me, didn't you?$"
+	.string "Com licença! Você olhou para mim, não\n"
+	.string "olhou?$"
 
 Route3_Text_JaniceDefeat::
-	.string "You're mean!$"
+	.string "Que maldade!$"
 
 Route3_Text_JanicePostBattle::
-	.string "You shouldn't be staring if you\n"
-	.string "don't want to battle!$"
+	.string "Se não quer batalhar, não fique\n"
+	.string "encarando!$"
 
 Route3_Text_GregIntro::
-	.string "Are you a TRAINER?\n"
-	.string "Let's get with it right away!$"
+	.string "Você é TREINADOR? Então vamos logo!$"
 
 Route3_Text_GregDefeat::
-	.string "If I had new POKéMON, I would've\n"
-	.string "won!$"
+	.string "Com POKéMON novos, eu teria vencido!$"
 
 Route3_Text_GregPostBattle::
-	.string "If a POKéMON BOX on the PC gets\n"
-	.string "full, just switch to another BOX.$"
+	.string "Se uma CAIXA do PC encher, é só mudar\n"
+	.string "para outra.$"
 
 Route3_Text_SallyIntro::
-	.string "That look you gave me…\n"
-	.string "It's so intriguing!$"
+	.string "Esse olhar que você me deu… É tão\n"
+	.string "intrigante!$"
 
 Route3_Text_SallyDefeat::
-	.string "Be nice!$"
+	.string "Pega leve!$"
 
 Route3_Text_SallyPostBattle::
-	.string "You can avoid battles by not\n"
-	.string "letting TRAINERS see you.$"
+	.string "Para evitar batalhas, não deixe os\n"
+	.string "TREINADORES verem você.$"
 
 Route3_Text_CalvinIntro::
-	.string "Hey! You're not wearing shorts!\n"
-	.string "What's wrong with you?$"
+	.string "Ei! Você não está de shorts! Qual é o\n"
+	.string "seu problema?$"
 
 Route3_Text_CalvinDefeat::
-	.string "Lost!\n"
-	.string "Lost! Lost!$"
+	.string "Perdi! Perdi! Perdi!$"
 
 Route3_Text_CalvinPostBattle::
-	.string "I always wear shorts, even in\n"
-	.string "winter. That's my policy.$"
+	.string "Uso shorts até no inverno. É a minha\n"
+	.string "filosofia.$"
 
 Route3_Text_JamesIntro::
-	.string "I'll battle you with the POKéMON\n"
-	.string "I just caught.$"
+	.string "Vou batalhar com o POKéMON que acabei\n"
+	.string "de capturar.$"
 
 Route3_Text_JamesDefeat::
-	.string "Done like dinner!$"
+	.string "Já era!$"
 
 Route3_Text_JamesPostBattle::
-	.string "Trained POKéMON are stronger than\n"
-	.string "the wild ones.$"
+	.string "POKéMON treinados são mais fortes que\n"
+	.string "os selvagens.$"
 
 Route3_Text_RobinIntro::
-	.string "Eek!\n"
-	.string "Did you touch me?$"
+	.string "Ai! Você encostou em mim?$"
 
 Route3_Text_RobinDefeat::
-	.string "That's it?$"
+	.string "Só isso?$"
 
 Route3_Text_RobinPostBattle::
-	.string "ROUTE 4 is at the foot of\n"
-	.string "MT. MOON.$"
+	.string "A ROTA 4 fica ao pé do MT. MOON.$"
 
 Route3_Text_RouteSign::
-	.string "ROUTE 3\n"
-	.string "MT. MOON AHEAD$"
+	.string "ROTA 3 MT. MOON À FRENTE$"
 

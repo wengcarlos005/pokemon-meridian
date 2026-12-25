@@ -6,23 +6,24 @@ Johto_Blackthorn_EventScript_Sign1::
 	end
 
 Johto_Blackthorn_EventScript_Sign1_Text::
-	.string "BLACKTHORN CITY GYM\n"
-	.string "LEADER: CLAIR\p"
-	.string "The blessed user of dragon POKéMON!$"
+	.string "GINÁSIO DE BLACKTHORN CITY LÍDER:\n"
+	.string "CLAIR\p"
+	.string "A abençoada mestra dos POKéMON\n"
+	.string "dragão!$"
 
 Johto_Blackthorn_EventScript_Sign2::
 	msgbox Johto_Blackthorn_EventScript_Sign2_Text, MSGBOX_SIGN
 	end
 
 Johto_Blackthorn_EventScript_Sign2_Text::
-	.string "BLACKTHORN CITY\n"
-	.string "A quiet mountain retreat.$"
+	.string "BLACKTHORN CITY Um refúgio tranquilo\n"
+	.string "na montanha.$"
 
 Johto_Blackthorn_EventScript_Npc1::
 	msgbox Johto_Blackthorn_EventScript_Npc1_Text, MSGBOX_NPC
 	end
 
 Johto_Blackthorn_EventScript_Npc1_Text::
-	.string "Beat CLAIR and the road east of NEW\n"
-	.string "BARK opens. It ends at the LEAGUE.$"
+	.string "Vença CLAIR e a estrada a leste de NEW\n"
+	.string "BARK se abre. Ela termina na LIGA.$"
 

@@ -324,6 +324,13 @@ const u8 *SagaInfluence_OnStep(void)
     if (SAVE.stepCounter % 128 == 0 && IsInfluenceActive(INFLUENCE_HO_OH))
         ReviveOneTeamMember();
 
+    if (SAVE.stepCounter % 16 == 0)
+    {
+        const u8 *reward = SagaProgression_TryReward();
+        if (reward != NULL)
+            return reward;
+    }
+
     if (!CheckBagHasItem(ITEM_ANCHOR_COMPASS, 1))
         return NULL;
     if (GetInfluenceToAnnounce() != INFLUENCE_NONE)
@@ -541,7 +548,7 @@ void Saga_TakeResearchReward(void)
 // Zapdos. RESULT = items left; STR_VAR_1 count, STR_VAR_2 direction of the nearest
 void Saga_PowerHiddenPulse(void)
 {
-    static const u8 *const sDirections[] = {COMPOUND_STRING("north"), COMPOUND_STRING("south"), COMPOUND_STRING("west"), COMPOUND_STRING("east")};
+    static const u8 *const sDirections[] = {COMPOUND_STRING("norte"), COMPOUND_STRING("sul"), COMPOUND_STRING("oeste"), COMPOUND_STRING("leste")};
     const struct MapEvents *events = gMapHeader.events;
     u32 i, count = 0, best = UINT32_MAX;
     s16 x, y;

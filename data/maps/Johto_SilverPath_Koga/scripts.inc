@@ -16,14 +16,14 @@ Johto_SilverPath_Koga_EventScript_KOGA::
 	end
 
 Johto_SilverPath_Koga_EventScript_KOGA_Intro::
-	.string "Fwahahaha! We meet again, child of\n"
-	.string "KANTO. FUCHSIA was a lesson.\p"
-	.string "This is the exam!$"
+	.string "Fuahahaha! Nos vemos de novo, criança\n"
+	.string "de KANTO. FUCHSIA foi uma lição.\p"
+	.string "Esta é a prova!$"
 
 Johto_SilverPath_Koga_EventScript_KOGA_Lose::
-	.string "Ah! You have proven your worth!$"
+	.string "Ah! Você provou o seu valor!$"
 
 Johto_SilverPath_Koga_EventScript_KOGA_After::
-	.string "Go to the next room. Put your\n"
-	.string "abilities to the test!$"
+	.string "Vá para a próxima sala. Ponha as suas\n"
+	.string "habilidades à prova!$"
 

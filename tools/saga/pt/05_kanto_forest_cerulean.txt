@@ -1,0 +1,371 @@
+# Viridian Forest, Pewter, Rotas 2 a 4, Mt. Moon, Cerulean, Rotas 24 e 25
+ViridianForest_Text_FriendsItchingToBattle: Vim com uns amigos capturar POKéMON do tipo BUG! / Estão todos loucos para batalhar!
+ViridianForest_Text_RickIntro: Ei! Você tem POKéMON! Vamos lá! Batalha!
+ViridianForest_Text_RickDefeat: Não! CATERPIE não aguentou!
+ViridianForest_Text_RickPostBattle: Shh! Assim você espanta os insetos. Outra hora, tá?
+ViridianForest_Text_DougIntro: Ô! Quem é TREINADOR não foge da raia!
+ViridianForest_Text_DougDefeat: Hã? Acabaram os meus POKéMON!
+ViridianForest_Text_DougPostBattle: Que droga! Vou capturar uns mais fortes!
+ViridianForest_Text_SammyIntro: Ei, espere! Por que tanta pressa?
+ViridianForest_Text_SammyDefeat: Desisto! Você joga bem!
+ViridianForest_Text_SammyPostBattle: Às vezes dá para achar coisas no chão. / Estou procurando o que deixei cair. Você me ajuda?
+ViridianForest_Text_AnthonyIntro: Posso ser pequeno, mas não venha pegar leve comigo!
+ViridianForest_Text_AnthonyDefeat: Ah, não. Deu tudo errado.
+ViridianForest_Text_AnthonyPostBattle: Perdi parte da minha mesada…
+ViridianForest_Text_CharlieIntro: Você sabia que os POKéMON evoluem?
+ViridianForest_Text_CharlieDefeat: Ah! Perdi!
+ViridianForest_Text_CharliePostBattle: POKéMON do tipo BUG evoluem rápido. São muito divertidos!
+ViridianForest_Text_RanOutOfPokeBalls: Eu estava jogando POKé BALLS para capturar POKéMON, e elas acabaram. / É por isso que POKé BALL nunca é demais.
+ViridianForest_Text_AvoidGrassyAreasWhenWeak: DICAS DE TREINADOR / Se os seus POKéMON estão fracos e você quer evitar batalhas, fique longe da grama alta!
+ViridianForest_Text_UseAntidoteForPoison: Contra veneno, use ANTIDOTE! À venda nas LOJAS POKéMON!
+ViridianForest_Text_ContactOakViaPCToRatePokedex: DICAS DE TREINADOR / Fale com o PROF. OAK pelo PC para ele avaliar a sua POKéDEX!
+ViridianForest_Text_CantCatchOwnedMons: DICAS DE TREINADOR / Não dá para capturar um POKéMON que já é de alguém. / Jogue POKé BALLS só em POKéMON selvagens!
+ViridianForest_Text_WeakenMonsBeforeCapture: DICAS DE TREINADOR / Enfraqueça o POKéMON antes de tentar a captura! / Com saúde, ele pode escapar!
+ViridianForest_Text_LeavingViridianForest: SAÍDA DE VIRIDIAN FOREST PEWTER CITY À FRENTE
+Route2_EastBuilding_Text_GiveHM05IfSeen10Mons: Oi! Lembra de mim? Sou assistente do PROF. OAK. / Se a sua POKéDEX tiver dados completos de dez espécies, tenho um prêmio para você. / O PROF. OAK me confiou a HM05 para lhe entregar. / Então, {PLAYER}, me diga: / você já reuniu dados de pelo menos dez espécies de POKéMON?
+Route2_EastBuilding_Text_GreatHereYouGo: Ótimo! Você já teve {STR_VAR_3} espécies de POKéMON! / Parabéns! Aqui está!
+Route2_EastBuilding_Text_ReceivedHM05FromAide: {PLAYER} recebeu a HM05 do ASSISTENTE.
+Route2_EastBuilding_Text_ExplainHM05: A HM05 contém o golpe FLASH. / FLASH ilumina até a caverna mais escura.
+Route2_EastBuilding_Text_CanGetThroughRockTunnel: Com um POKéMON que saiba FLASH, dá para atravessar o ROCK TUNNEL.
+Route2_Text_RouteSign: ROTA 2 VIRIDIAN CITY - PEWTER CITY
+Route2_Text_DiglettsCave: DIGLETT'S CAVE
+Route2_House_Text_FaintedMonsCanUseFieldMoves: Um POKéMON desmaiado só não tem energia para batalhar. / Ele ainda pode usar golpes como CUT fora da batalha.
+Route2_ViridianForest_NorthEntrance_Text_ManyMonsOnlyInForests: Muitos POKéMON só vivem em florestas e cavernas. / É preciso insistir e procurar em todo canto para achar espécies diferentes.
+Route2_ViridianForest_NorthEntrance_Text_CanCutSkinnyTrees: Já reparou nas árvores fininhas à beira da estrada? / Ouvi dizer que um golpe especial de POKéMON consegue cortá-las.
+Route2_ViridianForest_NorthEntrance_Text_CanCancelEvolution: Você conhece a técnica de cancelar a evolução? / Quando um POKéMON está evoluindo, você pode interromper. / É um jeito de criar POKéMON do jeitinho que eles são.
+Route2_ViridianForest_SouthEntrance_Text_ForestIsMaze: Vai para VIRIDIAN FOREST? Aquilo é um labirinto natural. Cuidado para não se perder.
+Route2_ViridianForest_SouthEntrance_Text_RattataHasWickedBite: RATTATA pode ser pequeno, mas não subestime a mordida dele. / Já capturou um?
+PewterCity_Text_ClefairyCameFromMoon: CLEFAIRY veio da lua. É o que dizem por aí. / Eles apareceram depois que MOON STONES caíram no MT. MOON.
+PewterCity_Text_BrockOnlySeriousTrainerHere: Não há muitos TREINADORES de verdade por aqui. / São como os caçadores de insetos, sabe, fazem isso por diversão. / Mas BROCK, do GINÁSIO DE PEWTER, não é assim. Nem um pouco.
+PewterCity_Text_DidYouCheckOutMuseum: Você já visitou o MUSEU?
+PewterCity_Text_WerentThoseFossilsAmazing: Os fósseis do MT. MOON não são incríveis?
+PewterCity_Text_ReallyYouHaveToGo: Sério? Você tem que ir!
+PewterCity_Text_ThisIsTheMuseum: É aqui, o MUSEU. / A entrada é paga, mas vale a pena. Até mais!
+PewterCity_Text_DoYouKnowWhatImDoing: Psiu! Sabe o que estou fazendo?
+PewterCity_Text_ThatsRightItsHardWork: Isso mesmo! Dá um trabalhão!
+PewterCity_Text_SprayingRepelToKeepWildMonsOut: Estou passando REPEL para manter POKéMON selvagens longe do jardim!
+PewterCity_Text_BrocksLookingForChallengersFollowMe: Você é TREINADOR, certo? / BROCK está procurando novos desafiantes. Venha comigo!
+PewterCity_Text_GoTakeOnBrock: Se você tem o que é preciso, vá enfrentar BROCK!
+PewterCity_Text_TrainerTipsEarningEXP: DICAS DE TREINADOR / Todo POKéMON que aparece na batalha, mesmo que por pouco tempo, ganha Pontos de EXP.
+PewterCity_Text_CallPoliceIfInfoOnThieves: AVISO! / Ladrões estão roubando fósseis de POKéMON no MT. MOON. / Se souber de algo, ligue para a POLÍCIA DE PEWTER.
+PewterCity_Text_MuseumOfScience: MUSEU DE CIÊNCIAS DE PEWTER
+PewterCity_Text_GymSign: GINÁSIO POKéMON DE PEWTER CITY LÍDER: BROCK O TREINADOR firme como uma rocha!
+PewterCity_Text_CitySign: PEWTER CITY Uma cidade cinza como pedra
+PewterCity_Text_OhPlayer: Ah, {PLAYER}!
+PewterCity_Text_AskedToDeliverThis: Que bom que alcancei você. Trabalho com o PROF. OAK. / Pediram que eu entregasse isto. Aqui está.
+PewterCity_Text_ReceivedRunningShoesFromAide: {PLAYER} recebeu os RUNNING SHOES do ASSISTENTE.
+PewterCity_Text_SwitchedShoesWithRunningShoes: {PLAYER} calçou os RUNNING SHOES.
+PewterCity_Text_ExplainRunningShoes: Segure o botão B para correr. Mas só onde houver espaço!
+PewterCity_Text_MustBeGoingBackToLab: Bom, preciso voltar ao LABORATÓRIO. / Tchau!
+PewterCity_Text_RunningShoesLetterFromMom: Há uma carta junto… / {PLAYER}, / aqui vai um par de RUNNING SHOES para quem enche o meu coração de orgulho. / Lembre-se: vou sempre torcer por você! Nunca desista! / Com amor, mamãe
+PewterCity_Gym_Text_BrockIntro: Então você veio. Eu sou BROCK, o LÍDER DO GINÁSIO de PEWTER. / A minha vontade, dura como rocha, aparece até nos meus POKéMON. / Eles são firmes e têm determinação de verdade. / Isso mesmo: todos os meus POKéMON são do tipo ROCK! / Fuhaha! Vai me desafiar sabendo que vai perder? / É a honra de TREINADOR que obriga você a me desafiar. / Pois bem! Mostre o seu melhor!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}
+PewterCity_Gym_Text_BrockDefeat: Subestimei você, e por isso perdi. / Como prova da sua vitória, eu lhe concedo a… BOULDERBADGE oficial da LIGA POKéMON. / {FONT_NORMAL}{PLAYER} recebeu a BOULDERBADGE de BROCK!{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC} / {FONT_MALE}Só de ter a BOULDERBADGE, os seus POKéMON ficam mais poderosos. / Ela também permite usar o golpe FLASH fora da batalha. / É claro que um POKéMON precisa saber FLASH para isso.
+PewterCity_Gym_Text_TakeThisWithYou: Espere! Leve isto com você.
+PewterCity_Gym_Text_ReceivedTM39FromBrock: {PLAYER} recebeu a TM39 de BROCK.
+PewterCity_Gym_Text_ExplainTM39: Uma TM, Máquina Técnica, guarda uma técnica para POKéMON. / Ao usá-la, você ensina o golpe a um POKéMON. / Escolha com cuidado quem vai aprender. / Bom… a TM39 contém ROCK TOMB. / Ele joga rochas no oponente e diminui a VELOCIDADE dele.
+PewterCity_Gym_Text_BrockPostBattle: Há TREINADORES de todo tipo neste mundo imenso. / Você parece ter muito talento para isso. / Então deixe-me dar uma sugestão. / Vá ao GINÁSIO de CERULEAN e teste as suas habilidades.
+PewterCity_Gym_Text_DontHaveRoomForThis: Você não tem espaço para isto.
+PewterCity_Gym_Text_LiamIntro: Pare aí mesmo! / Você está a dez mil anos-luz de enfrentar BROCK!
+PewterCity_Gym_Text_LiamDefeat: Droga! / Ano-luz não é tempo… É distância!
+PewterCity_Gym_Text_LiamPostBattle: Você manda bem. …Mas não tão bem quanto BROCK!
+PewterCity_Gym_Text_LetMeTakeYouToTheTop: Olá! Você quer sonhar alto? / Tem coragem de sonhar em ser CAMPEÃO POKéMON? / Eu não sou TREINADOR, mas posso ensinar como vencer. / Vou levar você ao topo!
+PewterCity_Gym_Text_LetsGetHappening: Isso! Vamos nessa!
+PewterCity_Gym_Text_TryDifferentPartyOrders: O primeiro POKéMON a entrar é o que está à esquerda na LISTA DE POKéMON. / Mudar a ordem pode dar vantagem. / Teste ordens diferentes para cada oponente.
+PewterCity_Gym_Text_ItsFreeLetsGetHappening: É de graça! Vamos nessa!
+PewterCity_Gym_Text_YoureChampMaterial: Bem que eu falei! Você tem futuro de CAMPEÃO!
+PewterCity_Gym_Text_GymStatue: GINÁSIO POKéMON DE PEWTER LÍDER: BROCK / QUEM JÁ VENCEU: {RIVAL}
+PewterCity_Gym_Text_GymStatuePlayerWon: GINÁSIO POKéMON DE PEWTER LÍDER: BROCK / QUEM JÁ VENCEU: {RIVAL}, {PLAYER}
+PewterCity_House1_Text_Nidoran: NIDORAN♂: Bau-bau!
+PewterCity_House1_Text_NidoranSit: NIDORAN, senta!
+PewterCity_House1_Text_TradeMonsAreFinicky: O nosso POKéMON é forasteiro, por isso é teimoso. / Forasteiro é o POKéMON que você recebe em uma troca. / Ele cresce rápido, mas pode ignorar um TREINADOR sem experiência. / Se ao menos a gente tivesse INSÍGNIAS…
+PewterCity_House2_Text_MonsLearnTechniquesAsTheyGrow: Os POKéMON aprendem técnicas novas ao crescer. / Mas alguns golpes precisam ser ensinados por pessoas.
+PewterCity_House2_Text_MonsEasierCatchIfStatused: Fica mais fácil capturar um POKéMON com problema de condição. / Sono, veneno, queimadura, paralisia… Tudo isso ajuda. / Mas captura nunca é garantida!
+PewterCity_Mart_Text_BoughtWeirdFishFromShadyGuy: Um velho suspeito me convenceu a comprar este peixe esquisito! / Ele é fraquíssimo e custou ¥500!
+PewterCity_Mart_Text_GoodThingsIfRaiseMonsDiligently: Coisas boas acontecem quando você cria os POKéMON com dedicação. / Até os fracos podem surpreender, se você não desistir deles.
+PewterCity_Museum_1F_Text_Its50YForChildsTicket: Sim, sim. A meia-entrada custa ¥50. / Quer entrar?
+PewterCity_Museum_1F_Text_ComeAgain: Volte sempre!
+PewterCity_Museum_1F_Text_Right50YThankYou: Certo, ¥50! Agradeço!
+PewterCity_Museum_1F_Text_DontHaveEnoughMoney: Você não tem dinheiro suficiente.
+PewterCity_Museum_1F_Text_PleaseEnjoyYourself: Aproveite a visita.
+PewterCity_Museum_1F_Text_DoYouKnowWhatAmberIs: Não vale entrar pelos fundos! Boa tentativa, mas não. / Ah, deixa pra lá! Você sabe o que é ÂMBAR?
+PewterCity_Museum_1F_Text_AmberContainsGeneticMatter: O ÂMBAR guarda o material genético de POKéMON antigos. / Há um LABORATÓRIO tentando reviver POKéMON a partir de ÂMBAR.
+PewterCity_Museum_1F_Text_AmberIsFossilizedSap: ÂMBAR é seiva, aquela coisa grudenta que escorre das árvores. / Com o tempo, a seiva virou fóssil e ficou dura como pedra.
+PewterCity_Museum_1F_Text_ShouldBeGratefulForLongLife: Devo agradecer pela minha longa vida. / Nunca pensei que veria os ossos de um dragão!
+PewterCity_Museum_1F_Text_WantYouToGetAmberExamined: Shh! Preciso contar um segredo a alguém. / Acho que este pedaço de ÂMBAR contém DNA de POKéMON! / Seria uma descoberta e tanto se desse para reviver POKéMON a partir dele. / Mas os meus colegas ignoram o que eu digo. / Então, quero pedir um favor! / Leve isto a um LABORATÓRIO POKéMON para examinarem.
+PewterCity_Museum_1F_Text_ReceivedOldAmberFromMan: {PLAYER} recebeu o OLD AMBER do homem.
+PewterCity_Museum_1F_Text_GetOldAmberChecked: Shh! Mande examinar o OLD AMBER!
+PewterCity_Museum_1F_Text_DontHaveSpaceForThis: Você não tem espaço para isto.
+PewterCity_Museum_1F_Text_WeHaveTwoFossilsOnExhibit: Temos dois fósseis de POKéMON raros e pré-históricos em exposição.
+PewterCity_Museum_1F_Text_BeautifulPieceOfAmber: Um belo pedaço de ÂMBAR, de um dourado transparente.
+PewterCity_Museum_1F_Text_AerodactylFossil: Fóssil de AERODACTYL Um POKéMON primitivo e raro.
+PewterCity_Museum_1F_Text_KabutopsFossil: Fóssil de KABUTOPS Um POKéMON primitivo e raro.
+PewterCity_Museum_1F_Text_WhatsSpecialAboutMoonStone: MOON STONE, é? / O que ela tem de especial? Para mim, é uma pedra comum.
+PewterCity_Museum_1F_Text_BoughtColorTVForMoonLanding: 20 de julho de 1969! / Foi quando a humanidade pisou na lua pela primeira vez. / Comprei uma TV em cores só para ver a notícia.
+PewterCity_Museum_1F_Text_RunningSpaceExhibitThisMonth: Este mês, temos uma exposição sobre o espaço.
+PewterCity_Museum_1F_Text_AskedDaddyToCatchPikachu: Quero um PIKACHU! É tão fofo! / Pedi para o papai capturar um para mim!
+PewterCity_Museum_1F_Text_PikachuSoonIPromise: Tá, um PIKACHU, logo, logo, eu prometo!
+PewterCity_Museum_1F_Text_SpaceShuttle: Ônibus espacial
+PewterCity_Museum_1F_Text_MeteoriteThatFellOnMtMoon: Um meteorito que caiu no MT. MOON. Acredita-se que seja uma MOON STONE.
+PewterCity_PokemonCenter_1F_Text_TeamRocketMtMoonImOnPhone: O quê!? / A EQUIPE ROCKET está no MT. MOON? Hã? / Estou ao telefone! Saia daqui!
+PewterCity_PokemonCenter_1F_Text_Jigglypuff: JIGGLYPUFF: Puu pupuu!
+PewterCity_PokemonCenter_1F_Text_WhenJiggylypuffSingsMonsGetDrowsy: Uaaah! / Quando JIGGLYPUFF canta, os POKéMON ficam com sono… / …E eu também… Zzz…
+PewterCity_PokemonCenter_1F_Text_TradingMyClefairyForPikachu: Quero muito um PIKACHU, então estou trocando a minha CLEFAIRY por um.
+PewterCity_PokemonCenter_1F_Text_TradingPikachuWithKid: Estou trocando POKéMON com aquela criança. / Eu tinha dois PIKACHU, então achei melhor trocar um.
+Route3_Text_TunnelFromCeruleanTiring: Ufa… Melhor eu descansar… Ai, ai… / Aquele túnel que vem de CERULEAN cansa muito!
+Route3_Text_ColtonIntro: Ei! Eu vi você em VIRIDIAN FOREST!
+Route3_Text_ColtonDefeat: Perdi de novo!
+Route3_Text_ColtonPostBattle: Existem outros POKéMON além dos que vivem nas florestas.
+Route3_Text_BenIntro: Oi! Eu gosto de shorts! / São confortáveis e fáceis de usar!
+Route3_Text_BenDefeat: Não acredito!
+Route3_Text_BenPostBattle: Você guarda os seus POKéMON no PC dos CENTROS POKéMON? / Cada CAIXA guarda até 30 POKéMON.
+Route3_Text_JaniceIntro: Com licença! Você olhou para mim, não olhou?
+Route3_Text_JaniceDefeat: Que maldade!
+Route3_Text_JanicePostBattle: Se não quer batalhar, não fique encarando!
+Route3_Text_GregIntro: Você é TREINADOR? Então vamos logo!
+Route3_Text_GregDefeat: Com POKéMON novos, eu teria vencido!
+Route3_Text_GregPostBattle: Se uma CAIXA do PC encher, é só mudar para outra.
+Route3_Text_SallyIntro: Esse olhar que você me deu… É tão intrigante!
+Route3_Text_SallyDefeat: Pega leve!
+Route3_Text_SallyPostBattle: Para evitar batalhas, não deixe os TREINADORES verem você.
+Route3_Text_CalvinIntro: Ei! Você não está de shorts! Qual é o seu problema?
+Route3_Text_CalvinDefeat: Perdi! Perdi! Perdi!
+Route3_Text_CalvinPostBattle: Uso shorts até no inverno. É a minha filosofia.
+Route3_Text_JamesIntro: Vou batalhar com o POKéMON que acabei de capturar.
+Route3_Text_JamesDefeat: Já era!
+Route3_Text_JamesPostBattle: POKéMON treinados são mais fortes que os selvagens.
+Route3_Text_RobinIntro: Ai! Você encostou em mim?
+Route3_Text_RobinDefeat: Só isso?
+Route3_Text_RobinPostBattle: A ROTA 4 fica ao pé do MT. MOON.
+Route3_Text_RouteSign: ROTA 3 MT. MOON À FRENTE
+Route4_Text_TrippedOverGeodude: Ai! Tropecei em um POKéMON de pedra, um GEODUDE!
+Route4_Text_CrissyIntro: Vim ao MT. MOON atrás de POKéMON cogumelo.
+Route4_Text_CrissyDefeat: Depois de todo o trabalho que deu!
+Route4_Text_CrissyPostBattle: Talvez não haja mais cogumelos aqui. / Acho que peguei todos.
+Route4_Text_MtMoonEntrance: MT. MOON Entrada do túnel
+Route4_Text_RouteSign: ROTA 4 MT. MOON - CERULEAN CITY
+Route4_Text_PeopleLikeAndRespectBrock: Uau, é a BOULDERBADGE! Foi BROCK quem lhe deu, né? / BROCK é demais. Ele não é só forte: as pessoas gostam dele e o respeitam. / Quero ser LÍDER DE GINÁSIO como ele.
+Route4_PokemonCenter_1F_Text_CanHaveSixMonsWithYou: Certo, seis POKé BALLS no cinto… / É, assim está bom. Dá para levar no máximo seis POKéMON.
+Route4_PokemonCenter_1F_Text_TeamRocketAttacksCerulean: EQUIPE ROCKET ataca moradores de CERULEAN… / Não passa um dia sem a EQUIPE ROCKET sair no jornal.
+Route4_PokemonCenter_1F_Text_LaddieBuyMagikarpForJust500: HOMEM: Olá, rapaz! Tenho um negócio perfeito para você! / Um POKéMON secreto, um MAGIKARP, por apenas ¥500! / E então, vai levar?
+Route4_PokemonCenter_1F_Text_SweetieBuyMagikarpForJust500: HOMEM: Olá, mocinha! Tenho um negócio perfeito para você! / Um POKéMON secreto, um MAGIKARP, por apenas ¥500! / E então, vai levar?
+Route4_PokemonCenter_1F_Text_PaidOutrageouslyForMagikarp: {PLAYER} pagou absurdos ¥500 e comprou o MAGIKARP…
+Route4_PokemonCenter_1F_Text_OnlyDoingThisAsFavorToYou: Não? Você disse não? Eu só queria fazer um favor!
+Route4_PokemonCenter_1F_Text_NoRoomForMorePokemon: Parece que não há espaço para mais nenhum POKéMON.
+Route4_PokemonCenter_1F_Text_YoullNeedMoreMoney: Você vai precisar de mais dinheiro!
+Route4_PokemonCenter_1F_Text_IDontGiveRefunds: HOMEM: Não faço devolução. Você sabia o que estava comprando!
+Route4_PokemonCenter_1F_Text_ShouldStoreMonsUsingPC: Às vezes você vai ter POKéMON demais e não vai poder levar outro. / Nesse caso, guarde alguns em qualquer PC.
+Route4_PokemonCenter_1F_Text_ItsANewspaper: É um jornal.
+MtMoon_1F_Text_MarcosIntro: OPA! Que susto! …Ah, é só uma criança!
+MtMoon_1F_Text_MarcosDefeat: Uau! Outro susto!
+MtMoon_1F_Text_MarcosPostBattle: Criança não devia andar por aqui no escuro.
+MtMoon_1F_Text_JoshIntro: Você também veio explorar a caverna?
+MtMoon_1F_Text_JoshDefeat: Perder é horrível! Que mico.
+MtMoon_1F_Text_JoshPostBattle: Vim até aqui só para impressionar as meninas.
+MtMoon_1F_Text_MiriamIntro: Uau! É bem maior aqui dentro do que eu pensava!
+MtMoon_1F_Text_MiriamDefeat: Ah! Perdi!
+MtMoon_1F_Text_MiriamPostBattle: Como se sai daqui? É tão grande que posso me perder.
+MtMoon_1F_Text_JovanIntro: O quê! Não chegue assim de fininho!
+MtMoon_1F_Text_JovanDefeat: Os meus POKéMON não deram conta!
+MtMoon_1F_Text_JovanPostBattle: Preciso achar POKéMON mais fortes. Onde será que estão?
+MtMoon_1F_Text_IrisIntro: Quê? Estou esperando os meus amigos me acharem aqui.
+MtMoon_1F_Text_IrisDefeat: Eu perdi?
+MtMoon_1F_Text_IrisPostBattle: Vim porque ouvi dizer que há fósseis muito raros aqui.
+MtMoon_1F_Text_KentIntro: Há homens suspeitos na caverna. E você, quem é?
+MtMoon_1F_Text_KentDefeat: Você me pegou!
+MtMoon_1F_Text_KentPostBattle: Eu vi todos! Tenho certeza de que são da EQUIPE ROCKET!
+MtMoon_1F_Text_RobbyIntro: É preciso atravessar esta caverna para chegar a CERULEAN CITY.
+MtMoon_1F_Text_RobbyDefeat: Perdi.
+MtMoon_1F_Text_RobbyPostBattle: ZUBAT é difícil! Mas, se você capturar um, vai poder contar com ele.
+MtMoon_1F_Text_ZubatIsABloodsucker: Cuidado! ZUBAT chupa sangue!
+MtMoon_1F_Text_BrockHelpsExcavateFossils: Oi, estou escavando fósseis aqui embaixo do MT. MOON. / Às vezes, BROCK, do GINÁSIO DE PEWTER, me dá uma mão.
+MtMoon_B2F_Text_MiguelIntro: Ei, pare! / Eu achei estes fósseis! Os dois são meus!
+MtMoon_B2F_Text_MiguelDefeat: Tá bom! Eu divido!
+MtMoon_B2F_Text_WellEachTakeAFossil: Um fóssil para cada! Nada de ganância!
+MtMoon_B2F_Text_ThenThisFossilIsMine: Certo. Então este fóssil é meu!
+MtMoon_B2F_Text_LabOnCinnabarRegeneratesFossils: Longe daqui, em CINNABAR ISLAND, existe um LABORATÓRIO POKéMON. / Lá eles pesquisam como reviver fósseis.
+MtMoon_B2F_Text_Grunt1Intro: Nós, da EQUIPE ROCKET, vamos achar os fósseis! / Reviver POKéMON a partir deles vai nos deixar ricos!
+MtMoon_B2F_Text_Grunt1Defeat: Argh! Agora fiquei com raiva!
+MtMoon_B2F_Text_Grunt1PostBattle: Você me irritou! Vai entrar na lista negra da EQUIPE ROCKET!
+MtMoon_B2F_Text_Grunt2Intro: Nós, da EQUIPE ROCKET, somos os gângsteres dos POKéMON! A nossa força espalha o medo!
+MtMoon_B2F_Text_Grunt2Defeat: Estraguei tudo!
+MtMoon_B2F_Text_Grunt2PostBattle: Maldição! Os meus parceiros não vão engolir isso!
+MtMoon_B2F_Text_Grunt3Intro: Estamos em um grande serviço aqui! Cai fora!
+MtMoon_B2F_Text_Grunt3Defeat: Então você é bom nisso…
+MtMoon_B2F_Text_Grunt3PostBattle: Se achar um fóssil, me entregue e suma!
+MtMoon_B2F_Text_Grunt4Intro: Criança não devia se meter com gente grande! / Pode acabar mal!
+MtMoon_B2F_Text_Grunt4Defeat: Estou fervendo de raiva!
+MtMoon_B2F_Text_Grunt4PostBattle: Os POKéMON viviam aqui muito antes de as pessoas chegarem.
+MtMoon_B2F_Text_YouWantDomeFossil: Quer o DOME FOSSIL?
+MtMoon_B2F_Text_YouWantHelixFossil: Quer o HELIX FOSSIL?
+MtMoon_B2F_Text_ObtainedHelixFossil: Você obteve o HELIX FOSSIL!
+MtMoon_B2F_Text_ObtainedDomeFossil: Você obteve o DOME FOSSIL!
+CeruleanCity_BikeShop_Text_WelcomeToBikeShop: Oi! Boas-vindas à nossa LOJA DE BICICLETAS. / Temos a BICICLETA perfeita para você!
+CeruleanCity_BikeShop_Text_SorryYouCantAffordIt: Sinto muito! O seu dinheiro não dá!
+CeruleanCity_BikeShop_Text_OhBikeVoucherHereYouGo: Ah, isso é… / Um BIKE VOUCHER! / Certo! Aqui está!
+CeruleanCity_BikeShop_Text_ExchangedVoucherForBicycle: {PLAYER} trocou o BIKE VOUCHER por uma BICYCLE.
+CeruleanCity_BikeShop_Text_ThankYouComeAgain: Agradeço! Volte sempre!
+CeruleanCity_BikeShop_Text_HowDoYouLikeNewBicycle: Gostou da BICICLETA nova? Está andando bem? / Dá para usar na CYCLING ROAD e até em cavernas!
+CeruleanCity_BikeShop_Text_MakeRoomForBicycle: Melhor abrir espaço para a sua BICICLETA!
+CeruleanCity_BikeShop_Text_CityBikeGoodEnoughForMe: Para mim, uma bicicleta comum já está ótimo. / Afinal, não dá para pôr cestinha em uma mountain bike.
+CeruleanCity_BikeShop_Text_BikesCoolButExpensive: Estas bicicletas são legais, mas são caras demais!
+CeruleanCity_BikeShop_Text_WowYourBikeIsCool: Uau. A sua BICICLETA é muito legal!
+CeruleanCity_BikeShop_Text_ShinyNewBicycle: Uma BICICLETA novinha em folha!
+CeruleanCity_Text_RivalIntro: {RIVAL}: E aí, {PLAYER}! / Você ainda está penando por aqui? / Eu estou arrasando! Capturei um monte de POKéMON fortes e espertos! / Deixe eu ver o que você capturou, {PLAYER}!
+CeruleanCity_Text_RivalDefeat: Ei! Calma aí! Você já venceu!
+CeruleanCity_Text_RivalPostBattle: {RIVAL}: Ei, adivinhe só! / Fui à casa do BILL, e ele me mostrou os POKéMON raros dele. / Enchi várias páginas da minha POKéDEX! / Afinal, BILL é famoso no mundo todo como POKéMANÍACO. / Foi ele quem inventou o Sistema de Armazenamento de POKéMON do PC. / Já que você usa o sistema, devia ir lá agradecer. / Bom, é hora de eu ir! Fui!
+CeruleanCity_Text_OhRightLittlePresentAsFavor: Ah, é mesmo. / Tenho pena de você. Sério. Vive ficando para trás. / Então vou lhe dar um presentinho, de favor.
+CeruleanCity_Text_ExplainFameCheckerSmellYa: Para quem gosta de fofoca, como você… é perfeito. / Eu não preciso, porque não ligo para os outros. / Pronto, agora fui mesmo. Até!
+CeruleanCity_Text_GruntIntro: Ei! Saia daí! O quintal não é seu! / …Hã? Eu? / Só estou de passagem! Não acredita em mim?{PLAY_BGM}{MUS_RG_ENCOUNTER_ROCKET}
+CeruleanCity_Text_GruntDefeat: RECRUTA: Pare! Eu me rendo! Vou embora quietinho!
+CeruleanCity_Text_OkayIllReturnStolenTM: …Tá. Eu devolvo a TM que roubei.
+CeruleanCity_Text_RecoveredTM28FromGrunt: {PLAYER} recuperou a TM28 do RECRUTA DA EQUIPE ROCKET.
+CeruleanCity_Text_BetterGetMovingBye: Melhor eu dar no pé! Tchau!
+CeruleanCity_Text_MakeRoomForThisCantRun: Abra espaço para isto! Só posso fugir depois de devolver!
+CeruleanCity_Text_TrainerLifeIsToughIsntIt: Você também é TREINADOR? / Colecionar, batalhar… É uma vida dura, não é?
+CeruleanCity_Text_YouCanCutDownSmallTrees: Sabia que dá para cortar árvores pequenas com CUT? / Até aquela arvorezinha em frente à loja. / Mas acho que há um jeito de dar a volta.
+CeruleanCity_Text_IfSlowbroWasntThereCouldCutTree: Se aquele SLOWBRO não estivesse ali, você poderia usar CUT na arvorezinha. / Assim, chegaria ao outro lado. / Mas acho que há um jeito de dar a volta.
+CeruleanCity_Text_PokemonEncyclopediaAmusing: Você está fazendo uma enciclopédia de POKéMON? Parece divertido.
+CeruleanCity_Text_PeopleHereWereRobbed: As pessoas daqui foram roubadas. / É óbvio que a EQUIPE ROCKET está por trás deste crime terrível! / Até a nossa POLÍCIA tem dificuldade com os ROCKETS!
+CeruleanCity_Text_SlowbroUseSonicboom: Certo! SLOWBRO! Use SONICBOOM!
+CeruleanCity_Text_SlowbroPayAttention: Vamos, SLOWBRO, preste atenção!
+CeruleanCity_Text_SlowbroPunch: SLOWBRO, soco!
+CeruleanCity_Text_NoYouBlewItAgain: Não! Errou de novo!
+CeruleanCity_Text_SlowbroWithdraw: SLOWBRO, WITHDRAW!
+CeruleanCity_Text_HardToControlMonsObedience: Não! Está errado! É tão difícil controlar POKéMON! / A obediência deles depende da sua habilidade como TREINADOR.
+CeruleanCity_Text_SlowbroTookSnooze: SLOWBRO tirou um cochilo…
+CeruleanCity_Text_SlowbroLoafingAround: SLOWBRO está de bobeira…
+CeruleanCity_Text_SlowbroTurnedAway: SLOWBRO virou as costas…
+CeruleanCity_Text_SlowbroIgnoredOrders: SLOWBRO ignorou a ordem…
+CeruleanCity_Text_WantBrightRedBicycle: Quero uma bicicleta bem vermelha. / Vou deixá-la em casa, para não sujar.
+CeruleanCity_Text_ThisIsCeruleanCave: Esta é a CERULEAN CAVE. / POKéMON terrivelmente fortes vivem aí dentro. / Só um TREINADOR muito especial pode entrar. / Para começar, você teria que ser CAMPEÃO da LIGA POKéMON. / E, além disso, ter realizado um grande feito.
+CeruleanCity_Text_CitySign: CERULEAN CITY Uma aura azul e misteriosa a envolve
+CeruleanCity_Text_TrainerTipsHeldItems: DICAS DE TREINADOR / Um POKéMON pode segurar um item. / Alguns itens podem até ser usados por ele durante a batalha.
+CeruleanCity_Text_BikeShopSign: Grama e cavernas sem dificuldade! LOJA DE BICICLETAS
+CeruleanCity_Text_GymSign: GINÁSIO POKéMON DE CERULEAN CITY LÍDER: MISTY A sereia travessa!
+CeruleanCity_Gym_Text_MistyIntro: Oi, você é um rosto novo! / Só vira profissional o TREINADOR que tem uma filosofia sobre POKéMON. / Como você captura e treina os seus? / A minha é ataque total com POKéMON do tipo WATER!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}
+CeruleanCity_Gym_Text_ExplainTM03: A TM03 ensina WATER PULSE. / Use em um POKéMON aquático!
+CeruleanCity_Gym_Text_ExplainCascadeBadge: A CASCADEBADGE faz todos os POKéMON até o nível 30 obedecerem. / Até os forasteiros, que vieram de trocas. / E tem mais: agora você pode usar CUT a qualquer hora, fora da batalha. / Com CUT, você corta arvorezinhas e abre caminhos. / Leve também a minha TM favorita.
+CeruleanCity_Gym_Text_ReceivedTM03FromMisty: {PLAYER} recebeu a TM03 de MISTY.
+CeruleanCity_Gym_Text_BetterMakeRoomForThis: Melhor abrir espaço para isto!
+CeruleanCity_Gym_Text_MistyDefeat: Uau! Você é demais! / Certo! / Fique com a CASCADEBADGE, para mostrar que me venceu.
+CeruleanCity_Gym_Text_DianaIntro: Quê? Você? Eu dou conta de você sem esforço! / Nem precisa incomodar MISTY.
+CeruleanCity_Gym_Text_DianaDefeat: Você me atropelou!
+CeruleanCity_Gym_Text_DianaPostBattle: Só enfrentando outros TREINADORES você descobre o quanto é bom.
+CeruleanCity_Gym_Text_LuisIntro: Splash! / Eu sou o primeiro! Vamos lá!
+CeruleanCity_Gym_Text_LuisDefeat: Não pode ser!
+CeruleanCity_Gym_Text_LuisPostBattle: MISTY é uma TREINADORA que não para de melhorar. / Ela não vai perder para você!
+CeruleanCity_Gym_Text_GymGuyAdvice: Opa! Aí vem um futuro CAMPEÃO! / Vou lhe dar um conselho! / A LÍDER, MISTY, é profissional e usa POKéMON do tipo WATER. / Você pode secar a água deles com POKéMON do tipo GRASS. / Ou dar um choque com os do tipo ELECTRIC!
+CeruleanCity_Gym_Text_WeMakePrettyGoodTeam: Você venceu MISTY! Viu só, o que foi que eu disse? / Nós dois formamos uma bela dupla!
+CeruleanCity_Gym_Text_GymStatue: GINÁSIO POKéMON DE CERULEAN LÍDER: MISTY / QUEM JÁ VENCEU: {RIVAL}
+CeruleanCity_Gym_Text_GymStatuePlayerWon: GINÁSIO POKéMON DE CERULEAN LÍDER: MISTY / QUEM JÁ VENCEU: {RIVAL}, {PLAYER}
+CeruleanCity_House1_Text_BadgesHaveAmazingSecrets: Só TREINADORES habilidosos conseguem reunir INSÍGNIAS POKéMON. / Vejo que você tem pelo menos uma. / Sabia que elas guardam segredos incríveis?
+CeruleanCity_House1_Text_DescribeWhichBadge: Muito bem… / Qual das oito INSÍGNIAS devo explicar?
+CeruleanCity_House1_Text_ComeVisitAnytime: Venha me visitar quando quiser.
+CeruleanCity_House1_Text_AttackStatFlash: O ATAQUE de todos os seus POKéMON aumenta um pouco. / Ela também permite usar FLASH fora da batalha.
+CeruleanCity_House1_Text_ObeyLv30Cut: Os POKéMON até o nível 30 vão obedecer. / Até os forasteiros, que vieram de trocas. / Mas os de nível maior vão ser rebeldes na batalha. / Ela também permite usar CUT fora da batalha.
+CeruleanCity_House1_Text_SpeedStatFly: A VELOCIDADE de todos os seus POKéMON aumenta um pouco. / Ela também permite usar FLY fora da batalha.
+CeruleanCity_House1_Text_ObeyLv50Strength: Os POKéMON até o nível 50 vão obedecer. / Até os forasteiros, que vieram de trocas. / Mas os de nível maior vão ser rebeldes na batalha. / Ela também permite usar STRENGTH fora da batalha.
+CeruleanCity_House1_Text_DefenseStatSurf: A DEFESA de todos os seus POKéMON aumenta um pouco. / Ela também permite usar SURF fora da batalha.
+CeruleanCity_House1_Text_ObeyLv70RockSmash: Os POKéMON até o nível 70 vão obedecer. / Até os forasteiros, que vieram de trocas. / Mas os de nível maior vão ser rebeldes na batalha. / Ela também permite usar ROCK SMASH fora da batalha.
+CeruleanCity_House1_Text_SpStatsWaterfall: O ATQ. ESP. e a DEF. ESP. de todos os seus POKéMON aumentam um pouco. / Ela também permite usar WATERFALL fora da batalha.
+CeruleanCity_House1_Text_AllMonsWillObeyYou: Todos os POKéMON vão obedecer a você!
+CeruleanCity_House1_Text_AnyInterestInBerries: Eu preparo vários remédios com BERRY POWDER. / Com um bom BERRY POWDER, faço qualquer remédio. / Diga: você se interessa por BERRIES?
+CeruleanCity_House1_Text_HaveJustTheThing: Ah, que bom! Então tenho a coisa certa para você.
+CeruleanCity_House1_Text_GoCrushBerriesAtDirectCorner: Há uma novidade no segundo andar dos CENTROS POKéMON, no DIRECT CORNER. / Instalaram uma máquina sem fio para moer BERRIES. / É aí que você entra. / Tenho um favor que só posso confiar a você. / Pode fazer BERRY POWDER para mim com aquela máquina? / Não esqueça: ela fica no DIRECT CORNER dos CENTROS POKéMON. / Eu preparo remédios se você me trouxer BERRY POWDER. / Então moa as BERRIES e traga o BERRY POWDER para mim.
+CeruleanCity_House1_Text_WhyMustYouLieNoBerries: Por que mentir para mim? / Quantas BERRIES você tem? Nenhuma!
+CeruleanCity_House1_Text_TakeInterestInAllSortsOfThings: Não se interessa por BERRIES? / Na sua idade, é importante se interessar por tudo.
+CeruleanCity_House1_Text_HaveYouBroughtBerryPowder: Hã-ham! Você trouxe BERRY POWDER para mim?
+CeruleanCity_House5_Text_ExchangeWithWhat: Pelo que você quer trocar?
+CeruleanCity_House1_Text_YoullExchangeBerryPowderForItem: Certo, quer trocar o seu BERRY POWDER por: {STR_VAR_1}?
+CeruleanCity_House1_Text_DontHaveEnoughBerryPowder: Hum? Você não tem BERRY POWDER suficiente.
+CeruleanCity_House1_Text_TradeMoreBerryPowder: Este BERRY POWDER é ótimo. Vai dar um excelente remédio. / Quer trocar mais BERRY POWDER por outra coisa?
+CeruleanCity_House1_Text_HopeToSeeYouAgain: Tudo bem, então. Espero ver você de novo.
+CeruleanCity_House1_Text_SeeMeIfYoudLikeToTradePowder: Venha me ver se quiser trocar o seu BERRY POWDER.
+CeruleanCity_House2_Text_RocketsStoleTMForDig: Aqueles ROCKETS miseráveis! / Veja o que fizeram com a minha casa! / Roubaram a TM que ensina os POKéMON a cavar com DIG! / Eu ia usar em um MANKEY ou em um SANDSHREW… / Aquilo me custou uma fortuna!
+CeruleanCity_House2_Text_TeachDiglettDigWithoutTM: O que está perdido, está perdido. / Decidi ensinar DIG ao DIGLETT sem TM mesmo.
+CeruleanCity_House2_Text_TeamRocketTryingToDigIntoNoGood: A EQUIPE ROCKET deve estar cavando mais uma maldade!
+CeruleanCity_House2_Text_TeamRocketLeftWayOut: A EQUIPE ROCKET deixou uma saída!
+CeruleanCity_House3_Text_PleaseTradeWithMyHusband: O meu marido adora trocar POKéMON. / Você está completando a sua POKéDEX, não está? / Não quer trocar com ele?
+CeruleanCity_House4_Text_NothingEntertaining: Ai, ai… Tempo demais, coisa de menos para fazer… / Será que não acontece nada divertido por aí?
+CeruleanCity_House4_Text_NewNewsInformativeHaveThis: Ah! Uma notícia nova! / Hum… / Entendi! Foi bem informativo! / Parabéns por se interessar por notícias tão cedo na vida. / Para agradecer pela notícia, quero que fique com isto.
+CeruleanCity_House4_Text_IncredibleNewsHaveBerries: Oh, oh! Es-esta notícia! / Hum… / Incrível! Que notícia extraordinária! / Fazia muito tempo que eu não via uma assim! / Agradeço por me contar. Leve um monte de BERRIES!
+CeruleanCity_House4_Text_WishCouldShareNewsWithOthers: É uma pena não dividir esta notícia com mais gente… / Queria poder contar a alguém… Espalhar a novidade…
+CeruleanCity_House4_Text_ThanksForSpreadingNewsTakeThis: Ah, você espalhou a notícia por mim? / Uma boa notícia vale mais quando todo mundo fica sabendo. / Para agradecer, tome isto!
+CeruleanCity_House4_Text_MagnificentNewsSpreadHaveBerries: Você espalhou ainda mais? Magnífico! / A notícia deve estar feliz de circular tanto. / É, sim! / Aceite isto como agradecimento, meu e da notícia. / Vou lhe dar mais BERRIES do que de costume.
+CeruleanCity_House4_Text_EnjoyingMyselfWithAllSortsOfNews: Estou me divertindo com todo tipo de notícia. / Estou satisfeito! Não vou me entediar tão cedo.
+CeruleanCity_House4_Text_YourBerryPouchIsFull: Hum? A sua BERRY POUCH está cheia. Então o presente fica para depois.
+CeruleanCity_Mart_Text_RepelWorksOnWeakMons: REPEL não espanta só insetos: funciona com POKéMON fracos também. / Coloque o seu POKéMON mais forte à esquerda na LISTA. / Quanto mais forte o primeiro, melhor o efeito do REPEL.
+CeruleanCity_Mart_Text_DoYouKnowAboutRareCandy: Conhece o RARE CANDY? Ele não é vendido em lojas. / Acho que faz o POKéMON crescer de uma hora para outra.
+CeruleanCity_PokemonCenter_1F_Text_BillDoesWhateverForRareMons: Ah, aquele BILL! / Dizem que ele faz de tudo para conseguir POKéMON raros. / De tudo mesmo, pelo que ouvi.
+CeruleanCity_PokemonCenter_1F_Text_EveryoneCallsBillPokemaniac: Já ouviu falar do BILL? / Todo mundo o chama de POKéMANÍACO! / Mas acho que é só inveja. / Quem não gosta de se gabar dos seus POKéMON?
+CeruleanCity_PokemonCenter_1F_Text_BillCollectsRareMons: BILL tem um monte de POKéMON! E coleciona os raros também!
+CeruleanCity_PokemonCenter_1F_Text_TryTradingUpstairs: Que tal subir e trocar POKéMON com os amigos? / Trocando, você consegue muito mais variedade. / E os POKéMON que vêm de trocas crescem mais rápido.
+Route24_Text_JustEarnedFabulousPrize: Parabéns! Você venceu os nossos cinco TREINADORES! / E ganhou um prêmio fabuloso!
+Route24_Text_ReceivedNuggetFromMysteryTrainer: {PLAYER} recebeu uma NUGGET do TREINADOR misterioso!
+Route24_Text_YouDontHaveAnyRoom: Você não tem espaço!
+Route24_Text_JoinTeamRocket: A propósito, que tal entrar para a EQUIPE ROCKET? / Somos criminosos profissionais especializados em POKéMON! / Quer entrar? / Tem certeza? / Vamos, junte-se a nós! / Estou mandando entrar! / …Certo, você precisa de um empurrãozinho! / Vou fazer uma oferta que você não pode recusar!
+Route24_Text_RocketDefeat: Argh! Você é bom nisso!
+Route24_Text_YoudBecomeTopRocketLeader: Com o seu talento, você seria um dos chefes da EQUIPE ROCKET. / Pense na oportunidade! Não jogue esta chance fora.
+Route24_Text_ShaneIntro: Vi a sua façanha daqui da grama!
+Route24_Text_ShaneDefeat: Bem que eu imaginei!
+Route24_Text_ShanePostBattle: Eu me escondi porque as pessoas da ponte me assustaram.
+Route24_Text_EthanIntro: Certo! Eu sou o número 5! Vou acabar com você!
+Route24_Text_EthanDefeat: Nossa! É demais!
+Route24_Text_EthanPostBattle: Fiz o melhor que pude. Não me arrependo de nada!
+Route24_Text_ReliIntro: Eu sou a número 4! Já cansou?
+Route24_Text_ReliDefeat: Eu também perdi!
+Route24_Text_ReliPostBattle: Fiz o melhor que pude, então não me arrependo!
+Route24_Text_TimmyIntro: Aqui está o número 3! Não vai ser fácil!
+Route24_Text_TimmyDefeat: Ai! Que surra!
+Route24_Text_TimmyPostBattle: Fiz o melhor que pude. Não me arrependo de nada!
+Route24_Text_AliIntro: Sou a segunda! Agora é sério!
+Route24_Text_AliDefeat: Como eu pude perder?
+Route24_Text_AliPostBattle: Fiz o melhor que pude. Não me arrependo de nada!
+Route24_Text_CaleIntro: Esta é a famosa NUGGET BRIDGE! / Vença nós cinco e ganhe um prêmio fabuloso! / Acha que consegue?
+Route24_Text_CaleDefeat: Uhu! Mandou bem!
+Route24_Text_CalePostBattle: Fiz o melhor que pude. Não me arrependo de nada!
+Route25_Text_JoeyIntro: Os TREINADORES da região vêm praticar aqui.
+Route25_Text_JoeyDefeat: Você até que é bom nisso.
+Route25_Text_JoeyPostBattle: Todo POKéMON tem fraquezas. Até os mais fortes. / Por isso é melhor criar POKéMON de tipos diferentes.
+Route25_Text_DanIntro: O meu pai me levou a uma festa ótima no S.S. ANNE, em VERMILION CITY.
+Route25_Text_DanDefeat: Não estou com raiva!
+Route25_Text_DanPostBattle: No S.S. ANNE, vi TREINADORES do mundo inteiro.
+Route25_Text_FlintIntro: Eu sou um cara legal. Tenho namorada!
+Route25_Text_FlintDefeat: Ah, droga…
+Route25_Text_FlintPostBattle: Tudo bem. A minha namorada vai me animar.
+Route25_Text_KelseyIntro: Oi! O meu namorado é demais!
+Route25_Text_KelseyDefeat: Não estou na minha melhor forma…
+Route25_Text_KelseyPostBattle: Queria que o meu namorado jogasse como você.
+Route25_Text_ChadIntro: Eu senti… Sabia que tinha que batalhar com você!
+Route25_Text_ChadDefeat: Também sabia que ia perder!
+Route25_Text_ChadPostBattle: Se o seu POKéMON ficar confuso, troque-o. / É uma boa tática.
+Route25_Text_HaleyIntro: A minha amiga tem muitos POKéMON fofos. Que inveja!
+Route25_Text_HaleyDefeat: Já não estou com tanta inveja!
+Route25_Text_HaleyPostBattle: Você veio do MT. MOON? Me dá uma CLEFAIRY?
+Route25_Text_FranklinIntro: Acabei de descer do MT. MOON, mas ainda tenho gás no tanque!
+Route25_Text_FranklinDefeat: Você se esforçou!
+Route25_Text_FranklinPostBattle: Droga! Um ZUBAT me mordeu naquela caverna.
+Route25_Text_NobIntro: Vou ver a coleção de um POKéMANÍACO lá no cabo.
+Route25_Text_NobDefeat: Você me pegou direitinho!
+Route25_Text_NobPostBattle: O POKéMANÍACO faz jus ao nome. / A coleção dele tem muitas espécies raras.
+Route25_Text_WayneIntro: Vai ver o BILL? Primeiro, uma batalha!
+Route25_Text_WayneDefeat: Você tem algo especial.
+Route25_Text_WaynePostBattle: A trilha de baixo é um atalho para CERULEAN CITY.
+Route25_Text_SeaCottageSign: CHALÉ À BEIRA-MAR BILL mora aqui!
+Route25_Text_MistyHighHopesAboutThisPlace: Este cabo é famoso entre os casais. / MISTY, a LÍDER DO GINÁSIO, tem grandes esperanças neste lugar.
+Route25_Text_AreYouHereAlone: Olá, você está só por aqui? / No cabo de CERULEAN… Bom, o certo é vir em casal.
+Route25_SeaCottage_Text_ImBillHelpMeOutPal: Oi! Eu sou um POKéMON… …Não sou, não! / Pode me chamar de BILL! Sou um POKéMANÍACO de carteirinha! / Ei! Que cara de desconfiança é essa? / Não estou brincando. / Errei um experimento e me misturei com um POKéMON! / E então? Me dá uma ajuda!
+Route25_SeaCottage_Text_ImBillHelpMeOutLady: Oi! Eu sou um POKéMON… …Não sou, não! / Pode me chamar de BILL! Sou um POKéMANÍACO de carteirinha! / Ei! Que cara de desconfiança é essa? / Não estou brincando. / Errei um experimento e me misturei com um POKéMON! / E então? Me dá uma ajuda!
+Route25_SeaCottage_Text_RunCellSeparationOnPC: Espere eu entrar no TELETRANSPORTADOR. / Aí vá ao meu PC e ative o Sistema de Separação de Células.
+Route25_SeaCottage_Text_NoPleaseChief: Não!? Não tenha o coração tão duro! / Vamos, ajude um cara que está em uma baita enrascada! / O que me diz, chefe? Por favor? Tá? Isso!
+Route25_SeaCottage_Text_NoPleaseBeautiful: Não!? Não tenha o coração tão duro! / Vamos, ajude um cara que está em uma baita enrascada! / O que me diz? Por favor? Tá? Isso!
+Route25_SeaCottage_Text_ThanksBudTakeThis: BILL: Uhuuu! Valeu! Fico devendo uma! / Então, veio ver a minha coleção de POKéMON? / Não veio? Que pena. / Preciso agradecer de algum jeito… Ah, tome, talvez isto sirva.
+Route25_SeaCottage_Text_ThanksLadyTakeThis: BILL: Uhuuu! Valeu! Fico devendo uma! / Então, veio ver a minha coleção de POKéMON? / Não veio? Que pena. / Preciso agradecer de algum jeito… Ah, tome, talvez isto sirva.
+Route25_SeaCottage_Text_ReceivedSSTicketFromBill: {PLAYER} recebeu o S.S. TICKET de BILL.
+Route25_SeaCottage_Text_YouveGotTooMuchStuff: Você está com coisas demais!
+Route25_SeaCottage_Text_SSAnnePartyYouGoInstead: O cruzeiro S.S. ANNE está em VERMILION CITY. / Dizem que há muitos TREINADORES a bordo. / Fui convidado para a festa, mas não suporto essas coisas chiques. / Por que você não vai no meu lugar? Divirta-se.
+Route25_SeaCottage_Text_CheckOutRareMonsOnPC: BILL: Quer ver alguns dos meus POKéMON raros no PC? / Pode olhar, fique à vontade.
+Route25_SeaCottage_Text_TeleporterIsDisplayed: O monitor do PC mostra o TELETRANSPORTADOR.
+Route25_SeaCottage_Text_InitiatedTeleportersCellSeparator: {PLAYER} ativou o Separador de Células do TELETRANSPORTADOR.
+Route25_SeaCottage_Text_BillsFavoriteMonList: Lista dos POKéMON favoritos do BILL!
+Route25_SeaCottage_Text_SeeWhichMon: Qual POKéMON você quer ver?

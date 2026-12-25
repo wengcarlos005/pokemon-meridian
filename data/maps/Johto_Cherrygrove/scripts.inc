@@ -6,24 +6,25 @@ Johto_Cherrygrove_EventScript_Sign1::
 	end
 
 Johto_Cherrygrove_EventScript_Sign1_Text::
-	.string "CHERRYGROVE CITY\n"
-	.string "The city of cute, fragrant flowers.$"
+	.string "CHERRYGROVE CITY A cidade das flores\n"
+	.string "lindas e perfumadas.$"
 
 Johto_Cherrygrove_EventScript_Npc1::
 	msgbox Johto_Cherrygrove_EventScript_Npc1_Text, MSGBOX_NPC
 	end
 
 Johto_Cherrygrove_EventScript_Npc1_Text::
-	.string "I guide newcomers! North is VIOLET,\n"
-	.string "where FALKNER keeps the first GYM.$"
+	.string "Eu guio os recém-chegados! Ao norte\n"
+	.string "fica VIOLET, onde FALKNER cuida do\l"
+	.string "primeiro GINÁSIO.$"
 
 Johto_Cherrygrove_EventScript_Npc2::
 	msgbox Johto_Cherrygrove_EventScript_Npc2_Text, MSGBOX_NPC
 	end
 
 Johto_Cherrygrove_EventScript_Npc2_Text::
-	.string "A boy with red hair ran past me.\n"
-	.string "He never said sorry.$"
+	.string "Um garoto ruivo passou correndo por\n"
+	.string "mim. Nem pediu desculpas.$"
 
 Johto_Cherrygrove_EventScript_Silver::
 	lock
@@ -40,15 +41,15 @@ Johto_Cherrygrove_EventScript_Silver::
 	end
 
 Johto_Cherrygrove_EventScript_Silver_Intro::
-	.string "…What are you staring at?\p"
-	.string "TEAM ROCKET fell because weak people\n"
-	.string "hid in a crowd. I walk alone.\p"
-	.string "Move.$"
+	.string "…O que está olhando?\p"
+	.string "A EQUIPE ROCKET caiu porque gente\n"
+	.string "fraca se escondia no bando. Eu ando só.\p"
+	.string "Saia da frente.$"
 
 Johto_Cherrygrove_EventScript_Silver_Lose::
-	.string "…Humph. Useless POKéMON.$"
+	.string "…Hunf. POKéMON inúteis.$"
 
 Johto_Cherrygrove_EventScript_Silver_After::
-	.string "SILVER: I'll be the strongest. You\n"
-	.string "are a stone on that road.$"
+	.string "SILVER: Eu vou ser o mais forte. Você é\n"
+	.string "só uma pedra no caminho.$"
 

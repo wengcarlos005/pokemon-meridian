@@ -6,52 +6,53 @@ Johto_Ecruteak_EventScript_Sign1::
 	end
 
 Johto_Ecruteak_EventScript_Sign1_Text::
-	.string "TIN TOWER\n"
-	.string "A bird of seven colours once landed\n"
-	.string "on its roof.$"
+	.string "TIN TOWER Um pássaro de sete cores já\n"
+	.string "pousou no telhado.$"
 
 Johto_Ecruteak_EventScript_Sign2::
 	msgbox Johto_Ecruteak_EventScript_Sign2_Text, MSGBOX_SIGN
 	end
 
 Johto_Ecruteak_EventScript_Sign2_Text::
-	.string "ECRUTEAK CITY GYM\n"
-	.string "LEADER: MORTY\p"
-	.string "The mystic seer of the future!$"
+	.string "GINÁSIO DE ECRUTEAK CITY LÍDER: MORTY\p"
+	.string "O vidente místico do futuro!$"
 
 Johto_Ecruteak_EventScript_Sign3::
 	msgbox Johto_Ecruteak_EventScript_Sign3_Text, MSGBOX_SIGN
 	end
 
 Johto_Ecruteak_EventScript_Sign3_Text::
-	.string "ECRUTEAK CITY\n"
-	.string "Where the past meets the present.$"
+	.string "ECRUTEAK CITY Onde o passado encontra\n"
+	.string "o presente.$"
 
 Johto_Ecruteak_EventScript_GateW::
 	msgbox Johto_Ecruteak_EventScript_GateW_Text, MSGBOX_NPC
 	end
 
 Johto_Ecruteak_EventScript_GateW_Text::
-	.string "Sorry! The road ahead shook apart last\n"
-	.string "night. The crew only lets strong\p"
-	.string "TRAINERS through: 4 JOHTO BADGES.$"
+	.string "Desculpe! A estrada se partiu com o\n"
+	.string "tremor de ontem.\p"
+	.string "Só passam TREINADORES fortes: 4\n"
+	.string "INSÍGNIAS DE JOHTO.$"
 
 Johto_Ecruteak_EventScript_GateE::
 	msgbox Johto_Ecruteak_EventScript_GateE_Text, MSGBOX_NPC
 	end
 
 Johto_Ecruteak_EventScript_GateE_Text::
-	.string "Sorry! The road ahead shook apart last\n"
-	.string "night. The crew only lets strong\p"
-	.string "TRAINERS through: 6 JOHTO BADGES.$"
+	.string "Desculpe! A estrada se partiu com o\n"
+	.string "tremor de ontem.\p"
+	.string "Só passam TREINADORES fortes: 6\n"
+	.string "INSÍGNIAS DE JOHTO.$"
 
 Johto_Ecruteak_EventScript_Npc1::
 	msgbox Johto_Ecruteak_EventScript_Npc1_Text, MSGBOX_NPC
 	end
 
 Johto_Ecruteak_EventScript_Npc1_Text::
-	.string "Two towers, two birds. One burned.\n"
-	.string "The three who died there run still.$"
+	.string "Duas torres, dois pássaros. Uma\n"
+	.string "queimou. Os três que morreram lá ainda\l"
+	.string "correm.$"
 
 Johto_Ecruteak_EventScript_Silver::
 	lock
@@ -68,15 +69,15 @@ Johto_Ecruteak_EventScript_Silver::
 	end
 
 Johto_Ecruteak_EventScript_Silver_Intro::
-	.string "You again. That song in the tower…\n"
-	.string "my father used to hum it.\p"
-	.string "Forget I said that. Battle!$"
+	.string "Você de novo. Essa música na torre… meu\n"
+	.string "pai cantarolava isso.\p"
+	.string "Esqueça o que eu disse. Batalha!$"
 
 Johto_Ecruteak_EventScript_Silver_Lose::
-	.string "Why? I drove them so hard…$"
+	.string "Por quê? Eu exigi tanto deles…$"
 
 Johto_Ecruteak_EventScript_Silver_After::
-	.string "SILVER: A man in a cape told me I\n"
-	.string "have no love for my POKéMON.\p"
-	.string "What would he know.$"
+	.string "SILVER: Um homem de capa disse que não\n"
+	.string "amo os meus POKéMON.\p"
+	.string "O que ele sabe disso?$"
 

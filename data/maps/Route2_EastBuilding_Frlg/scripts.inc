@@ -39,34 +39,31 @@ Route2_EastBuilding_EventScript_Rocker::
 	end
 
 Route2_EastBuilding_Text_GiveHM05IfSeen10Mons::
-	.string "Hi! Remember me?\n"
-	.string "I'm one of PROF. OAK's AIDES.\p"
-	.string "If your POKéDEX has complete data\n"
-	.string "on ten species, I'm supposed to\l"
-	.string "give you a reward.\p"
-	.string "PROF. OAK entrusted me with\n"
-	.string "HM05 for you.\p"
-	.string "So, {PLAYER}, let me ask you.\p"
-	.string "Have you gathered data on at least\n"
-	.string "ten kinds of POKéMON?$"
+	.string "Oi! Lembra de mim? Sou assistente do\n"
+	.string "PROF. OAK.\p"
+	.string "Se a sua POKéDEX tiver dados completos\n"
+	.string "de dez espécies, tenho um prêmio para\l"
+	.string "você.\p"
+	.string "O PROF. OAK me confiou a HM05 para lhe\n"
+	.string "entregar.\p"
+	.string "Então, {PLAYER}, me diga:\p"
+	.string "você já reuniu dados de pelo menos dez\n"
+	.string "espécies de POKéMON?$"
 
 Route2_EastBuilding_Text_GreatHereYouGo::
-	.string "Great! You have caught or owned\n"
-	.string "{STR_VAR_3} kinds of POKéMON!\p"
-	.string "Congratulations!\n"
-	.string "Here you go!$"
+	.string "Ótimo! Você já teve {STR_VAR_3}\n"
+	.string "espécies de POKéMON!\p"
+	.string "Parabéns! Aqui está!$"
 
 Route2_EastBuilding_Text_ReceivedHM05FromAide::
-	.string "{PLAYER} received HM05\n"
-	.string "from the AIDE.$"
+	.string "{PLAYER} recebeu a HM05 do ASSISTENTE.$"
 
 Route2_EastBuilding_Text_ExplainHM05::
-	.string "HM05 contains the hidden move\n"
-	.string "FLASH.\p"
-	.string "FLASH lights up even the darkest\n"
-	.string "of caves and dungeons.$"
+	.string "A HM05 contém o golpe FLASH.\p"
+	.string "FLASH ilumina até a caverna mais\n"
+	.string "escura.$"
 
 Route2_EastBuilding_Text_CanGetThroughRockTunnel::
-	.string "Once a POKéMON learns FLASH, you\n"
-	.string "can get through ROCK TUNNEL.$"
+	.string "Com um POKéMON que saiba FLASH, dá para\n"
+	.string "atravessar o ROCK TUNNEL.$"
 

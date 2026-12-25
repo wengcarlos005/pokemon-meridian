@@ -8,6 +8,7 @@ from original import BUILDINGS, building, borrow, cliffs, size, source, door_tab
 from halls import HALLS
 from johto_data import *
 from kanto_data import KANTO
+import texture
 
 NAME = lambda k: 'Johto_'+k
 CONST = lambda k: 'MAP_JOHTO_'+re.sub(r'(?<=[a-z0-9])(?=[A-Z])', '_', k).upper().replace('__', '_')
@@ -47,6 +48,12 @@ class JMap(Map):
             iw, ih = size(kind); dx = BUILDINGS[kind][0] or 0; a = g[y-ih:y, x-dx:x-dx+iw]
             assert a.shape == (ih, iw) and np.isin(a, ('.', 'f')).all(), (spec['sec'], kind, x, y, a)
             a[...] = '.'
+        if spec.get('kind', 'ROUTE') == 'ROUTE':
+            for side, (wall, road) in spec.get('ends', {}).items():  # the last steps of a route already look like the town it leads to
+                a = g[dict(N=np.s_[:8], S=np.s_[-8:], W=np.s_[:, :8], E=np.s_[:, -8:])[side]]; a[np.isin(a, ('R', 'I', 'T')) if wall != 'T' else np.isin(a, ('R', 'I'))] = wall
+                if wall == 'R' and spec.get('fill') == 'I':  # a pair of trees between the ice and the bare rock
+                    a = g[dict(N=np.s_[6:8], S=np.s_[-8:-6], W=np.s_[:, 6:8], E=np.s_[:, -8:-6])[side]]; a[a == 'R'] = 'T'
+                a = g[dict(N=np.s_[:5], S=np.s_[-5:], W=np.s_[:, :5], E=np.s_[:, -5:])[side]]; a[np.isin(a, ('s', 'o', 'm'))] = road
         self.grid = g; self.rocks = np.isin(g, ('R', 'I')); rows = [''.join('.' if c in 'RI' else c for c in r) for r in g]
         super().__init__(ts, rows, seed); self.paint_rocks()
 
@@ -80,7 +87,7 @@ def text(label, s):
     parts = re.split(r'(?<=\\n)|(?<=\\p)|(?<=\\l)', s); return f'{label}::\n'+''.join(f'\t.string "{t}"\n' for t in parts[:-1])+f'\t.string "{parts[-1]}$"\n\n'
 def header(key, layout, sec, music, kind, conn=None, **k):
     out = kind != 'INDOOR'
-    d = dict(id=CONST(key), name=NAME(key), layout=layout, music=music, region='REGION_JOHTO', region_map_section=sec, requires_flash=False, weather='WEATHER_SUNNY' if out else 'WEATHER_NONE',
+    d = dict(id=CONST(key), name=NAME(key), layout=layout, music=music, region='REGION_JOHTO', region_map_section=sec, requires_flash=False, weather='WEATHER_SNOW' if key == 'Route44' else 'WEATHER_SUNNY' if out else 'WEATHER_NONE',
              map_type='MAP_TYPE_'+kind, allow_cycling=out, allow_escaping=False, allow_running=True, show_map_name=out, floor_number=0, battle_scene='MAP_BATTLE_SCENE_NORMAL', connections=conn)
     return dict(d, object_events=[], warp_events=[], coord_events=[], bg_events=[], **k)
 def warp(x, y, dest, i, el=0): return dict(x=int(x), y=int(y), elevation=el, dest_map=dest, dest_warp_id=str(i))
@@ -135,6 +142,14 @@ emit_redraw = []
 
 def edge(m, s): return m.id[dict(N=np.s_[:7], S=np.s_[-7:], W=np.s_[:, :8], E=np.s_[:, -8:])[s]]
 
+def dress(m, seed, spots):
+    """Flowers, tufts, pebbles... and the shadow of the houses. spots: cells to leave plain."""
+    rows = np.array([list(r) for r in m.rows]); tree = rows == 'T'; below = np.zeros_like(tree); below[:-1] = tree[1:]; land = m.id.copy(); house = np.isin(m.id, [n for k in m.ts.stock.values() for n in np.unique(k[0]) if n not in texture.PLAIN]) & (rows == '.') & (m.col == 1)
+    for y in range(m.h):
+        for x in range(1, m.w):
+            if house[y, x-1] and not house[y, x] and m.col[y, x] == 0 and int(m.id[y, x]) in texture.PLAIN: land[y, x] = texture.SHADOW[0 if not y or not house[y-1, x-1] else 1]
+    free = (m.col == 0) | (rows == 'w'); m.id = np.where(free & ~below, texture.scatter(land, seed, tree, rows == 'w', spots), m.id)
+
 def share(maps):
     """A map seen from a neighbour is drawn with the neighbour's secondary set, so what lies near such an edge moves to free places
     of the primary set, which both load."""
@@ -148,7 +163,7 @@ def share(maps):
     for m, _ in maps: used |= {int(v) for v in np.unique(m.id) if v < NP}
     # places taken by an earlier run are free again: only what this function writes uses them
     slots = f'tools/saga/art/shared_metatiles.json'; old = json.loads(read(slots)) if os.path.exists(p(slots)) else []
-    free = [n for n in range(1, NP) if n not in used or n in old]; moved = {}
+    free = [n for n in range(1, NP) if (n not in used or n in old) and n not in texture.RESERVED]; moved = {}
     for m, sides in maps:
         y, x = np.mgrid[0:m.h, 0:m.w]; near = np.zeros_like(m.id, bool)
         for s in sides: near |= dict(N=y < 7, S=y >= m.h-7, W=x < 8, E=x >= m.w-8)[s]
@@ -158,6 +173,7 @@ def share(maps):
             moved[int(n)] = k = free.pop(0); meta[k], attr[k] = e, a
     for m, _ in maps:
         for n, k in moved.items(): m.id[m.id == n] = k
+    texture.metatiles(meta, attr); texture.write_tiles()
     with open(p(G+'metatiles.bin'), 'wb') as f: f.write(b''.join(struct.pack('<8H', *m) for m in meta))
     with open(p(G+'metatile_attributes.bin'), 'wb') as f: f.write(struct.pack('<640I', *attr))
     jdump(slots, sorted(moved.values())); print('shared', len(moved), 'metatiles;', len(free), 'places left')
@@ -171,6 +187,9 @@ def check(ok, *what):
 def build(preview=None):
     global common
     # Neighbours show each other's edges, so everything common to both sets has the same number in both.
+    for a, s, b in LINKS:
+        for k, side, o in ((a, s, b), (b, dict(N='S', S='N', E='W', W='E')[s], a)):
+            if MAPS[k].get('kind', 'ROUTE') == 'ROUTE': MAPS[k].setdefault('ends', {})[side] = (MAPS[o].get('fill', 'T'), MAPS[o]['path'][0][0])
     ice = list(source('PALLET_TOWN').palette(CLIFF_PAL)); ice[9:15] = ICE_COLOURS
     town = Tileset('johto_a_frlg', {ICE: ice}); order = list(MAPS)
     for n, k in enumerate(order): done[k] = JMap(town, MAPS[k], n+11)
@@ -196,6 +215,7 @@ def build(preview=None):
     for w in ((10, 0), (13, 0), (14, 15)): check(w in r.reach((6, 33)), 'Route1', w)
     emit_redraw.extend([('PalletTown_Frlg', dict(layout='LAYOUT_PALLET_TOWN', foreign='S'), m), ('Route1_Frlg', dict(layout='LAYOUT_ROUTE1', foreign=''), r)])
     if preview: m.preview(f'{preview}/k_Pallet.png', 1)
+    if problems: sys.exit('\n'.join(map(str, problems)))
     share([(m, v['foreign']) for _, v, m in emit_redraw])
     conn = {k: [] for k in MAPS}; back = dict(N='S', S='N', E='W', W='E'); name = dict(N='up', S='down', E='right', W='left')
     for a, side, b in LINKS:
@@ -253,6 +273,9 @@ def build(preview=None):
             wild.append(dict(map=CONST(k), base_label='s'+NAME(k), land_mons=dict(encounter_rate=16, mons=mons)))
         if k == 'NewBark': scripts[k] += f'{NAME(k)}_OnTransition::\n\tsetflag FLAG_SAGA_JOHTO_STARTED\n\tsetrespawn HEAL_LOCATION_JOHTO_NEW_BARK\n\tend\n\n'
         if preview: m.preview(f'{preview}/j_{k}.png', 1)
+    for n, (k, m) in enumerate(list(done.items())+[(k, m) for k, _, m in emit_redraw]): dress(m, n+71, {(e['x'], e['y']) for e in maps[k]['bg_events']} if k in maps else set())
+    if preview:
+        for k, m in done.items(): m.preview(f'{preview}/j_{k}.png', 1)
     town_sets.extend(sets.values())
     interiors(); halls(preview)
     for w in problems: print('PROBLEM', *w)
@@ -544,7 +567,7 @@ def emit():
     def numbered(path, names, line):
         t = read(path); a = t.find('// Johto begin'); old = re.findall(r'#define (\w+)', t[a:t.index('// Johto end')]) if a >= 0 else []
         old = [o for o in old if o.startswith(('FLAG_', 'TRAINER_'))]; full = old+[n for n in dict.fromkeys(names) if n not in old]; return ''.join(line(i, n) for i, n in enumerate(full)), len(full)
-    body, n = numbered('include/constants/saga_flags.h', ['FLAG_SAGA_JOHTO_STARTED', 'FLAG_SAGA_JOHTO_GOT_STARTER']+flags, lambda i, n: f'#define {n:<43} (SAGA_STORY_FLAGS_START + 0x{0x31+i:02X})\n'); assert 0x31+n <= 0x80, n
+    body, n = numbered('include/constants/saga_flags.h', ['FLAG_SAGA_JOHTO_STARTED', 'FLAG_SAGA_JOHTO_GOT_STARTER']+flags, lambda i, n: f'#define {n:<43} (SAGA_STORY_FLAGS_START + 0x{0x31+i:02X})\n'); assert 0x31+n <= 0x53, n
     section('include/constants/saga_flags.h', '// Johto begin', '// Johto end', body, '#define SAGA_FLAGS_COUNT')
     names = [c for c, _ in trainers]; body, n = numbered('include/constants/saga_opponents.h', names, lambda i, n: f'#define {n:<43} (SAGA_TRAINERS_START + {5+i})\n')
     section('include/constants/saga_opponents.h', '// Johto begin', '// Johto end', body, '#define SAGA_TRAINERS_COUNT'); t = read('include/constants/saga_opponents.h'); write('include/constants/saga_opponents.h', re.sub(r'(#define SAGA_TRAINERS_COUNT\s+)\d+', rf'\g<1>{5+n}', t)); assert 5+n <= 128

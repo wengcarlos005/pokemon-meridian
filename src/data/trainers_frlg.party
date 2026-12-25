@@ -5070,7 +5070,7 @@ Ability: Sheer Force
 Rhydon @ Eviolite
 Level: 50
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-Ability: Solid Rock
+Ability: Rock Head
 - Earthquake
 - Stone Edge
 - Megahorn
@@ -6878,6 +6878,8 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Attract
 
 Lapras @ Sitrus Berry
+Dynamax Level: 10
+Gigantamax: Yes
 Level: 54
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Confuse Ray
@@ -6929,6 +6931,8 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Sand Tomb
 
 Machamp @ Sitrus Berry
+Dynamax Level: 10
+Gigantamax: Yes
 Level: 56
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Cross Chop
@@ -6979,7 +6983,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Iron Tail
 - Bite
 
-Gengar @ Sitrus Berry
+Gengar @ Gengarite
 Level: 58
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Shadow Ball
@@ -7848,7 +7852,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sleep Powder
 - Light Screen
 
-Blastoise @ Sitrus Berry
+Blastoise @ Blastoisinite
 Level: 63
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hydro Pump
@@ -7907,7 +7911,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roar
 - Bite
 
-Venusaur @ Sitrus Berry
+Venusaur @ Venusaurite
 Level: 63
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Solar Beam
@@ -7966,7 +7970,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Bite
 - Thrash
 
-Charizard @ Sitrus Berry
+Charizard @ Charizardite X
 Level: 63
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Blast
@@ -13457,7 +13461,9 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Lovely Kiss
 - Attract
 
-Lapras @ Cheri Berry
+Lapras @ Sitrus Berry
+Dynamax Level: 10
+Gigantamax: Yes
 Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
@@ -13508,7 +13514,9 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
 - Dragon Breath
 
-Machamp @ Persim Berry
+Machamp @ Sitrus Berry
+Dynamax Level: 10
+Gigantamax: Yes
 Level: 68
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Cross Chop
@@ -13559,7 +13567,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
 - Double Team
 
-Gengar @ Chesto Berry
+Gengar @ Gengarite
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
@@ -13669,7 +13677,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sleep Powder
 - Light Screen
 
-Blastoise @ Sitrus Berry
+Blastoise @ Blastoisinite
 Level: 75
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hydro Pump
@@ -13728,7 +13736,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Aerial Ace
 - Iron Tail
 
-Venusaur @ Sitrus Berry
+Venusaur @ Venusaurite
 Level: 75
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Solar Beam
@@ -13787,7 +13795,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Hyper Beam
 
-Charizard @ Sitrus Berry
+Charizard @ Charizardite X
 Level: 75
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Blast

@@ -172,72 +172,68 @@ CeruleanCity_House5_EventScript_BerryCrushRankings::
 	end
 
 CeruleanCity_House1_Text_AnyInterestInBerries::
-	.string "I concoct a variety of medicine\n"
-	.string "from BERRY POWDER.\p"
-	.string "Using good BERRY POWDER, I can\n"
-	.string "make any kind of medicine.\p"
-	.string "Now tell me, have you any interest\n"
-	.string "in BERRIES?$"
+	.string "Eu preparo vários remédios com BERRY\n"
+	.string "POWDER.\p"
+	.string "Com um bom BERRY POWDER, faço qualquer\n"
+	.string "remédio.\p"
+	.string "Diga: você se interessa por BERRIES?$"
 
 CeruleanCity_House1_Text_HaveJustTheThing::
-	.string "Ah, good! For you, then, I have\n"
-	.string "just the thing.$"
+	.string "Ah, que bom! Então tenho a coisa certa\n"
+	.string "para você.$"
 
 CeruleanCity_House1_Text_GoCrushBerriesAtDirectCorner::
-	.string "There's something new on the second\n"
-	.string "floor of POKéMON CENTERS, at the\l"
-	.string "DIRECT CORNER.\p"
-	.string "They installed a Wireless Adapter\n"
-	.string "machine for crushing BERRIES.\p"
-	.string "This is where you come in.\p"
-	.string "I have a favor to ask, one that\n"
-	.string "I can entrust only to you.\p"
-	.string "Could you make BERRY POWDER for\n"
-	.string "me using that machine?\p"
-	.string "Don't forget, the machine is at the\n"
-	.string "DIRECT CORNER of POKéMON CENTERS.\p"
-	.string "I'll concoct medicine for you if\n"
-	.string "you bring me some BERRY POWDER.\p"
-	.string "Don't forget, crush BERRIES into\n"
-	.string "BERRY POWDER and bring it to me.$"
+	.string "Há uma novidade no segundo andar dos\n"
+	.string "CENTROS POKéMON, no DIRECT CORNER.\p"
+	.string "Instalaram uma máquina sem fio para\n"
+	.string "moer BERRIES.\p"
+	.string "É aí que você entra.\p"
+	.string "Tenho um favor que só posso confiar a\n"
+	.string "você.\p"
+	.string "Pode fazer BERRY POWDER para mim com\n"
+	.string "aquela máquina?\p"
+	.string "Não esqueça: ela fica no DIRECT CORNER\n"
+	.string "dos CENTROS POKéMON.\p"
+	.string "Eu preparo remédios se você me trouxer\n"
+	.string "BERRY POWDER.\p"
+	.string "Então moa as BERRIES e traga o BERRY\n"
+	.string "POWDER para mim.$"
 
 CeruleanCity_House1_Text_WhyMustYouLieNoBerries::
-	.string "Why must you lie to me?\p"
-	.string "How many BERRIES do you have?\n"
-	.string "Not a one!$"
+	.string "Por que mentir para mim?\p"
+	.string "Quantas BERRIES você tem? Nenhuma!$"
 
 CeruleanCity_House1_Text_TakeInterestInAllSortsOfThings::
-	.string "You have no interest in BERRIES?\p"
-	.string "Young one, it's important to take an\n"
-	.string "interest in all sorts of things.$"
+	.string "Não se interessa por BERRIES?\p"
+	.string "Na sua idade, é importante se\n"
+	.string "interessar por tudo.$"
 
 CeruleanCity_House1_Text_HaveYouBroughtBerryPowder::
-	.string "Er-hem! Have you brought me some\n"
-	.string "BERRY POWDER?$"
+	.string "Hã-ham! Você trouxe BERRY POWDER para\n"
+	.string "mim?$"
 
 CeruleanCity_House5_Text_ExchangeWithWhat::
-	.string "With what would you like to \n"
-	.string "exchange it?$"
+	.string "Pelo que você quer trocar?$"
 
 CeruleanCity_House1_Text_YoullExchangeBerryPowderForItem::
-	.string "Fine, you'll exchange your BERRY\n"
-	.string "POWDER for one {STR_VAR_1}?$"
+	.string "Certo, quer trocar o seu BERRY POWDER\n"
+	.string "por: {STR_VAR_1}?$"
 
 CeruleanCity_House1_Text_DontHaveEnoughBerryPowder::
-	.string "Hm? You don't have enough\n"
-	.string "BERRY POWDER.$"
+	.string "Hum? Você não tem BERRY POWDER\n"
+	.string "suficiente.$"
 
 CeruleanCity_House1_Text_TradeMoreBerryPowder::
-	.string "This is fine BERRY POWDER indeed.\n"
-	.string "It will make excellent medicine.\p"
-	.string "Would you like to trade more BERRY\n"
-	.string "POWDER for something else?$"
+	.string "Este BERRY POWDER é ótimo. Vai dar um\n"
+	.string "excelente remédio.\p"
+	.string "Quer trocar mais BERRY POWDER por\n"
+	.string "outra coisa?$"
 
 CeruleanCity_House1_Text_HopeToSeeYouAgain::
-	.string "That's fine, then.\n"
-	.string "I'll hope to see you back again.$"
+	.string "Tudo bem, então. Espero ver você de\n"
+	.string "novo.$"
 
 CeruleanCity_House1_Text_SeeMeIfYoudLikeToTradePowder::
-	.string "Come see me if you'd like to trade\n"
-	.string "your BERRY POWDER.$"
+	.string "Venha me ver se quiser trocar o seu\n"
+	.string "BERRY POWDER.$"
 

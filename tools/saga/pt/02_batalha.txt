@@ -1,0 +1,836 @@
+# Mensagens de batalha
+gText_PkmnsXPreventsSwitching: {1} impede a troca com a habilidade {I}!\p
+gText_StatSharply: \smuito
+gText_StatRose: subiu!
+gText_StatFell: caiu!
+gText_DefendersStatRose: {1} de {D} subiu{2}!
+gText_drastically: \sdrasticamente
+gText_severely: \sdrasticamente
+~STATHARSHLY: \smuito
+~STATROSE: {1} de {S} subiu{2}!
+~STATFELL: {1} de {S} caiu{2}!
+~USINGITEMSTATOFPKMNROSE: {I} aumentou{2} {1} de {S}!
+~USINGITEMSTATOFPKMNFELL: {I} reduziu{2} {1} de {S}!
+~TARGETABILITYSTATRAISE: {Da} de {D} aumentou{2} {1}!
+~ATTACKERABILITYSTATRAISE: {Aa} de {A} aumentou{2} {1}!
+~SCRIPTINGABILITYSTATRAISE: {Sa} de {S} aumentou{2} {1}!
+~TARGETABILITYSTATLOWER: {Da} de {D} reduziu{2} {1}!
+sText_GotAwaySafely: {PLAY_SE SE_FLEE}Você escapou em segurança!\p
+sText_PlayerDefeatedLinkTrainer: Você derrotou {B_LINK_OPPONENT1_NAME}!
+sText_TwoLinkTrainersDefeated: Você derrotou {B_LINK_OPPONENT1_NAME} e {B_LINK_OPPONENT2_NAME}!
+sText_PlayerLostAgainstLinkTrainer: Você perdeu para {B_LINK_OPPONENT1_NAME}!
+sText_PlayerLostToTwo: Você perdeu para {B_LINK_OPPONENT1_NAME} e {B_LINK_OPPONENT2_NAME}!
+sText_PlayerBattledToDrawLinkTrainer: Você empatou com {B_LINK_OPPONENT1_NAME}!
+sText_PlayerBattledToDrawVsTwo: Você empatou com {B_LINK_OPPONENT1_NAME} e {B_LINK_OPPONENT2_NAME}!
+sText_WildFled: {PLAY_SE SE_FLEE}{B_LINK_OPPONENT1_NAME} fugiu!
+sText_TwoWildFled: {PLAY_SE SE_FLEE}{B_LINK_OPPONENT1_NAME} e {B_LINK_OPPONENT2_NAME} fugiram!
+sText_PlayerDefeatedLinkTrainerTrainer1: Você derrotou {B_TRAINER1_NAME_WITH_CLASS}!\p
+sText_OpponentMon1Appeared: {B_OPPONENT_MON1_NAME} apareceu!\p
+sText_WildPkmnAppeared: {B_OPPONENT_MON1_NAME} selvagem apareceu!\p
+sText_LegendaryPkmnAppeared: O lendário {B_OPPONENT_MON1_NAME} apareceu!\p
+sText_WildPkmnAppearedPause: {B_OPPONENT_MON1_NAME} selvagem apareceu!{PAUSE 127}
+sText_TwoWildPkmnAppeared: Ah! {B_OPPONENT_MON1_NAME} e {B_OPPONENT_MON2_NAME} selvagens apareceram!\p
+sText_GhostAppearedCantId: O FANTASMA apareceu!\pDroga! Não dá para\nidentificar o FANTASMA!\p
+sText_TheGhostAppeared: O FANTASMA apareceu!\p
+sText_Trainer1WantsToBattle: {B_TRAINER1_NAME_WITH_CLASS} quer batalhar!\p
+sText_LinkTrainerWantsToBattle: {B_LINK_OPPONENT1_NAME} quer batalhar!
+sText_TwoLinkTrainersWantToBattle: {B_LINK_OPPONENT1_NAME} e {B_LINK_OPPONENT2_NAME} querem batalhar!
+sText_LinkTrainerWantsToBattlePause: {B_LINK_OPPONENT1_NAME} quer batalhar!\p
+sText_TwoLinkTrainersWantToBattlePause: {B_LINK_OPPONENT1_NAME} e {B_LINK_OPPONENT2_NAME} querem batalhar!\p
+sText_Trainer1SentOutPkmn: {B_TRAINER1_NAME_WITH_CLASS} enviou {B_OPPONENT_MON1_NAME}!
+sText_Trainer1SentOutTwoPkmn: {B_TRAINER1_NAME_WITH_CLASS} enviou {B_OPPONENT_MON1_NAME} e {B_OPPONENT_MON2_NAME}!
+sText_Trainer1SentOutPkmn2: {B_TRAINER1_NAME_WITH_CLASS} enviou {1}!
+sText_LinkTrainerIntroSendOutPkmn: {B_LINK_OPPONENT1_NAME} enviou {B_LINK_OPPONENT_MON1_NAME}!
+sText_LinkTrainerSentOutPkmn: {B_LINK_OPPONENT1_NAME} enviou {1}!
+sText_LinkTrainer2SentOutPkmn2: {B_LINK_OPPONENT2_NAME} enviou {1}!
+sText_LinkTrainerSentOutTwoPkmn: {B_LINK_OPPONENT1_NAME} enviou {B_OPPONENT_MON1_NAME} e {B_OPPONENT_MON2_NAME}!
+sText_TwoLinkTrainersIntroSendOutPkmn: {B_LINK_OPPONENT1_NAME} enviou {B_LINK_OPPONENT_MON1_NAME}! {B_LINK_OPPONENT2_NAME} enviou {B_LINK_OPPONENT_MON2_NAME}!
+sText_LinkTrainerSentOutPkmn2: {B_LINK_OPPONENT1_NAME} enviou {B_LINK_OPPONENT_MON2_NAME}!
+sText_LinkTrainerMultiSentOutPkmn: {B_LINK_SCR_TRAINER_NAME} enviou {1}!
+sText_TwoTrainersSentPkmn: {B_TRAINER1_NAME_WITH_CLASS} enviou {B_OPPONENT_MON1_NAME}!\p{B_TRAINER2_NAME_WITH_CLASS} enviou {B_OPPONENT_MON2_NAME}!
+sText_Trainer2SentOutPkmn: {B_TRAINER2_NAME_WITH_CLASS} enviou {1}!
+sText_TwoTrainersWantToBattle: {B_TRAINER1_NAME_WITH_CLASS} e {B_TRAINER2_NAME_WITH_CLASS} querem batalhar!\p
+sText_InGamePartnerSentOutZGoN: {B_PARTNER_NAME_WITH_CLASS} enviou {B_PLAYER_MON2_NAME}! Vai, {B_PLAYER_MON1_NAME}!
+sText_InGamePartnerSentOutNGoZ: {B_PARTNER_NAME_WITH_CLASS} enviou {B_PLAYER_MON1_NAME}! Vai, {B_PLAYER_MON2_NAME}!
+sText_InGamePartnerSentOutPkmn1: {B_PARTNER_NAME_WITH_CLASS} enviou {B_PLAYER_MON1_NAME}!
+sText_InGamePartnerSentOutPkmn2: {B_PARTNER_NAME_WITH_CLASS} enviou {B_PLAYER_MON2_NAME}!
+sText_InGamePartnerWithdrewPkmn1: {B_PARTNER_NAME_WITH_CLASS} recolheu {B_PLAYER_MON1_NAME}!
+sText_InGamePartnerWithdrewPkmn2: {B_PARTNER_NAME_WITH_CLASS} recolheu {B_PLAYER_MON2_NAME}!
+sText_GoPkmn: Vai! {B_PLAYER_MON1_NAME}!
+sText_GoTwoPkmn: Vão! {B_PLAYER_MON1_NAME} e {B_PLAYER_MON2_NAME}!
+sText_GoPkmn2: Vai! {1}!
+sText_DoItPkmn: É com você, {1}!
+sText_GoForItPkmn: Manda ver, {1}!
+sText_BeCarefulPkmn: Cuidado, {B_PLAYER_MON1_NAME}!
+sText_JustALittleMorePkmn: Só mais um pouco! Aguente firme, {1}!
+sText_YourFoesWeakGetEmPkmn: O rival está fraco! Acabe com ele, {1}!
+sText_LinkPartnerSentOutPkmn1GoPkmn: {B_LINK_PARTNER_NAME} enviou {B_LINK_PLAYER_MON1_NAME}! Vai, {B_LINK_PLAYER_MON2_NAME}!
+sText_LinkPartnerSentOutPkmn2GoPkmn: {B_LINK_PARTNER_NAME} enviou {B_LINK_PLAYER_MON2_NAME}! Vai, {B_LINK_PLAYER_MON1_NAME}!
+sText_LinkPartnerSentOutPkmn1: {B_LINK_PARTNER_NAME} enviou {1}!
+sText_LinkPartnerSentOutPkmn2: {B_LINK_PARTNER_NAME} enviou {1}!
+sText_LinkPartnerWithdrewPkmn1: {B_LINK_PARTNER_NAME} recolheu {B_LINK_PLAYER_MON1_NAME}!
+sText_LinkPartnerWithdrewPkmn2: {B_LINK_PARTNER_NAME} recolheu {B_LINK_PLAYER_MON2_NAME}!
+sText_PkmnSwitchOut: {1}, vamos trocar! Volte!
+sText_PkmnThatsEnough: {1}, já basta! Volte!
+sText_PkmnComeBack: {1}, volte!
+sText_PkmnOkComeBack: Certo, {1}! Volte!
+sText_PkmnGoodComeBack: Bom trabalho, {1}! Volte!
+sText_Trainer1WithdrewPkmn: {B_TRAINER1_NAME_WITH_CLASS} recolheu {1}!
+sText_Trainer2WithdrewPkmn: {B_TRAINER2_NAME_WITH_CLASS} recolheu {1}!
+sText_LinkTrainer1WithdrewPkmn: {B_LINK_OPPONENT1_NAME} recolheu {1}!
+sText_LinkTrainer2WithdrewPkmn: {B_LINK_OPPONENT2_NAME} recolheu {1}!
+sText_WildPkmnPrefix: \sselvagem
+sText_FoePkmnPrefix: \srival
+sText_WildPkmnPrefixLower: \sselvagem
+sText_FoePkmnPrefixLower: \srival
+sText_FoePkmnPrefix2: Rival
+sText_FoePkmnPrefix3: Rival
+sText_FoePkmnPrefix4: Rival
+sText_AllyPkmnPrefix: Aliado
+sText_AllyPkmnPrefix2: Aliado
+sText_AllyPkmnPrefix3: Aliado
+sText_Your1: Seu time
+sText_Opposing1: O time rival
+sText_Your2: seu time
+sText_Opposing2: time rival
+sText_AttackerUsedX: {A} usou {3}!
+sText_Attack: Ataque
+sText_Defense: Defesa
+sText_Speed: Velocidade
+sText_SpAttack: At. Esp.
+sText_SpDefense: Def. Esp.
+sText_Accuracy: Precisão
+sText_Evasiveness: Evasão
+sText_Someones: de alguém
+sText_Lanettes: da LANETTE
+sText_Bills: do BILL
+sText_TwoInGameTrainersDefeated: Você derrotou {B_TRAINER1_NAME_WITH_CLASS} e {B_TRAINER2_NAME_WITH_CLASS}!\p
+sText_TerrainReturnedToNormal: O terreno voltou ao normal!
+sText_Trainer1Fled: {PLAY_SE SE_FLEE}{B_TRAINER1_NAME_WITH_CLASS} fugiu!
+sText_PlayerLostAgainstTrainer1: Você perdeu para {B_TRAINER1_NAME_WITH_CLASS}!
+sText_PlayerBattledToDrawTrainer1: Você empatou com {B_TRAINER1_NAME_WITH_CLASS}!
+FLAVOR_SPICY: era picante demais!
+FLAVOR_DRY: era seco demais!
+FLAVOR_SWEET: era doce demais!
+FLAVOR_BITTER: era amargo demais!
+FLAVOR_SOUR: era azedo demais!
+~PKMNGAINEDEXP: {1} ganhou{2} {3} Pontos de Exp.!\p
+~ABOOSTED: \so bônus de
+~PKMNGREWTOLV: {1} subiu para o Nv. {2}!{WAIT_SE}\p
+~PKMNLEARNEDMOVE: {1} aprendeu {2}!{WAIT_SE}\p
+~TRYTOLEARNMOVE1: {1} quer aprender {2}.\p
+~TRYTOLEARNMOVE2: Mas {1} já sabe quatro golpes.\p
+~TRYTOLEARNMOVE3: Quer esquecer um golpe para aprender {2}?
+~PKMNFORGOTMOVE: {1} esqueceu {2}…\p
+~STOPLEARNINGMOVE: {PAUSE 32}Quer desistir de ensinar {2} a {1}?
+~DIDNOTLEARNMOVE: {1} não aprendeu {2}.\p
+~PKMNLEARNEDMOVE2: {A} aprendeu {1}!
+~PKMNPROTECTEDITSELF: {S} se protegeu!
+~ITDOESNTAFFECT: Não afeta {D}…
+~ITDOESNTAFFECTSCR: Não afeta {S}…
+~ITDOESNTAFFECTEFF: Não afeta {E}…
+~BATTLERFAINTED: {S} desmaiou!\p
+~PLAYERGOTMONEY: Você ganhou ¥{1} pela vitória!\p
+~PLAYERWHITEOUT: Você não tem mais Pokémon para lutar!\p
+~PLAYERWHITEOUT2_WILD: No pânico, você deixou cair ¥{1}…
+~PLAYERWHITEOUT2_TRAINER: Você entregou ¥{1} ao vencedor…
+~PLAYERWHITEOUT3: A derrota deixou você sem forças!
+~PREVENTSESCAPE: {S} impede a fuga com {Sa}!\p
+~HITXTIMES: O golpe acertou {1} vez{2}!
+~S: es
+~PKMNFELLASLEEP: {E} adormeceu!
+~PKMNMADESLEEP: {1} de {S} fez {E} adormecer!
+~PKMNALREADYASLEEP: {S} já está dormindo!
+~PKMNALREADYASLEEP2: {A} já está dormindo!
+~PKMNWASPOISONED: {E} sofreu envenenamento!
+~PKMNPOISONEDBY: {E} sofreu envenenamento por {1} de {S}!
+~PKMNHURTBYPOISON: {A} perdeu HP pelo veneno!
+~PKMNALREADYPOISONED: {S} já sofre de envenenamento!
+~PKMNBADLYPOISONED: {E} sofreu envenenamento grave!
+~PKMNENERGYDRAINED: A energia de {S} foi drenada!
+~PKMNWASBURNED: {E} sofreu uma queimadura!
+~PKMNBURNEDBY: {1} de {S} queimou {E}!
+~PKMNHURTBYBURN: {A} perdeu HP pela queimadura!
+~PKMNWASFROZEN: {E} congelou!
+~PKMNFROZENBY: {1} de {S} congelou {E}!
+~PKMNISFROZEN: O gelo impede {A} de se mover!
+~PKMNWASDEFROSTED: {S} descongelou!
+~PKMNWASDEFROSTEDBY: {M} de {S} derreteu o gelo!
+~PKMNWASPARALYZED: {E} sofreu paralisia! Talvez não consiga se mover!
+~PKMNWASPARALYZEDBY: {1} de {S} paralisou {E}! Talvez não consiga se mover!
+~PKMNISPARALYZED: A paralisia impede {A} de se mover!
+~PKMNISALREADYPARALYZED: {S} já sofre de paralisia!
+~PKMNHEALEDPARALYSIS: {E} se curou da paralisia!
+~STATSWONTINCREASE: {1} de {S} não pode subir mais!
+~STATSWONTDECREASE: {1} de {S} não pode cair mais!
+~PKMNISCONFUSED: {A} sofre de confusão!
+~PKMNHEALEDCONFUSION: {A} saiu da confusão!
+~PKMNWASCONFUSED: {E} ficou em confusão!
+~PKMNALREADYCONFUSED: {D} já sofre de confusão!
+~PKMNFELLINLOVE: {E} se apaixonou!
+~PKMNINLOVE: {A} se apaixonou por {S}!
+~PKMNIMMOBILIZEDBYLOVE: O amor impede {A} de agir!
+~PKMNCHANGEDTYPE: {A} virou do tipo {1}!
+~PKMNFLINCHED: {A} hesitou e não se moveu!
+~PKMNREGAINEDHEALTH: {A} recuperou HP.
+~PKMNHPFULL: O HP de {D} já está cheio!
+~EFFBATTLERHPFULL: O HP de {E} já está cheio!
+~PKMNRAISEDSPDEF: Light Screen reforçou o {t} contra golpes especiais!
+~PKMNRAISEDDEF: Reflect reforçou o {t} contra golpes físicos!
+~PKMNAURORAVEIL: Aurora Veil reforçou o {t} contra golpes físicos e especiais!
+~PKMNCOVEREDBYVEIL: {T} foi coberto por um véu místico!
+~PKMNUSEDSAFEGUARD: Safeguard protege {E}!
+~PKMNSAFEGUARDEXPIRED: {T} perdeu a proteção do véu místico!
+~PKMNWENTTOSLEEP: {A} foi dormir!
+~PKMNSLEPTHEALTHY: {A} dormiu e recuperou o HP!
+~PKMNWHIPPEDWHIRLWIND: {A} criou um redemoinho!
+~PKMNTOOKSUNLIGHT: {A} absorveu luz!
+~PKMNLOWEREDHEAD: {A} abaixou a cabeça!
+~PKMNFLEWHIGH: {A} voou bem alto!
+~PKMNDUGHOLE: {A} cavou e entrou na terra!
+~PKMNSQUEEZEDBYBIND: {S} apertou {E}!
+~PKMNTRAPPEDINVORTEX: O redemoinho prendeu {E}!
+~PKMNWRAPPEDBY: {S} se enrolou em {E}!
+~PKMNCLAMPED: {S} agarrou {E}!
+~PKMNHURTBY: {1} feriu {A}!
+~PKMNFREEDFROM: {A} se livrou de {1}!
+~PKMNCRASHED: {A} passou direto e se machucou!
+~PKMNSHROUDEDINMIST: Uma névoa protetora envolveu {E}!
+~PKMNPROTECTEDBYMIST: A névoa protege {S}!
+~PKMNGETTINGPUMPED: {E} está se empolgando!
+~PKMNHITWITHRECOIL: {A} sofreu com o recuo!
+~PKMNPROTECTEDITSELF2: {A} se protegeu!
+~PKMNBUFFETEDBYSANDSTORM: A tempestade de areia castiga {A}!
+~PKMNPELTEDBYHAIL: O granizo castiga {A}!
+~PKMNSEEDED: {E} recebeu uma semente!
+~PKMNAVOIDEDATTACK: {D} desviou do ataque!
+~BATTLERAVOIDEDATTACK: {S} desviou do ataque!
+~EFFBATTLERAVOIDEDATTACK: {E} desviou do ataque!
+~PKMNSAPPEDBYLEECHSEED: Leech Seed suga a energia de {S}!
+~PKMNFASTASLEEP: {A} dorme profundamente.
+~PKMNWOKEUP: {A} acordou!
+~BATTLERWOKEUP: {E} acordou!
+~PKMNWOKEUPINUPROAR: A algazarra acordou {E}!
+~PKMNCAUSEDUPROAR: {E} começou uma algazarra!
+~PKMNMAKINGUPROAR: {A} está fazendo algazarra!
+~PKMNCALMEDDOWN: {A} se acalmou.
+~PKMNSTOCKPILED: {A} acumulou {1}!
+~PKMNCANTSLEEPINUPROAR2: Mas {D} não consegue dormir com a algazarra!
+~UPROARKEPTPKMNAWAKE: Mas a algazarra não deixou {D} dormir!
+~PKMNSTAYEDAWAKEUSING: {D} continuou sem dormir!
+~PKMNSTORINGENERGY: {A} está acumulando energia!
+~PKMNUNLEASHEDENERGY: {A} liberou a energia!
+~PKMNFATIGUECONFUSION: O cansaço deixou {S} em confusão!
+~PLAYERPICKEDUPMONEY: Você recolheu ¥{1}!\p
+~PKMNUNAFFECTED: Nada acontece com {D}!
+~PKMNTRANSFORMEDINTO: {A} se transformou em {1}!
+~PKMNMADESUBSTITUTE: {E} criou um substituto!
+~PKMNHASSUBSTITUTE: {A} já tem um substituto!
+~SUBSTITUTEDAMAGED: O substituto recebeu o dano por {S}!\p
+~PKMNSUBSTITUTEFADED: O substituto de {S} sumiu!\p
+~PKMNMUSTRECHARGE: {A} precisa recarregar!
+~PKMNRAGEBUILDING: A fúria de {S} está crescendo!
+~PKMNMOVEWASDISABLED: {1} de {E} foi desativado!
+~PKMNMOVEISDISABLED: {M} de {A} está desativado!\p
+~PKMNMOVEDISABLEDNOMORE: O golpe de {S} voltou a funcionar!
+~PKMNGOTENCORE: {E} precisa dar bis!
+~PKMNGOTENCOREDMOVE: {S} só pode usar {M}!\p
+~PKMNENCOREENDED: O bis de {S} acabou!
+~PKMNTOOKAIM: {A} mirou em {E}!
+~PKMNSKETCHEDMOVE: {A} copiou {1}!
+~PKMNTRYINGTOTAKEFOE: {E} quer levar o atacante junto!
+~PKMNTOOKFOE: {D} levou o atacante junto!
+~PKMNREDUCEDPP: {1} de {E} perdeu {2} PP!
+~PKMNSTOLEITEM: {A} roubou {I} de {2}!
+~TARGETCANTESCAPENOW: {E} não pode mais escapar!
+~PKMNFELLINTONIGHTMARE: {E} começou a ter um pesadelo!
+~PKMNLOCKEDINNIGHTMARE: Um pesadelo prende {A}!
+~PKMNLAIDCURSE: {A} cortou o próprio HP e amaldiçoou {E}!
+~PKMNAFFLICTEDBYCURSE: A maldição castiga {A}!
+~SPIKESSCATTERED: Espinhos se espalharam ao redor do {u}!
+~PKMNHURTBYSPIKES: Os espinhos feriram {S}!
+~PKMNIDENTIFIED: {E} foi identificado!
+~PKMNPERISHCOUNTFELL: A contagem final de {A} caiu para {1}!
+~PKMNBRACEDITSELF: {A} se firmou!
+~PKMNENDUREDHIT: {S} aguentou o golpe!
+~MAGNITUDESTRENGTH: Magnitude {1}!
+~PKMNCUTHPMAXEDATTACK: {A} cortou o próprio HP e levou o Ataque ao máximo!
+~PKMNCOPIEDSTATCHANGES: {S} copiou as mudanças de atributos de {E}!
+~PKMNGOTFREE: {A} se livrou de {1}!
+~PKMNSHEDLEECHSEED: {A} se livrou de Leech Seed!
+~PKMNBLEWAWAYSPIKES: {A} varreu os espinhos!
+~PKMNFLEDFROMBATTLE: {A} fugiu da batalha!
+~PKMNFORESAWATTACK: {A} previu um ataque!
+~PKMNTOOKATTACK: {D} recebeu o ataque {1}!
+~PKMNATTACK: Ataque de {1}!
+~PKMNCENTERATTENTION: {E} virou o centro das atenções!
+~PKMNCHARGINGPOWER: {A} começou a carregar energia!
+~NATUREPOWERTURNEDINTO: Nature Power virou {M}!
+~PKMNSTATUSNORMAL: O estado de {A} voltou ao normal!
+~PKMNHASNOMOVESLEFT: {A} não tem mais golpes para usar!\p
+~PKMNSUBJECTEDTOTORMENT: {E} caiu em tormento!
+~PKMNCANTUSEMOVETORMENT: O tormento impede {A} de repetir o mesmo golpe!\p
+~PKMNTIGHTENINGFOCUS: {S} está se concentrando!
+~PKMNFELLFORTAUNT: {E} caiu na provocação!
+~PKMNCANTUSEMOVETAUNT: {A} não pode usar {M} depois da provocação!\p
+~PKMNREADYTOHELP: {A} vai ajudar {D}!
+~PKMNSWITCHEDITEMS: {A} trocou de item com o alvo!
+~PKMNCOPIEDFOE: {E} copiou a habilidade de {D}!
+~PKMNWISHCAMETRUE: O desejo de {1} se realizou!
+~PKMNPLANTEDROOTS: {E} criou raízes!
+~PKMNABSORBEDNUTRIENTS: {A} absorveu nutrientes pelas raízes!
+~PKMNANCHOREDITSELF: As raízes prendem {E} no lugar!
+~PKMNWASMADEDROWSY: {E} ficou com sono!
+~PKMNKNOCKEDOFF: {A} derrubou {I} de {E}!
+~PKMNSWAPPEDABILITIES: {A} trocou de habilidade com o alvo!
+~PKMNSEALEDOPPONENTMOVE: {A} selou os golpes que tem em comum com o alvo!
+~PKMNCANTUSEMOVESEALED: {A} não pode usar {M}, que está selado!\p
+~PKMNWANTSGRUDGE: {E} quer que o alvo guarde rancor!
+~PKMNLOSTPPGRUDGE: O rancor tirou todos os PP de {1} de {A}!
+~PKMNSHROUDEDITSELF: {A} se cobriu com Magic Coat!
+~PKMNMOVEBOUNCED: {A} devolveu {M}!
+~PKMNWAITSFORTARGET: {A} espera o alvo agir!
+~PKMNSNATCHEDMOVE: {A} roubou o golpe de {S}!
+~PKMNMADEITRAIN: {Sa} de {S} fez chover!
+~PKMNPROTECTEDBY: {Da} protegeu {D}!
+~PKMNPREVENTSUSAGE: {Da} de {D} impede {A} de usar {M}!
+~PKMNRESTOREDHPUSING: {S} recuperou HP.
+~PKMNCHANGEDTYPEWITH: O tipo de {E} mudou para {1}!
+~PKMNPREVENTSROMANCEWITH: {Da} de {D} impede o romance!
+~PKMNPREVENTSCONFUSIONWITH: {S} não entra em confusão!
+~PKMNRAISEDFIREPOWERWITH: Os golpes de Fogo de {S} ficaram mais fortes!
+~PKMNANCHORSITSELFWITH: As ventosas prendem {E} no lugar!
+~PKMNPREVENTSSTATLOSSWITH: Os atributos de {S} não caíram!
+~PKMNHURTSWITH: {1} de {D} feriu {A}!
+~PKMNTRACED: Copiou {2} de {1}!
+~CRITICALHIT: Golpe crítico!
+~ONEHITKO: Nocaute em um golpe só!
+~123POOF: Um…{PAUSE 10}dois…{PAUSE 10}e…{PAUSE 10}{PAUSE 20}{PLAY_SE SE_BALL_BOUNCE_1}tchã-rã!\p
+~ANDELLIPSIS: E…\p
+~NOTVERYEFFECTIVE: Não foi muito eficaz…
+~SUPEREFFECTIVE: Foi supereficaz!
+~WILDPKMNFLED: {PLAY_SE SE_FLEE}{1} selvagem fugiu!
+~NORUNNINGFROMTRAINERS: Não! Não dá para fugir de uma batalha contra um Treinador!\p
+~CANTESCAPE: Você não pode escapar!\p
+~DONTLEAVEBIRCH: PROF. BIRCH: Não me deixe aqui assim!\p
+~BUTNOTHINGHAPPENED: Mas nada aconteceu!
+~BUTITFAILED: Mas falhou!
+~ITHURTCONFUSION: Feriu a si mesmo na confusão!
+~STARTEDTORAIN: Começou a chover!
+~DOWNPOURSTARTED: Começou um temporal!
+~RAINCONTINUES: Continua chovendo.
+~DOWNPOURCONTINUES: O temporal continua.
+~RAINSTOPPED: A chuva parou.
+~SANDSTORMBREWED: Começou uma tempestade de areia!
+~SANDSTORMRAGES: A tempestade de areia continua.
+~SANDSTORMSUBSIDED: A tempestade de areia passou.
+~SUNLIGHTGOTBRIGHT: O sol ficou muito forte!
+~SUNLIGHTSTRONG: O sol está forte.
+~SUNLIGHTFADED: O sol enfraqueceu.
+~STARTEDHAIL: Começou a cair granizo!
+~HAILCONTINUES: O granizo continua caindo.
+~HAILSTOPPED: O granizo parou.
+~STATCHANGESGONE: Todas as mudanças de atributos sumiram!
+~COINSSCATTERED: Moedas se espalharam por toda parte!
+~TOOWEAKFORSUBSTITUTE: Mas não tem HP suficiente para criar um substituto!
+~SHAREDPAIN: Os dois dividiram a dor!
+~BELLCHIMED: Um sino tocou!
+~FAINTINTHREE: Todos que ouviram a canção vão desmaiar em três turnos!
+~NOPPLEFT: Não há mais PP para este golpe!\p
+~BUTNOPPLEFT: Mas não havia mais PP para o golpe!
+~PLAYERUSEDITEM: Você usou {I}!
+~TRAINERBLOCKEDBALL: O Treinador bloqueou a sua Poké Ball!
+~DONTBEATHIEF: Não seja ladrão!
+~ITDODGEDBALL: Ele desviou da Poké Ball! Este Pokémon não pode ser capturado!
+~PKMNBROKEFREE: Ah, não! O Pokémon escapou!
+~ITAPPEAREDCAUGHT: Aah! Parecia capturado!
+~AARGHALMOSTHADIT: Argh! Quase peguei!
+~SHOOTSOCLOSE: Droga! Foi por muito pouco!
+~GOTCHAPKMNCAUGHTPLAYER: Peguei! {B_DEF_NAME} foi capturado!{WAIT_SE}{PLAY_BGM MUS_CAUGHT}\p
+~GOTCHAPKMNCAUGHTWALLY: Peguei! {B_DEF_NAME} foi capturado!{WAIT_SE}{PLAY_BGM MUS_CAUGHT}{PAUSE 127}
+~GIVENICKNAMECAPTURED: Quer dar um apelido a {B_DEF_NAME}?
+~PKMNDATAADDEDTODEX: Os dados de {B_DEF_NAME} foram registrados na Pokédex!\p
+~ITISRAINING: Está chovendo!
+~SANDSTORMISRAGING: Há uma tempestade de areia!
+~CANTESCAPE2: Você não conseguiu fugir!\p
+~PKMNIGNORESASLEEP: {A} ignorou a ordem e continuou dormindo!
+~PKMNIGNOREDORDERS: {A} ignorou a ordem!
+~PKMNBEGANTONAP: {A} começou a cochilar!
+~PKMNLOAFING: {A} está de preguiça!
+~PKMNWONTOBEY: {A} não obedece!
+~PKMNTURNEDAWAY: {A} virou a cara!
+~PKMNPRETENDNOTNOTICE: {A} fingiu que não ouviu!
+~ENEMYABOUTTOSWITCHPKMN: {B_TRAINER1_NAME_WITH_CLASS} vai enviar {2}. Quer trocar de Pokémon?
+~CREPTCLOSER: {B_PLAYER_NAME} se aproximou de {B_OPPONENT_MON1_NAME}!
+~CANTGETCLOSER: {B_PLAYER_NAME} não pode chegar mais perto!
+~PKMNWATCHINGCAREFULLY: {B_OPPONENT_MON1_NAME} observa com atenção!
+~PKMNCURIOUSABOUTX: {B_OPPONENT_MON1_NAME} ficou curioso com {1}!
+~PKMNENTHRALLEDBYX: {B_OPPONENT_MON1_NAME} se encantou com {1}!
+~PKMNIGNOREDX: {B_OPPONENT_MON1_NAME} nem ligou para {1}!
+~THREWPOKEBLOCKATPKMN: {B_PLAYER_NAME} jogou um {POKEBLOCK} para {B_OPPONENT_MON1_NAME}!
+~OUTOFSAFARIBALLS: {PLAY_SE SE_DING_DONG}LOCUTOR: Acabaram as suas Safari Balls! Fim de jogo!\p
+~PKMNSITEMCUREDPARALYSIS: {I} curou a paralisia de {S}!
+~PKMNSITEMCUREDPOISON: {I} curou o veneno de {S}!
+~PKMNSITEMHEALEDBURN: {I} curou a queimadura de {S}!
+~PKMNSITEMDEFROSTEDIT: {I} descongelou {S}!
+~PKMNSITEMWOKEIT: {I} acordou {S}!
+~PKMNSITEMSNAPPEDOUT: {I} tirou {S} da confusão!
+~PKMNSITEMCUREDPROBLEM: {I} curou {S}: {1}!
+~PKMNSITEMRESTOREDHEALTH: {S} recuperou HP com {I}!
+~PKMNSITEMRESTOREDPP: {S} recuperou os PP de {1} com {I}!
+~PKMNSITEMRESTOREDSTATUS: {S} recuperou os atributos com {I}!
+~PKMNSITEMRESTOREDHPALITTLE: {S} recuperou um pouco de HP com {I}!
+~ITEMALLOWSONLYYMOVE: {I} só permite usar {M}!\p
+~PKMNHUNGONWITHX: {S} resistiu com {I}!
+~PKMNSXRESTOREDHPALITTLE2: {A} recuperou HP.
+~PKMNSXWHIPPEDUPSANDSTORM: {Sa} de {S} criou uma tempestade de areia!
+~PKMNSXPREVENTSYLOSS: {1} de {S} não caiu!
+~PKMNSXINFATUATEDY: {A} se apaixonou!
+~PKMNSXMADEYINEFFECTIVE: O item de {S} não pode ser removido!
+~ITSUCKEDLIQUIDOOZE: {E} sugou a gosma líquida!
+~PKMNTRANSFORMED: {S} se transformou!
+~ELECTRICITYWEAKENED: A eletricidade enfraqueceu!
+~FIREWEAKENED: O fogo enfraqueceu!
+~PKMNHIDUNDERWATER: {A} se escondeu debaixo d'água!
+~PKMNSPRANGUP: {A} saltou bem alto!
+~HMMOVESCANTBEFORGOTTEN: Golpes de HM não podem ser esquecidos agora.\p
+~XFOUNDONEY: {E} encontrou {I}!
+~SOOTHINGAROMA: Um aroma suave se espalhou pelo ar!
+~ITEMSCANTBEUSEDNOW: Não dá para usar itens agora.{PAUSE 64}
+~PKMNUSEDXTOGETPUMPED: {S} se empolgou com {I}!
+~PKMNSXMADEYUSELESS: {Sa} de {S} anulou {M}!
+~PKMNTRAPPEDBYSANDTOMB: A areia movediça prendeu {E}!
+~PKMNSXINTENSIFIEDSUN: {Sa} de {S} deixou o sol mais forte!
+~YOUTHROWABALLNOWRIGHT: Agora se joga uma Ball, certo? E… Eu vou dar o meu melhor!
+~PKMNSXTOOKATTACK: {D} recebeu o ataque!
+~PKMNCHOSEXASDESTINY: {A} escolheu Doom Desire como destino!
+~PKMNLOSTFOCUS: {A} perdeu a concentração e não se moveu!
+~USENEXTPKMN: Usar outro Pokémon?
+~PKMNFLEDUSINGITS: {PLAY_SE SE_FLEE}{A} fugiu com {I}!\p
+~PKMNFLEDUSING: {PLAY_SE SE_FLEE}{A} fugiu com {Aa}!\p
+~PKMNWASDRAGGEDOUT: {D} entrou à força!\p
+~PKMNSITEMNORMALIZEDSTATUS: {I} normalizou o estado de {S}!
+~TRAINER1USEDITEM: {B_ATK_TRAINER_NAME_WITH_CLASS} usou {I}!
+~BOXISFULL: A Caixa está cheia! Não dá para capturar mais!\p
+~PKMNSXMADEITINEFFECTIVE: {S} anulou o efeito!
+~PKMNSXPREVENTSFLINCHING: {Ea} de {E} impede a hesitação!
+~PKMNALREADYHASBURN: {D} já sofre de queimadura!
+~PKMNSXBLOCKSY: {Sa} de {S} bloqueia {M}!
+~PKMNSXWOREOFF: {T} perdeu o efeito de {1}!
+~THEWALLSHATTERED: A barreira se quebrou!
+~PKMNSXCUREDITSYPROBLEM: {Sa} curou {S}: {1}!
+~ATTACKERCANTESCAPE: {A} não pode escapar!
+~PKMNOBTAINEDX: {A} obteve {1}.
+~PKMNOBTAINEDX2: {D} obteve {2}.
+~PKMNOBTAINEDXYOBTAINEDZ: {A} obteve {1}.\p{D} obteve {2}.
+~BUTNOEFFECT: Mas não teve efeito!
+~PKMNINCAPABLEOFPOWER: {A} não parece capaz de usar o próprio poder!
+~GLINTAPPEARSINEYE: Um brilho surge nos olhos de {S}!
+~PKMNGETTINGINTOPOSITION: {S} está se posicionando!
+~PKMNBEGANGROWLINGDEEPLY: {S} começou a rosnar!
+~PKMNEAGERFORMORE: {S} quer mais!
+~DEFEATEDOPPONENTBYREFEREE: Por decisão do JUIZ, {B_PLAYER_MON1_NAME} venceu {B_OPPONENT_MON1_NAME}!
+~LOSTTOOPPONENTBYREFEREE: Por decisão do JUIZ, {B_PLAYER_MON1_NAME} perdeu para {B_OPPONENT_MON1_NAME}!
+~TIEDOPPONENTBYREFEREE: Por decisão do JUIZ, {B_PLAYER_MON1_NAME} empatou com {B_OPPONENT_MON1_NAME}!
+~QUESTIONFORFEITMATCH: Quer desistir da partida e sair agora?
+~FORFEITEDMATCH: A partida foi abandonada.
+~ENDUREDSTURDY: {D} aguentou o golpe com {Da}!
+~POWERHERB: {A} carregou toda a energia com {I}!
+~HURTBYITEM: {I} feriu {A}!
+~GRAVITYINTENSIFIED: A gravidade aumentou!
+~TAILWINDBLEW: Um vento favorável sopra para o {t}!
+~PKMNWENTBACK: {A} voltou para {B_ATK_TRAINER_NAME}!
+~PKMNCANTUSEITEMSANYMORE: {E} não pode mais usar itens!
+~PKMNFLUNG: {E} arremessou {I}!
+~PKMNPREVENTEDFROMHEALING: {E} não pode mais se curar!
+~PKMNSWITCHEDATKANDDEF: {E} trocou Ataque e Defesa entre si!
+~PKMNSABILITYSUPPRESSED: A habilidade de {E} foi anulada!
+~SHIELDEDFROMCRITICALHITS: Lucky Chant protege o {t} de golpes críticos!
+~PKMNACQUIREDABILITY: {E} ganhou {Da}!
+~POISONSPIKESSCATTERED: Espinhos tóxicos se espalharam ao redor do {u}!
+~PKMNSWITCHEDSTATCHANGES: {A} trocou as mudanças de atributos com o alvo!
+~PKMNSURROUNDEDWITHVEILOFWATER: Um véu de água envolveu {E}!
+~PKMNLEVITATEDONELECTROMAGNETISM: {E} levitou com eletromagnetismo!
+~PKMNTWISTEDDIMENSIONS: {A} distorceu as dimensões!
+~POINTEDSTONESFLOAT: Pedras pontudas flutuam ao redor do {u}!
+~TRAPPEDBYSWIRLINGMAGMA: Um turbilhão de magma prendeu {E}!
+~VANISHEDINSTANTLY: {A} sumiu num instante!
+~PROTECTEDTEAM: {M} agora protege o {t}!
+~SHAREDITSGUARD: {E} dividiu a defesa com o alvo!
+~SHAREDITSPOWER: {E} dividiu o poder com o alvo!
+~SWAPSDEFANDSPDEFOFALLPOKEMON: Criou-se uma área bizarra que troca Defesa e Def. Esp.!
+~BIZARREAREACREATED: Criou-se uma área bizarra que troca Defesa e Def. Esp.!
+~HELDITEMSLOSEEFFECTS: Criou-se uma área bizarra que anula os itens dos Pokémon!
+~BIZARREARENACREATED: Criou-se uma área bizarra que anula os itens dos Pokémon!
+~BECAMENIMBLE: {E} ficou mais ágil!
+~HURLEDINTOTHEAIR: {E} foi parar no ar!
+~FELLSTRAIGHTDOWN: {E} caiu direto no chão!
+~TARGETCHANGEDTYPE: {E} virou do tipo {1}!
+~KINDOFFER: {E} aceitou a gentileza!
+~RESETSTARGETSSTATLEVELS: As mudanças de atributos de {E} sumiram!
+~ALLYSWITCHPOSITION: {A} e {S} trocaram de lugar!
+~REFLECTTARGETSTYPE: {A} ficou do mesmo tipo que {D}!
+~EMBARGOENDS: {A} pode usar itens de novo!
+~ELECTROMAGNETISM: eletromagnetismo
+~BUFFERENDS: O efeito de {1} em {S} acabou!
+~TELEKINESISENDS: {A} se livrou da telecinese!
+~TAILWINDENDS: {T} perdeu o vento favorável!
+~LUCKYCHANTENDS: {T} perdeu o efeito de Lucky Chant!
+~TRICKROOMENDS: As dimensões voltaram ao normal!
+~WONDERROOMENDS: Wonder Room acabou. Defesa e Def. Esp. voltaram ao normal!
+~MAGICROOMENDS: Magic Room acabou. Os itens voltaram a funcionar!
+~MUDSPORTENDS: O efeito de Mud Sport passou.
+~WATERSPORTENDS: O efeito de Water Sport passou.
+~GRAVITYENDS: A gravidade voltou ao normal!
+~AQUARINGHEAL: O véu de água recuperou HP de {A}!
+~ELECTRICTERRAINENDS: A eletricidade sumiu do campo.
+~MISTYTERRAINENDS: A névoa sumiu do campo.
+~PSYCHICTERRAINENDS: A estranheza sumiu do campo!
+~GRASSYTERRAINENDS: A grama sumiu do campo.
+~STATWASMAXEDOUT: {1} de {S} chegou ao máximo!
+~POISONHEALHPUP: O veneno curou um pouco {A}!
+~BADDREAMSDMG: Pesadelos atormentam {D}!
+~MOLDBREAKERENTERS: {S} rompe todas as barreiras!
+~TERAVOLTENTERS: {S} emana uma aura explosiva!
+~TURBOBLAZEENTERS: {S} emana uma aura ardente!
+~SLOWSTARTENTERS: {S} demora para pegar o ritmo!
+~SLOWSTARTEND: {A} finalmente pegou o ritmo!
+~SOLARPOWERHPDROP: {Aa} cobra o seu preço de {A}!
+~PKMNWASHURT: {A} se feriu!
+~ANTICIPATIONACTIVATES: {S} estremeceu!
+~FOREWARNACTIVATES: {Sa} alertou {S}: {E} tem {1}!
+~ICEBODYHPGAIN: {Aa} curou um pouco {A}!
+~SNOWWARNINGHAIL: Começou a cair granizo!
+~FRISKACTIVATES: {S} foi revistado e tem {I}!
+~UNNERVEENTERS: {V} está nervoso demais para comer Berries!
+~HARVESTBERRY: {A} colheu {I}!
+~PROTEANTYPECHANGE: {Aa} mudou o tipo de {A} para {1}!
+~SYMBIOSISITEMPASS: {S} passou {I} para {E}!
+~STEALTHROCKDMG: Pedras pontudas feriram {S}!
+~TOXICSPIKESABSORBED: Os espinhos tóxicos sumiram ao redor do {v}!
+~TOXICSPIKESPOISONED: {S} sofreu envenenamento!
+~TOXICSPIKESBADLYPOISONED: {S} sofreu envenenamento grave!
+~STICKYWEBSWITCHIN: Uma teia grudenta prendeu {E}!
+~HEALINGWISHCAMETRUE: O desejo de cura se realizou para {S}!
+~HEALINGWISHHEALED: {S} recuperou a saúde!
+~LUNARDANCECAMETRUE: Um luar místico envolveu {S}!
+~CURSEDBODYDISABLED: {1} de {A} foi desativado!
+~ATTACKERACQUIREDABILITY: {A} ganhou {Aa}!
+~TARGETSTATWONTGOHIGHER: {1} de {D} não pode subir mais!
+~PKMNMOVEBOUNCEDABILITY: {M} foi devolvido por {D}!
+~IMPOSTERTRANSFORM: {E} se transformou em {S}!
+~ASSAULTVESTDOESNTALLOW: {I} impede o uso de golpes de estado!\p
+~GRAVITYPREVENTSUSAGE: A gravidade impede {A} de usar {M}!\p
+~HEALBLOCKPREVENTSUSAGE: {A} não pode se curar!\p
+~NOTDONEYET: O efeito deste golpe ainda não existe!\p
+~STICKYWEBUSED: Uma teia grudenta se espalhou ao redor do {u}!
+~QUASHSUCCESS: O golpe de {E} foi adiado!
+~PKMNBLEWAWAYTOXICSPIKES: {A} varreu os espinhos tóxicos!
+~PKMNBLEWAWAYSTICKYWEB: {A} varreu a teia grudenta!
+~PKMNBLEWAWAYSTEALTHROCK: {A} varreu as pedras pontudas!
+~IONDELUGEON: Uma chuva de íons cai sobre o campo!
+~TOPSYTURVYSWITCHEDSTATS: As mudanças de atributos de {E} se inverteram!
+~TERRAINBECOMESMISTY: A névoa tomou conta do campo!
+~TERRAINBECOMESGRASSY: A grama cobriu o campo!
+~TERRAINBECOMESELECTRIC: Uma corrente elétrica percorreu o campo!
+~TERRAINBECOMESPSYCHIC: O campo ficou estranho!
+~TARGETELECTRIFIED: Os golpes de {E} ficaram eletrizados!
+~MEGAEVOREACTING: {I} de {A} reage ao Mega Ring de {B_ATK_TRAINER_NAME}!
+~MEGAEVOEVOLVED: {A} megaevoluiu para Mega {1}!
+~INFESTATION: {S} infestou {E}!
+~NOEFFECTONTARGET: Não terá efeito em {E}!
+~BURSTINGFLAMESHIT: As chamas atingiram {E}!
+~BESTOWITEMGIVING: {E} recebeu {I} de {A}!
+~THIRDTYPEADDED: {E} ganhou o tipo {1}!
+~FELLFORFEINT: {E} caiu na finta!
+~POKEMONCANNOTUSEMOVE: {A} não pode usar {M}!
+~COVEREDINPOWDER: {E} ficou coberto de pó!
+~POWDEREXPLODES: O fogo tocou o pó no Pokémon e tudo explodiu!
+~BELCHCANTSELECT: {A} não comeu nenhuma Berry, então não pode arrotar!\p
+~BELCHCANTUSE: {A} não comeu nenhuma Berry, então não pode arrotar!\p
+~SPECTRALTHIEFSTEAL: {A} roubou os aumentos de atributos do alvo!
+~GRAVITYGROUNDING: A gravidade derrubou {E} do céu!
+~MISTYTERRAINPREVENTS: Uma névoa protetora envolve {D}!
+~GRASSYTERRAINHEALS: A grama do campo cura {A}!
+~ELECTRICTERRAINPREVENTS: O campo elétrico envolve {D}!
+~PSYCHICTERRAINPREVENTS: O campo psíquico protege {S}!
+~SAFETYGOGGLESPROTECTED: {I} protege {S}!
+~FLOWERVEILPROTECTED: Um véu de pétalas envolveu {S}!
+~AROMAVEILPROTECTED: Um véu aromático protege {D}!
+~CELEBRATEMESSAGE: Parabéns, {B_PLAYER_NAME}!
+~USEDINSTRUCTEDMOVE: {D} seguiu as instruções de {A}!
+~THROATCHOPENDS: {A} pode usar golpes sonoros de novo!
+~PKMNCANTUSEMOVETHROATCHOP: Throat Chop impede {A} de usar certos golpes!\p
+~LASERFOCUS: {E} se concentrou intensamente!
+~GEMACTIVATES: {I} aumentou a força de {A}!
+~BERRYDMGREDUCES: {I} reduziu o dano de {S}!
+~AIRBALLOONFLOAT: {S} flutua com o Air Balloon!
+~AIRBALLOONPOP: O Air Balloon de {S} estourou!
+~INCINERATEBURN: {I} de {E} pegou fogo!
+~BUGBITE: {A} roubou e comeu {I} do alvo!
+~ILLUSIONWOREOFF: A ilusão de {S} acabou!
+~ATTACKERCUREDTARGETSTATUS: {A} curou o problema de {D}!
+~ATTACKERLOSTFIRETYPE: {E} queimou todo o seu fogo!
+~HEALERCURE: {S} curou {A}!
+~RECEIVERABILITYTAKEOVER: {Sa} de {S} foi herdada!
+~PKNMABSORBINGPOWER: {A} está absorvendo energia!
+~NOONEWILLBEABLETORUNAWAY: Ninguém poderá sair do campo no próximo turno!
+~DESTINYKNOTACTIVATES: {D} se apaixonou por causa de {I}!
+~CLOAKEDINAFREEZINGLIGHT: Uma luz congelante envolveu {A}!
+~CLEARAMULETWONTLOWERSTATS: {I} impede que os atributos de {S} caiam!
+~FERVENTWISHREACHED: O desejo ardente de {B_ATK_TRAINER_NAME} alcançou {A}!
+~AIRLOCKACTIVATES: Os efeitos do clima sumiram.
+~PRESSUREENTERS: {S} impõe pressão!
+~DARKAURAENTERS: {S} emana uma aura sombria!
+~FAIRYAURAENTERS: {S} emana uma aura de fada!
+~AURABREAKENTERS: {S} inverteu as auras dos outros Pokémon!
+~COMATOSEENTERS: {S} está cochilando!
+~SCREENCLEANERENTERS: Todas as barreiras do campo sumiram!
+~FETCHEDPOKEBALL: {S} encontrou {I}!
+~ASANDSTORMKICKEDUP: Começou uma tempestade de areia!
+~PKMNSWILLPERISHIN3TURNS: Os dois Pokémon vão desmaiar em três turnos!
+~AURAFLAREDTOLIFE: A aura de {A} despertou!
+~ASONEENTERS: {S} tem duas habilidades!
+~CURIOUSMEDICINEENTERS: As mudanças de atributos de {E} sumiram!
+~CANACTFASTERTHANKSTO: {1} deixou {A} agir mais rápido!
+~MICLEBERRYACTIVATES: {I} aumentou a precisão do próximo golpe de {S}!
+~PKMNSHOOKOFFTHETAUNT: {S} se livrou da provocação!
+~PKMNGOTOVERITSINFATUATION: {S} se desapaixonou!
+~ITEMCANNOTBEREMOVED: O item de {A} não pode ser removido!
+~STICKYBARBTRANSFER: {I} grudou em {A}!
+~PKMNBURNHEALED: A queimadura de {E} foi curada!
+~REDCARDACTIVATE: {S} mostrou o Red Card para {A}!
+~EJECTBUTTONACTIVATE: {S} saiu do campo com {I}!
+~ATKGOTOVERINFATUATION: {S} se desapaixonou com {I}!
+~TORMENTEDNOMORE: O tormento de {S} acabou!
+~HEALBLOCKEDNOMORE: {S} pode se curar de novo!
+~ATTACKERBECAMEFULLYCHARGED: O laço com o Treinador encheu {A} de energia!\p
+~ATTACKERBECAMEASHSPECIES: {A} virou Ash-Greninja!\p
+~EXTREMELYHARSHSUNLIGHT: O sol ficou extremamente forte!
+~EXTREMESUNLIGHTFADED: O sol extremamente forte passou!
+~MOVEEVAPORATEDINTHEHARSHSUNLIGHT: O ataque de Água evaporou no sol extremamente forte!
+~EXTREMELYHARSHSUNLIGHTWASNOTLESSENED: O sol extremamente forte não diminuiu nada!
+~HEAVYRAIN: Começou uma chuva torrencial!
+~HEAVYRAINLIFTED: A chuva torrencial passou!
+~MOVEFIZZLEDOUTINTHEHEAVYRAIN: O ataque de Fogo se apagou na chuva torrencial!
+~NORELIEFROMHEAVYRAIN: A chuva torrencial não dá trégua!
+~MYSTERIOUSAIRCURRENT: Ventos misteriosos protegem os Pokémon voadores!
+~STRONGWINDSDISSIPATED: Os ventos misteriosos se dissiparam!
+~MYSTERIOUSAIRCURRENTBLOWSON: Os ventos misteriosos continuam soprando!
+~ATTACKWEAKENEDBSTRONGWINDS: Os ventos misteriosos enfraqueceram o ataque!
+~STUFFCHEEKSCANTSELECT: Não pode usar o golpe porque não tem uma Berry!\p
+~PKMNREVERTEDTOPRIMAL: Reversão Primitiva! {S} voltou ao seu estado primitivo!
+~BUTPOKEMONCANTUSETHEMOVE: Mas {A} não pode usar o golpe!
+~BUTHOOPACANTUSEIT: Mas {A} não pode usar isso assim!
+~BROKETHROUGHPROTECTION: Rompeu a proteção de {E}!
+~ABILITYALLOWSONLYMOVE: {Aa} só permite usar {M}!\p
+~SWAPPEDABILITIES: {S} trocou de habilidade com o alvo!
+~PKMNHEALEDPOISON: {E} se curou do veneno!
+~BATTLERTYPECHANGEDTO: O tipo de {S} mudou para {1}!
+~BOTHCANNOLONGERESCAPE: Nenhum dos dois pode fugir!
+~CANTESCAPEDUETOUSEDMOVE: {A} usou No Retreat e não pode mais fugir!
+~PKMNBECAMEWEAKERTOFIRE: {D} ficou mais fraco contra fogo!
+~ABOUTTOUSEPOLTERGEIST: {E} vai ser atacado por {I}!
+~CANTESCAPEBECAUSEOFCURRENTMOVE: Octolock impede {E} de escapar!
+~NEUTRALIZINGGASENTERS: Um gás neutralizante encheu o lugar!
+~NEUTRALIZINGGASOVER: O efeito do gás neutralizante passou!
+~TARGETTOOHEAVY: {D} pesa demais para ser erguido!
+~PKMNTOOKTARGETHIGH: {A} levou {D} para o céu!
+~PKMNINSNAPTRAP: Uma armadilha prendeu {E}!
+~METEORBEAMCHARGING: {A} transborda poder espacial!
+~HEATUPBEAK: {S} começou a aquecer o bico!
+~COURTCHANGE: {A} trocou os efeitos dos dois lados do campo!
+~ZPOWERSURROUNDS: O Poder Z envolveu {A}!
+~ZMOVEUNLEASHED: {A} libera um Golpe Z com força total!
+~ZMOVERESETSSTATS: O Poder Z recuperou os atributos de {S}!
+~ZMOVEALLSTATSUP: O Poder Z aumentou os atributos de {S}!
+~ZMOVEZBOOSTCRIT: O Poder Z aumentou a chance de crítico de {S}!
+~ZMOVERESTOREHP: O Poder Z recuperou o HP de {S}!
+~ZMOVESTATUP: O Poder Z aumentou os atributos de {S}!
+~ZMOVEHPTRAP: O Poder Z recuperou o HP de {S}!
+~ATTACKEREXPELLEDTHEPOISON: {A} expulsou o veneno para não preocupar você!
+~ATTACKERSHOOKITSELFAWAKE: {A} acordou para não preocupar você!
+~ATTACKERBROKETHROUGHPARALYSIS: {A} venceu a paralisia para não preocupar você!
+~ATTACKERHEALEDITSBURN: {A} curou a queimadura para não preocupar você!
+~ATTACKERMELTEDTHEICE: {A} derreteu o gelo para não preocupar você!
+~ATTACKERHEALEDITSFROSTBITE: {A} curou o congelamento para não preocupar você!
+~BATTLERTOUGHEDITOUT: {S} resistiu para não ver você triste!
+~ATTACKERLOSTELECTRICTYPE: {E} gastou toda a eletricidade!
+~ATTACKERSWITCHEDSTATWITHTARGET: {E} trocou {1} com o alvo!
+~BEINGHITCHARGEDPKMNWITHPOWER: {M} encheu {E} de energia!
+~SUNLIGHTACTIVATEDABILITY: O sol forte ativou Protosynthesis de {S}!
+~ORICHALCUMPULSEACTIVATES: {S} deixou o sol mais forte e agitou o seu pulso ancestral!
+~ORICHALCUMPULSEACTIVATESINSUN: O sol agitou o pulso ancestral de {S}!
+~STATWASHEIGHTENED: {1} de {S} ficou mais alto!
+~ELECTRICTERRAINACTIVATEDABILITY: O campo elétrico ativou Quark Drive de {S}!
+~HADRONENGINEACTIVATES: {S} eletrizou o campo e ligou o seu motor futurista!
+~HADRONENGINEACTIVATESINTERRAIN: O campo elétrico ligou o motor futurista de {S}!
+~ABILITYWEAKENEDSURROUNDINGMONSSTAT: {Sa} de {S} reduziu {1} de todos ao redor!\p
+~ATTACKERGAINEDSTRENGTHFROMTHEFALLEN: Os caídos deram força a {S}!
+~PKMNSABILITYPREVENTSABILITY: {Sa} de {S} anula {Da} de {D}!
+~PREPARESHELLTRAP: {S} preparou uma armadilha!
+~SHELLTRAPDIDNTWORK: A armadilha de {A} não funcionou!
+~SPIKESDISAPPEAREDFROMTEAM: Os espinhos sumiram ao redor do {t}!
+~TOXICSPIKESDISAPPEAREDFROMTEAM: Os espinhos tóxicos sumiram ao redor do {t}!
+~STICKYWEBDISAPPEAREDFROMTEAM: A teia grudenta sumiu ao redor do {t}!
+~STEALTHROCKDISAPPEAREDFROMTEAM: As pedras pontudas sumiram ao redor do {t}!
+~COULDNTFULLYPROTECT: {S} não se protegeu por completo e se feriu!
+~STOCKPILEDEFFECTWOREOFF: O efeito acumulado de {A} passou!
+~PKMNREVIVEDREADYTOFIGHT: {1} se reanimou e pode lutar de novo!
+~ITEMRESTOREDSPECIESHEALTH: {1} recuperou HP.
+~ITEMCUREDSPECIESSTATUS: {1} se curou!
+~ITEMRESTOREDSPECIESPP: Os PP de {2} de {1} foram recuperados!
+~THUNDERCAGETRAPPED: {S} prendeu {E}!
+~PKMNHURTBYFROSTBITE: O congelamento feriu {A}!
+~PKMNGOTFROSTBITE: {E} sofreu congelamento!
+~PKMNSITEMHEALEDFROSTBITE: {I} curou o congelamento de {S}!
+~PKMNFROSTBITEHEALED: O congelamento de {S} foi curado!
+~PKMNFROSTBITEHEALEDBY: {M} curou o congelamento de {S}!
+~MIRRORHERBCOPIED: {S} copiou os atributos do rival com a Mirror Herb!
+~STARTEDSNOW: Começou a nevar!
+~SNOWCONTINUES: Continua nevando.
+~SNOWSTOPPED: A neve parou.
+~SNOWWARNINGSNOW: Começou a nevar!
+~PKMNITEMMELTED: {A} corroeu {I} de {E}!
+~ULTRABURSTREACTING: Uma luz intensa vai explodir de {A}!
+~ULTRABURSTCOMPLETED: {A} recuperou o seu verdadeiro poder com Ultra Burst!
+~TEAMGAINEDEXP: O resto do time ganhou Pontos de Exp. com o Exp. Share!\p
+~CURRENTMOVECANTSELECT: {1} não pode ser usado!\p
+~TARGETISBEINGSALTCURED: O sal está agindo em {E}!
+~TARGETISHURTBYSALTCURE: {1} feriu {A}!
+~TARGETCOVEREDINSTICKYCANDYSYRUP: Uma calda grudenta cobriu {E}!
+~SHARPSTEELFLOATS: Pedaços de aço afiado flutuam ao redor do {u}!
+~SHARPSTEELDMG: O aço afiado feriu {D}!
+~PKMNBLEWAWAYSHARPSTEEL: {A} varreu o aço afiado!
+~SHARPSTEELDISAPPEAREDFROMTEAM: O aço afiado sumiu ao redor do {t}!
+~TEAMTRAPPEDWITHVINES: {V} ficou preso em cipós!
+~PKMNHURTBYVINES: Os cipós de G-Max Vine Lash feriram {A}!
+~TEAMCAUGHTINVORTEX: {V} ficou preso num turbilhão de água!
+~PKMNHURTBYVORTEX: O turbilhão de G-Max Cannonade feriu {A}!
+~TEAMSURROUNDEDBYFIRE: {V} foi cercado pelo fogo!
+~PKMNBURNINGUP: As chamas de G-Max Wildfire queimam {A}!
+~TEAMSURROUNDEDBYROCKS: {V} foi cercado por rochas!
+~PKMNHURTBYROCKSTHROWN: As rochas de G-Max Volcalith feriram {A}!
+~MOVEBLOCKEDBYDYNAMAX: O poder do Dynamax bloqueou o golpe!
+~ZEROTOHEROTRANSFORMATION: {S} passou por uma transformação heroica!
+~THETWOMOVESBECOMEONE: Os dois golpes viraram um só! É um golpe combinado!{PAUSE 16}
+~ARAINBOWAPPEAREDONSIDE: Um arco-íris surgiu no céu do {v}!
+~THERAINBOWDISAPPEARED: O arco-íris do {t} sumiu!
+~WAITINGFORPARTNERSMOVE: {A} espera o golpe de {B_ATK_PARTNER_NAME}…{PAUSE 16}
+~SEAOFFIREENVELOPEDSIDE: Um mar de fogo cercou o {v}!
+~HURTBYTHESEAOFFIRE: O mar de fogo feriu {A}!
+~THESEAOFFIREDISAPPEARED: O mar de fogo ao redor do {t} sumiu!
+~SWAMPENVELOPEDSIDE: Um pântano cercou o {v}!
+~THESWAMPDISAPPEARED: O pântano ao redor do {t} sumiu!
+~PKMNTELLCHILLINGRECEPTIONJOKE: {A} vai contar uma piada de gelar a alma!
+~HOSPITALITYRESTORATION: {E} bebeu todo o matcha que {S} fez!
+~ELECTROSHOTCHARGING: {A} absorveu eletricidade!
+~ITEMWASUSEDUP: {I} acabou…
+~ATTACKERLOSTITSTYPE: {E} perdeu o tipo {1}!
+~SHEDITSTAIL: {E} soltou a cauda como isca!
+~CLOAKEDINAHARSHLIGHT: Uma luz intensa envolveu {A}!
+~SUPERSWEETAROMAWAFTS: Um aroma muito doce vem da calda que cobre {E}!
+~DIMENSIONSWERETWISTED: As dimensões se distorceram!
+~TIDYINGUPCOMPLETE: Tudo arrumado!
+~PKMNTERASTALLIZEDINTO: {A} terastalizou no tipo {1}!
+~BOOSTERENERGYACTIVATES: {S} usou {I} para ativar {Sa}!
+~FOGCREPTUP: Uma neblina espessa surgiu!
+~FOGISDEEP: A neblina está densa…
+~FOGLIFTED: A neblina se dissipou.
+~PKMNMADESHELLGLEAM: O casco de {D} brilhou! Ele distorce as vantagens de tipo!
+~FICKLEBEAMDOUBLED: {A} vai com tudo neste ataque!
+~COMMANDERACTIVATES: {1} engoliu {S}, que agora está no comando!
+~POKEFLUTECATCHY: {B_PLAYER_NAME} tocou {I}.\pQue música contagiante!
+~POKEFLUTE: {B_PLAYER_NAME} tocou {I}.
+~MONHEARINGFLUTEAWOKE: Os Pokémon que ouviram a flauta acordaram!
+~SUNLIGHTISHARSH: O sol está muito forte!
+~ITISHAILING: Está caindo granizo!
+~ITISSNOWING: Está nevando!
+~ISCOVEREDWITHGRASS: O campo está coberto de grama!
+~MISTSWIRLSAROUND: A névoa cobre o campo!
+~ELECTRICCURRENTISRUNNING: Uma corrente elétrica percorre o campo!
+~SEEMSWEIRD: O campo parece estranho!
+~WAGGLINGAFINGER: Balançando o dedo, usou {M}!
+~BLOCKEDBYSLEEPCLAUSE: A regra do sono não deixou {D} dormir!
+~SUPEREFFECTIVETWOFOES: Foi supereficaz contra {S} e {B_SCR_PARTNER_NAME}!
+~NOTVERYEFFECTIVETWOFOES: Não foi muito eficaz contra {S} e {B_SCR_PARTNER_NAME}.
+~ITDOESNTAFFECTTWOFOES: Não afeta {S} e {B_SCR_PARTNER_NAME}…
+~SENDCAUGHTMONPARTYORBOX: Pôr {B_DEF_NAME} na sua equipe?
+~PKMNDYNAMAXED: {A} ficou gigante na forma Dynamax!
+~PKMNGIGANTAMAXED: {A} ficou gigante na forma Gigantamax!
+~TIMETODYNAMAX: Hora do Dynamax!
+~TIMETOGIGANTAMAX: Hora do Gigantamax!
+~QUESTIONFORFEITBATTLE: Quer desistir da batalha e sair agora? Desistir é o mesmo que perder.
+~POWERCONSTRUCTPRESENCEOFMANY: Você sente a presença de muitos!
+~POWERCONSTRUCTTRANSFORM: {A} assumiu a sua Forma Completa!
+~ABILITYSHIELDPROTECTS: {I} protege a habilidade de {A}!
+~MONTOOSCAREDTOMOVE: {A} está com medo demais para agir!
+~GHOSTGETOUTGETOUT: FANTASMA: Saia daqui…… Saia daqui……
+~SILPHSCOPEUNVEILED: O SILPH SCOPE revelou\na identidade do FANTASMA!
+~GHOSTWASMAROWAK: O FANTASMA era MAROWAK!\p
+~TRAINER1MON1COMEBACK: {B_TRAINER1_NAME}: {B_OPPONENT_MON1_NAME}, volte!
+~THREWROCK: {B_PLAYER_NAME} jogou uma PEDRA\nem {B_OPPONENT_MON1_NAME}!
+~THREWBAIT: {B_PLAYER_NAME} jogou uma ISCA\npara {B_OPPONENT_MON1_NAME}!
+~PKMNANGRY: {B_OPPONENT_MON1_NAME} ficou com raiva!
+~PKMNEATING: {B_OPPONENT_MON1_NAME} está comendo!
+~PKMNDISGUISEWASBUSTED: O disfarce de {S} se desfez!
+~ZENMODETRIGGERED: {Sa} foi ativada!
+~ZENMODEENDED: {Sa} acabou!
+~SCRCUREDPARALYSIS: {S} se curou da paralisia!
+~SCRCUREDPOISON: {S} se curou do veneno!
+~SCRCUREDBURN: {S} se curou da queimadura!
+~SCRCUREDSLEEP: {S} acordou!
+~SCRCUREDCONFUSION: {S} saiu da confusão!
+~PARTYCUREDPARALYSIS: {1} se curou da paralisia!
+~PARTYCUREDPOISON: {1} se curou do veneno!
+~PARTYCUREDBURN: {1} se curou da queimadura!
+~PARTYCUREDSLEEP: {1} acordou!
+~PARTYCUREDFREEZE: {1} descongelou!
+~PARTYCUREDFROSTBITE: {1} se curou do congelamento!
+~PKMNATKNOTLOWERED: O Ataque de {S} não caiu!
+~VICTORYCATCH: {B_DEF_NAME} está fraco!\nJogue uma Poké Ball agora!
+~CANTUSEMOVE: Este golpe não pode ser usado!\p
+~REFLECTWOREOFF: {U} perdeu o efeito de Reflect!
+~LIGHTSCREENWOREOFF: {U} perdeu o efeito de Light Screen!
+~AURORAVEILWOREOFF: {U} perdeu o efeito de Aurora Veil!
+~MOSTLYINEFFECTIVE: Foi quase ineficaz…
+~EXTREMELYEFFECTIVE: Foi extremamente eficaz!
+~NOTVERYEFFECTIVEONDEF: Não foi muito eficaz contra {S}.
+~SUPEREFFECTIVEONDEF: Foi supereficaz contra {S}!
+~MOSTLYINEFFECTIVEONDEF: Foi quase ineficaz contra {S}.
+~EXTREMELYEFFECTIVEONDEF: Foi extremamente eficaz contra {S}!
+~EXTREMELYEFFECTIVETWOFOES: Foi extremamente eficaz contra {S} e {B_SCR_PARTNER_NAME}!
+~MOSTLYINEFFECTIVETWOFOES: Foi quase ineficaz contra {S} e {B_SCR_PARTNER_NAME}.
+~CRITICALHITONDEF: Golpe crítico em {S}!
+~LOSTSOMEOFITSHP: {A} perdeu parte do HP!
+gText_PkmnIsEvolving: O quê?\n{STR_VAR_1} está evoluindo!
+gText_CongratsPkmnEvolved: Parabéns! {STR_VAR_1}\nevoluiu para {STR_VAR_2}!{WAIT_SE}\p
+gText_PkmnStoppedEvolving: Ué? {STR_VAR_1}\nparou de evoluir!\p
+gText_WhatWillPkmnDo: O que {1}\nvai fazer?
+gText_WhatWillPkmnDo2: O que {B_PLAYER_NAME}\nvai fazer?
+gText_WhatWillWallyDo: O que WALLY\nvai fazer?
+gText_LinkStandby: {PAUSE 16}Aguardando…
+gText_BattleMenu: Lutar{CLEAR_TO 56}Bolsa\nPokémon{CLEAR_TO 56}Fugir
+gText_SafariZoneMenu: Ball{CLEAR_TO 56}{POKEBLOCK}\nChegar{CLEAR_TO 56}Fugir
+gText_SafariZoneMenuFrlg: {PALETTE 5}{COLOR_HIGHLIGHT_SHADOW 13 14 15}BALL{CLEAR_TO 56}ISCA\nPEDRA{CLEAR_TO 56}FUGIR
+gText_MoveInterfaceType: TIPO/
+gText_MoveInterfacePPType: {PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}PP\nTIPO/
+gText_WhichMoveToForget4: {PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Esquecer\nqual golpe?
+gText_BattleCatchOrNot: {PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Capturar\nNão
+gText_BattleYesNoChoice: {PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Sim\nNão
+gText_BattleSwitchWhich: {PALETTE 5}{BACKGROUND DYNAMIC_COLOR5}{TEXT_COLORS DYNAMIC_COLOR4 DYNAMIC_COLOR6 DYNAMIC_COLOR5}Trocar\nqual?
+gText_SafariBallLeft: Restam: $
+gText_Sleep: sono
+gText_Poison: veneno
+gText_Burn: queimadura
+gText_Paralysis: paralisia
+gText_Ice: gelo
+gText_Confusion: confusão
+gText_Love: paixão
+gText_SpaceAndSpace: \se\s
+gText_BadEgg: Ovo Estragado
+gText_Win: {BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Vitória
+gText_Loss: {BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Derrota
+gText_Draw: {BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Empate
+gText_RecordBattleToPass: Quer gravar a batalha\nno seu Frontier Pass?
+gText_BattleRecordedOnPass: O resultado da batalha de {B_PLAYER_NAME}\nfoi gravado no Frontier Pass.

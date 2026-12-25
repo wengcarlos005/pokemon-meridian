@@ -16,14 +16,14 @@ Johto_SilverPath_Bruno_EventScript_BRUNO::
 	end
 
 Johto_SilverPath_Bruno_EventScript_BRUNO_Intro::
-	.string "I still train to the extreme, because\n"
-	.string "I believe in our potential.\p"
-	.string "Hoo hah!$"
+	.string "Ainda treino até o limite, porque\n"
+	.string "acredito no nosso potencial.\p"
+	.string "Hu-hah!$"
 
 Johto_SilverPath_Bruno_EventScript_BRUNO_Lose::
-	.string "Why? How could we lose?$"
+	.string "Por quê? Como pudemos perder?$"
 
 Johto_SilverPath_Bruno_EventScript_BRUNO_After::
-	.string "Having lost, I have no right to say\n"
-	.string "anything. Go face your challenge!$"
+	.string "Perdi, então não tenho o direito de\n"
+	.string "falar. Vá enfrentar o seu desafio!$"
 

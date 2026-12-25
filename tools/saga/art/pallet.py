@@ -29,10 +29,10 @@ TTTTTTwwwwwwTTTTTTTTTTTT
 '''.split()
 
 ROUTE1 = """
-TTTTTTTTTTssssTTTTTTTTTTTT
-TTTTTTTTTTssssTTTTTTTTTTTT
-TT..,,,,..ssss..f..wwwwwTT
-TT..,,,,..ssss....wwwwwwTT
+TTTTTTTTTTooooTTTTTTTTTTTT
+TTTTTTTTTTooooTTTTTTTTTTTT
+TT..,,,,..oooo..f..wwwwwTT
+TT..,,,,..oooo....wwwwwwTT
 TT..,,,,..sssssss.wwwwwwTT
 TT.f......sssssss..wwww.TT
 TT^^^^^^......sssf......TT

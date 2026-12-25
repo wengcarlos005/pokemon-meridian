@@ -1,0 +1,359 @@
+# Menus, bolsa, loja, equipe e telas do sistema
+= YES => SIM
+= NO => NÃO
+= YES\nNO => SIM\nNÃO
+= CANCEL => CANCELAR
+= EXIT => SAIR
+= BADGES => INSÍGNIAS
+= TIME => TEMPO
+= PLAYER => JOGADOR
+= OPTION => OPÇÕES
+= SAVE => SALVAR
+= BAG => BOLSA
+= SP. ATK => AT. ESP.
+= SP. DEF => DEF. ESP.
+= ATTACK => ATAQUE
+= DEFENSE => DEFESA
+= SPEED => VELOC.
+= TOSS => JOGAR
+= GIVE => DAR
+= SWITCH => TROCAR
+= SUMMARY => DADOS
+= CONFIRM => CONFIRMAR
+= REGISTER => REGISTRAR
+= NAME => NOME
+= TRADE => TROCA
+= BATTLE => BATALHA
+= Communication standby… => Aguardando comunicação…
+PARTY_MSG_NO_POKEMON: Você não tem POKéMON.
+gText_SaveFileCorrupted: O save está corrompido. O save\nanterior será carregado.
+gText_SaveFileErased: O save foi apagado por estar\ncorrompido ou danificado.
+sText_SagaTransfer: Um EPISÓDIO completo foi encontrado.\nEscolha CONTINUAR para seguir viagem.
+sText_SagaUnfinished: Termine o EPISÓDIO anterior e salve\nlá primeiro. Nada foi alterado aqui.
+sText_SagaNewer: Este save é de um EPISÓDIO posterior.\nNão pode ser usado aqui.
+gText_BatteryRunDry: A bateria interna acabou.\nVocê pode jogar normalmente.\pMas os eventos de relógio não vão\nmais acontecer.
+gText_MainMenuNewGame: NOVO JOGO
+gText_MainMenuContinue: CONTINUAR
+gText_MainMenuOption: OPÇÕES
+gText_TextSpeedSlow: {COLOR GREEN}{SHADOW LIGHT_GREEN}LENTO
+gText_TextSpeedMid: {COLOR GREEN}{SHADOW LIGHT_GREEN}MÉDIO
+gText_TextSpeedFast: {COLOR GREEN}{SHADOW LIGHT_GREEN}RÁPIDO
+gText_BattleSceneOn: {COLOR GREEN}{SHADOW LIGHT_GREEN}SIM
+gText_BattleSceneOff: {COLOR GREEN}{SHADOW LIGHT_GREEN}NÃO
+gText_BattleStyleShift: {COLOR GREEN}{SHADOW LIGHT_GREEN}TROCA
+gText_BattleStyleSet: {COLOR GREEN}{SHADOW LIGHT_GREEN}FIXO
+gText_SoundStereo: {COLOR GREEN}{SHADOW LIGHT_GREEN}ESTÉREO
+gText_FrameType: {COLOR GREEN}{SHADOW LIGHT_GREEN}TIPO
+MENUITEM_TEXTSPEED: TEXTO
+MENUITEM_BATTLESCENE: ANIMAÇÕES
+MENUITEM_BATTLESTYLE: BATALHA
+MENUITEM_SOUND: SOM
+MENUITEM_BUTTONMODE: BOTÕES
+MENUITEM_FRAMETYPE: MOLDURA
+= Would you like to change {STR_VAR_1}'s\nability to {STR_VAR_2}? => Quer mudar a habilidade de {STR_VAR_1}\npara {STR_VAR_2}?
+= {STR_VAR_1}'s ability became\n{STR_VAR_2}!{PAUSE_UNTIL_PRESS} => A habilidade de {STR_VAR_1} agora é\n{STR_VAR_2}!{PAUSE_UNTIL_PRESS}
+= It might affect {STR_VAR_1}'s stats.\nAre you sure you want to use it? => Isso pode mudar os atributos de\n{STR_VAR_1}. Quer usar mesmo assim?
+= {STR_VAR_1}'s stats may have changed due\nto the effects of the {STR_VAR_2}!{PAUSE_UNTIL_PRESS} => Os atributos de {STR_VAR_1} podem ter\nmudado com {STR_VAR_2}!{PAUSE_UNTIL_PRESS}
+= {STR_VAR_1}'s Dynamax Level\nincreased by 1!{PAUSE_UNTIL_PRESS} => O Nível Dynamax de {STR_VAR_1}\naumentou 1!{PAUSE_UNTIL_PRESS}
+sText_BasePointsResetToZero: Os pontos de esforço de {STR_VAR_1}\nvoltaram a zero!{PAUSE_UNTIL_PRESS}
+sText_CannotSendMonToBoxHM: Ele sabe um golpe de HM e não\npode ir para a caixa.{PAUSE_UNTIL_PRESS}
+sText_CannotSendMonToBoxPartner: Esse Pokémon não é seu e não\npode ir para a caixa.{PAUSE_UNTIL_PRESS}
+gText_EggNickname: OVO
+gText_AButton: Botão A
+gText_BButton: Botão B
+gText_RButton: Botão R
+gText_LButton: Botão L
+gText_ControlPad: + Direcional
+gText_LButtonRButton: Botão L  Botão R
+gText_Controls: CONTROLES
+gText_PickOk: {DPAD_UPDOWN}ESCOLHER {A_BUTTON}OK
+gText_Next: {A_BUTTON}AVANÇAR
+gText_NextBack: {A_BUTTON}AVANÇAR {B_BUTTON}VOLTAR
+gText_PickNextCancel: {DPAD_UPDOWN}ESCOLHER {A_BUTTON}AVANÇAR {B_BUTTON}SAIR
+gText_PickCancel: {DPAD_UPDOWN}ESCOLHER {A_BUTTON}{B_BUTTON}SAIR
+gText_AButtonExit: {A_BUTTON}SAIR
+gText_Boy: MENINO
+gText_Girl: MENINA
+gText_ThisIsAPokemon: Isto é o que chamamos de “POKéMON”.{PAUSE 96}\p
+gText_CryOf: VOZ DE
+gText_SizeComparedTo: TAMANHO DE\s
+gText_WelcomeToHOF: Boas-vindas ao SALÃO DA FAMA!
+gText_HOFDexRating: POKéMON vistos: {STR_VAR_1}!\nPOKéMON capturados: {STR_VAR_2}!\pAvaliação da POKéDEX!\pPROF. BIRCH: Vejamos…\p
+gText_HOFDexSaving: SALVANDO…\nNÃO DESLIGUE O APARELHO.
+gText_HOFCorrupted: Os dados do SALÃO DA FAMA estão\ncorrompidos.
+gText_HOFNumber: SALÃO DA FAMA Nº {STR_VAR_1}
+gText_LeagueChamp: CAMPEÃO DA LIGA!\nPARABÉNS!
+gText_Level: Nv.\s
+gText_BirchInTrouble: O PROF. BIRCH está em perigo!\nEscolha um POKéMON e salve-o!
+gText_ConfirmStarterChoice: Quer escolher este POKéMON?
+gText_FlyToWhere: VOAR para onde?
+gMenuText_Use: USAR
+gText_None: NENHUM
+gText_GoBackPrevMenu: Voltar ao menu\nanterior.
+gText_WhatWouldYouLike: O que deseja fazer?
+gText_Coins: {STR_VAR_1} FICHAS
+gText_CloseBag: FECHAR
+gText_Var1IsSelected: {STR_VAR_1}:\no que fazer?
+gText_CantWriteMail: Não dá para usar\nMAIL aqui.
+gText_NoPokemon: Você não tem\nPOKéMON.
+gText_MoveVar1Where: Mover\n{STR_VAR_1}\npara onde?
+gText_Var1CantBeHeld: {STR_VAR_1} não pode ser levado.
+gText_TossHowManyVar1s: Jogar fora quantos?\n{STR_VAR_1}
+gText_ThrewAwayVar2Var1s: Jogou fora {STR_VAR_2}\n{STR_VAR_1}.
+gText_ConfirmTossItems: Quer mesmo jogar\nfora {STR_VAR_2}\n{STR_VAR_1}?
+gText_DadsAdvice: Conselho do PAI…\n{PLAYER}, tudo tem hora e lugar!{PAUSE_UNTIL_PRESS}
+gText_PlayerUsedVar2: {PLAYER} usou\n{STR_VAR_2}.{PAUSE_UNTIL_PRESS}
+gText_RepelEffectsLingered: Mas o efeito do REPEL anterior\nainda não passou.{PAUSE_UNTIL_PRESS}
+gText_LureEffectsLingered: Mas o efeito do Lure anterior\nainda não passou.{PAUSE_UNTIL_PRESS}
+gText_BoxFull: A CAIXA está cheia.{PAUSE_UNTIL_PRESS}
+gText_TheField: ao campo
+gText_TheBattle: à batalha
+gText_ThePokemonList: aos POKéMON
+gText_TheShop: à loja
+gText_ThePC: ao PC
+gText_ReturnToVar1: Voltar\n{STR_VAR_1}.
+POCKET_ITEMS: ITENS
+POCKET_TM_HM: TMs e HMs
+POCKET_KEY_ITEMS: ESPECIAIS
+gText_ShopBuy: COMPRAR
+gText_ShopSell: VENDER
+gText_ShopQuit: SAIR
+gText_ThatItemIsSoldOut: Desculpe, este item está esgotado.{PAUSE_UNTIL_PRESS}
+gText_SoldOut: ESGOTADO
+gText_InBagVar1: NA BOLSA: {STR_VAR_1}
+gText_QuitShopping: Sair da loja.
+gText_Var1CertainlyHowMany: {STR_VAR_1}? Pois não.\nQuantos deseja?
+gText_Var1CertainlyHowMany2: {STR_VAR_1}? Pois não.\nQuantos deseja?
+gText_Var1AndYouWantedVar2: {STR_VAR_1}? Quantidade: {STR_VAR_2}?\nSão ¥{STR_VAR_3}.
+gText_Var1IsItThatllBeVar2: {STR_VAR_1}, certo?\nSão ¥{STR_VAR_2}. Vai querer?
+gText_YouWantedVar1ThatllBeVar2: Você quer {STR_VAR_1}?\nSão ¥{STR_VAR_2}. Tudo bem?
+gText_HereYouGoThankYou: Aqui está!\nMuito obrigado.
+gText_ThankYouIllSendItHome: Obrigado!\nVou enviar para o PC da sua casa.
+gText_ThanksIllSendItHome: Obrigado!\nVou enviar para o PC da sua casa.
+gText_YouDontHaveMoney: Você não tem dinheiro suficiente.{PAUSE_UNTIL_PRESS}
+gText_NoMoreRoomForThis: Você não tem mais espaço para\neste item.{PAUSE_UNTIL_PRESS}
+gText_SpaceForVar1Full: Não há espaço para {STR_VAR_1}.{PAUSE_UNTIL_PRESS}
+gText_AnythingElseICanHelp: Posso ajudar em mais alguma coisa?
+gText_CanIHelpWithAnythingElse: Posso ajudar em mais alguma coisa?
+gText_ThrowInPremierBall: E leve uma PREMIER BALL de brinde!{PAUSE_UNTIL_PRESS}
+gText_ThrowInPremierBalls: E leve {STR_VAR_1} PREMIER BALLS de brinde!{PAUSE_UNTIL_PRESS}
+gText_CantBuyKeyItem: {STR_VAR_2}? Ah, não.\nIsso eu não posso comprar.{PAUSE_UNTIL_PRESS}
+gText_HowManyToSell: {STR_VAR_2}?\nQuantos deseja vender?
+gText_ICanPayVar1: Posso pagar ¥{STR_VAR_1}.\nTudo bem?
+gText_TurnedOverVar1ForVar2: Você vendeu {STR_VAR_2}\ne recebeu ¥{STR_VAR_1}.
+gText_WontHaveEffect: Não vai ter efeito.{PAUSE_UNTIL_PRESS}
+gText_NextFusionMon: Escolha o {PKMN} da fusão.
+gText_CantBeUsedOnPkmn: Não pode ser usado\nnesse POKéMON.{PAUSE_UNTIL_PRESS}
+gText_PkmnCantSwitchOut: {STR_VAR_1} não pode\nser trocado!{PAUSE_UNTIL_PRESS}
+gText_PkmnAlreadyInBattle: {STR_VAR_1} já está\nna batalha!{PAUSE_UNTIL_PRESS}
+gText_PkmnAlreadySelected: {STR_VAR_1} já foi\nescolhido.{PAUSE_UNTIL_PRESS}
+gText_PkmnHasNoEnergy: {STR_VAR_1} não tem mais\nenergia para lutar!{PAUSE_UNTIL_PRESS}
+gText_CantSwitchWithAlly: Você não pode trocar o POKéMON\nde {STR_VAR_1} por um seu!{PAUSE_UNTIL_PRESS}
+gText_EggCantBattle: Um OVO não pode lutar!{PAUSE_UNTIL_PRESS}
+gText_CantUseUntilNewBadge: Só dá para usar com uma\nnova INSÍGNIA.{PAUSE_UNTIL_PRESS}
+gText_NoMoreThanVar1Pkmn: No máximo {STR_VAR_1} POKéMON\npodem entrar.{PAUSE_UNTIL_PRESS}
+gText_SendMailToPC: Enviar o MAIL retirado\npara o PC?
+gText_MailSentToPC: O MAIL foi para o PC.{PAUSE_UNTIL_PRESS}
+gText_PCMailboxFull: A CAIXA DE CORREIO está cheia.{PAUSE_UNTIL_PRESS}
+gText_MailMessageWillBeLost: Se retirar o MAIL, a mensagem\nserá perdida. Tudo bem?
+gText_RemoveMailBeforeItem: Retire o MAIL antes de dar\num item.{PAUSE_UNTIL_PRESS}
+gText_PkmnWasGivenItem: {STR_VAR_1} agora leva\n{STR_VAR_2}.{PAUSE_UNTIL_PRESS}
+gText_PkmnAlreadyHoldingItemSwitch: {STR_VAR_1} já leva\n{STR_VAR_2}.\pQuer trocar um item\npelo outro?
+gText_PkmnNotHolding: {STR_VAR_1} não leva\nnenhum item.{PAUSE_UNTIL_PRESS}
+gText_ReceivedItemFromPkmn: Você pegou {STR_VAR_2}\nde {STR_VAR_1}.{PAUSE_UNTIL_PRESS}
+gText_MailTakenFromPkmn: Você pegou o MAIL do\nPOKéMON.{PAUSE_UNTIL_PRESS}
+gText_SwitchedPkmnItem: {STR_VAR_2} deu lugar\na {STR_VAR_1}.{PAUSE_UNTIL_PRESS}
+gText_PkmnHoldingItemCantHoldMail: Este POKéMON já leva um\nitem. Não pode levar MAIL.{PAUSE_UNTIL_PRESS}
+gText_MailTransferredFromMailbox: O MAIL saiu da CAIXA\nDE CORREIO.{PAUSE_UNTIL_PRESS}
+gText_BagFullCouldNotRemoveItem: A BOLSA está cheia. Não deu\npara retirar o item.{PAUSE_UNTIL_PRESS}
+gText_PkmnLearnedMove3: {STR_VAR_1} aprendeu\n{STR_VAR_2}!
+gText_PkmnLearnedMove4: {STR_VAR_1} aprendeu\n{STR_VAR_2}!{PAUSE_UNTIL_PRESS}
+gText_PkmnCantLearnMove: {STR_VAR_1} e {STR_VAR_2}\nnão são compatíveis.\pNão dá para aprender\n{STR_VAR_2}.{PAUSE_UNTIL_PRESS}
+gText_PkmnNeedsToReplaceMove: {STR_VAR_1} quer aprender\n{STR_VAR_2}.\pMas {STR_VAR_1} já sabe\nquatro golpes.\pQuer esquecer um golpe para\naprender {STR_VAR_2}?
+gText_StopLearningMove2: Desistir de ensinar\n{STR_VAR_2}?
+gText_MoveNotLearned: {STR_VAR_1} não aprendeu\n{STR_VAR_2}.{PAUSE_UNTIL_PRESS}
+gText_WhichMoveToForget: Qual golpe deve esquecer?{PAUSE_UNTIL_PRESS}
+gText_12PoofForgotMove: 1, {PAUSE 15}2 e{PAUSE 15}… {PAUSE 15}… {PAUSE 15}… {PAUSE 15}{PLAY_SE SE_BALL_BOUNCE_1}Puf!\p{STR_VAR_1} esqueceu\n{STR_VAR_2}.\pE…{PAUSE_UNTIL_PRESS}
+gText_PkmnAlreadyKnows: {STR_VAR_1} já sabe\n{STR_VAR_2}.{PAUSE_UNTIL_PRESS}
+gText_PkmnHPRestoredByVar2: {STR_VAR_1} recuperou\n{STR_VAR_2} de HP.{PAUSE_UNTIL_PRESS}
+gText_PkmnCuredOfPoison: {STR_VAR_1} se curou\ndo veneno.{PAUSE_UNTIL_PRESS}
+gText_PkmnCuredOfParalysis: {STR_VAR_1} se curou\nda paralisia.{PAUSE_UNTIL_PRESS}
+gText_PkmnWokeUp2: {STR_VAR_1} acordou.{PAUSE_UNTIL_PRESS}
+gText_PkmnBurnHealed: {STR_VAR_1} se curou\nda queimadura.{PAUSE_UNTIL_PRESS}
+gText_PkmnFrostbiteHealed: {STR_VAR_1} se curou\ndo congelamento.{PAUSE_UNTIL_PRESS}
+gText_PkmnThawedOut: {STR_VAR_1} descongelou.{PAUSE_UNTIL_PRESS}
+gText_PPWasRestored: Os PP foram recuperados.{PAUSE_UNTIL_PRESS}
+gText_PkmnRegainhedHealth: {STR_VAR_1} recuperou HP.{PAUSE_UNTIL_PRESS}
+gText_PkmnBecameHealthy: {STR_VAR_1} se curou.{PAUSE_UNTIL_PRESS}
+gText_MovesPPIncreased: Os PP de {STR_VAR_1} aumentaram.{PAUSE_UNTIL_PRESS}
+gText_PkmnElevatedToLvVar2: {STR_VAR_1} subiu para o\nNv. {STR_VAR_2}.
+gText_PkmnGainedExp: {STR_VAR_1} ganhou {STR_VAR_2} de Exp.!{PAUSE_UNTIL_PRESS}
+gText_PkmnGainedExpAndElevatedToLvVar3: {STR_VAR_1} ganhou {STR_VAR_2} de Exp.\ne subiu para o Nv. {STR_VAR_3}!
+gText_PkmnBaseVar2StatIncreased: {STR_VAR_2} de {STR_VAR_1}\naumentou.{PAUSE_UNTIL_PRESS}
+gText_PkmnFriendlyBaseVar2Fell: {STR_VAR_1} gosta mais de você.\n{STR_VAR_2} diminuiu!{PAUSE_UNTIL_PRESS}
+gText_PkmnAdoresBaseVar2Fell: {STR_VAR_1} adora você!\n{STR_VAR_2} diminuiu!{PAUSE_UNTIL_PRESS}
+gText_PkmnFriendlyBaseVar2CantFall: {STR_VAR_1} gosta mais de você.\n{STR_VAR_2} não pode diminuir!{PAUSE_UNTIL_PRESS}
+gText_PkmnSnappedOutOfConfusion: {STR_VAR_1} saiu da\nconfusão.{PAUSE_UNTIL_PRESS}
+gText_PkmnGotOverInfatuation: {STR_VAR_1} se\ndesapaixonou.{PAUSE_UNTIL_PRESS}
+gText_PkmnTransformed: {STR_VAR_1} se transformou!{PAUSE_UNTIL_PRESS}
+gText_ThrowAwayItem: Jogar fora\n{STR_VAR_1}?
+gText_ItemThrownAway: Você jogou fora\n{STR_VAR_1}.{PAUSE_UNTIL_PRESS}
+gText_TeachWhichPokemon2: Ensinar a qual POKéMON?
+gText_ChoosePokemon: Escolha um POKéMON.
+gText_MoveToWhere: Mover para onde?
+gText_TeachWhichPokemon: Ensinar a qual POKéMON?
+gText_UseOnWhichPokemon: Usar em qual POKéMON?
+gText_GiveToWhichPokemon: Dar a qual POKéMON?
+gText_DoWhatWithPokemon: O que fazer com ele?
+gText_NothingToCut: Não há nada para CORTAR.
+gText_CantSurfHere: Não dá para SURFAR aqui.
+gText_AlreadySurfing: Você já está SURFANDO.
+gText_CantUseHere: Não dá para usar aqui.
+gText_RestoreWhichMove: Recuperar qual golpe?
+gText_BoostPP: Aumentar os PP de qual?
+gText_DoWhatWithItem: O que fazer com o item?
+gText_NoPokemonForBattle: Sem POKéMON para lutar!
+gText_ChoosePokemon2: Escolha um POKéMON.
+gText_NotEnoughHp: HP insuficiente…
+gText_PokemonAreNeeded: São precisos {STR_VAR_1} POKéMON.
+gText_PokemonCantBeSame: Não podem ser iguais.
+gText_NoIdenticalHoldItems: Sem itens repetidos.
+gText_CurrentIsTooFast: A correnteza é forte demais!
+gText_DoWhatWithMail: O que fazer com o MAIL?
+gText_ChoosePokemonCancel: Escolha ou CANCELE.
+gText_ChoosePokemonConfirm: Escolha e confirme.
+gText_SendWhichMonToPC: Mandar qual para o PC?
+gText_MoveItemWhere: Mover o item para onde?
+gText_EnjoyCycling: Vamos pedalar!
+gText_InUseAlready_PM: Já está em uso.
+gText_AlreadyHoldingOne: {STR_VAR_1} já leva\n{STR_VAR_2}.
+gText_NoUse: Não adianta.
+gText_Able: PODE
+gText_Able2: PODE
+gText_Able3: PODE!
+gText_NotAble: NÃO PODE
+gText_NotAble2: NÃO PODE!
+gText_First_PM: 1º
+gText_Second_PM: 2º
+gText_Third_PM: 3º
+gText_Fourth: 4º
+gText_Fifth: 5º
+gText_Learned: JÁ SABE
+gText_Have: TEM
+gText_DontHave: NÃO TEM
+gText_PkmnCantParticipate: Esse POKéMON não pode participar.{PAUSE_UNTIL_PRESS}
+gText_CancelParticipation: Cancelar a participação?
+gText_CancelBattle: Cancelar a batalha?
+gText_CancelChallenge: Cancelar o desafio?
+gText_EscapeFromHere: Quer sair daqui e voltar\npara {STR_VAR_1}?
+gText_ReturnToHealingSpot: Quer voltar ao último local de\ncura, em {STR_VAR_1}?
+gText_OnlyPkmnForBattle: É o seu único POKéMON\npara lutar.
+gText_PkmnCantBeTradedNow: Esse POKéMON não pode ser\ntrocado agora.
+gText_PkmnCantBeTraded: Esse POKéMON não pode ser trocado.
+gText_EggCantBeTradedNow: Um OVO não pode ser trocado agora.
+gText_ThatIsntAnEgg: Isso não é um OVO.
+gText_TypeSlash: TIPO/
+gText_Power: PODER
+gText_Accuracy2: PRECISÃO
+gText_Status: ESTADO
+gText_ExpPoints: PONTOS EXP.
+gText_NextLv: PRÓX. NV.
+gText_RibbonsVar1: FITAS: {STR_VAR_1}
+gText_Events: EVENTOS
+gText_PkmnInfo: DADOS DO POKéMON
+gText_PkmnSkills: ATRIBUTOS
+gText_BattleMoves: GOLPES
+gText_ContestMoves: GOLPES (CONCURSO)
+gText_EggWillTakeALongTime: Parece que este OVO vai demorar\nmuito para chocar.
+gText_EggWillTakeSomeTime: O que sairá daqui?\nAinda vai levar um tempo.
+gText_EggWillHatchSoon: Mexe-se de vez em quando.\nDeve chocar logo.
+gText_EggAboutToHatch: Está fazendo barulho.\nVai chocar!
+gText_HMMovesCantBeForgotten2: Golpes de HM não podem\nser esquecidos agora.
+gText_XNatureMetAtYZ: Natureza {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5},\nencontrado no {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1},\n{DYNAMIC 0}{DYNAMIC 4}{DYNAMIC 1}.
+gText_XNatureHatchedAtYZ: Natureza {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5},\nchocado no {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1},\n{DYNAMIC 0}{DYNAMIC 4}{DYNAMIC 1}.
+gText_XNatureObtainedInTrade: Natureza {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5},\nobtido numa troca.
+gText_XNatureFatefulEncounter: Natureza {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5},\nobtido num encontro do\ndestino no {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}.
+gText_XNatureProbablyMetAt: Natureza {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5},\ntalvez encontrado no {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1},\n{DYNAMIC 0}{DYNAMIC 4}{DYNAMIC 1}.
+gText_XNature: Natureza {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5}
+gText_XNatureMetSomewhereAt: Natureza {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5},\nencontrado no {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}.
+gText_XNatureHatchedSomewhereAt: Natureza {DYNAMIC 0}{DYNAMIC 2}{DYNAMIC 1}{DYNAMIC 5},\nchocado no {LV_2}{DYNAMIC 0}{DYNAMIC 3}{DYNAMIC 1}.
+gText_OddEggFoundByCouple: Um OVO POKéMON estranho achado\npelo casal da CRECHE.
+gText_PeculiarEggTrade: Um OVO POKéMON peculiar\nobtido numa troca.
+gText_NoItems: Não há itens.{PAUSE_UNTIL_PRESS}
+gText_NoMailHere: Não há MAIL aqui.{PAUSE_UNTIL_PRESS}
+gText_MessageWillBeLost: A mensagem será perdida.\nTudo bem?
+gText_BagIsFull: A BOLSA está cheia.{PAUSE_UNTIL_PRESS}
+gText_Dad: PAI
+gText_Mom: MÃE
+gText_SomeonesPC: PC DE ALGUÉM
+gText_LanettesPC: PC DA LANETTE
+gText_BillsPc: PC DO BILL
+gText_PlayersPC: PC DE {PLAYER}
+gText_HallOfFame: SALÃO DA FAMA
+gText_LogOff: DESLIGAR
+gText_Rooftop: TERRAÇO
+gText_ElevatorNowOn: Andar:
+gText_YourPartysFull: Sua equipe está cheia!{PAUSE_UNTIL_PRESS}
+gText_InParty: NA EQUIPE
+gText_PokemonLeague: LIGA POKéMON
+gText_PokemonCenter: CENTRO POKéMON
+gText_SaveFailedCheckingBackup: Falha ao salvar. Verificando a\nmemória… Aguarde.\n{COLOR RED}“Tempo: cerca de 1 minuto”
+gText_BackupMemoryDamaged: A memória está danificada ou a\nbateria interna acabou. Você pode\njogar, mas não salvar.
+gText_CheckCompleted: Verificação concluída.\nTentando salvar de novo.\nAguarde.
+gText_SaveCompletePressA: Jogo salvo.\n{COLOR RED}“Aperte o botão A.”
+gText_ResetRTCConfirmCancel: Ajustar o relógio?\nA: Confirmar, B: Cancelar
+gText_PresentTime: Hora atual do jogo
+gText_PreviousTime: Hora anterior do jogo
+gText_PleaseResetTime: Ajuste a hora.
+gText_SaveCompleted: Jogo salvo.
+gText_SaveFailed: Falha ao salvar…
+gText_First: primeiro
+gText_Second: segundo
+gText_Third: terceiro
+= {STR_VAR_1} fainted…\p\n => {STR_VAR_1} desmaiou…\p\n
+= {STR_VAR_1} survived the poisoning.\nThe poison faded away!\p => {STR_VAR_1} resistiu ao veneno.\nO veneno passou!\p
+gText_TrainerCardName: NOME:\s
+gText_TrainerCardMoney: DINHEIRO
+gText_Var1sTrainerCard: CARTÃO DE {STR_VAR_1}
+gText_HallOfFameDebut: SALÃO DA FAMA\s\s
+gText_PokemonTrades: TROCAS DE POKéMON
+gText_HatchedFromEgg: {STR_VAR_1} saiu do OVO!
+gText_NicknameHatchPrompt: Quer dar um apelido ao recém-nascido\n{STR_VAR_1}?
+gText_Upper: MAIÚSC.
+gText_Lower: minúsc.
+gText_Others: OUTROS
+gText_Day: DIA
+gText_Days: Dias
+gText_MenuRetire: DESISTIR
+gText_MenuRest: PAUSA
+gText_SafariBallStock: SAFARI BALLS\nRestam: {STR_VAR_1}
+gText_DexNational: NACIONAL
+gText_MaxHP: HP MÁX.
+gText_TeachWhichMoveToPkmn: Qual {STR_VAR_3} ensinar a\n{STR_VAR_1}?
+gText_MoveRelearnerTeachMoveConfirm: Ensinar {STR_VAR_2}?
+gText_MoveRelearnerTeachMoveConfirmUseTm: Ensinar {STR_VAR_2}?\nIsso gasta um {STR_VAR_3}.
+gText_MoveRelearnerPkmnLearnedMove: {STR_VAR_1} aprendeu\n{STR_VAR_2}!
+gText_MoveRelearnerPkmnTryingToLearnMove: {STR_VAR_1} quer aprender\n{STR_VAR_2}.\pMas {STR_VAR_1} não pode saber\nmais de quatro golpes.\pQuer esquecer um golpe para\naprender {STR_VAR_2}?
+gText_MoveRelearnerStopTryingToTeachMove: Desistir de ensinar\n{STR_VAR_2}?
+gText_MoveRelearnerAndPoof: {PAUSE 32}1, {PAUSE 15}2 e {PAUSE 15}… {PAUSE 15}… {PAUSE 15}… {PAUSE 15}{PLAY_SE SE_BALL_BOUNCE_1}Puf!\p
+gText_MoveRelearnerPkmnForgotMoveAndLearnedNew: {STR_VAR_1} esqueceu {STR_VAR_3}.\pE…\p{STR_VAR_1} aprendeu {STR_VAR_2}.
+gText_MoveRelearnedPkmnDidNotLearnMove: {STR_VAR_1} não aprendeu\n{STR_VAR_2}.
+gText_MoveRelearnerGiveUp: Desistir de ensinar um golpe\na {STR_VAR_1}?
+gText_MoveRelearnerStop: Parar de ensinar golpes\na {STR_VAR_1}?
+gText_MoveRelearnerWhichMoveToForget: Qual golpe deve ser\nesquecido?\p
+gText_MoveRelearnerBattleMoves: GOLPES
+gText_MoveRelearnerType: TIPO/
+gText_MoveRelearnerPower: PODER/
+gText_MoveRelearnerAccuracy: PRECISÃO/
+gText_ClearAllSaveData: Apagar todos os saves?
+gText_ClearingData: Apagando os dados…\nAguarde.
+gText_IsThisTheCorrectTime: Esta é a hora certa?
+gText_ExpShareOn: O Exp. Share foi ligado.{PAUSE_UNTIL_PRESS}
+gText_ExpShareOff: O Exp. Share foi desligado.{PAUSE_UNTIL_PRESS}
+gText_Ghost: FANTASMA
+gText_OakImportantToGetToKnowPokemonThroughly: OAK: É importante conhecer bem os\nseus POKéMON.\p
+gText_OakThisIsListOfPokemon: Esta é a lista dos seus POKéMON,\n{PLAYER}.\pAbra-a para ver os atributos e os\ngolpes deles.\pTambém é aqui que se escolhe em\nqual deles usar um item.{PAUSE_UNTIL_PRESS}
+gDaycareText_GetAlongVeryWell: Os dois parecem se dar\nmuito bem.
+gDaycareText_GetAlong: Os dois parecem se dar bem.
+gDaycareText_DontLikeOther: Os dois não parecem gostar\nmuito um do outro.
+gDaycareText_PlayOther: Os dois preferem brincar com\noutros POKéMON.

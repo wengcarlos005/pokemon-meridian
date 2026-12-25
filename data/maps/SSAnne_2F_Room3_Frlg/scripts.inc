@@ -10,14 +10,13 @@ SSAnne_2F_Room3_EventScript_OldMan::
 	end
 
 SSAnne_2F_Room3_Text_SeenMonsFerryPeople::
-	.string "Ah, yes, I have seen some POKéMON\n"
-	.string "ferry people across the water!$"
+	.string "Ah, sim, já vi POKéMON levando gente\n"
+	.string "pela água!$"
 
 SSAnne_2F_Room3_Text_SomeTreesCanBeCutDown::
-	.string "Small trees can be chopped down\n"
-	.string "using the move CUT.\p"
-	.string "But remember this!\n"
-	.string "CUT is an HM technique.\p"
-	.string "Once learned, it is not so easily\n"
-	.string "discarded.$"
+	.string "Dá para cortar árvores pequenas com o\n"
+	.string "golpe CUT.\p"
+	.string "Mas lembre-se: CUT é uma técnica de HM.\p"
+	.string "Depois de aprendida, não é tão fácil de\n"
+	.string "esquecer.$"
 

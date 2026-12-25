@@ -169,25 +169,23 @@ SSAnne_2F_Corridor_EventScript_Sailor::
 	end
 
 SSAnne_2F_Corridor_Text_ThisShipIsLuxuryLiner::
-	.string "This ship, she is a luxury liner for\n"
-	.string "TRAINERS of the world!\p"
-	.string "At every port, we hold parties with\n"
-	.string "invited TRAINERS.$"
+	.string "Este navio é um cruzeiro de luxo para\n"
+	.string "TREINADORES do mundo todo!\p"
+	.string "Em cada porto, damos festas com\n"
+	.string "TREINADORES convidados.$"
 
 SSAnne_2F_Corridor_Text_RivalIntro::
-	.string "{RIVAL}: Bonjour!\n"
-	.string "{PLAYER}!\p"
-	.string "Imagine seeing you here!\n"
-	.string "{PLAYER}, were you really invited?\p"
-	.string "So how's your POKéDEX coming?\p"
-	.string "I already caught 40 kinds, pal.\n"
-	.string "Different kinds are everywhere.\p"
-	.string "Crawl around in grassy areas, and\n"
-	.string "look hard for them.$"
+	.string "{RIVAL}: Bonjour, {PLAYER}!\p"
+	.string "Você por aqui! Será que foi mesmo\n"
+	.string "convidado, {PLAYER}?\p"
+	.string "E como vai a sua POKéDEX?\p"
+	.string "Eu já capturei 40 espécies. Há POKéMON\n"
+	.string "diferentes por toda parte.\p"
+	.string "Vasculhe a grama alta e procure bem.$"
 
 SSAnne_2F_Corridor_Text_RivalDefeat::
-	.string "Humph!\p"
-	.string "At least you're raising your\n"
+	.string "Hunf!\p"
+	.string "Pelo menos você está criando os seus\n"
 	.string "POKéMON!$"
 
 SSAnne_2F_Corridor_Text_RivalVictory::
@@ -197,11 +195,9 @@ SSAnne_2F_Corridor_Text_RivalVictory::
 	.string "きたえた　ほうが　いいぜ！$"
 
 SSAnne_2F_Corridor_Text_RivalPostBattle::
-	.string "{RIVAL}: I heard there was a CUT\n"
-	.string "master on board.\p"
-	.string "But he was just a seasick old man!\p"
-	.string "CUT itself is really useful.\n"
-	.string "Yup, it'll be handy.\p"
-	.string "You should go see him, too.\n"
-	.string "Smell ya!$"
+	.string "{RIVAL}: Ouvi dizer que havia um mestre\n"
+	.string "do CUT a bordo.\p"
+	.string "Mas era só um velho enjoado!\p"
+	.string "O CUT é bem útil. É, vai vir a calhar.\p"
+	.string "Você devia ir falar com ele também. Fui!$"
 

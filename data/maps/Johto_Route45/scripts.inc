@@ -6,8 +6,8 @@ Johto_Route45_EventScript_Sign1::
 	end
 
 Johto_Route45_EventScript_Sign1_Text::
-	.string "ROUTE 45\n"
-	.string "Mountain road to NEW BARK$"
+	.string "ROTA 45 Estrada da montanha para NEW\n"
+	.string "BARK$"
 
 Johto_Route45_EventScript_Route45_1::
 	trainerbattle_single TRAINER_JOHTO_ROUTE45_1, Johto_Route45_EventScript_Route45_1_Intro, Johto_Route45_EventScript_Route45_1_Lose
@@ -15,13 +15,13 @@ Johto_Route45_EventScript_Route45_1::
 	end
 
 Johto_Route45_EventScript_Route45_1_Intro::
-	.string "One road, all downhill!$"
+	.string "Uma estrada só, e só descida!$"
 
 Johto_Route45_EventScript_Route45_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route45_EventScript_Route45_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route45_EventScript_Route45_2::
 	trainerbattle_single TRAINER_JOHTO_ROUTE45_2, Johto_Route45_EventScript_Route45_2_Intro, Johto_Route45_EventScript_Route45_2_Lose
@@ -29,13 +29,13 @@ Johto_Route45_EventScript_Route45_2::
 	end
 
 Johto_Route45_EventScript_Route45_2_Intro::
-	.string "The mountain is my master!$"
+	.string "A montanha é a minha mestra!$"
 
 Johto_Route45_EventScript_Route45_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route45_EventScript_Route45_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route45_EventScript_Route45_3::
 	trainerbattle_single TRAINER_JOHTO_ROUTE45_3, Johto_Route45_EventScript_Route45_3_Intro, Johto_Route45_EventScript_Route45_3_Lose
@@ -43,13 +43,13 @@ Johto_Route45_EventScript_Route45_3::
 	end
 
 Johto_Route45_EventScript_Route45_3_Intro::
-	.string "Only the best walk down here!$"
+	.string "Só os melhores descem por aqui!$"
 
 Johto_Route45_EventScript_Route45_3_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route45_EventScript_Route45_3_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route45_EventScript_Item::
 	finditem ITEM_FULL_RESTORE

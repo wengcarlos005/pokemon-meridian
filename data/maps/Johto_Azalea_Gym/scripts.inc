@@ -7,13 +7,13 @@ Johto_Azalea_Gym_EventScript_Azalea_Gym_1::
 	end
 
 Johto_Azalea_Gym_EventScript_Azalea_Gym_1_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Azalea_Gym_EventScript_Azalea_Gym_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Azalea_Gym_EventScript_Azalea_Gym_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Azalea_Gym_EventScript_Azalea_Gym_2::
 	trainerbattle_single TRAINER_JOHTO_AZALEA_GYM_2, Johto_Azalea_Gym_EventScript_Azalea_Gym_2_Intro, Johto_Azalea_Gym_EventScript_Azalea_Gym_2_Lose
@@ -21,13 +21,13 @@ Johto_Azalea_Gym_EventScript_Azalea_Gym_2::
 	end
 
 Johto_Azalea_Gym_EventScript_Azalea_Gym_2_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Azalea_Gym_EventScript_Azalea_Gym_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Azalea_Gym_EventScript_Azalea_Gym_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Azalea_Gym_EventScript_BUGSY::
 	lock
@@ -51,20 +51,19 @@ Johto_Azalea_Gym_EventScript_BUGSY_Beaten::
 	end
 
 Johto_Azalea_Gym_EventScript_BUGSY_Intro::
-	.string "I'm BUGSY! Nobody knows bug POKéMON\n"
-	.string "like I do.\p"
-	.string "My research will make me the\n"
-	.string "authority. Come, be my data!$"
+	.string "Eu sou BUGSY! Ninguém conhece POKéMON\n"
+	.string "inseto como eu.\p"
+	.string "Minha pesquisa vai fazer de mim a maior\n"
+	.string "autoridade. Venha, seja meus dados!$"
 
 Johto_Azalea_Gym_EventScript_BUGSY_Lose::
-	.string "Whoa, amazing! You know your\n"
-	.string "POKéMON!$"
+	.string "Uau, incrível! Você entende de POKéMON!$"
 
 Johto_Azalea_Gym_EventScript_BUGSY_After::
-	.string "The bugs in ILEX FOREST all face the\n"
-	.string "same way. West. Toward the tower.$"
+	.string "Os insetos da ILEX FOREST olham todos\n"
+	.string "para o mesmo lado. Para o oeste. Para a\l"
+	.string "torre.$"
 
 Johto_Azalea_Gym_EventScript_BUGSY_Badge::
-	.string "{PLAYER} received the HIVEBADGE\n"
-	.string "from BUGSY!$"
+	.string "{PLAYER} recebeu a HIVEBADGE de BUGSY!$"
 

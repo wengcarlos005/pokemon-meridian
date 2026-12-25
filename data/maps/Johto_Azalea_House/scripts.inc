@@ -6,6 +6,6 @@ Johto_Azalea_House_EventScript_Resident::
 	end
 
 Johto_Azalea_House_EventScript_Resident_Text::
-	.string "KURT is up at the well, listening.\n"
-	.string "He says stones can hold a tune.$"
+	.string "KURT está no poço, escutando. Ele diz\n"
+	.string "que as pedras guardam melodias.$"
 

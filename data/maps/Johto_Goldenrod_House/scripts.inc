@@ -6,6 +6,7 @@ Johto_Goldenrod_House_EventScript_Resident::
 	end
 
 Johto_Goldenrod_House_EventScript_Resident_Text::
-	.string "MIRACLE CYCLE closed. Everyone walks\n"
-	.string "now. We meet more people that way!$"
+	.string "A MIRACLE CYCLE fechou. Agora todos\n"
+	.string "andam a pé. Assim a gente conhece mais\l"
+	.string "pessoas!$"
 

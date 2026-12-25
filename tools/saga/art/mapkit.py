@@ -93,7 +93,8 @@ class Map:
     def blob(self, x, y, me, sets):
         """Each quarter takes its look from its own two neighbours and the diagonal between them."""
         q, top = [], []
-        side = lambda dx, dy: self.kind(self.at(x+dx, y+dy))
+        def side(dx, dy):  # two kinds of road meet with a rounded end each and a thread of grass between them
+            k = self.kind(self.at(x+dx, y+dy)); return 'grass' if k != me and {k, me} <= {'sand', 'stone', 'mowed'} else k
         def other(k): return k != me and (k in sets) and k
         for j, dy in ((0, -1), (1, 1)):
             for i, dx in ((0, -1), (1, 1)):

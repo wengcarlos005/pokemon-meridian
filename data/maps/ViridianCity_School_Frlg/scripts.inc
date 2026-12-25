@@ -94,95 +94,87 @@ ViridianCity_School_EventScript_ExitBlackboard::
 	end
 
 ViridianCity_School_Text_TryingToMemorizeNotes::
-	.string "Whew! I'm trying to memorize all my\n"
-	.string "notes.$"
+	.string "Ufa! Estou tentando decorar todas as\n"
+	.string "minhas anotações.$"
 
 ViridianCity_School_Text_ReadBlackboardCarefully::
-	.string "Okay!\p"
-	.string "Be sure to read what's on the\n"
-	.string "blackboard carefully!$"
+	.string "Certo!\p"
+	.string "Leia com atenção o que está no quadro!$"
 
 ViridianCity_School_Text_NotebookFirstPage::
-	.string "Let's check out the notebook.\p"
-	.string "First page…\p"
-	.string "POKé BALLS are used to catch\n"
+	.string "Vamos ver o caderno.\p"
+	.string "Primeira página…\p"
+	.string "POKé BALLS servem para capturar\n"
 	.string "POKéMON.\p"
-	.string "Up to six POKéMON can be carried\n"
-	.string "in your party.\p"
-	.string "People who raise and battle\n"
-	.string "with POKéMON are called TRAINERS.$"
+	.string "Você pode levar até seis na equipe.\p"
+	.string "Quem cria POKéMON e batalha com eles se\n"
+	.string "chama TREINADOR.$"
 
 ViridianCity_School_Text_NotebookSecondPage::
-	.string "Second page…\p"
-	.string "A healthy POKéMON may be hard to\n"
-	.string "catch, so weaken it first.\p"
-	.string "Poison, burn, or cause another\n"
-	.string "status problem to weaken it.$"
+	.string "Segunda página…\p"
+	.string "É difícil capturar um POKéMON saudável,\n"
+	.string "então enfraqueça-o antes.\p"
+	.string "Veneno, queimadura e outros problemas\n"
+	.string "ajudam a enfraquecer.$"
 
 ViridianCity_School_Text_NotebookThirdPage::
-	.string "Third page…\p"
-	.string "POKéMON TRAINERS seek others to\n"
-	.string "engage in POKéMON battles.\p"
-	.string "To TRAINERS, the taste of victory\n"
-	.string "is sweet, indeed.\p"
-	.string "Battles are constantly waged at\n"
-	.string "POKéMON GYMS everywhere.$"
+	.string "Terceira página…\p"
+	.string "TREINADORES procuram outros para\n"
+	.string "batalhar.\p"
+	.string "Para eles, o gosto da vitória é doce.\p"
+	.string "Nos GINÁSIOS POKéMON, há batalhas o\n"
+	.string "tempo todo.$"
 
 ViridianCity_School_Text_NotebookFourthPage::
-	.string "Fourth page…\p"
-	.string "The ultimate goal for all POKéMON\n"
-	.string "TRAINERS is simple.\p"
-	.string "It is to defeat the top eight\n"
-	.string "POKéMON GYM LEADERS.\p"
-	.string "Do so to earn the right to face…\p"
-	.string "The ELITE FOUR of the POKéMON\n"
-	.string "LEAGUE!$"
+	.string "Quarta página…\p"
+	.string "O maior objetivo de todo TREINADOR é\n"
+	.string "simples:\p"
+	.string "derrotar os oito LÍDERES DE GINÁSIO.\p"
+	.string "Assim, ganha-se o direito de enfrentar…\p"
+	.string "A ELITE DOS QUATRO da LIGA POKéMON!$"
 
 ViridianCity_School_Text_TurnThePage::
-	.string "Turn the page?$"
+	.string "Virar a página?$"
 
 ViridianCity_School_Text_HeyDontLookAtMyNotes::
-	.string "GIRL: Hey!\n"
-	.string "Don't look at my notes!$"
+	.string "MENINA: Ei! Não olhe as minhas\n"
+	.string "anotações!$"
 
 ViridianCity_School_Text_BlackboardListsStatusProblems::
-	.string "The blackboard lists POKéMON\n"
-	.string "STATUS problems during battles.$"
+	.string "O quadro mostra os problemas de STATUS\n"
+	.string "que afetam os POKéMON.$"
 
 ViridianCity_School_Text_ReadWhichTopic::
-	.string "Which topic do you want to read?$"
+	.string "Sobre qual assunto quer ler?$"
 
 ViridianCity_School_Text_ExplainSleep::
-	.string "A POKéMON can't attack if it's\n"
-	.string "asleep.\p"
-	.string "POKéMON will stay asleep even\n"
-	.string "after battles.\p"
-	.string "Use AWAKENING to awaken one\n"
-	.string "from sleep.$"
+	.string "Um POKéMON que dorme não pode atacar.\p"
+	.string "Ele continua dormindo mesmo depois da\n"
+	.string "batalha.\p"
+	.string "Use AWAKENING para acordá-lo.$"
 
 ViridianCity_School_Text_ExplainBurn::
-	.string "A burn reduces ATTACK power.\n"
-	.string "It also causes ongoing HP loss.\p"
-	.string "A burn remains after a battle.\n"
-	.string "Use BURN HEAL to cure a burn.$"
+	.string "A queimadura reduz o ATAQUE e tira HP\n"
+	.string "aos poucos.\p"
+	.string "Ela continua depois da batalha. Use\n"
+	.string "BURN HEAL para curar.$"
 
 ViridianCity_School_Text_ExplainPoison::
-	.string "When poisoned, a POKéMON's health\n"
-	.string "steadily drops.\p"
-	.string "Poison lingers after battles.\n"
-	.string "Use an ANTIDOTE to cure poison!$"
+	.string "Um POKéMON envenenado perde HP sem\n"
+	.string "parar.\p"
+	.string "O veneno continua depois da batalha.\n"
+	.string "Use ANTIDOTE para curar!$"
 
 ViridianCity_School_Text_ExplainFreeze::
-	.string "A frozen POKéMON becomes\n"
-	.string "helplessly immobile.\p"
-	.string "It stays frozen even after the\n"
-	.string "battle ends.\p"
-	.string "Use ICE HEAL to thaw out the\n"
-	.string "suffering POKéMON.$"
+	.string "Um POKéMON congelado não consegue se\n"
+	.string "mexer.\p"
+	.string "Ele continua congelado mesmo depois da\n"
+	.string "batalha.\p"
+	.string "Use ICE HEAL para descongelá-lo.$"
 
 ViridianCity_School_Text_ExplainParalysis::
-	.string "Paralysis reduces SPEED and may\n"
-	.string "prevent the POKéMON from moving.\p"
-	.string "Paralysis remains after battles.\n"
-	.string "Use PARLYZ HEAL for treatment.$"
+	.string "A paralisia reduz a VELOCIDADE e pode\n"
+	.string "impedir o POKéMON de agir.\p"
+	.string "Ela continua depois da batalha. Use\n"
+	.string "PARLYZ HEAL para tratar.$"
 

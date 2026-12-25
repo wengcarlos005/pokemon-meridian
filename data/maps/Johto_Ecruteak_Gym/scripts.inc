@@ -7,13 +7,13 @@ Johto_Ecruteak_Gym_EventScript_Ecruteak_Gym_1::
 	end
 
 Johto_Ecruteak_Gym_EventScript_Ecruteak_Gym_1_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Ecruteak_Gym_EventScript_Ecruteak_Gym_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Ecruteak_Gym_EventScript_Ecruteak_Gym_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Ecruteak_Gym_EventScript_Ecruteak_Gym_2::
 	trainerbattle_single TRAINER_JOHTO_ECRUTEAK_GYM_2, Johto_Ecruteak_Gym_EventScript_Ecruteak_Gym_2_Intro, Johto_Ecruteak_Gym_EventScript_Ecruteak_Gym_2_Lose
@@ -21,13 +21,13 @@ Johto_Ecruteak_Gym_EventScript_Ecruteak_Gym_2::
 	end
 
 Johto_Ecruteak_Gym_EventScript_Ecruteak_Gym_2_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Ecruteak_Gym_EventScript_Ecruteak_Gym_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Ecruteak_Gym_EventScript_Ecruteak_Gym_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Ecruteak_Gym_EventScript_MORTY::
 	lock
@@ -51,20 +51,21 @@ Johto_Ecruteak_Gym_EventScript_MORTY_Beaten::
 	end
 
 Johto_Ecruteak_Gym_EventScript_MORTY_Intro::
-	.string "Good of you to come.\p"
-	.string "Here we revere a rainbow bird that\n"
-	.string "waits for one true TRAINER.\p"
-	.string "I want to see if it waits for you.$"
+	.string "Que bom que veio.\p"
+	.string "Aqui veneramos um pássaro arco-íris\n"
+	.string "que espera por um TREINADOR\l"
+	.string "verdadeiro.\p"
+	.string "Quero ver se ele espera por você.$"
 
 Johto_Ecruteak_Gym_EventScript_MORTY_Lose::
-	.string "I'm not good enough yet…$"
+	.string "Ainda não sou bom o bastante…$"
 
 Johto_Ecruteak_Gym_EventScript_MORTY_After::
-	.string "I saw it: you, on the roof of the\n"
-	.string "TIN TOWER. Finish your badges.\p"
-	.string "Take the west road, then the sea.$"
+	.string "Eu vi: você, no telhado da TIN TOWER.\n"
+	.string "Complete as suas INSÍGNIAS.\p"
+	.string "Siga pela estrada do oeste e depois\n"
+	.string "pelo mar.$"
 
 Johto_Ecruteak_Gym_EventScript_MORTY_Badge::
-	.string "{PLAYER} received the FOGBADGE\n"
-	.string "from MORTY!$"
+	.string "{PLAYER} recebeu a FOGBADGE de MORTY!$"
 

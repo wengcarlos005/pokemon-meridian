@@ -7,13 +7,13 @@ Johto_Blackthorn_Gym_EventScript_Blackthorn_Gym_1::
 	end
 
 Johto_Blackthorn_Gym_EventScript_Blackthorn_Gym_1_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Blackthorn_Gym_EventScript_Blackthorn_Gym_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Blackthorn_Gym_EventScript_Blackthorn_Gym_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Blackthorn_Gym_EventScript_Blackthorn_Gym_2::
 	trainerbattle_single TRAINER_JOHTO_BLACKTHORN_GYM_2, Johto_Blackthorn_Gym_EventScript_Blackthorn_Gym_2_Intro, Johto_Blackthorn_Gym_EventScript_Blackthorn_Gym_2_Lose
@@ -21,13 +21,13 @@ Johto_Blackthorn_Gym_EventScript_Blackthorn_Gym_2::
 	end
 
 Johto_Blackthorn_Gym_EventScript_Blackthorn_Gym_2_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Blackthorn_Gym_EventScript_Blackthorn_Gym_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Blackthorn_Gym_EventScript_Blackthorn_Gym_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Blackthorn_Gym_EventScript_CLAIR::
 	lock
@@ -51,21 +51,21 @@ Johto_Blackthorn_Gym_EventScript_CLAIR_Beaten::
 	end
 
 Johto_Blackthorn_Gym_EventScript_CLAIR_Intro::
-	.string "I am CLAIR, the world's best dragon\n"
-	.string "master.\p"
-	.string "Do you still want to take me on?\n"
-	.string "Fine. No holding back!$"
+	.string "Eu sou CLAIR, a melhor mestra de\n"
+	.string "dragões do mundo.\p"
+	.string "Ainda quer me enfrentar? Muito bem. Sem\n"
+	.string "dó!$"
 
 Johto_Blackthorn_Gym_EventScript_CLAIR_Lose::
-	.string "I lost? I don't believe it. There\n"
-	.string "must be some mistake…$"
+	.string "Eu perdi? Não acredito. Deve haver\n"
+	.string "algum engano…$"
 
 Johto_Blackthorn_Gym_EventScript_CLAIR_After::
-	.string "…All right. You earned it. My cousin\n"
-	.string "LANCE waits at the end of SILVER\p"
-	.string "PATH, east of NEW BARK.$"
+	.string "…Está bem. Você mereceu. Meu primo\n"
+	.string "LANCE espera no fim da SILVER PATH, a\l"
+	.string "leste de NEW BARK.$"
 
 Johto_Blackthorn_Gym_EventScript_CLAIR_Badge::
-	.string "{PLAYER} received the RISINGBADGE\n"
-	.string "from CLAIR!$"
+	.string "{PLAYER} recebeu a RISINGBADGE de\n"
+	.string "CLAIR!$"
 

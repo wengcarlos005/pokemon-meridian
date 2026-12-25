@@ -30,56 +30,55 @@ PewterCity_Museum_2F_EventScript_MoonStone::
 	end
 
 Text_SeismicTossTeach::
-	.string "The secrets of space…\n"
-	.string "The mysteries of earth…\p"
-	.string "There are so many things about\n"
-	.string "which we know so little.\p"
-	.string "But that should spur us to study\n"
-	.string "harder, not toss in the towel.\p"
-	.string "The only thing you should toss…\p"
-	.string "Well, how about SEISMIC TOSS?\n"
-	.string "Should I teach that to a POKéMON?$"
+	.string "Os segredos do espaço… Os mistérios da\n"
+	.string "terra…\p"
+	.string "Sabemos tão pouco sobre tanta coisa.\p"
+	.string "Mas isso deve nos fazer estudar mais, e\n"
+	.string "não jogar tudo para o alto.\p"
+	.string "A única coisa que você deve jogar para\n"
+	.string "o alto…\p"
+	.string "Bom, que tal com SEISMIC TOSS? Quer que\n"
+	.string "eu ensine a um POKéMON?$"
 
 Text_SeismicTossDeclined::
-	.string "Is that so?\n"
-	.string "I'm sure you'll be back for it.$"
+	.string "É mesmo? Tenho certeza de que você vai\n"
+	.string "voltar.$"
 
 Text_SeismicTossWhichMon::
-	.string "Which POKéMON wants to learn\n"
-	.string "SEISMIC TOSS?$"
+	.string "Qual POKéMON quer aprender SEISMIC\n"
+	.string "TOSS?$"
 
 Text_SeismicTossTaught::
-	.string "I hope you won't toss in the towel.\n"
-	.string "Keep it up.$"
+	.string "Espero que você não jogue tudo para o\n"
+	.string "alto. Continue assim.$"
 
 PewterCity_Museum_1F_Text_WhatsSpecialAboutMoonStone::
-	.string "MOON STONE, huh?\p"
-	.string "What's so special about it?\n"
-	.string "Looks like an ordinary rock to me.$"
+	.string "MOON STONE, é?\p"
+	.string "O que ela tem de especial? Para mim, é\n"
+	.string "uma pedra comum.$"
 
 PewterCity_Museum_1F_Text_BoughtColorTVForMoonLanding::
-	.string "July 20, 1969!\p"
-	.string "Humankind first set foot on the\n"
-	.string "moon that day.\p"
-	.string "I bought a color TV just so I\n"
-	.string "could watch that news.$"
+	.string "20 de julho de 1969!\p"
+	.string "Foi quando a humanidade pisou na lua\n"
+	.string "pela primeira vez.\p"
+	.string "Comprei uma TV em cores só para ver a\n"
+	.string "notícia.$"
 
 PewterCity_Museum_1F_Text_RunningSpaceExhibitThisMonth::
-	.string "This month, we're running a space\n"
-	.string "exhibit.$"
+	.string "Este mês, temos uma exposição sobre o\n"
+	.string "espaço.$"
 
 PewterCity_Museum_1F_Text_AskedDaddyToCatchPikachu::
-	.string "I want a PIKACHU!\n"
-	.string "It's so cute!\p"
-	.string "I asked my daddy to catch me one!$"
+	.string "Quero um PIKACHU! É tão fofo!\p"
+	.string "Pedi para o papai capturar um para mim!$"
 
 PewterCity_Museum_1F_Text_PikachuSoonIPromise::
-	.string "Yeah, a PIKACHU soon, I promise!$"
+	.string "Tá, um PIKACHU, logo, logo, eu prometo!$"
 
 PewterCity_Museum_1F_Text_SpaceShuttle::
-	.string "Space Shuttle$"
+	.string "Ônibus espacial$"
 
 PewterCity_Museum_1F_Text_MeteoriteThatFellOnMtMoon::
-	.string "A meteorite that fell on MT. MOON.\n"
-	.string "It is thought to be a MOON STONE.$"
+	.string "Um meteorito que caiu no MT. MOON.\n"
+	.string "Acredita-se que seja uma MOON STONE.$"
 

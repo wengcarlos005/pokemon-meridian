@@ -6,7 +6,7 @@ Johto_Violet_House_EventScript_Resident::
 	end
 
 Johto_Violet_House_EventScript_Resident_Text::
-	.string "The tower's pillar sways to save it\n"
-	.string "from earthquakes. It stopped moving\p"
-	.string "the night the radio changed.$"
+	.string "O pilar da torre balança para salvá-la\n"
+	.string "dos terremotos. Parou de se mexer na\l"
+	.string "noite em que o rádio mudou.$"
 

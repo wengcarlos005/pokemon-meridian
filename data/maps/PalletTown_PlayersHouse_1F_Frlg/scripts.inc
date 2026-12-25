@@ -54,39 +54,34 @@ PalletTown_PlayersHouse_1F_EventScript_TVScreenFemale::
 	return
 
 PalletTown_PlayersHouse_1F_Text_AllBoysLeaveOakLookingForYou::
-	.string "MOM: …Right.\n"
-	.string "All boys leave home someday.\l"
-	.string "It said so on TV.\p"
-	.string "Oh, yes. PROF. OAK, next door, was\n"
-	.string "looking for you.$"
+	.string "MÃE: …Pois é. Todo menino sai de casa um\n"
+	.string "dia. Disseram na TV.\p"
+	.string "Ah, é. O PROF. OAK, aqui do lado, estava\n"
+	.string "procurando você.$"
 
 PalletTown_PlayersHouse_1F_Text_AllGirlsLeaveOakLookingForYou::
-	.string "MOM: …Right.\n"
-	.string "All girls dream of traveling.\l"
-	.string "It said so on TV.\p"
-	.string "Oh, yes. PROF. OAK, next door, was\n"
-	.string "looking for you.$"
+	.string "MÃE: …Pois é. Toda menina sonha em\n"
+	.string "viajar. Disseram na TV.\p"
+	.string "Ah, é. O PROF. OAK, aqui do lado, estava\n"
+	.string "procurando você.$"
 
 PalletTown_PlayersHouse_1F_Text_YouShouldTakeQuickRest::
-	.string "MOM: {PLAYER}!\n"
-	.string "You should take a quick rest.$"
+	.string "MÃE: {PLAYER}! Descanse um pouquinho.$"
 
 PalletTown_PlayersHouse_1F_Text_LookingGreatTakeCare::
-	.string "MOM: Oh, good! You and your\n"
-	.string "POKéMON are looking great.\l"
-	.string "Take care now!$"
+	.string "MÃE: Que bom! Você e seus POKéMON estão\n"
+	.string "ótimos. Cuidem-se!$"
 
 PalletTown_PlayersHouse_1F_Text_MovieOnTVFourBoysOnRailroad::
-	.string "There's a movie on TV.\n"
-	.string "Four boys are walking on railroad\l"
-	.string "tracks.\p"
-	.string "…I better go, too.$"
+	.string "Está passando um filme na TV. Quatro\n"
+	.string "garotos andam pelos trilhos de um trem.\p"
+	.string "…É melhor eu ir também.$"
 
 PalletTown_PlayersHouse_1F_Text_MovieOnTVGirlOnBrickRoad::
-	.string "There's a movie on TV.\n"
-	.string "A girl with her hair in pigtails is\l"
-	.string "walking up a brick road.\p"
-	.string "…I better go, too.$"
+	.string "Está passando um filme na TV. Uma\n"
+	.string "menina de tranças anda por uma estrada\l"
+	.string "de tijolos.\p"
+	.string "…É melhor eu ir também.$"
 
 PalletTown_PlayersHouse_1F_Text_OopsWrongSide::
-	.string "Oops, wrong side…$"
+	.string "Opa, lado errado…$"

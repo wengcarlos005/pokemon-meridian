@@ -7,13 +7,13 @@ Johto_Mahogany_Gym_EventScript_Mahogany_Gym_1::
 	end
 
 Johto_Mahogany_Gym_EventScript_Mahogany_Gym_1_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Mahogany_Gym_EventScript_Mahogany_Gym_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Mahogany_Gym_EventScript_Mahogany_Gym_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Mahogany_Gym_EventScript_Mahogany_Gym_2::
 	trainerbattle_single TRAINER_JOHTO_MAHOGANY_GYM_2, Johto_Mahogany_Gym_EventScript_Mahogany_Gym_2_Intro, Johto_Mahogany_Gym_EventScript_Mahogany_Gym_2_Lose
@@ -21,13 +21,13 @@ Johto_Mahogany_Gym_EventScript_Mahogany_Gym_2::
 	end
 
 Johto_Mahogany_Gym_EventScript_Mahogany_Gym_2_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Mahogany_Gym_EventScript_Mahogany_Gym_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Mahogany_Gym_EventScript_Mahogany_Gym_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Mahogany_Gym_EventScript_PRYCE::
 	lock
@@ -51,20 +51,19 @@ Johto_Mahogany_Gym_EventScript_PRYCE_Beaten::
 	end
 
 Johto_Mahogany_Gym_EventScript_PRYCE_Intro::
-	.string "I have been with POKéMON since\n"
-	.string "before you were born.\p"
-	.string "I, the winter TRAINER, shall show\n"
-	.string "you what experience means.$"
+	.string "Vivo com POKéMON desde antes de você\n"
+	.string "nascer.\p"
+	.string "Eu, o TREINADOR do inverno, vou mostrar\n"
+	.string "o que é experiência.$"
 
 Johto_Mahogany_Gym_EventScript_PRYCE_Lose::
-	.string "Ah, I am impressed by your prowess.$"
+	.string "Ah, o seu talento me impressiona.$"
 
 Johto_Mahogany_Gym_EventScript_PRYCE_After::
-	.string "The lake wept, and I did nothing.\n"
-	.string "Thank you for hurrying where I\p"
-	.string "could not.$"
+	.string "O lago chorou e eu não fiz nada.\n"
+	.string "Obrigado por correr aonde eu não pude.$"
 
 Johto_Mahogany_Gym_EventScript_PRYCE_Badge::
-	.string "{PLAYER} received the GLACIERBADGE\n"
-	.string "from PRYCE!$"
+	.string "{PLAYER} recebeu a GLACIERBADGE de\n"
+	.string "PRYCE!$"
 

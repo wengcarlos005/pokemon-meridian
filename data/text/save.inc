@@ -1,33 +1,29 @@
 	.align 2
 gText_ConfirmSave::
-	.string "Would you like to save the game?$"
+	.string "Quer salvar o jogo?$"
 
 gText_AlreadySavedFile::
-	.string "There is already a saved file.\n"
-	.string "Is it okay to overwrite it?$"
+	.string "Já existe um jogo salvo. Quer salvar por\n"
+	.string "cima?$"
 
 gText_SavingDontTurnOff::
-	.string "SAVING…\n"
-	.string "DON'T TURN OFF THE POWER.$"
+	.string "SALVANDO… NÃO DESLIGUE O APARELHO.$"
 
 gText_PlayerSavedGame::
-	.string "{PLAYER} saved the game.$"
+	.string "{PLAYER} salvou o jogo.$"
 
 gText_DifferentSaveFile::
-	.string "WARNING!\p"
-	.string "There is a different game file that\n"
-	.string "is already saved.\p"
-	.string "If you save now, the other file's\n"
-	.string "adventure, including items and\l"
-	.string "POKéMON, will be entirely lost.\p"
-	.string "Are you sure you want to save now\n"
-	.string "and overwrite the other save file?$"
+	.string "ATENÇÃO!\p"
+	.string "Já existe outro jogo salvo aqui.\p"
+	.string "Se salvar agora, a outra aventura, com\n"
+	.string "itens e POKéMON, será perdida para\l"
+	.string "sempre.\p"
+	.string "Quer mesmo salvar por cima do outro\n"
+	.string "jogo?$"
 
 gText_SaveError::
-	.string "Save error.\p"
-	.string "Please exchange the\n"
-	.string "backup memory.$"
+	.string "Erro ao salvar.\p"
+	.string "Troque a memória do cartucho.$"
 
 gText_SavingDontTurnOffPower::
-	.string "SAVING…\n"
-	.string "DON'T TURN OFF THE POWER.$"
+	.string "SALVANDO… NÃO DESLIGUE O APARELHO.$"

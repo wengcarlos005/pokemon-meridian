@@ -6,6 +6,6 @@ Johto_Olivine_House_EventScript_Resident::
 	end
 
 Johto_Olivine_House_EventScript_Resident_Text::
-	.string "A silver shape circles CIANWOOD on\n"
-	.string "moonless nights. I row faster.$"
+	.string "Uma forma prateada circula CIANWOOD em\n"
+	.string "noites sem lua. Eu remo mais rápido.$"
 

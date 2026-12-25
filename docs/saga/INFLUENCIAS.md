@@ -17,7 +17,7 @@
 | ✅ | Zapdos | Pulso Oculto | Um pulso revela quantos itens escondidos restam no mapa e a direção do mais próximo | Equipe | Sobrecarga: na Power Plant, religar os geradores atrai Raikou | Articuno, Moltres, Raikou |
 | ✅ | Moltres | Chama Guia | Toda caverna escura fica iluminada, sem Flash | Equipe | Brasas Antigas: no porão da Pokémon Mansion, as cinzas despertam Entei | Articuno, Zapdos, Entei |
 | ✅ | Mewtwo | Barreira Psíquica | Liga e desliga uma barreira que impede qualquer encontro selvagem | Equipe | O Original: em Vermilion, a mente de Mewtwo sente quem o originou | Mew, Genesect, Type Null |
-| ✅ | Mew | Memória de Todos os Golpes | Mew executa qualquer golpe de campo cuja insígnia você já tenha, sem ocupar espaço de golpe | Equipe | Vestígios da Origem: abre as páginas finais dos diários de Cinnabar | Mewtwo, Arceus, Jirachi |
+| ✅ | Mew | Todos os Golpes | Mew executa qualquer golpe de campo cuja insígnia você já tenha, sem ocupar espaço de golpe | Equipe | Vestígios da Origem: abre as páginas finais dos diários de Cinnabar | Mewtwo, Arceus, Jirachi |
 
 ## Johto
 

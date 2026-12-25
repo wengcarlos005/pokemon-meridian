@@ -17,7 +17,8 @@ struct SagaEpisodeSave
     u16 championOf;      // one bit per enum Region
     u8 badges[12];       // indexed by enum Region
     u8 mapRevision;      // maps the save was made with; see SAGA_MAP_REVISION
-    u8 reserved[11];
+    u8 clock[10];        // struct SiiRtcInfo of the journey, as bytes: see src/fake_rtc.c
+    u8 reserved[1];
 };
 
 enum SagaSaveStatus

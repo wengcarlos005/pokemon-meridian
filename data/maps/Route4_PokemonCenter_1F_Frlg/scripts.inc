@@ -147,56 +147,55 @@ Route4_PokemonCenter_1F_EventScript_Newspaper::
 	end
 
 Route4_PokemonCenter_1F_Text_CanHaveSixMonsWithYou::
-	.string "Okay, set six POKé BALLS in my\n"
-	.string "belt…\p"
-	.string "Yeah, that'll do it. At most, you\n"
-	.string "can have six POKéMON with you.$"
+	.string "Certo, seis POKé BALLS no cinto…\p"
+	.string "É, assim está bom. Dá para levar no\n"
+	.string "máximo seis POKéMON.$"
 
 Route4_PokemonCenter_1F_Text_TeamRocketAttacksCerulean::
-	.string "TEAM ROCKET attacks CERULEAN\n"
-	.string "citizens…\p"
-	.string "Not a day goes by without TEAM\n"
-	.string "ROCKET being in the news.$"
+	.string "EQUIPE ROCKET ataca moradores de\n"
+	.string "CERULEAN…\p"
+	.string "Não passa um dia sem a EQUIPE ROCKET\n"
+	.string "sair no jornal.$"
 
 Route4_PokemonCenter_1F_Text_LaddieBuyMagikarpForJust500::
-	.string "MAN: Hello there, laddie!\n"
-	.string "Have I got a deal just for you!\p"
-	.string "I'll let you have a secret POKéMON\n"
-	.string "- a MAGIKARP - for just ¥500!\p"
-	.string "So, you'll buy it, am I right?$"
+	.string "HOMEM: Olá, rapaz! Tenho um negócio\n"
+	.string "perfeito para você!\p"
+	.string "Um POKéMON secreto, um MAGIKARP, por\n"
+	.string "apenas ¥500!\p"
+	.string "E então, vai levar?$"
 
 Route4_PokemonCenter_1F_Text_SweetieBuyMagikarpForJust500::
-	.string "MAN: Hello there, sweetie pie!\n"
-	.string "Have I got a deal just for you!\p"
-	.string "I'll let you have a secret POKéMON\n"
-	.string "- a MAGIKARP - for just ¥500!\p"
-	.string "So, you'll buy it, am I right?$"
+	.string "HOMEM: Olá, mocinha! Tenho um negócio\n"
+	.string "perfeito para você!\p"
+	.string "Um POKéMON secreto, um MAGIKARP, por\n"
+	.string "apenas ¥500!\p"
+	.string "E então, vai levar?$"
 
 Route4_PokemonCenter_1F_Text_PaidOutrageouslyForMagikarp::
-	.string "{PLAYER} paid an outrageous ¥500\n"
-	.string "and bought the MAGIKARP…$"
+	.string "{PLAYER} pagou absurdos ¥500 e comprou\n"
+	.string "o MAGIKARP…$"
 
 Route4_PokemonCenter_1F_Text_OnlyDoingThisAsFavorToYou::
-	.string "No? You say no? I'm only doing this\n"
-	.string "as a favor to you!$"
+	.string "Não? Você disse não? Eu só queria fazer\n"
+	.string "um favor!$"
 
 Route4_PokemonCenter_1F_Text_NoRoomForMorePokemon::
-	.string "There's no more room for any more\n"
-	.string "POKéMON, it looks like.$"
+	.string "Parece que não há espaço para mais\n"
+	.string "nenhum POKéMON.$"
 
 Route4_PokemonCenter_1F_Text_YoullNeedMoreMoney::
-	.string "You'll need more money than that!$"
+	.string "Você vai precisar de mais dinheiro!$"
 
 Route4_PokemonCenter_1F_Text_IDontGiveRefunds::
-	.string "MAN: Well, I don't give refunds.\n"
-	.string "You knew what you were getting!$"
+	.string "HOMEM: Não faço devolução. Você sabia o\n"
+	.string "que estava comprando!$"
 
 Route4_PokemonCenter_1F_Text_ShouldStoreMonsUsingPC::
-	.string "Sometimes, you'll have too many\n"
-	.string "POKéMON with you to add any more.\p"
-	.string "In that case, you should just\n"
-	.string "store some using any PC.$"
+	.string "Às vezes você vai ter POKéMON demais e\n"
+	.string "não vai poder levar outro.\p"
+	.string "Nesse caso, guarde alguns em qualquer\n"
+	.string "PC.$"
 
 Route4_PokemonCenter_1F_Text_ItsANewspaper::
-	.string "It's a newspaper.$"
+	.string "É um jornal.$"
 

@@ -6,75 +6,66 @@ Route6_EventScript_UndergroundPathSign::
 	end
 
 Route6_Text_RickyIntro::
-	.string "Who's there?\n"
-	.string "Quit listening in on us!$"
+	.string "Quem está aí? Pare de ouvir a nossa\n"
+	.string "conversa!$"
 
 Route6_Text_RickyDefeat::
-	.string "I just can't win!$"
+	.string "Não consigo vencer!$"
 
 Route6_Text_RickyPostBattle::
-	.string "Whisper…\n"
-	.string "Whisper…$"
+	.string "Psiu… Psiu…$"
 
 Route6_Text_NancyIntro::
-	.string "Excuse me!\n"
-	.string "This is a private conversation!$"
+	.string "Com licença! Esta conversa é\n"
+	.string "particular!$"
 
 Route6_Text_NancyDefeat::
-	.string "Ugh!\n"
-	.string "I hate losing.$"
+	.string "Argh! Odeio perder.$"
 
 Route6_Text_NancyPostBattle::
-	.string "Whisper…\n"
-	.string "Whisper…$"
+	.string "Psiu… Psiu…$"
 
 Route6_Text_KeigoIntro::
-	.string "There aren't many bugs out here.$"
+	.string "Não há muitos insetos por aqui.$"
 
 Route6_Text_KeigoDefeat::
-	.string "No!\n"
-	.string "You're kidding!$"
+	.string "Não! Você está brincando!$"
 
 Route6_Text_KeigoPostBattle::
-	.string "I like bugs, so I'm going back to\n"
+	.string "Gosto de insetos, então vou voltar para\n"
 	.string "VIRIDIAN FOREST.$"
 
 Route6_Text_JeffIntro::
-	.string "Huh?\n"
-	.string "You want to talk to me?$"
+	.string "Hã? Quer falar comigo?$"
 
 Route6_Text_JeffDefeat::
-	.string "This stinks…\n"
-	.string "I couldn't beat your challenge…$"
+	.string "Que droga… Não venci o seu desafio…$"
 
 Route6_Text_JeffPostBattle::
-	.string "I should bring more POKéMON with\n"
-	.string "me. I'll feel safer that way.$"
+	.string "Eu devia trazer mais POKéMON. Ficaria\n"
+	.string "mais tranquilo.$"
 
 Route6_Text_IsabelleIntro::
-	.string "Me?\n"
-	.string "Well, okay. I'll play!$"
+	.string "Eu? Bom, tá. Vamos jogar!$"
 
 Route6_Text_IsabelleDefeat::
-	.string "Things just didn't work…$"
+	.string "Não deu certo…$"
 
 Route6_Text_IsabellePostBattle::
-	.string "I want to get stronger.\n"
-	.string "What's your secret?$"
+	.string "Quero ficar mais forte. Qual é o seu\n"
+	.string "segredo?$"
 
 Route6_Text_ElijahIntro::
-	.string "I've never seen you around.\n"
-	.string "Are you good?$"
+	.string "Nunca vi você por aqui. Você joga bem?$"
 
 Route6_Text_ElijahDefeat::
-	.string "You're too good!$"
+	.string "Você é demais!$"
 
 Route6_Text_ElijahPostBattle::
-	.string "Are my POKéMON weak?\n"
-	.string "Or, am I just bad?\l"
-	.string "Which do you think?$"
+	.string "Os meus POKéMON são fracos? Ou o ruim\n"
+	.string "sou eu? O que você acha?$"
 
 Route6_Text_UndergroundPathSign::
-	.string "UNDERGROUND PATH\n"
-	.string "CERULEAN CITY - VERMILION CITY$"
+	.string "UNDERGROUND PATH CERULEAN CITY -\n"
+	.string "VERMILION CITY$"
 

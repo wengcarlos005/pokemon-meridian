@@ -12,25 +12,23 @@ SSAnne_B1F_Room4_EventScript_Duncan::
 	end
 
 SSAnne_B1F_Room4_Text_LeonardIntro::
-	.string "You know what they say about\n"
-	.string "sailors and battling!$"
+	.string "Você sabe o que dizem dos marinheiros e\n"
+	.string "das batalhas!$"
 
 SSAnne_B1F_Room4_Text_LeonardDefeat::
-	.string "Right!\n"
-	.string "Good battle, mate!$"
+	.string "Isso! Boa batalha!$"
 
 SSAnne_B1F_Room4_Text_LeonardPostBattle::
-	.string "Hahaha!\n"
-	.string "Want to be a sailor, mate?$"
+	.string "Hahaha! Quer vir para o mar com a gente?$"
 
 SSAnne_B1F_Room4_Text_DuncanIntro::
-	.string "Come on, then!\n"
-	.string "My sailor's pride is at stake!$"
+	.string "Pode vir! O meu orgulho de marinheiro\n"
+	.string "está em jogo!$"
 
 SSAnne_B1F_Room4_Text_DuncanDefeat::
-	.string "Your spirit sank me!$"
+	.string "A sua garra me afundou!$"
 
 SSAnne_B1F_Room4_Text_DuncanPostBattle::
-	.string "Did you see the FISHING GURU in\n"
-	.string "VERMILION CITY?$"
+	.string "Você viu o GURU DA PESCA em VERMILION\n"
+	.string "CITY?$"
 

@@ -21,7 +21,9 @@ Terceira região do episódio 1, níveis 200–300. O Capitão do S.S. Meridian 
 Rode `python3 tools/saga/art/johto.py [pasta das prévias]` e depois `make`. O gerador percorre cada mapa a pé e só grava se todas as saídas, portas, pessoas e itens forem alcançáveis.
 Não edite à mão os arquivos `Johto_*`, `data/scripts/johto.inc` nem os trechos entre `Johto begin` e `Johto end`.
 
-Toda a arte dos mapas vem da própria base, sem cor nem desenho alterado; só a disposição é nossa. O escurecimento por hora do dia (`OW_ENABLE_DNS`) fica desligado para manter as cores originais.
+Toda a arte dos mapas vem da própria base, sem cor nem desenho alterado; só a disposição é nossa. De dia as cores são as originais; manhã, entardecer e noite tingem a tela (`OW_ENABLE_DNS`), e as janelas acendem à noite (arquivos `.pla`, gerados por `tools/saga/art/texture.py`).
+
+Depois de rodar `tools/saga/art/johto.py`, rode sempre `tools/saga/pt.py` e `tools/saga/art/texture.py`, nessa ordem.
 
 Cada conjunto de peças comporta cinco paletas de prédios: `SETS`, em `johto.py`, diz qual conjunto cada cidade usa.
 

@@ -6,8 +6,8 @@ Johto_Ecruteak_House_EventScript_Resident::
 	end
 
 Johto_Ecruteak_House_EventScript_Resident_Text::
-	.string "Thunder, fire, north wind. Three\n"
-	.string "POKéMON the rainbow bird raised.\p"
-	.string "Look on ROUTE 38, the ICE PATH and\n"
-	.string "ROUTE 42.$"
+	.string "Trovão, fogo, vento norte. Três POKéMON\n"
+	.string "que o pássaro arco-íris reergueu.\p"
+	.string "Procure na ROTA 38, na ICE PATH e na\n"
+	.string "ROTA 42.$"
 

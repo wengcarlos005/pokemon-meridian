@@ -6,6 +6,6 @@ Johto_Blackthorn_House_EventScript_Resident::
 	end
 
 Johto_Blackthorn_House_EventScript_Resident_Text::
-	.string "CLAIR trains alone behind the GYM.\n"
-	.string "LANCE used to train beside her.$"
+	.string "CLAIR treina sozinha atrás do GINÁSIO.\n"
+	.string "Antes, LANCE treinava com ela.$"
 

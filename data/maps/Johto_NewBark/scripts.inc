@@ -7,33 +7,34 @@ Johto_NewBark_EventScript_Sign1::
 	end
 
 Johto_NewBark_EventScript_Sign1_Text::
-	.string "NEW BARK TOWN\n"
-	.string "The town where winds begin.$"
+	.string "NEW BARK TOWN A cidade onde os ventos\n"
+	.string "começam.$"
 
 Johto_NewBark_EventScript_GateE::
 	msgbox Johto_NewBark_EventScript_GateE_Text, MSGBOX_NPC
 	end
 
 Johto_NewBark_EventScript_GateE_Text::
-	.string "Sorry! The road ahead shook apart last\n"
-	.string "night. The crew only lets strong\p"
-	.string "TRAINERS through: 8 JOHTO BADGES.$"
+	.string "Desculpe! A estrada se partiu com o\n"
+	.string "tremor de ontem.\p"
+	.string "Só passam TREINADORES fortes: 8\n"
+	.string "INSÍGNIAS DE JOHTO.$"
 
 Johto_NewBark_EventScript_Npc2::
 	msgbox Johto_NewBark_EventScript_Npc2_Text, MSGBOX_NPC
 	end
 
 Johto_NewBark_EventScript_Npc2_Text::
-	.string "The wind from the sea smells like\n"
-	.string "another land. Did you bring it?$"
+	.string "O vento do mar tem cheiro de outra\n"
+	.string "terra. Foi você que trouxe?$"
 
 Johto_NewBark_EventScript_Npc3::
 	msgbox Johto_NewBark_EventScript_Npc3_Text, MSGBOX_NPC
 	end
 
 Johto_NewBark_EventScript_Npc3_Text::
-	.string "Three years of silence, then the\n"
-	.string "MERIDIANS shook under JOHTO too.$"
+	.string "Três anos de silêncio, e então os\n"
+	.string "MERIDIANOS tremeram sob JOHTO também.$"
 
 Johto_NewBark_OnTransition::
 	setflag FLAG_SAGA_JOHTO_STARTED

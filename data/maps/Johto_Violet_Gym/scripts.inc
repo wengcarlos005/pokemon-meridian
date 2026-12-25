@@ -7,13 +7,13 @@ Johto_Violet_Gym_EventScript_Violet_Gym_1::
 	end
 
 Johto_Violet_Gym_EventScript_Violet_Gym_1_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Violet_Gym_EventScript_Violet_Gym_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Violet_Gym_EventScript_Violet_Gym_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Violet_Gym_EventScript_Violet_Gym_2::
 	trainerbattle_single TRAINER_JOHTO_VIOLET_GYM_2, Johto_Violet_Gym_EventScript_Violet_Gym_2_Intro, Johto_Violet_Gym_EventScript_Violet_Gym_2_Lose
@@ -21,13 +21,13 @@ Johto_Violet_Gym_EventScript_Violet_Gym_2::
 	end
 
 Johto_Violet_Gym_EventScript_Violet_Gym_2_Intro::
-	.string "The LEADER is just ahead. First, me!$"
+	.string "O LÍDER está logo ali. Primeiro, eu!$"
 
 Johto_Violet_Gym_EventScript_Violet_Gym_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Violet_Gym_EventScript_Violet_Gym_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Violet_Gym_EventScript_FALKNER::
 	lock
@@ -49,18 +49,21 @@ Johto_Violet_Gym_EventScript_FALKNER_Beaten::
 	end
 
 Johto_Violet_Gym_EventScript_FALKNER_Intro::
-	.string "I'm FALKNER, of VIOLET CITY's GYM!\p"
-	.string "They say a jolt clips any bird's\n"
-	.string "wings. I won't allow such insults!$"
+	.string "Eu sou FALKNER, do GINÁSIO de VIOLET\n"
+	.string "CITY!\p"
+	.string "Dizem que um choque corta as asas de\n"
+	.string "qualquer pássaro. Não admito esse\l"
+	.string "insulto!$"
 
 Johto_Violet_Gym_EventScript_FALKNER_Lose::
-	.string "Dad's cherished birds… grounded?$"
+	.string "Os pássaros queridos do meu pai… no\n"
+	.string "chão?$"
 
 Johto_Violet_Gym_EventScript_FALKNER_After::
-	.string "The wind changed when you arrived.\n"
-	.string "West is ROUTE 33. Go gracefully.$"
+	.string "O vento mudou quando você chegou. A\n"
+	.string "oeste fica a ROTA 33. Vá com elegância.$"
 
 Johto_Violet_Gym_EventScript_FALKNER_Badge::
-	.string "{PLAYER} received the ZEPHYRBADGE\n"
-	.string "from FALKNER!$"
+	.string "{PLAYER} recebeu a ZEPHYRBADGE de\n"
+	.string "FALKNER!$"
 

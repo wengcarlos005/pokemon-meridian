@@ -6,6 +6,6 @@ Johto_Goldenrod_Tower_EventScript_Resident::
 	end
 
 Johto_Goldenrod_Tower_EventScript_Resident_Text::
-	.string "The MAGNET TRAIN will run again, one\n"
-	.string "day. New roads take patience.$"
+	.string "O MAGNET TRAIN ainda vai voltar a\n"
+	.string "correr. Novas estradas pedem paciência.$"
 

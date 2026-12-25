@@ -6,8 +6,7 @@ Johto_Route38_EventScript_Sign1::
 	end
 
 Johto_Route38_EventScript_Sign1_Text::
-	.string "ROUTE 38\n"
-	.string "OLIVINE CITY - ECRUTEAK CITY$"
+	.string "ROTA 38 OLIVINE CITY - ECRUTEAK CITY$"
 
 Johto_Route38_EventScript_Route38_1::
 	trainerbattle_single TRAINER_JOHTO_ROUTE38_1, Johto_Route38_EventScript_Route38_1_Intro, Johto_Route38_EventScript_Route38_1_Lose
@@ -15,13 +14,13 @@ Johto_Route38_EventScript_Route38_1::
 	end
 
 Johto_Route38_EventScript_Route38_1_Intro::
-	.string "Land makes me seasick!$"
+	.string "Eu fico enjoado em terra firme!$"
 
 Johto_Route38_EventScript_Route38_1_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route38_EventScript_Route38_1_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route38_EventScript_Route38_2::
 	trainerbattle_single TRAINER_JOHTO_ROUTE38_2, Johto_Route38_EventScript_Route38_2_Intro, Johto_Route38_EventScript_Route38_2_Lose
@@ -29,13 +28,13 @@ Johto_Route38_EventScript_Route38_2::
 	end
 
 Johto_Route38_EventScript_Route38_2_Intro::
-	.string "A thunderclap ran beside me!$"
+	.string "Um trovão correu ao meu lado!$"
 
 Johto_Route38_EventScript_Route38_2_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route38_EventScript_Route38_2_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route38_EventScript_Route38_3::
 	trainerbattle_single TRAINER_JOHTO_ROUTE38_3, Johto_Route38_EventScript_Route38_3_Intro, Johto_Route38_EventScript_Route38_3_Lose
@@ -43,13 +42,13 @@ Johto_Route38_EventScript_Route38_3::
 	end
 
 Johto_Route38_EventScript_Route38_3_Intro::
-	.string "Shine bright, sweetie!$"
+	.string "Brilhe bastante, meu bem!$"
 
 Johto_Route38_EventScript_Route38_3_Lose::
-	.string "You're the real thing!$"
+	.string "Você é para valer!$"
 
 Johto_Route38_EventScript_Route38_3_After::
-	.string "The road ahead is yours.$"
+	.string "A estrada à frente é sua.$"
 
 Johto_Route38_EventScript_Item::
 	finditem ITEM_MOOMOO_MILK
@@ -90,8 +89,8 @@ Johto_Route38_EventScript_Raikou_Asleep::
 	end
 
 Johto_Route38_EventScript_Raikou_Text::
-	.string "It looks through you, listening to\n"
-	.string "something far away.\p"
-	.string "Perhaps with 4 JOHTO BADGES it\n"
-	.string "would notice you.$"
+	.string "Ele olha através de você, ouvindo algo\n"
+	.string "muito distante.\p"
+	.string "Talvez com 4 INSÍGNIAS DE JOHTO ele\n"
+	.string "note você.$"
 

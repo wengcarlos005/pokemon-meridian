@@ -6,17 +6,16 @@ Johto_Cianwood_EventScript_Sign1::
 	end
 
 Johto_Cianwood_EventScript_Sign1_Text::
-	.string "CIANWOOD CITY GYM\n"
-	.string "LEADER: CHUCK\p"
-	.string "His roaring fists do the talking!$"
+	.string "GINÁSIO DE CIANWOOD CITY LÍDER: CHUCK\p"
+	.string "Os punhos dele falam por si!$"
 
 Johto_Cianwood_EventScript_Sign2::
 	msgbox Johto_Cianwood_EventScript_Sign2_Text, MSGBOX_SIGN
 	end
 
 Johto_Cianwood_EventScript_Sign2_Text::
-	.string "CIANWOOD CITY\n"
-	.string "A port surrounded by rough seas.$"
+	.string "CIANWOOD CITY Um porto cercado por\n"
+	.string "mares bravios.$"
 
 Johto_Cianwood_EventScript_Lugia::
 	lock
@@ -53,8 +52,8 @@ Johto_Cianwood_EventScript_Lugia_Asleep::
 	end
 
 Johto_Cianwood_EventScript_Lugia_Text::
-	.string "It looks through you, listening to\n"
-	.string "something far away.\p"
-	.string "Perhaps with 8 JOHTO BADGES it\n"
-	.string "would notice you.$"
+	.string "Ele olha através de você, ouvindo algo\n"
+	.string "muito distante.\p"
+	.string "Talvez com 8 INSÍGNIAS DE JOHTO ele\n"
+	.string "note você.$"
 

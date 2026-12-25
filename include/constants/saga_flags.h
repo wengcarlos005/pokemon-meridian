@@ -68,4 +68,8 @@
 #define FLAG_SAGA_JOHTO_BEAT_LANCE                  (SAGA_STORY_FLAGS_START + 0x52)
 // Johto end
 #define FLAG_SAGA_HOENN_STARTER_KEPT                (SAGA_STORY_FLAGS_START + 0x53) // VAR_SAGA_HOENN_STARTER_MON is valid
+#define FLAG_SAGA_GOT_Z_RING                (SAGA_STORY_FLAGS_START + 0x54)
+#define FLAG_SAGA_GOT_DYNAMAX_BAND          (SAGA_STORY_FLAGS_START + 0x55) // also allows Dynamax for every trainer
+#define FLAG_SAGA_GOT_TERA_ORB              (SAGA_STORY_FLAGS_START + 0x56)
+#define FLAG_SAGA_TERA_ORB_CHARGED          (SAGA_STORY_FLAGS_START + 0x57)
 #define SAGA_FLAGS_COUNT                    0x100 // keep a multiple of 8

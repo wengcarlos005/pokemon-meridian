@@ -68,3 +68,14 @@ As falhas recuperáveis da engine (`assertf`) não param o jogo do jogador: vão
 `data/scripts/saga_test.inc` contém atalhos para o teste por roteiro. Eles somem em `make release`.
 
 Não distribua a ROM compilada nem a envie ao repositório (`.gitignore` já a exclui).
+
+## Relógio, clima e recompensas
+
+- Um dia do jogo dura 72 minutos. O relógio (`src/fake_rtc.c`) fica em `SagaEpisodeSave.clock`, em bytes que antes eram reserva: saves antigos continuam válidos e começam às 10h.
+- O clima ao ar livre muda a cada três horas do jogo (`GetSagaMapWeather`, em `src/saga_progression.c`), só em mapas com `WEATHER_SUNNY`.
+- Marcos de captura e de batalhas entregam prêmios enquanto o jogador anda (`SagaProgression_TryReward`). Os contadores são `VAR_SAGA_CATCH_REWARDS` e `VAR_SAGA_BATTLE_REWARDS`.
+- Golpes Z, Dynamax/Gigantamax e Terastal são liberados no convés do S.S. Meridian, com 4, 5 e 6 insígnias de Kanto. Ligar o Dynamax também o libera para os treinadores.
+
+## Texto em português
+
+A tradução fica em `tools/saga/pt/*.txt`, uma linha por texto, e `tools/saga/pt.py` a aplica com as quebras de linha certas. `pt.py status` mostra o que falta e `pt.py dump PADRÃO` lista os textos em inglês.
