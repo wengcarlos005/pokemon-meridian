@@ -163,6 +163,12 @@ static s32 GetCutinSlide(u32 timer)
     return away * away * 2;
 }
 
+// Wild Pokemon (Primal Reversion, dens) have nobody to call them.
+static bool32 HasCaller(enum BattlerId battler)
+{
+    return IsOnPlayerSide(battler) || (gBattleTypeFlags & BATTLE_TYPE_TRAINER);
+}
+
 // The band enters against the trainer
 static void SpriteCB_CutinRun(struct Sprite *sprite)
 {
@@ -180,6 +186,11 @@ static void SpriteCB_CutinRun(struct Sprite *sprite)
 
 static void SpriteCB_Cutin(struct Sprite *sprite)
 {
+    if (!HasCaller(gBattleAnimAttacker))
+    {
+        DestroyAnimSprite(sprite);
+        return;
+    }
     sprite->data[0] = 0;
     sprite->data[1] = gBattleAnimArgs[0];
     sprite->data[2] = IsOnPlayerSide(gBattleAnimAttacker) ? 1 : -1;
@@ -210,6 +221,8 @@ static u32 GetCallerPic(enum BattlerId battler)
 {
     if (IsOnPlayerSide(battler))
         return PlayerGenderToFrontTrainerPicId(gSaveBlock2Ptr->playerGender);
+    if ((gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS) && GetBattlerPosition(battler) == B_POSITION_OPPONENT_RIGHT)
+        return GetTrainerPicFromId(TRAINER_BATTLE_PARAM.opponentB);
     return GetTrainerPicFromId(TRAINER_BATTLE_PARAM.opponentA);
 }
 
@@ -218,6 +231,11 @@ void AnimTask_SagaTrainerCall(u8 taskId)
     struct Task *task = &gTasks[taskId];
     struct Sprite *sprite;
 
+    if (!HasCaller(gBattleAnimAttacker))
+    {
+        DestroyAnimVisualTask(taskId);
+        return;
+    }
     if (task->tTimer == 0)
     {
         u32 pic = GetCallerPic(gBattleAnimAttacker);

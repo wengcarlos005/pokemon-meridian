@@ -1,0 +1,36 @@
+# Móveis e objetos que aparecem em todas as cidades
+Text_PictureBookShelf: Uma coleção de livros ilustrados de POKéMON.
+Text_BookShelf: Está cheia de livros de todo tipo.
+Text_PokemonCenterBookShelf: Revistas de POKéMON! POKéMON AMIGO… / MANUAL POKéMON… POKéMON FOFINHOS…
+Text_Vase: Este vaso parece caro… Uma olhada lá dentro… / Mas estava vazio.
+Text_EmptyTrashCan: Está vazia.
+Text_ShopShelf: As prateleiras estão cheias de artigos para POKéMON.
+Text_Blueprint: Alguma espécie de projeto? É complicado demais!
+Text_ATownMap: É um MAPA DA CIDADE.
+Text_PokeMartShelf: Uau! Quanta coisa para POKéMON!
+Text_DishesPlatesNeatlyLinedUp: Pratos e louças muito bem arrumados.
+Text_Kitchen: Que cheiro bom! Alguém andou cozinhando.
+Text_Dresser: É uma cômoda bem-feita. Cabe muita coisa nela.
+Text_Snacks: Há uma pilha de lanches aqui.
+Text_PokemartSign: Todos os itens de que você precisa! LOJA POKéMON
+Text_PokecenterSign: Cure os seus POKéMON! CENTRO POKéMON
+Text_Indigo_UltimateGoal: PLANALTO ÍNDIGO / O maior objetivo dos TREINADORES! SEDE DA LIGA POKéMON
+Text_Indigo_HighestAuthority: PLANALTO ÍNDIGO / A maior autoridade em POKéMON! SEDE DA LIGA POKéMON
+Text_Food: Deve estar cheio de coisas deliciosas para comer.
+Text_Blueprints: É algum tipo de projeto, cheio de diagramas e anotações.
+Text_Painting: É um belo quadro de um POKéMON. Ele parece feliz.
+Text_PowerPlantMachine: Que máquina será esta? Melhor não mexer!
+Text_Telephone: É um telefone. Melhor não usar.
+Text_Computer: Só palavras e números complicados que não fazem sentido…
+Text_AdvertisingPoster: É um cartaz com anúncios de todo tipo de produto.
+Text_TastyFood: Hum, que cheiro gostoso! Chega a dar fome!
+Text_TrashBin: Aqui dentro… …… / Não há nada!
+Text_Cup: É um copo com o desenho de um POKéMON.
+Text_PolishedWindow: A janela está muito bem polida.
+Text_BeautifulSkyWindow: Do lado de fora… / O céu está lindo demais.
+Text_BlinkingLights: Luzes de várias cores acendem e apagam.
+Text_NeatlyLinedUpTools: Ferramentas de todo tipo, bem arrumadas.
+Text_ImpressiveMachine: É alguma máquina. Impressiona mesmo.
+Text_VideoGame: É o jogo mais novo! Parece divertido!
+Text_Burglary: Há sinais claros de roubo aqui…
+Text_PlayerFacingTVScreen: Tem um POKéMON na TV! Ele parece se divertir.
