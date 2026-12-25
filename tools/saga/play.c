@@ -2,7 +2,7 @@
 //   play ROM SYMFILE < script
 // Script lines:
 //   wait N | press KEYS [hold [gap]] | shot FILE.ppm | w8/w16/w32 ADDR|SYM[+off] VALUE | r16/r32/r8 ADDR|SYM[+off]
-//   load SAVE | state-save FILE | state-load FILE | sav-save FILE | log TEXT | reset | mash KEY N
+//   rec PREFIX COUNT STEP | walk PREFIX KEY COUNT STEP | state-save FILE | state-load FILE | sav-save FILE | log TEXT | reset | mash KEY N
 #include <mgba/core/core.h>
 #include <mgba/internal/arm/arm.h>
 #include <mgba/core/config.h>
@@ -52,6 +52,12 @@ static int keys(const char *s) {
 static void run(int n) { while (n--) core->runFrame(core); }
 static void press(const char *k, int hold, int gap) { core->setKeys(core, keys(k)); run(hold); core->setKeys(core, 0); run(gap); }
 
+static void shot(const char *name) {
+    FILE *f = fopen(name, "wb"); if (!f) return;
+    fprintf(f, "P6 240 160 255\n");
+    for (int i = 0; i < 240 * 160; i++) { fputc(fb[i] & 255, f); fputc(fb[i] >> 8 & 255, f); fputc(fb[i] >> 16 & 255, f); }
+    fclose(f);
+}
 int main(int argc, char **argv) {
     char l[1024], a[300], b[300]; int n, m;
     mLogSetDefaultLogger(&logger);
@@ -67,11 +73,12 @@ int main(int argc, char **argv) {
         if (sscanf(l, "wait %d", &n) == 1) run(n);
         else if (!strncmp(l, "press", 5)) { n = 4; m = 12; sscanf(l, "press %299s %d %d", a, &n, &m); press(a, n, m); }
         else if (sscanf(l, "mash %299s %d", a, &n) == 2) while (n--) press(a, 4, 8);
-        else if (sscanf(l, "shot %299s", a) == 1) {
-            FILE *f = fopen(a, "wb"); fprintf(f, "P6 240 160 255\n");
-            for (int i = 0; i < 240 * 160; i++) { fputc(fb[i] & 255, f); fputc(fb[i] >> 8 & 255, f); fputc(fb[i] >> 16 & 255, f); }
-            fclose(f);
-        }
+        else if (sscanf(l, "shot %299s", a) == 1) shot(a);
+        else if (sscanf(l, "rec %200s %d %d", a, &n, &m) == 3) for (int i = 0; i < n; i++) { snprintf(b, sizeof b, "%s_%04d.ppm", a, i); shot(b); run(m); }
+        else if (sscanf(l, "walk %200s %299s %d %d", a, b, &n, &m) == 4) { // holds a key and records
+            char o[300]; core->setKeys(core, keys(b));
+            for (int i = 0; i < n; i++) { snprintf(o, sizeof o, "%s_%04d.ppm", a, i); shot(o); run(m); }
+            core->setKeys(core, 0); }
         else if (sscanf(l, "w%d %299s %299s", &n, a, b) == 3) { uint32_t p = addr(a), v = (*b >= 48 && *b <= 57) ? strtoul(b, 0, 0) : (addr(b) | 0);
             if (n == 8) core->busWrite8(core, p, v); else if (n == 16) core->busWrite16(core, p, v); else core->busWrite32(core, p, v); }
         else if (sscanf(l, "r%d %299s", &n, a) == 2) { char o[300]; strcpy(o, a); uint32_t p = addr(a);

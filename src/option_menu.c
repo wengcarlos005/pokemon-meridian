@@ -1,4 +1,5 @@
 #include "global.h"
+#include "saga_menu.h"
 #include "option_menu.h"
 #include "bg.h"
 #include "gpu_regs.h"
@@ -160,6 +161,7 @@ static void MainCB2(void)
 
 static void VBlankCB(void)
 {
+    SagaMenu_MoveBackdrop();
     LoadOam();
     ProcessSpriteCopyRequests();
     TransferPlttBuffer();
@@ -193,8 +195,8 @@ void CB2_InitOptionMenu(void)
         DeactivateAllTextPrinters();
         SetGpuReg(REG_OFFSET_WIN0H, 0);
         SetGpuReg(REG_OFFSET_WIN0V, 0);
-        SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG0);
-        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG0 | WINOUT_WIN01_BG1 | WINOUT_WIN01_CLR);
+        SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG0 | WININ_WIN0_BG3);
+        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG0 | WINOUT_WIN01_BG1 | WINOUT_WIN01_BG3 | WINOUT_WIN01_CLR);
         SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG0 | BLDCNT_EFFECT_DARKEN);
         SetGpuReg(REG_OFFSET_BLDALPHA, 0);
         SetGpuReg(REG_OFFSET_BLDY, 4);
@@ -221,6 +223,7 @@ void CB2_InitOptionMenu(void)
         break;
     case 5:
         LoadPalette(sOptionMenuText_Pal, BG_PLTT_ID(1), sizeof(sOptionMenuText_Pal));
+        SagaMenu_LoadBackdrop(SAGA_BACKDROP_SEA, 2, 26);
         gMain.state++;
         break;
     case 6:
@@ -260,6 +263,7 @@ void CB2_InitOptionMenu(void)
         FrameType_DrawChoices(gTasks[taskId].tWindowFrameType);
         HighlightOptionMenuItem(gTasks[taskId].tMenuSelection);
 
+        SagaMenu_TextureWindow(WIN_OPTIONS, 1, 8);
         CopyWindowToVram(WIN_OPTIONS, COPYWIN_FULL);
         gMain.state++;
         break;
@@ -360,6 +364,7 @@ static void Task_OptionMenuProcessInput(u8 taskId)
         if (sArrowPressed)
         {
             sArrowPressed = FALSE;
+            SagaMenu_TextureWindow(WIN_OPTIONS, 1, 8);
             CopyWindowToVram(WIN_OPTIONS, COPYWIN_GFX);
         }
     }

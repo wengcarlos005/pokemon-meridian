@@ -1013,6 +1013,21 @@ const struct OamData gOamData_AffineDouble_ObjBlend_32x64 =
         .palette = {Pal, AnimTag},                   \
     }
 
+static const u32 sSagaCutinGfx[] = INCGFX_U32("graphics/saga/cutin.png", ".4bpp.smol");
+static const u16 sSagaCutinPal[] = INCGFX_U16("graphics/saga/cutin.png", ".gbapal");
+static const u32 sSagaEmblemMegaGfx[] = INCGFX_U32("graphics/saga/emblem_mega.png", ".4bpp.smol");
+static const u16 sSagaEmblemMegaPal[] = INCGFX_U16("graphics/saga/emblem_mega.png", ".gbapal");
+static const u32 sSagaEmblemDynamaxGfx[] = INCGFX_U32("graphics/saga/emblem_dynamax.png", ".4bpp.smol");
+static const u16 sSagaEmblemDynamaxPal[] = INCGFX_U16("graphics/saga/emblem_dynamax.png", ".gbapal");
+static const u32 sSagaEmblemZGfx[] = INCGFX_U32("graphics/saga/emblem_z.png", ".4bpp.smol");
+static const u16 sSagaEmblemZPal[] = INCGFX_U16("graphics/saga/emblem_z.png", ".gbapal");
+static const u32 sSagaSkyMegaGfx[] = INCGFX_U32("graphics/saga/sky_mega.png", ".4bpp.smol");
+static const u16 sSagaSkyMegaPal[] = INCGFX_U16("graphics/saga/sky_mega.png", ".gbapal");
+static const u32 sSagaSkyMegaMap[] = INCGFX_U32("graphics/saga/sky_mega.bin", ".smolTM");
+static const u32 sSagaSkyDynamaxGfx[] = INCGFX_U32("graphics/saga/sky_dynamax.png", ".4bpp.smol");
+static const u16 sSagaSkyDynamaxPal[] = INCGFX_U16("graphics/saga/sky_dynamax.png", ".gbapal");
+static const u32 sSagaSkyDynamaxMap[] = INCGFX_U32("graphics/saga/sky_dynamax.bin", ".smolTM");
+
 const struct BattleAnimation gBattleAnimTable[ANIM_TAG_COUNT] =
 {
     BATTLE_ANIMATION(ANIM_TAG_BONE, gBattleAnimSpriteGfx_Bone, 0x0200, gBattleAnimSpritePal_Bone),
@@ -1432,6 +1447,10 @@ const struct BattleAnimation gBattleAnimTable[ANIM_TAG_COUNT] =
     BATTLE_ANIMATION(ANIM_TAG_TATSUGIRI_CURLY, gBattleAnimSpriteGfx_TatsugiriCurly, 0x200, gBattleAnimSpritePal_TatsugiriCurly),
     BATTLE_ANIMATION(ANIM_TAG_TATSUGIRI_DROOPY, gBattleAnimSpriteGfx_TatsugiriDroopy, 0x200, gBattleAnimSpritePal_TatsugiriDroopy),
     BATTLE_ANIMATION(ANIM_TAG_TATSUGIRI_STRETCHY, gBattleAnimSpriteGfx_TatsugiriStretchy, 0x200, gBattleAnimSpritePal_TatsugiriStretchy),
+    BATTLE_ANIMATION(ANIM_TAG_SAGA_EMBLEM_MEGA, sSagaEmblemMegaGfx, 0x800, sSagaEmblemMegaPal),
+    BATTLE_ANIMATION(ANIM_TAG_SAGA_EMBLEM_DYNAMAX, sSagaEmblemDynamaxGfx, 0x800, sSagaEmblemDynamaxPal),
+    BATTLE_ANIMATION(ANIM_TAG_SAGA_EMBLEM_Z, sSagaEmblemZGfx, 0x800, sSagaEmblemZPal),
+    BATTLE_ANIMATION(ANIM_TAG_SAGA_CUTIN, sSagaCutinGfx, 0x800, sSagaCutinPal),
 };
 
 const struct BattleAnimBackground gBattleAnimBackgroundTable[] =
@@ -1521,4 +1540,6 @@ const struct BattleAnimBackground gBattleAnimBackgroundTable[] =
     [BG_RAINBOW_PLAYER]            = {gBattleAnimBgImage_RainbowPlayer,           gBattleAnimBGPalette_Rainbow,                 gBattleAnimBgTilemap_RainbowPlayer},
     [BG_RAINBOW_OPPONENT]          = {gBattleAnimBgImage_RainbowOpponent,         gBattleAnimBGPalette_Rainbow,                 gBattleAnimBgTilemap_RainbowOpponent},
     [BG_SWAMP]                     = {gBattleAnimBgImage_Swamp,                   gBattleAnimBGPalette_Swamp,                   gBattleAnimBgTilemap_Swamp},
+    [BG_SAGA_MEGA]                 = {sSagaSkyMegaGfx, sSagaSkyMegaPal, sSagaSkyMegaMap},
+    [BG_SAGA_DYNAMAX]              = {sSagaSkyDynamaxGfx, sSagaSkyDynamaxPal, sSagaSkyDynamaxMap},
 };

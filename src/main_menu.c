@@ -1,4 +1,5 @@
 #include "global.h"
+#include "saga_menu.h"
 #include "trainer_pokemon_sprites.h"
 #include "bg.h"
 #include "constants/regions.h"
@@ -568,6 +569,7 @@ static void CB2_MainMenu(void)
 
 static void VBlankCB_MainMenu(void)
 {
+    SagaMenu_MoveBackdrop();
     LoadOam();
     ProcessSpriteCopyRequests();
     TransferPlttBuffer();
@@ -637,6 +639,7 @@ static u32 InitMainMenu(bool8 returningFromOptionsMenu)
     SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON | DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
     ShowBg(0);
     HideBg(1);
+    SagaMenu_LoadBackdrop(SAGA_BACKDROP_SEA, 0, 26);
     CreateTask(Task_MainMenuCheckSaveFile, 0);
 
     return 0;
@@ -659,8 +662,8 @@ static void Task_MainMenuCheckSaveFile(u8 taskId)
     {
         SetGpuReg(REG_OFFSET_WIN0H, 0);
         SetGpuReg(REG_OFFSET_WIN0V, 0);
-        SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG0 | WININ_WIN0_OBJ);
-        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG0 | WINOUT_WIN01_OBJ | WINOUT_WIN01_CLR);
+        SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG0 | WININ_WIN0_BG3 | WININ_WIN0_OBJ);
+        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG0 | WINOUT_WIN01_BG3 | WINOUT_WIN01_OBJ | WINOUT_WIN01_CLR);
         SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_EFFECT_DARKEN | BLDCNT_TGT1_BG0);
         SetGpuReg(REG_OFFSET_BLDALPHA, 0);
         SetGpuReg(REG_OFFSET_BLDY, 7);
@@ -775,8 +778,8 @@ static void Task_MainMenuCheckBattery(u8 taskId)
     {
         SetGpuReg(REG_OFFSET_WIN0H, 0);
         SetGpuReg(REG_OFFSET_WIN0V, 0);
-        SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG0 | WININ_WIN0_OBJ);
-        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG0 | WINOUT_WIN01_OBJ | WINOUT_WIN01_CLR);
+        SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG0 | WININ_WIN0_BG3 | WININ_WIN0_OBJ);
+        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG0 | WINOUT_WIN01_BG3 | WINOUT_WIN01_OBJ | WINOUT_WIN01_CLR);
         SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_EFFECT_DARKEN | BLDCNT_TGT1_BG0);
         SetGpuReg(REG_OFFSET_BLDALPHA, 0);
         SetGpuReg(REG_OFFSET_BLDY, 7);
@@ -813,8 +816,8 @@ static void Task_DisplayMainMenu(u8 taskId)
     {
         SetGpuReg(REG_OFFSET_WIN0H, 0);
         SetGpuReg(REG_OFFSET_WIN0V, 0);
-        SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG0 | WININ_WIN0_OBJ);
-        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG0 | WINOUT_WIN01_OBJ | WINOUT_WIN01_CLR);
+        SetGpuReg(REG_OFFSET_WININ, WININ_WIN0_BG0 | WININ_WIN0_BG3 | WININ_WIN0_OBJ);
+        SetGpuReg(REG_OFFSET_WINOUT, WINOUT_WIN01_BG0 | WINOUT_WIN01_BG3 | WINOUT_WIN01_OBJ | WINOUT_WIN01_CLR);
         SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_EFFECT_DARKEN | BLDCNT_TGT1_BG0);
         SetGpuReg(REG_OFFSET_BLDALPHA, 0);
         SetGpuReg(REG_OFFSET_BLDY, 7);
@@ -830,6 +833,9 @@ static void Task_DisplayMainMenu(u8 taskId)
 
         palette = RGB(26, 26, 25);
         LoadPalette(&palette, BG_PLTT_ID(15) + 12, PLTT_SIZEOF(1));
+
+        palette = RGB(28, 29, 31);
+        LoadPalette(&palette, BG_PLTT_ID(15) + 13, PLTT_SIZEOF(1));
 
         // Note: If there is no save file, the save block is zeroed out,
         // so the default gender is MALE.
@@ -854,7 +860,9 @@ static void Task_DisplayMainMenu(u8 taskId)
             AddTextPrinterParameterized3(1, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuOption);
             PutWindowTilemap(0);
             PutWindowTilemap(1);
+            SagaMenu_TextureWindow(0, 0xA, 13);
             CopyWindowToVram(0, COPYWIN_GFX);
+            SagaMenu_TextureWindow(1, 0xA, 13);
             CopyWindowToVram(1, COPYWIN_GFX);
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[0], MAIN_MENU_BORDER_TILE);
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[1], MAIN_MENU_BORDER_TILE);
@@ -870,8 +878,11 @@ static void Task_DisplayMainMenu(u8 taskId)
             PutWindowTilemap(2);
             PutWindowTilemap(3);
             PutWindowTilemap(4);
+            SagaMenu_TextureWindow(2, 0xA, 13);
             CopyWindowToVram(2, COPYWIN_GFX);
+            SagaMenu_TextureWindow(3, 0xA, 13);
             CopyWindowToVram(3, COPYWIN_GFX);
+            SagaMenu_TextureWindow(4, 0xA, 13);
             CopyWindowToVram(4, COPYWIN_GFX);
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[2], MAIN_MENU_BORDER_TILE);
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[3], MAIN_MENU_BORDER_TILE);
@@ -891,9 +902,13 @@ static void Task_DisplayMainMenu(u8 taskId)
             PutWindowTilemap(3);
             PutWindowTilemap(4);
             PutWindowTilemap(5);
+            SagaMenu_TextureWindow(2, 0xA, 13);
             CopyWindowToVram(2, COPYWIN_GFX);
+            SagaMenu_TextureWindow(3, 0xA, 13);
             CopyWindowToVram(3, COPYWIN_GFX);
+            SagaMenu_TextureWindow(4, 0xA, 13);
             CopyWindowToVram(4, COPYWIN_GFX);
+            SagaMenu_TextureWindow(5, 0xA, 13);
             CopyWindowToVram(5, COPYWIN_GFX);
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[2], MAIN_MENU_BORDER_TILE);
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[3], MAIN_MENU_BORDER_TILE);
@@ -917,10 +932,15 @@ static void Task_DisplayMainMenu(u8 taskId)
             PutWindowTilemap(4);
             PutWindowTilemap(5);
             PutWindowTilemap(6);
+            SagaMenu_TextureWindow(2, 0xA, 13);
             CopyWindowToVram(2, COPYWIN_GFX);
+            SagaMenu_TextureWindow(3, 0xA, 13);
             CopyWindowToVram(3, COPYWIN_GFX);
+            SagaMenu_TextureWindow(4, 0xA, 13);
             CopyWindowToVram(4, COPYWIN_GFX);
+            SagaMenu_TextureWindow(5, 0xA, 13);
             CopyWindowToVram(5, COPYWIN_GFX);
+            SagaMenu_TextureWindow(6, 0xA, 13);
             CopyWindowToVram(6, COPYWIN_GFX);
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[2], MAIN_MENU_BORDER_TILE);
             DrawMainMenuWindowBorder(&sWindowTemplates_MainMenu[3], MAIN_MENU_BORDER_TILE);

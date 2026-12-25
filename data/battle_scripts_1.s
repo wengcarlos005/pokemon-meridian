@@ -1007,11 +1007,13 @@ BattleScript_PrintMostlyIneffectiveMessage::
 	return
 
 BattleScript_CriticalHitMessage::
+	playanimation BS_TARGET, B_ANIM_SAGA_CRITICAL
 	printstring STRINGID_CRITICALHIT
 	waitmessage B_WAIT_TIME_LONG
 	return
 
 BattleScript_CriticalHitMessageMultiTarget::
+	playanimation BS_SCRIPTING, B_ANIM_SAGA_CRITICAL
 	printstring STRINGID_CRITICALHITONDEF
 	waitmessage B_WAIT_TIME_LONG
 	return

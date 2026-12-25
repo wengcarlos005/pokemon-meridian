@@ -352,3 +352,58 @@ Saga_Test_Brock::
 
 Saga_Test_Text:
 	.string "Fim.$"
+
+@ One power each, for recording the battle animations
+	.macro sagashow name:req, species:req, item:req, move:req, foe:req, gmax=FALSE
+	.global Saga_Test_Show\name
+Saga_Test_Show\name:
+	setflag FLAG_SYS_POKEMON_GET
+	additem ITEM_MEGA_RING
+	additem ITEM_Z_POWER_RING
+	.if \gmax
+	additem ITEM_DYNAMAX_BAND
+	setflag FLAG_SAGA_GOT_DYNAMAX_BAND
+	.endif
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	givemon \species, 80, \item, gmaxFactor=\gmax
+	setmonmove 0, 0, \move
+	setwildbattle \foe, 60
+	dowildbattle
+	release
+	end
+	.endm
+
+	sagashow CharizardX, SPECIES_CHARIZARD, ITEM_CHARIZARDITE_X, MOVE_DRAGON_CLAW, SPECIES_VENUSAUR
+	sagashow MewtwoY, SPECIES_MEWTWO, ITEM_MEWTWONITE_Y, MOVE_PSYSTRIKE, SPECIES_MACHAMP
+	sagashow Rayquaza, SPECIES_RAYQUAZA, ITEM_NONE, MOVE_DRAGON_ASCENT, SPECIES_SALAMENCE
+	sagashow Gengar, SPECIES_GENGAR, ITEM_GENGARITE, MOVE_SHADOW_BALL, SPECIES_ALAKAZAM
+	sagashow Lucario, SPECIES_LUCARIO, ITEM_LUCARIONITE, MOVE_AURA_SPHERE, SPECIES_SNORLAX
+	sagashow GmaxCharizard, SPECIES_CHARIZARD, ITEM_NONE, MOVE_FLAMETHROWER, SPECIES_BLASTOISE, TRUE
+	sagashow GmaxGengar, SPECIES_GENGAR, ITEM_NONE, MOVE_SHADOW_BALL, SPECIES_ALAKAZAM, TRUE
+	sagashow GmaxPikachu, SPECIES_PIKACHU, ITEM_NONE, MOVE_THUNDERBOLT, SPECIES_GYARADOS, TRUE
+	sagashow ZPikachu, SPECIES_PIKACHU, ITEM_PIKANIUM_Z, MOVE_VOLT_TACKLE, SPECIES_SNORLAX
+	sagashow ZCharizard, SPECIES_CHARIZARD, ITEM_FIRIUM_Z, MOVE_FLAMETHROWER, SPECIES_SNORLAX
+	sagashow ZMew, SPECIES_MEW, ITEM_MEWNIUM_Z, MOVE_PSYCHIC, SPECIES_SNORLAX
+	sagashow Critical, SPECIES_DRAGONITE, ITEM_NONE, MOVE_FROST_BREATH, SPECIES_BLISSEY
+
+@ Walks from a route into a city, to look at the join
+.macro sagawalk name, map, x, y
+	.global Saga_Test_Walk\name
+Saga_Test_Walk\name:
+	warpsilent \map, \x, \y
+	waitstate
+	end
+.endm
+	sagawalk Viridian, MAP_ROUTE1, 13, 9
+	sagawalk Violet, MAP_JOHTO_ROUTE31, 17, 11
+	sagawalk Ecruteak, MAP_JOHTO_ROUTE37, 14, 11
+	sagawalk Blackthorn, MAP_JOHTO_ROUTE45, 14, 11
+	sagawalk Olivine, MAP_JOHTO_ROUTE38, 11, 10
+	sagawalk Cherrygrove, MAP_JOHTO_ROUTE29, 11, 13

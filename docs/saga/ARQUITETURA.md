@@ -76,6 +76,13 @@ Não distribua a ROM compilada nem a envie ao repositório (`.gitignore` já a e
 - Marcos de captura e de batalhas entregam prêmios enquanto o jogador anda (`SagaProgression_TryReward`). Os contadores são `VAR_SAGA_CATCH_REWARDS` e `VAR_SAGA_BATTLE_REWARDS`.
 - Golpes Z, Dynamax/Gigantamax e Terastal são liberados no convés do S.S. Meridian, com 4, 5 e 6 insígnias de Kanto. Ligar o Dynamax também o libera para os treinadores.
 
+## Menus e grandes poderes
+
+- `src/saga_menu.c`: textura que desliza atrás dos menus (BG3) e trama das janelas. Arte: `tools/saga/art/menus.py`.
+- `src/saga_anim.c`: emblemas, cápsula, golpe crítico e entrada do treinador. Os roteiros ficam em `data/battle_anim_scripts.s` (`gBattleAnimGeneral_MegaEvolution`, `_DynamaxGrowth`, `_ZMoveActivate`, `_SagaCritical`). Arte: `tools/saga/art/emblems.py`.
+- `SAGA_TRAINER_CALL` (`include/config/saga.h`) liga a entrada do treinador.
+- Para ver uma animação: roteiros `Saga_Test_Show…` com `tools/saga/play.c` (`rec` grava os quadros).
+
 ## Texto em português
 
 A tradução fica em `tools/saga/pt/*.txt`, uma linha por texto, e `tools/saga/pt.py` a aplica com as quebras de linha certas. `pt.py status` mostra o que falta e `pt.py dump PADRÃO` lista os textos em inglês.

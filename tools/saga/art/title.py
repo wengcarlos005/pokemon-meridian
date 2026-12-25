@@ -58,8 +58,5 @@ p = small.quantize(223, method=Image.MEDIANCUT, dither=Image.Dither.NONE); a = n
 cols = p.getpalette()[:223*3]; assert len(a) == 160
 out = Image.fromarray(a.astype('uint8'), 'P'); out.putpalette([0, 0, 0]+cols+[0]*(768-3-len(cols)))
 d = os.path.join(ROOT, 'graphics/saga'); os.makedirs(d, exist_ok=True); out.save(d+'/title.png')
-# PRESS START, 4bpp, 96x16
-t = Image.new('L', (96, 16)); q = ImageDraw.Draw(t); f = ImageFont.truetype(FONT, 11); q.fontmode = '1'
-q.text((48, 8), 'PRESS START', font=f, fill=2, stroke_width=1, stroke_fill=2, anchor='mm'); q.text((48, 8), 'PRESS START', font=f, fill=1, anchor='mm')
-t2 = Image.fromarray(np.array(t), 'P'); t2.putpalette([0, 0, 0, 255, 255, 255, 40, 30, 84]+[0]*39); t2.save(d+'/press_start.png', bits=4)
+# APERTE START and the glints are drawn by menus.py
 if len(sys.argv) > 1: out.convert('RGB').resize((960, 640), 0).save(sys.argv[1])

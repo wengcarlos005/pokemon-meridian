@@ -1,4 +1,5 @@
 #include "global.h"
+#include "saga_menu.h"
 #include "config/save.h"
 #include "battle_pike.h"
 #include "battle_pyramid.h"
@@ -186,6 +187,12 @@ static const struct WindowTemplate sWindowTemplate_PyramidPeak = {
     .paletteNum = 15,
     .baseBlock = 0x8
 };
+
+#define START_MENU_DROP     96
+#define STD_TEXTURE_COLOR   11 // a pale tone of the message box, free in these windows
+
+static EWRAM_DATA u8 sStartMenuDrop = 0;
+static EWRAM_DATA u8 sStartMenuBeat = 0;
 
 static const u8 sText_MenuDebug[] = _("DEBUG");
 
@@ -503,6 +510,40 @@ static bool32 PrintStartMenuActions(s8 *pIndex, u32 count)
     return FALSE;
 }
 
+// The menu comes down from the top of the screen
+static void MoveStartMenu(void)
+{
+    if (sStartMenuDrop == 0)
+        return;
+    sStartMenuDrop = sStartMenuDrop * 5 / 8;
+    SetGpuReg(REG_OFFSET_BG0VOFS, sStartMenuDrop);
+}
+
+static void StopStartMenu(void)
+{
+    if (sStartMenuDrop != 0)
+        SetGpuReg(REG_OFFSET_BG0VOFS, 0);
+    sStartMenuDrop = 0;
+}
+
+// The arrow never stands still
+static void NudgeStartMenuArrow(bool32 moved)
+{
+    u32 windowId = GetStartMenuWindowId();
+    u32 y = 9 + sStartMenuCursorPos * 16;
+
+    if (windowId == WINDOW_NONE)
+        return;
+    if (moved)
+        sStartMenuBeat = 0;
+    else if (++sStartMenuBeat % 16 != 0)
+        return;
+    FillWindowPixelRect(windowId, PIXEL_FILL(1), 0, y, 8, 16);
+    AddTextPrinterParameterized(windowId, FONT_NORMAL, gText_SelectorArrow3, (sStartMenuBeat / 16) & 1, y, TEXT_SKIP_DRAW, NULL);
+    SagaMenu_TextureWindow(windowId, 1, STD_TEXTURE_COLOR);
+    CopyWindowToVram(windowId, COPYWIN_GFX);
+}
+
 static bool32 InitStartMenuStep(void)
 {
     s8 state = sInitStartMenuData[0];
@@ -535,6 +576,9 @@ static bool32 InitStartMenuStep(void)
         break;
     case 5:
         sStartMenuCursorPos = InitMenuNormal(GetStartMenuWindowId(), FONT_NORMAL, 0, 9, 16, sNumStartMenuActions, sStartMenuCursorPos);
+        SagaMenu_TextureWindow(GetStartMenuWindowId(), 1, STD_TEXTURE_COLOR);
+        CopyWindowToVram(GetStartMenuWindowId(), COPYWIN_GFX);
+        SetGpuReg(REG_OFFSET_BG0VOFS, sStartMenuDrop);
         CopyWindowToVram(GetStartMenuWindowId(), COPYWIN_MAP);
         return TRUE;
     }
@@ -588,6 +632,7 @@ void Task_ShowStartMenu(u8 taskId)
 {
     struct Task *task = &gTasks[taskId];
 
+    MoveStartMenu();
     switch (task->data[0])
     {
     case 0:
@@ -612,6 +657,7 @@ void ShowStartMenu(void)
         PlayerFreeze();
         StopPlayerAvatar();
     }
+    sStartMenuDrop = START_MENU_DROP;
     CreateStartMenuTask(Task_ShowStartMenu);
     LockPlayerFieldControls();
 }
@@ -622,13 +668,17 @@ static bool8 HandleStartMenuInput(void)
     {
         PlaySE(SE_SELECT);
         sStartMenuCursorPos = Menu_MoveCursor(-1);
+        NudgeStartMenuArrow(TRUE);
     }
 
     if (JOY_NEW(DPAD_DOWN))
     {
         PlaySE(SE_SELECT);
         sStartMenuCursorPos = Menu_MoveCursor(1);
+        NudgeStartMenuArrow(TRUE);
     }
+
+    NudgeStartMenuArrow(FALSE);
 
     if (JOY_NEW(A_BUTTON))
     {
@@ -1441,6 +1491,7 @@ static void ShowSaveInfoWindow(void)
     xOffset = GetStringRightAlignXOffset(FONT_NORMAL, gStringVar4, 0x70);
     AddTextPrinterParameterized(sSaveInfoWindowId, FONT_NORMAL, gStringVar4, xOffset, yOffset, TEXT_SKIP_DRAW, NULL);
 
+    SagaMenu_TextureWindow(sSaveInfoWindowId, 1, STD_TEXTURE_COLOR);
     CopyWindowToVram(sSaveInfoWindowId, COPYWIN_GFX);
 }
 
@@ -1472,6 +1523,7 @@ void SaveForBattleTowerLink(void)
 
 static void HideStartMenuWindow(void)
 {
+    StopStartMenu();
     ClearStdWindowAndFrame(GetStartMenuWindowId(), TRUE);
     RemoveStartMenuWindow();
     ScriptUnfreezeObjectEvents();

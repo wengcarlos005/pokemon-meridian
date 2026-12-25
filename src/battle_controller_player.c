@@ -237,12 +237,33 @@ static enum Item GetNextBall(enum Item ballId)
     return ballId;
 }
 
+// While the player thinks, the Pokemon on the field move from time to time
+#define IDLE_ANIM_WAIT 200
+
+static void PlayIdleAnims(void)
+{
+    static EWRAM_DATA u8 sIdleTimer = 0;
+
+    if (++sIdleTimer < IDLE_ANIM_WAIT)
+        return;
+    sIdleTimer = 0;
+    for (enum BattlerId i = 0; i < gBattlersCount; i++)
+    {
+        struct Sprite *sprite = &gSprites[gBattlerSpriteIds[i]];
+
+        if (!IsOnPlayerSide(i) && IsBattlerAlive(i) && IsBattlerSpriteVisible(i)
+         && !gBattleSpritesDataPtr->battlerData[i].behindSubstitute && HasTwoFramesAnimation(sprite->data[2]))
+            StartSpriteAnim(sprite, 1);
+    }
+}
+
 static void HandleInputChooseAction(enum BattlerId battler)
 {
     enum Item itemId = gBattleResources->bufferA[battler][2] | (gBattleResources->bufferA[battler][3] << 8);
 
     DoBounceEffect(battler, BOUNCE_HEALTHBOX, 7, 1);
     DoBounceEffect(battler, BOUNCE_MON, 7, 1);
+    PlayIdleAnims();
 
     if (JOY_REPEAT(DPAD_ANY) && gSaveBlock2Ptr->optionsButtonMode == OPTIONS_BUTTON_MODE_L_EQUALS_A)
         gPlayerDpadHoldFrames++;

@@ -11,8 +11,13 @@
 // the last place that healed the player, never inside a wall. Everything else in it is kept.
 #define SAGA_MAP_REVISION           3
 
-// Extra chances of a wild shiny: 3 makes it one in 2048 instead of 8192.
-#define SAGA_SHINY_ROLLS            3
+// Extra chances of a wild shiny: 7 makes it one in 1024 instead of 8192.
+#define SAGA_SHINY_ROLLS            7
+
+// The trainer appears on the screen to call Mega Evolution, Dynamax and Z-Moves.
+#ifndef SAGA_TRAINER_CALL
+#define SAGA_TRAINER_CALL           FALSE
+#endif
 
 // Save layout shared by every episode; checked in src/saga_episode.c.
 #define SAGA_SIZE_SAVEBLOCK1        14408

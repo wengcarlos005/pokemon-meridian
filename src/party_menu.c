@@ -1,4 +1,5 @@
 #include "global.h"
+#include "saga_menu.h"
 #include "malloc.h"
 #include "battle.h"
 #include "battle_anim.h"
@@ -606,6 +607,7 @@ static void CB2_UpdatePartyMenu(void)
 
 static void VBlankCB_PartyMenu(void)
 {
+    SagaMenu_MoveBackdrop();
     LoadOam();
     ProcessSpriteCopyRequests();
     TransferPlttBuffer();
@@ -894,6 +896,7 @@ static bool8 AllocPartyMenuBg(void)
     ShowBg(0);
     ShowBg(1);
     ShowBg(2);
+    SagaMenu_LoadBackdrop(SAGA_BACKDROP_MEADOW, 2, 26);
     return TRUE;
 }
 

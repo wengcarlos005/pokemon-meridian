@@ -1,3 +1,4 @@
+#include "config/saga.h"
 #include "config/general.h"
 #include "config/battle.h"
 #include "constants/battle.h"
@@ -28833,27 +28834,34 @@ gBattleAnimGeneral_MegaEvolution::
 	createvisualtask AnimTask_BlendParticle, 5, ANIM_TAG_ELECTRICITY, 0, 12, 12, RGB(29, 0, 29)
 	monbg ANIM_ATTACKER
 	setalpha 12, 8
+	fadetobg BG_SAGA_MEGA
+	waitbgfadein
+	createvisualtask AnimTask_StartSlidingBg, 5, 0x500, 0, 0, -1
+	call SagaTrainerCall
+	waitforvisualfinish
 	loopsewithpan SE_M_MEGA_KICK, SOUND_PAN_ATTACKER, 13, 3
-	blend_color_cycle selector=F_PAL_ATTACKER, delay=0, num_blends=6, initial_blend_y=0, target_blend_y=11, color=RGB(31, 31, 11)
+	blend_color_cycle selector=F_PAL_ATTACKER, delay=0, num_blends=6, initial_blend_y=0, target_blend_y=11, color=RGB(31, 20, 31)
 	call MegaEvolutionParticles
 	call MegaEvolutionParticles
 	call MegaEvolutionParticles
 	waitforvisualfinish
 	playsewithpan SE_M_SOLAR_BEAM, SOUND_PAN_ATTACKER
-	createsprite gMegaStoneSpriteTemplate, ANIM_ATTACKER, 41, 0, 0, 0, 0
-	delay 20
-	createvisualtask AnimTask_BlendParticle, 5, ANIM_TAG_MEGA_STONE, 4, 0, 16, RGB_WHITEALPHA
-	createvisualtask AnimTask_BlendBattleAnimPalExclude, 5, 5, 2, 0, 16, RGB_WHITEALPHA
+	createsprite gSagaCapsuleSpriteTemplate, ANIM_ATTACKER, 41
+	createvisualtask AnimTask_BlendBattleAnimPal, 5, F_PAL_ATTACKER, 1, 0, 16, RGB(31, 24, 31)
+	delay 38
+	createvisualtask AnimTask_HideSwapSprite, 2 @ out of sight, inside the stone
 	waitforvisualfinish
+	playsewithpan SE_M_EXPLOSION, SOUND_PAN_ATTACKER
+	createvisualtask AnimTask_BlendBattleAnimPal, 5, F_PAL_ATTACKER, 1, 16, 0, RGB(31, 24, 31)
+	call SagaSparks
+	call MegaEvolutionSpinEffect
 	createvisualtask SoundTask_PlayNormalCry, 0
-	createvisualtask AnimTask_HideSwapSprite, 2
-	createvisualtask AnimTask_BlendBattleAnimPalExclude, 5, 5, 2, 16, 0, RGB_WHITEALPHA
 	createvisualtask AnimTask_HorizontalShake, 5, ANIM_TARGET, 5, 14
-	createsprite gMegaSymbolSpriteTemplate ANIM_ATTACKER, 3, 0, 0, ANIM_ATTACKER
-	delay 2
+	createsprite gSagaEmblemMegaSpriteTemplate, ANIM_ATTACKER, 41
 	call MegaEvolutionSpinEffect
 	waitforvisualfinish
-	clearmonbg ANIM_ATK_PARTNER
+	call UnsetBackground
+	clearmonbg ANIM_ATTACKER
 	blendoff
 	end
 
@@ -28962,12 +28970,16 @@ gBattleAnimGeneral_ZMoveActivate::
 	fadetobg BG_ZMOVE_ACTIVATE
 	waitbgfadein
 	createvisualtask AnimTask_StartSlidingBg, 5, 0, 0, 0, -1
+	call SagaTrainerCall
+	waitforvisualfinish
 	playsewithpan SE_M_SOLAR_BEAM, SOUND_PAN_ATTACKER
 	blend_color_cycle selector=F_PAL_ATTACKER, delay=0, num_blends=6, initial_blend_y=0, target_blend_y=11, color=RGB(28, 21, 29)
 	call ZMoveBuffEffect
 	call ZMoveBuffEffect
 	call ZMoveBuffEffect
-	createsprite gZMoveSymbolSpriteTemplate, ANIM_ATTACKER, 41, 0, 0, 0, 0
+	waitforvisualfinish
+	playsewithpan SE_M_MORNING_SUN, SOUND_PAN_ATTACKER
+	createsprite gSagaEmblemZSpriteTemplate, ANIM_ATTACKER, 41
 	call ZMoveBuffEffect
 	call ZMoveBuffEffect
 	waitforvisualfinish
@@ -35036,11 +35048,54 @@ gBattleAnimMove_GMaxGoldRush::
 
 @@@ DYNAMAX AND MAX RAIDS
 gBattleAnimGeneral_DynamaxGrowth:: @ PORTED FROM CFRU
+	createvisualtask AnimTask_BlendParticle, 5, ANIM_TAG_ELECTRICITY, 0, 13, 13, RGB(31, 2, 12)
+	fadetobg BG_SAGA_DYNAMAX
+	waitbgfadein
+	createvisualtask AnimTask_StartSlidingBg, 5, 0x300, 0, 0, -1
+	call SagaTrainerCall
+	waitforvisualfinish
+	loopsewithpan SE_M_MEGA_KICK, SOUND_PAN_ATTACKER, 13, 3
+	call MegaEvolutionSpinEffect
+	createsprite gSagaEmblemDynamaxSpriteTemplate, ANIM_ATTACKER, 41
+	call MegaEvolutionSpinEffect
+	delay 40
 	createvisualtask SoundTask_PlayDynamaxCry, 0
+	createvisualtask AnimTask_HorizontalShake, 5, ANIM_TARGET, 6, 40
 	delay 8
 	createvisualtask AnimTask_DynamaxGrowth, 5, 1, 0
+	call MegaEvolutionSpinEffect
+	waitforvisualfinish
+	call UnsetBackground
+	end
+
+@ Runs on the battler that was hit
+gBattleAnimGeneral_SagaCritical::
+	playsewithpan SE_M_MEGA_KICK2, SOUND_PAN_ATTACKER
+	createvisualtask AnimTask_HorizontalShake, 5, ANIM_TARGET, 4, 10
+	call SagaSparks
 	waitforvisualfinish
 	end
+
+SagaSparks:
+	createsprite gSagaSparkSpriteTemplate, ANIM_ATTACKER, 2, -36, -40
+	createsprite gSagaSparkSpriteTemplate, ANIM_ATTACKER, 2, 36, -40
+	createsprite gSagaSparkSpriteTemplate, ANIM_ATTACKER, 2, -18, -56
+	createsprite gSagaSparkSpriteTemplate, ANIM_ATTACKER, 2, 18, -56
+	createsprite gSagaSparkSpriteTemplate, ANIM_ATTACKER, 2, 0, -30
+	return
+
+@ Off until the players approve it: include/config/saga.h
+SagaTrainerCall:
+.if SAGA_TRAINER_CALL
+	playsewithpan SE_M_JUMP_KICK, SOUND_PAN_ATTACKER
+	createsprite gSagaCutinSpriteTemplate, ANIM_ATTACKER, 2, 0
+	createsprite gSagaCutinSpriteTemplate, ANIM_ATTACKER, 2, 1
+	createsprite gSagaCutinSpriteTemplate, ANIM_ATTACKER, 2, 2
+	createsprite gSagaCutinSpriteTemplate, ANIM_ATTACKER, 2, 3
+	createsprite gSagaCutinSpriteTemplate, ANIM_ATTACKER, 2, 4
+	createvisualtask AnimTask_SagaTrainerCall, 5
+.endif
+	return
 
 gBattleAnimGeneral_ProtectedItself::
 	monbg ANIM_ATTACKER

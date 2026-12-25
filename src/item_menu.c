@@ -1,4 +1,5 @@
 #include "global.h"
+#include "saga_menu.h"
 #include "item_menu.h"
 #include "battle.h"
 #include "battle_controllers.h"
@@ -697,6 +698,7 @@ void CB2_BagMenuRun(void)
 
 void VBlankCB_BagMenuRun(void)
 {
+    SagaMenu_MoveBackdrop();
     LoadOam();
     ProcessSpriteCopyRequests();
     TransferPlttBuffer();
@@ -842,6 +844,7 @@ static void BagMenu_InitBGs(void)
     ShowBg(0);
     ShowBg(1);
     ShowBg(2);
+    SagaMenu_LoadBackdrop(SAGA_BACKDROP_DUSK, 2, 26);
     SetGpuReg(REG_OFFSET_BLDCNT, 0);
 }
 
