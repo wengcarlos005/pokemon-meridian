@@ -80,3 +80,5 @@ src/data/trainers_saga.h
 /build*.log
 /tools/saga/web/core/
 /tools/saga/.cache/
+/check.log
+/release.log

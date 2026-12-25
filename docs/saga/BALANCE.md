@@ -69,3 +69,16 @@ O dinheiro dos treinadores e a perda por derrota usam a escala 1–100, então o
 ## Pós-jogo
 
 A **Meridian Cup**, no navio, abre para o Campeão de Kanto: três batalhas sem descanso. Os rivais acompanham sua equipe e ficam 2% mais fortes a cada título, até 20%.
+
+## Ajustes de ritmo
+
+Ficam em `include/config/saga.h`, `include/config/overworld.h` e, para as duplas selvagens, `include/config/wild_encounter.h`.
+
+| Ajuste | Valor |
+|---|---|
+| Experiência recebida | +50% (`SAGA_EXP_PERCENT 150`) |
+| Shiny | cerca de 1 em 683 (`SAGA_SHINY_ROLLS 11`) |
+| Batalha em dupla | 1 em 2 treinadores fortes, 1 em 3 comuns |
+| Selvagens em dupla | 15% |
+
+`mix.py` trocou os selvagens e as equipes de Kanto e Hoenn; os líderes mantêm o seu Pokémon principal. `mix.py` e `reshape.py` rodam uma vez só: não os aplique de novo sobre os mapas atuais.

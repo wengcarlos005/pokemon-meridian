@@ -260,7 +260,7 @@ gText_ExpPoints: PONTOS EXP.
 gText_NextLv: PRÓX. NV.
 gText_RibbonsVar1: FITAS: {STR_VAR_1}
 gText_Events: EVENTOS
-gText_PkmnInfo: DADOS DO POKéMON
+gText_PkmnInfo: DADOS
 gText_PkmnSkills: ATRIBUTOS
 gText_BattleMoves: GOLPES
 gText_ContestMoves: GOLPES (CONCURSO)

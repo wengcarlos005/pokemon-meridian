@@ -78,6 +78,7 @@ Não distribua a ROM compilada nem a envie ao repositório (`.gitignore` já a e
 
 ## Menus e grandes poderes
 
+- `src/saga_map.c`: tela START > MAPA, uma página por região (L e R trocam). Desenhos e tabela de lugares: `tools/saga/art/regionmap.py`, que confere cada estrada com as conexões reais dos mapas. Ao criar um lugar ao ar livre numa região nova, coloque-o em `REGIONS` nesse arquivo e rode-o de novo; ele para com erro se faltar algum.
 - `src/saga_menu.c`: textura que desliza atrás dos menus (BG3) e trama das janelas. Arte: `tools/saga/art/menus.py`.
 - `src/saga_anim.c`: emblemas, cápsula, golpe crítico e entrada do treinador. Os roteiros ficam em `data/battle_anim_scripts.s` (`gBattleAnimGeneral_MegaEvolution`, `_DynamaxGrowth`, `_ZMoveActivate`, `_SagaCritical`). Arte: `tools/saga/art/emblems.py`.
 - `SAGA_TRAINER_CALL` (`include/config/saga.h`) liga a entrada do treinador.
@@ -86,3 +87,11 @@ Não distribua a ROM compilada nem a envie ao repositório (`.gitignore` já a e
 ## Texto em português
 
 A tradução fica em `tools/saga/pt/*.txt`, uma linha por texto, e `tools/saga/pt.py` a aplica com as quebras de linha certas. `pt.py status` mostra o que falta e `pt.py dump PADRÃO` lista os textos em inglês.
+
+| Arquivo em `tools/saga/pt/` | O que traduz |
+|---|---|
+| `*.txt` | textos com rótulo (`Rótulo: texto`), scripts, mapas, golpes, itens e habilidades |
+| `c.pairs` | textos soltos no código C: `@ arquivo` e depois `inglês => português` |
+| `dex.pairs` | categorias e descrições da Pokédex |
+
+Os pares são achados pelo texto em inglês. Para mudar uma tradução já aplicada, edite o par, desfaça o arquivo C com `git checkout` da versão em inglês e rode `pt.py` de novo. Nomes de itens, golpes, habilidades, lugares e naturezas ficam em inglês de propósito.

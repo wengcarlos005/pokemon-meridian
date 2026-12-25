@@ -1368,6 +1368,22 @@ static void InitMapBasedOnPlayerLocation(void)
     sRegionMap->cursorPosY = gRegionMapEntries[sRegionMap->mapSecId].y + y + MAPCURSOR_Y_MIN;
 }
 
+// Without a map on the screen. FALSE when the place is on no map.
+bool32 GetPlayerPositionOnRegionMap(u16 *x, u16 *y)
+{
+    struct RegionMap *previous = sRegionMap;
+
+    if (IsEventIslandMapSecId(gMapHeader.regionMapSectionId))
+        return FALSE;
+    sRegionMap = AllocZeroed(sizeof(*sRegionMap));
+    InitMapBasedOnPlayerLocation();
+    *x = sRegionMap->cursorPosX;
+    *y = sRegionMap->cursorPosY;
+    Free(sRegionMap);
+    sRegionMap = previous;
+    return TRUE;
+}
+
 static void RegionMap_InitializeStateBasedOnSSTidalLocation(void)
 {
     u16 y;
