@@ -79,7 +79,7 @@ def talk(key, tag, s):
 
 def interior(key, layout, exits, town, sec, music, people):
     d = header(key, layout, sec, music, 'INDOOR'); i = [k for k in done[town].doors].index(key.split('_', 1)[1])
-    d['warp_events'] = [warp(x, y, CONST(town), i, 3) for x, y in exits]; d['object_events'] = people; maps[key] = d
+    d['warp_events'] = [warp(x, y, CONST(town), i) for x, y in exits]; d['object_events'] = people; maps[key] = d
 
 def edge(m, s): return m.id[dict(N=np.s_[:7], S=np.s_[-7:], W=np.s_[:, :8], E=np.s_[:, -8:])[s]]
 
@@ -278,7 +278,7 @@ def halls(preview):
             win = f'\tsetflag {flag}\n\tmsgbox {s}_After, MSGBOX_DEFAULT\n\tcloseme\n'.replace('closeme\n', 'closemessage\n')+(f'\twarp {CONST("SilverPath_"+LEAGUE[q+1])}, {rooms["SilverPath_"+LEAGUE[q+1]].door[0]}, {rooms["SilverPath_"+LEAGUE[q+1]].door[1]-1}\n\twaitstate\n\trelease\n\tend\n\n' if q < 4 else '\tgoto Johto_EventScript_HallOfFame\n\n')
             gate = '\tcallnative Saga_CountJohtoBadges\n\tgoto_if_lt VAR_RESULT, 8, Johto_EventScript_NeedBadges\n' if q == 0 else ''
             scripts[key] += f'{s}::\n\tlock\n\tfaceplayer\n{gate}\tmsgbox {s}_Intro, MSGBOX_DEFAULT\n\tcleartrainerflag {c}\n\ttrainerbattle_no_intro {c}, {s}_Lose\n{win}'+text(s+'_Intro', t['intro'])+text(s+'_Lose', t['lose'])+text(s+'_After', t['after'])
-            d = header(key, LAYOUT(key), SEC(k), 'MUS_RG_VICTORY_ROAD', 'INDOOR'); d['object_events'] = [obj(t['gfx'], lx, ly, s)]; d['warp_events'] = [warp(x, y, CONST(k), list(done[k].doors).index('Will'), 3) for x, y in m.exits]; maps[key] = d
+            d = header(key, LAYOUT(key), SEC(k), 'MUS_RG_VICTORY_ROAD', 'INDOOR'); d['object_events'] = [obj(t['gfx'], lx, ly, s)]; d['warp_events'] = [warp(x, y, CONST(k), list(done[k].doors).index('Will')) for x, y in m.exits]; maps[key] = d
         if preview: m.preview(f'{preview}/h_{key}.png', 1)
 
 def leader(key, k, badge, prize, t):

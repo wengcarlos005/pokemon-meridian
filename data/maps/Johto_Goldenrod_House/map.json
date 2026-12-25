@@ -35,7 +35,7 @@
     {
       "x": 4,
       "y": 7,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_JOHTO_GOLDENROD",
       "dest_warp_id": "4"
     }

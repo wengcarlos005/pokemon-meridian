@@ -63,7 +63,7 @@
     {
       "x": 6,
       "y": 18,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_ALOLA_TAPU",
       "dest_warp_id": "0"
     }

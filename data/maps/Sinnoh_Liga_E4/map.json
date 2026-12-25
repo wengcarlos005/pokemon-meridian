@@ -35,21 +35,21 @@
     {
       "x": 5,
       "y": 19,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_SINNOH_LIGA",
       "dest_warp_id": "0"
     },
     {
       "x": 4,
       "y": 19,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_SINNOH_LIGA",
       "dest_warp_id": "0"
     },
     {
       "x": 6,
       "y": 19,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_SINNOH_LIGA",
       "dest_warp_id": "0"
     }

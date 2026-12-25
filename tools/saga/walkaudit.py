@@ -103,6 +103,7 @@ class Walk:
             x, y = int(w['x']), int(w['y']); to = w['dest_map']
             if not p.inside(x, y): say('warp', i, (x, y), 'outside'); continue
             m = p.beh[y, x]; works = m in STEP or m in ARROW or to in ('MAP_DYNAMIC',)
+            if works and int(w['elevation']) not in (0, int(p.el[y, x])): say('warp', i, (x, y), 'never opens: elevation', w['elevation'], 'on ground of elevation', int(p.el[y, x]))
             alike = [i for i, v in enumerate(p.warps) if v['dest_map'] == to and abs(int(v['x'])-x)+abs(int(v['y'])-y) in (1, 2) and p.inside(int(v['x']), int(v['y'])) and (p.beh[int(v['y']), int(v['x'])] in STEP or p.beh[int(v['y']), int(v['x'])] in ARROW)]
             if not works and not alike: say('warp', i, (x, y), 'no door here: tile', p.id[y, x], 'behaviour', m, 'to', to)
             if to in self.by:

@@ -63,21 +63,21 @@
     {
       "x": 5,
       "y": 22,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_UNOVA_MISTRALTON",
       "dest_warp_id": "1"
     },
     {
       "x": 4,
       "y": 22,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_UNOVA_MISTRALTON",
       "dest_warp_id": "1"
     },
     {
       "x": 6,
       "y": 22,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_UNOVA_MISTRALTON",
       "dest_warp_id": "1"
     }

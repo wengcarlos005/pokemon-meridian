@@ -63,14 +63,14 @@
     {
       "x": 4,
       "y": 20,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_ALOLA_MALIE",
       "dest_warp_id": "0"
     },
     {
       "x": 5,
       "y": 20,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_ALOLA_MALIE",
       "dest_warp_id": "0"
     }

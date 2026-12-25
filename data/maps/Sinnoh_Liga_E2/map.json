@@ -35,7 +35,7 @@
     {
       "x": 11,
       "y": 18,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_SINNOH_LIGA",
       "dest_warp_id": "0"
     }

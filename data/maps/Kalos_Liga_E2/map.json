@@ -35,21 +35,21 @@
     {
       "x": 8,
       "y": 18,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_KALOS_LIGA",
       "dest_warp_id": "0"
     },
     {
       "x": 7,
       "y": 18,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_KALOS_LIGA",
       "dest_warp_id": "0"
     },
     {
       "x": 9,
       "y": 18,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_KALOS_LIGA",
       "dest_warp_id": "0"
     }

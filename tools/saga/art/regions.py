@@ -328,7 +328,7 @@ class Region:
 
     # ---------------------------------------------------------------- interiors
     def interior(self, key, place, layout, exits, music, people):
-        d = self.header(key, layout, place, music, 'INDOOR'); i = list(self.m[place].doors).index(key.split('_', 1)[1]) if key.split('_', 1)[1] in self.m[place].doors else 0; d['warp_events'] = [warp(x, y, self.CONST(place), i, 3) for x, y in exits]; d['object_events'] = people; self.maps[key] = d
+        d = self.header(key, layout, place, music, 'INDOOR'); i = list(self.m[place].doors).index(key.split('_', 1)[1]) if key.split('_', 1)[1] in self.m[place].doors else 0; d['warp_events'] = [warp(x, y, self.CONST(place), i) for x, y in exits]; d['object_events'] = people; self.maps[key] = d
     def interiors(self):
         leaders = {l['town']: (i+1, l) for i, l in enumerate(self.D['leaders'])}; house = int(self.rng.integers(0, 16)); L = self.D['start']
         for k, m in self.m.items():
@@ -397,7 +397,7 @@ class Region:
             nxt = halls[i+1].door if not last else None; go = f'\tclosemessage\n\twarp {self.CONST(f"{k}_E{i+2}")}, {nxt[0]}, {nxt[1]-1}\n\twaitstate\n\trelease\n\tend\n\n' if not last else f'\tgoto {self.name}_EventScript_HallOfFame\n\n'
             gate = f'\tcallnative Saga_CountBadgesHere\n\tgoto_if_lt VAR_RESULT, {self.gyms}, Regions_EventScript_NeedBadges\n' if i == 0 else ''
             self.scripts[key] += f'{s}::\n\tlock\n\tfaceplayer\n{gate}\tmsgbox {s}_Intro, MSGBOX_DEFAULT\n\tcleartrainerflag {c}\n\ttrainerbattle_no_intro {c}, {s}_Lose\n\tsetflag {fl}\n\tmsgbox {s}_After, MSGBOX_DEFAULT\n{go}'+T(s+'_Intro', e['intro'])+T(s+'_Lose', e['lose'])+T(s+'_After', e['after'])
-            d = self.header(key, self.LAYOUT(key), k, 'MUS_RG_VICTORY_ROAD' if self.bank % 2 else 'MUS_VICTORY_ROAD', 'INDOOR'); d['object_events'] = [obj(e['gfx'], *h.spots['L'], s)]; d['warp_events'] = [warp(x, y, self.CONST(k), list(self.m[k].doors).index('E1'), 3) for x, y in h.exits]; self.maps[key] = d
+            d = self.header(key, self.LAYOUT(key), k, 'MUS_RG_VICTORY_ROAD' if self.bank % 2 else 'MUS_VICTORY_ROAD', 'INDOOR'); d['object_events'] = [obj(e['gfx'], *h.spots['L'], s)]; d['warp_events'] = [warp(x, y, self.CONST(k), list(self.m[k].doors).index('E1')) for x, y in h.exits]; self.maps[key] = d
 
     def common_script(self):
         D, N, C = self.D, self.name, self.const; P = D['prof']; st = [sp(s) for s in D['starters']]; got = self.flag('GOT_STARTER'); lv = self.real(.09); door = self.m[D['start']].doors['Lab']; opts = ', '.join(f'{N}_Text_{s.title()}' for s in st)

@@ -35,14 +35,14 @@
     {
       "x": 5,
       "y": 8,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_SINNOH_JUBILIFE",
       "dest_warp_id": "0"
     },
     {
       "x": 6,
       "y": 8,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_SINNOH_JUBILIFE",
       "dest_warp_id": "0"
     }

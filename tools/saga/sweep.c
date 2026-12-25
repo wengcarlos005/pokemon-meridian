@@ -1,5 +1,6 @@
 // Runs every script of every map in the headless emulator and reports the ones that stop the game.
 //   sweep ROM SYMFILE JOBS [all] [MAPGROUP.MAPNUM] > report
+//   sweep ROM SYMFILE JOBS cross LIST > report   walks over every border and through every door listed by crossings.py, and back
 // For each object, sign and trigger: warps next to it, runs its script twice (answering A, then B) and
 // watches for the engine's crash screen, a CPU lost outside the game, a reboot, or a script that never ends.
 // SWEEP_MAX=9000 gives the long scenes more frames. "all" starts from a save with every badge, so that the later branches run too.
@@ -119,9 +120,50 @@ static void script(int g, int m, const char *kind, int id, int x, int y, uint32_
     if (stuck == 2) report(g, m, kind, id, s, "A+B", -1);
 }
 
+// Holds a direction until the player is on another map. 0 there, 1 still here, -2 a battle began
+static int leave(int key) {
+    uint32_t p = R32(sb1); int g = R8(p + 4), m = R8(p + 5);
+    for (int i = 0; i < 260; i++) {
+        int c = frame(key); if (c) return 10 + c;
+        if (!overworld() && R8(gMain_ + 0x439) & 2) return -2;
+        p = R32(sb1); if (R8(p + 4) != g || R8(p + 5) != m) return 0;
+    }
+    return 1;
+}
+static void at(char *o) { uint32_t p = R32(sb1); sprintf(o, "%d.%d (%d,%d)", R8(p + 4), R8(p + 5), (int16_t) R16(p), (int16_t) R16(p + 2)); }
+static int there(int g, int m, int x, int y, int far) { uint32_t p = R32(sb1); return R8(p + 4) == g && R8(p + 5) == m && abs((int16_t) R16(p) - x) <= far && abs((int16_t) R16(p + 2) - y) <= far; }
+// LIST: g m x y key  g2 m2 x2 y2  far name...   far: how many cells off the arrival may be (a border: the steps while the key is held)
+static void cross(const char *list, int job, int jobs) {
+    static const int back[] = {[16] = 32, [32] = 16, [64] = 128, [128] = 64}; char line[400], name[300], a[60]; FILE *f = fopen(list, "r"); int n = 0, good = 0, skipped = 0;
+    while (fgets(line, sizeof line, f)) {
+        int g, m, x, y, k, g2, m2, x2, y2, far; if (sscanf(line, "%d %d %d %d %d %d %d %d %d %d %299[^\n]", &g, &m, &x, &y, &k, &g2, &m2, &x2, &y2, &far, name) != 11 || n++ % jobs != job) continue;
+        const char *bad = "?"; int r = 0;
+        for (int go = 0; go < 4; go++) { // a wild battle on the way: once more
+            bad = 0; r = warp(g, m, x, y); if (r == -2) { bad = "battle"; continue; }
+            if (r) { bad = "does not start"; break; }
+            if (!there(g, m, x, y, 0)) { bad = "moved at the start"; break; }
+            for (int i = 0; i < go * 7; i++) frame(0);
+            r = leave(k); if (r == -2) { bad = "battle"; continue; }
+            if (r) { bad = r == 1 ? "cannot leave" : "crash"; break; }
+            r = settle(1500, 1); if (r == -2) { bad = "battle"; continue; }
+            if (r) { bad = "stuck on arrival"; break; }
+            if (!there(g2, m2, x2, y2, far)) { bad = "wrong place"; break; }
+            r = leave(back[k]); if (r == 1) r = leave(k); // a cave's mouth or a ladder is entered from below on both sides
+            if (r == -2) { bad = "battle"; continue; }
+            if (r) { bad = r == 1 ? "cannot come back" : "crash"; break; }
+            r = settle(1500, 1); if (r == -2) { bad = "battle"; continue; }
+            if (r) { bad = "stuck after coming back"; break; }
+            if (!there(g, m, x, y, far)) bad = "comes back to the wrong place";
+            break;
+        }
+        if (!bad) good++; else { at(a); if (!strcmp(bad, "battle")) skipped++; printf("%s | %s | at %s, wanted %d.%d (%d,%d)\n", name, bad, a, g2, m2, x2, y2); fflush(stdout); }
+    }
+    printf("job %d: %d crossings good, %d battles\n", job, good, skipped); fflush(stdout);
+}
+
 int main(int argc, char **argv) {
     setvbuf(stdout, NULL, _IOLBF, 0);
-    int jobs = atoi(argv[3]), all = argc > 4 && !strcmp(argv[4], "all"), og = -1, om = -1; if (argc > 4 + all) sscanf(argv[4 + all], "%d.%d", &og, &om);
+    int jobs = atoi(argv[3]), all = argc > 4 && !strcmp(argv[4], "all"), og = -1, om = -1; if (argc == 5 + all) sscanf(argv[4 + all], "%d.%d", &og, &om);
     mLogSetDefaultLogger(&logger); core = mCoreFind(argv[1]); core->init(core); mCoreInitConfig(core, NULL); core->setVideoBuffer(core, (color_t *) fb, 240);
     if (!mCoreLoadFile(core, argv[1])) return 1;
     loadsyms(argv[2]); core->loadSave(core, VFileMemChunk(NULL, 0)); core->reset(core);
@@ -134,11 +176,12 @@ int main(int argc, char **argv) {
     for (int i = 0; i < 6; i++) frame(4);
     for (int i = 0; i < 520; i++) frame(0);
     printf("start: %d\n", settle(1200, 1)); start(sym("Saga_Test_StrongTeam")); printf("team: %d\n", settle(1500, 1));
-    if (all) { start(sym("Saga_Test_JohtoBadges")); printf("badges: %d\n", settle(600, 1)); }
+    if (all || (argc > 5 && !strcmp(argv[4], "cross"))) { start(sym("Saga_Test_JohtoBadges")); printf("badges: %d\n", settle(600, 1)); }
     fflush(stdout); base = VFileMemChunk(NULL, 0); mCoreSaveStateNamed(core, base, SAVESTATE_ALL);
     core->busWrite8(core, stopOnAssert, 1); static uint8_t st[1 << 20]; size_t z = base->size(base); base->seek(base, 0, SEEK_SET); base->read(base, st, z);
     int job = 0; for (int j = 1; j < jobs; j++) if (!fork()) { job = j; break; }
     base = VFileMemChunk(st, z);
+    if (argc > 5 && !strcmp(argv[4], "cross")) { cross(argv[5], job, jobs); if (!job) while (wait(NULL) > 0) {} return 0; }
     uint32_t groups = sym("gMapGroups"), done[9000]; int nd = 0, n = 0, maps = 0;
     for (int g = 0; g < NGROUPS; g++) { uint32_t grp = R32(groups + g * 4);
         for (int m = 0; m < 256; m++) {

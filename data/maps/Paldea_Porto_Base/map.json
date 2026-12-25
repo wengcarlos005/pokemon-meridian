@@ -63,14 +63,14 @@
     {
       "x": 6,
       "y": 19,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_PALDEA_PORTO",
       "dest_warp_id": "2"
     },
     {
       "x": 7,
       "y": 19,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_PALDEA_PORTO",
       "dest_warp_id": "2"
     }

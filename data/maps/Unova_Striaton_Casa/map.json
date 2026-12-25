@@ -35,14 +35,14 @@
     {
       "x": 3,
       "y": 8,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_UNOVA_STRIATON",
       "dest_warp_id": "3"
     },
     {
       "x": 4,
       "y": 8,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_UNOVA_STRIATON",
       "dest_warp_id": "3"
     }

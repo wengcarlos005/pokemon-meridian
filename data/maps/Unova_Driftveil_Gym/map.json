@@ -63,21 +63,21 @@
     {
       "x": 7,
       "y": 17,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_UNOVA_DRIFTVEIL",
       "dest_warp_id": "1"
     },
     {
       "x": 6,
       "y": 17,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_UNOVA_DRIFTVEIL",
       "dest_warp_id": "1"
     },
     {
       "x": 8,
       "y": 17,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_UNOVA_DRIFTVEIL",
       "dest_warp_id": "1"
     }

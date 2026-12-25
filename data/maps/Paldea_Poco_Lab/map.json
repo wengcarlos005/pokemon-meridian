@@ -35,21 +35,21 @@
     {
       "x": 6,
       "y": 12,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_PALDEA_POCO",
       "dest_warp_id": "0"
     },
     {
       "x": 7,
       "y": 12,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_PALDEA_POCO",
       "dest_warp_id": "0"
     },
     {
       "x": 5,
       "y": 12,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_PALDEA_POCO",
       "dest_warp_id": "0"
     }

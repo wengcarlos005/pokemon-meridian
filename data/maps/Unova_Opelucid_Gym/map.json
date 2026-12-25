@@ -63,7 +63,7 @@
     {
       "x": 6,
       "y": 21,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_UNOVA_OPELUCID",
       "dest_warp_id": "0"
     }

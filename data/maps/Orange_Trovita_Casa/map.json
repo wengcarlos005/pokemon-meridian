@@ -35,14 +35,14 @@
     {
       "x": 3,
       "y": 5,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_ORANGE_TROVITA",
       "dest_warp_id": "4"
     },
     {
       "x": 4,
       "y": 5,
-      "elevation": 3,
+      "elevation": 0,
       "dest_map": "MAP_ORANGE_TROVITA",
       "dest_warp_id": "4"
     }
