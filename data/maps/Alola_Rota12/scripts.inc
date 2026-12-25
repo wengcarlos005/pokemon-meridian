@@ -73,8 +73,17 @@ Alola_Rota12_EventScript_LegendTapu_Bulu::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Alola_Rota12_EventScript_LegendTapu_Bulu_Fainted
 	setflag FLAG_ALOLA_HIDE_TAPU_BULU
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+Alola_Rota12_EventScript_LegendTapu_Bulu_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag FLAG_ALOLA_HIDE_TAPU_BULU
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 
@@ -96,4 +105,46 @@ Alola_Rota12_EventScript_Item1::
 Alola_Rota12_EventScript_Item2::
 	finditem ITEM_STAR_PIECE
 	end
+
+Alola_Rota12_EventScript_TaleSombra::
+	lock
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Alola_Rota12_EventScript_TaleSombra_Asleep
+	goto_if_unset FLAG_ALOLA_RIFT_MARSHADOW, Alola_Rota12_EventScript_TaleSombra_0
+	msgbox Alola_Rota12_EventScript_TaleSombra_Empty, MSGBOX_DEFAULT
+	release
+	end
+
+Alola_Rota12_EventScript_TaleSombra_Asleep::
+	msgbox Alola_Rota12_EventScript_TaleSombra_Hint, MSGBOX_DEFAULT
+	release
+	end
+
+Alola_Rota12_EventScript_TaleSombra_0::
+	bufferspeciesname STR_VAR_1, SPECIES_MARSHADOW
+	msgbox Alola_Rota12_EventScript_TaleSombra_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_MARSHADOW, 63
+	playmoncry SPECIES_MARSHADOW, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_ALOLA_RIFT_MARSHADOW
+	setflag FLAG_ALOLA_TALE_SOMBRA
+	release
+	end
+
+Alola_Rota12_EventScript_TaleSombra_Text::
+	.string "A sua sombra ficou para trás e imitou um\n"
+	.string "soco. É o {STR_VAR_1}! Quer enfrentar?$"
+
+Alola_Rota12_EventScript_TaleSombra_Hint::
+	.string "Nesta pedra as sombras parecem treinar\n"
+	.string "luta quando ninguém olha.$"
+
+Alola_Rota12_EventScript_TaleSombra_Empty::
+	.string "Agora a sombra é só a sua.$"
 

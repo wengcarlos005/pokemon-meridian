@@ -1,5 +1,10 @@
 Galar_Rota1_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Galar_Rota1_OnTransition
 	.byte 0
+
+Galar_Rota1_OnTransition::
+	call Galar_Rota1_ShowFlorestaSono
+	end
 
 Galar_Rota1_EventScript_Sign1::
 	msgbox Galar_Rota1_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -62,4 +67,46 @@ Galar_Rota1_EventScript_Item1::
 Galar_Rota1_EventScript_Item2::
 	finditem ITEM_LEMONADE
 	end
+
+Galar_Rota1_ShowFlorestaSono::
+	goto_if_set FLAG_GALAR_TALE_FLORESTASONO, Galar_Rota1_HideFlorestaSono
+	clearflag FLAG_TEMP_14
+	return
+
+Galar_Rota1_HideFlorestaSono::
+	setflag FLAG_TEMP_14
+	return
+
+Galar_Rota1_EventScript_TaleFlorestaSono::
+	lock
+	faceplayer
+	msgbox Galar_Rota1_EventScript_TaleFlorestaSono_Text, MSGBOX_DEFAULT
+	giveitem ITEM_GREAT_BALL, 10
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	playmoncry SPECIES_ZACIAN_HERO, CRY_MODE_ENCOUNTER
+	msgbox Galar_Rota1_EventScript_TaleFlorestaSono_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_GALAR_TALE_FLORESTASONO
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Galar_Rota1_EventScript_TaleFlorestaSono_Text::
+	.string "HOP: Um WOOLOO entrou na FLORESTA DO\n"
+	.string "SONO! Ninguém pode entrar lá!\p"
+	.string "Vem comigo, rápido! ...Que neblina. Não\n"
+	.string "vejo a minha mão.\p"
+	.string "Um lobo enorme sai da névoa. Os golpes\n"
+	.string "de vocês o atravessam, como se ele\l"
+	.string "fosse de ar. Ele uiva!$"
+
+Galar_Rota1_EventScript_TaleFlorestaSono_After::
+	.string "HOP: Eu desmaiei? Você também?\p"
+	.string "O meu irmão, o LEON, achou a gente. Ele\n"
+	.string "nem brigou! Ele disse que a gente foi\l"
+	.string "corajoso.\p"
+	.string "Toma, ele mandou para nós dois. Vamos\n"
+	.string "ser rivais!$"
 

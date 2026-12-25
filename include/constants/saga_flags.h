@@ -75,6 +75,25 @@
 #define FLAG_SAGA_DOUBLE_MODE               (SAGA_STORY_FLAGS_START + 0x58) // every trainer who can fights two against two
 #define FLAG_SAGA_GOT_ORBS                  (SAGA_STORY_FLAGS_START + 0x59) // Mt. Pyre gave the Red and Blue Orbs
 #define FLAG_SAGA_DEN_BATTLE                (SAGA_STORY_FLAGS_START + 0x5A) // set only during the battle: the wild Pokemon Dynamaxes
+// Quests begin (tools/saga/quests.py): saves use these numbers
+#define FLAG_SAGA_QUEST_LAMPADA                     (SAGA_STORY_FLAGS_START + 0x5B)
+#define FLAG_SAGA_QUEST_FADA                        (SAGA_STORY_FLAGS_START + 0x5C)
+#define FLAG_SAGA_QUEST_CARTA1                      (SAGA_STORY_FLAGS_START + 0x5D)
+#define FLAG_SAGA_QUEST_CARTA2                      (SAGA_STORY_FLAGS_START + 0x5E)
+#define FLAG_SAGA_QUEST_SEDE                        (SAGA_STORY_FLAGS_START + 0x5F)
+#define FLAG_SAGA_QUEST_MANTO                       (SAGA_STORY_FLAGS_START + 0x60)
+#define FLAG_SAGA_QUEST_DISFARCE                    (SAGA_STORY_FLAGS_START + 0x61)
+#define FLAG_SAGA_QUEST_POLIGONO                    (SAGA_STORY_FLAGS_START + 0x62)
+#define FLAG_SAGA_QUEST_ARMADURA                    (SAGA_STORY_FLAGS_START + 0x63)
+#define FLAG_SAGA_QUEST_BROTO                       (SAGA_STORY_FLAGS_START + 0x64)
+#define FLAG_SAGA_QUEST_EVOLUCAO                    (SAGA_STORY_FLAGS_START + 0x65)
+#define FLAG_SAGA_QUEST_LEITE                       (SAGA_STORY_FLAGS_START + 0x66)
+#define FLAG_SAGA_QUEST_CIGARRA                     (SAGA_STORY_FLAGS_START + 0x67)
+#define FLAG_SAGA_QUEST_CHA                         (SAGA_STORY_FLAGS_START + 0x68)
+#define FLAG_SAGA_QUEST_BARCO1                      (SAGA_STORY_FLAGS_START + 0x69)
+#define FLAG_SAGA_QUEST_BARCO2                      (SAGA_STORY_FLAGS_START + 0x6A)
+#define FLAG_SAGA_QUEST_DESEJO                      (SAGA_STORY_FLAGS_START + 0x6B)
+// Quests end
 // Regions after Johto: a bank of 256 flags each, kept in SaveBlock3 (regionFlags). See tools/saga/art/regions.py
 #define SAGA_REGION_FLAGS_START             0x2000
 #define SAGA_REGION_BANK_FLAGS              0x100

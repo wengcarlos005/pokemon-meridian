@@ -1,5 +1,10 @@
 Paldea_Oeste3_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Paldea_Oeste3_OnTransition
 	.byte 0
+
+Paldea_Oeste3_OnTransition::
+	call Paldea_Oeste3_ShowTitan5
+	end
 
 Paldea_Oeste3_EventScript_Sign1::
 	msgbox Paldea_Oeste3_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -74,8 +79,17 @@ Paldea_Oeste3_EventScript_LegendChi_Yu::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Paldea_Oeste3_EventScript_LegendChi_Yu_Fainted
 	setflag FLAG_PALDEA_HIDE_CHI_YU
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+Paldea_Oeste3_EventScript_LegendChi_Yu_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag FLAG_PALDEA_HIDE_CHI_YU
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 
@@ -97,4 +111,47 @@ Paldea_Oeste3_EventScript_Item1::
 Paldea_Oeste3_EventScript_Item2::
 	finditem ITEM_LIFE_ORB
 	end
+
+Paldea_Oeste3_ShowTitan5::
+	goto_if_set FLAG_PALDEA_TALE_TITAN5, Paldea_Oeste3_HideTitan5
+	goto_if_unset FLAG_PALDEA_TALE_TITAN4, Paldea_Oeste3_HideTitan5
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 5, Paldea_Oeste3_HideTitan5
+	clearflag FLAG_TEMP_14
+	return
+
+Paldea_Oeste3_HideTitan5::
+	setflag FLAG_TEMP_14
+	return
+
+Paldea_Oeste3_EventScript_TaleTitan5::
+	lock
+	faceplayer
+	msgbox Paldea_Oeste3_EventScript_TaleTitan5_Text, MSGBOX_DEFAULT
+	giveitem ITEM_MAX_REVIVE, 2
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox Paldea_Oeste3_EventScript_TaleTitan5_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_PALDEA_TALE_TITAN5
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Paldea_Oeste3_EventScript_TaleTitan5_Text::
+	.string "ARVEN: Isso não é um DONPHAN! Está no\n"
+	.string "LIVRO ESCARLATE da minha mãe: um\l"
+	.string "POKéMON de um tempo que já passou!\p"
+	.string "O TITÃ DA TERRA QUE TREME! É o último.\n"
+	.string "Vamos juntos, nós todos!$"
+
+Paldea_Oeste3_EventScript_TaleTitan5_After::
+	.string "ARVEN: Ele correu! Ele CORREU e pulou em\n"
+	.string "mim!\p"
+	.string "...O telefone tocou. É a professora. Ela\n"
+	.string "quer que a gente leve o LIVRO até a\l"
+	.string "ÁREA ZERO, no fundo da CRATERA.\p"
+	.string "Depois que você tiver as oito\n"
+	.string "INSÍGNIAS, me encontre lá.$"
 

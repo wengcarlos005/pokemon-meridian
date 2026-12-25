@@ -1,7 +1,7 @@
 {
   "id": "MAP_ALOLA_IKI_CASA",
   "name": "Alola_Iki_Casa",
-  "layout": "LAYOUT_HOUSE4",
+  "layout": "LAYOUT_HOUSE1",
   "music": "MUS_LITTLEROOT",
   "region": "REGION_ALOLA",
   "region_map_section": "MAPSEC_SAGA_ALOLA",

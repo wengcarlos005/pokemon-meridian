@@ -1,5 +1,10 @@
 Hisui_Coronet1_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Hisui_Coronet1_OnTransition
 	.byte 0
+
+Hisui_Coronet1_OnTransition::
+	call Hisui_Coronet1_ShowElectrode
+	end
 
 Hisui_Coronet1_EventScript_Sign1::
 	msgbox Hisui_Coronet1_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -83,41 +88,6 @@ Hisui_Coronet1_EventScript_T3_Lose::
 Hisui_Coronet1_EventScript_T3_After::
 	.string "Escute. Nem uma folha.$"
 
-Hisui_Coronet1_EventScript_LegendDialga::
-	lock
-	faceplayer
-	goto_if_unset FLAG_SYS_GAME_CLEAR, Hisui_Coronet1_EventScript_LegendDialga_Asleep
-	setwildbattle SPECIES_DIALGA, 61
-	waitse
-	playmoncry SPECIES_DIALGA, CRY_MODE_ENCOUNTER
-	message Text_Gyaoo
-	waitmessage
-	waitmoncry
-	delay 10
-	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
-	waitbuttonpress
-	setflag FLAG_SYS_CTRL_OBJ_DELETE
-	special BattleSetup_StartLegendaryBattle
-	clearflag FLAG_SYS_CTRL_OBJ_DELETE
-	specialvar VAR_RESULT, GetBattleOutcome
-	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
-	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
-	setflag FLAG_HISUI_HIDE_DIALGA
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
-	release
-	end
-
-Hisui_Coronet1_EventScript_LegendDialga_Asleep::
-	msgbox Hisui_Coronet1_EventScript_LegendDialga_Text, MSGBOX_DEFAULT
-	release
-	end
-
-Hisui_Coronet1_EventScript_LegendDialga_Text::
-	.string "O seu relógio anda para trás. Um passo\n"
-	.string "pesado, metálico, e ele para.\p"
-	.string "Talvez ele desperte para quem for\n"
-	.string "CAMPEÃO daqui.$"
-
 Hisui_Coronet1_EventScript_Item1::
 	finditem ITEM_HARD_STONE
 	end
@@ -125,4 +95,43 @@ Hisui_Coronet1_EventScript_Item1::
 Hisui_Coronet1_EventScript_Item2::
 	finditem ITEM_LINKING_CORD
 	end
+
+Hisui_Coronet1_ShowElectrode::
+	goto_if_set FLAG_HISUI_TALE_ELECTRODE, Hisui_Coronet1_HideElectrode
+	goto_if_unset FLAG_HISUI_TALE_ARCANINE, Hisui_Coronet1_HideElectrode
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 5, Hisui_Coronet1_HideElectrode
+	clearflag FLAG_TEMP_14
+	return
+
+Hisui_Coronet1_HideElectrode::
+	setflag FLAG_TEMP_14
+	return
+
+Hisui_Coronet1_EventScript_TaleElectrode::
+	lock
+	faceplayer
+	msgbox Hisui_Coronet1_EventScript_TaleElectrode_Text, MSGBOX_DEFAULT
+	giveitem ITEM_THUNDER_STONE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox Hisui_Coronet1_EventScript_TaleElectrode_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_HISUI_TALE_ELECTRODE
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Hisui_Coronet1_EventScript_TaleElectrode_Text::
+	.string "MELLI: Eu disse que o meu ELECTRODE\n"
+	.string "estava ÓTIMO! Ele só está... explodindo.\l"
+	.string "Um pouco. O tempo todo.\p"
+	.string "Não me olhe assim! Vá lá e resolva, já\n"
+	.string "que é tão especial!$"
+
+Hisui_Coronet1_EventScript_TaleElectrode_After::
+	.string "BUM. E depois, silêncio.\p"
+	.string "MELLI: Eu tinha tudo sob controle. ...Não\n"
+	.string "conte para o ADAMAN que eu agradeci.$"
 

@@ -1,5 +1,10 @@
 Paldea_Oeste1_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Paldea_Oeste1_OnTransition
 	.byte 0
+
+Paldea_Oeste1_OnTransition::
+	call Paldea_Oeste1_ShowTitan3
+	end
 
 Paldea_Oeste1_EventScript_Sign1::
 	msgbox Paldea_Oeste1_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -71,8 +76,17 @@ Paldea_Oeste1_EventScript_LegendTing_Lu::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Paldea_Oeste1_EventScript_LegendTing_Lu_Fainted
 	setflag FLAG_PALDEA_HIDE_TING_LU
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+Paldea_Oeste1_EventScript_LegendTing_Lu_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag FLAG_PALDEA_HIDE_TING_LU
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 
@@ -94,4 +108,42 @@ Paldea_Oeste1_EventScript_Item1::
 Paldea_Oeste1_EventScript_Item2::
 	finditem ITEM_HEAT_ROCK
 	end
+
+Paldea_Oeste1_ShowTitan3::
+	goto_if_set FLAG_PALDEA_TALE_TITAN3, Paldea_Oeste1_HideTitan3
+	goto_if_unset FLAG_PALDEA_TALE_TITAN2, Paldea_Oeste1_HideTitan3
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 3, Paldea_Oeste1_HideTitan3
+	clearflag FLAG_TEMP_14
+	return
+
+Paldea_Oeste1_HideTitan3::
+	setflag FLAG_TEMP_14
+	return
+
+Paldea_Oeste1_EventScript_TaleTitan3::
+	lock
+	faceplayer
+	msgbox Paldea_Oeste1_EventScript_TaleTitan3_Text, MSGBOX_DEFAULT
+	giveitem ITEM_RARE_CANDY, 2
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox Paldea_Oeste1_EventScript_TaleTitan3_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_PALDEA_TALE_TITAN3
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Paldea_Oeste1_EventScript_TaleTitan3_Text::
+	.string "ARVEN: Pedras caindo do céu? Não é o\n"
+	.string "céu. É o TITÃ DOS ARES!\p"
+	.string "Ele joga pedras em quem sobe. Vai na\n"
+	.string "frente que eu levo o pão!$"
+
+Paldea_Oeste1_EventScript_TaleTitan3_After::
+	.string "ARVEN: Ele latiu! Rouco, mas latiu!\p"
+	.string "Faltam duas ervas. Eu nunca contei isso\n"
+	.string "para ninguém, sabia? Só para você.$"
 

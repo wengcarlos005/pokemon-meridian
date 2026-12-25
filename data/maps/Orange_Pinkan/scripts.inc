@@ -1,5 +1,10 @@
 Orange_Pinkan_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Orange_Pinkan_OnTransition
 	.byte 0
+
+Orange_Pinkan_OnTransition::
+	call Orange_Pinkan_ShowColecionador
+	end
 
 Orange_Pinkan_EventScript_Sign1::
 	msgbox Orange_Pinkan_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -101,8 +106,17 @@ Orange_Pinkan_EventScript_LegendMoltres::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Orange_Pinkan_EventScript_LegendMoltres_Fainted
 	setflag FLAG_ORANGE_HIDE_MOLTRES
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+Orange_Pinkan_EventScript_LegendMoltres_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag FLAG_ORANGE_HIDE_MOLTRES
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 
@@ -128,4 +142,46 @@ Orange_Pinkan_EventScript_Item2::
 Orange_Pinkan_EventScript_Item3::
 	finditem ITEM_DRAGON_SCALE
 	end
+
+Orange_Pinkan_ShowColecionador::
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 4, Orange_Pinkan_HideColecionador
+	clearflag FLAG_TEMP_14
+	return
+
+Orange_Pinkan_HideColecionador::
+	setflag FLAG_TEMP_14
+	return
+
+Orange_Pinkan_EventScript_TaleColecionador::
+	lock
+	faceplayer
+	goto_if_set FLAG_ORANGE_TALE_COLECIONADOR, Orange_Pinkan_EventScript_TaleColecionador_Done
+	msgbox Orange_Pinkan_EventScript_TaleColecionador_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	goto Orange_Pinkan_EventScript_TaleColecionador_Go
+Orange_Pinkan_EventScript_TaleColecionador_Done::
+	msgbox Orange_Pinkan_EventScript_TaleColecionador_Again, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+Orange_Pinkan_EventScript_TaleColecionador_Go::
+	closemessage
+	setdynamicwarp MAP_ORANGE_PINKAN, 31, 11
+	warp MAP_ORANGE_PINKAN_COLECIONADOR, 7, 17
+	waitstate
+	release
+	end
+
+Orange_Pinkan_EventScript_TaleColecionador_Text::
+	.string "A profecia de SHAMOUTI diz: não\n"
+	.string "perturbe o FOGO, o GELO e o RAIO, ou o\l"
+	.string "mundo vai acabar em água.\p"
+	.string "Um COLECIONADOR prendeu as três aves\n"
+	.string "no navio voador dele! O mar já está\l"
+	.string "girando ao contrário!\p"
+	.string "A profecia fala também de um ESCOLHIDO.\n"
+	.string "Tem coragem de subir?$"
+
+Orange_Pinkan_EventScript_TaleColecionador_Again::
+	.string "Quer subir de novo ao navio do\n"
+	.string "COLECIONADOR?$"
 

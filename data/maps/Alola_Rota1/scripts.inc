@@ -72,8 +72,17 @@ Alola_Rota1_EventScript_LegendTapu_Koko::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Alola_Rota1_EventScript_LegendTapu_Koko_Fainted
 	setflag FLAG_ALOLA_HIDE_TAPU_KOKO
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+Alola_Rota1_EventScript_LegendTapu_Koko_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag FLAG_ALOLA_HIDE_TAPU_KOKO
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 

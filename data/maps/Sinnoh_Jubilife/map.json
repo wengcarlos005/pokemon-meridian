@@ -96,8 +96,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_REPORTER_F",
-      "x": 42,
-      "y": 27,
+      "x": 47,
+      "y": 24,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -110,8 +110,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN_FRLG",
-      "x": 47,
-      "y": 27,
+      "x": 49,
+      "y": 21,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -124,8 +124,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(SHINX)",
-      "x": 49,
-      "y": 21,
+      "x": 47,
+      "y": 9,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -233,8 +233,8 @@
     },
     {
       "type": "sign",
-      "x": 38,
-      "y": 35,
+      "x": 42,
+      "y": 27,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Sinnoh_Jubilife_EventScript_Sign2"

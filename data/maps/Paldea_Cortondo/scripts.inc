@@ -23,8 +23,17 @@ Paldea_Cortondo_EventScript_Sign2_Text::
 	.string "A confeiteira das teias de açúcar!$"
 
 Paldea_Cortondo_EventScript_GateN::
-	msgbox Paldea_Cortondo_EventScript_GateN_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 3, Paldea_Cortondo_EventScript_GateN_Open
+	msgbox Paldea_Cortondo_EventScript_GateN_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Paldea_Cortondo_EventScript_GateN_Open::
+	setflag FLAG_PALDEA_GATE_OESTE1
+	goto Regions_EventScript_GateOpens
 
 Paldea_Cortondo_EventScript_GateN_Text::
 	.string "Ordem da LIGA: daqui para a frente, só\n"
@@ -32,8 +41,17 @@ Paldea_Cortondo_EventScript_GateN_Text::
 	.string "O GINÁSIO mais próximo resolve isso.$"
 
 Paldea_Cortondo_EventScript_GateS::
-	msgbox Paldea_Cortondo_EventScript_GateS_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 6, Paldea_Cortondo_EventScript_GateS_Open
+	msgbox Paldea_Cortondo_EventScript_GateS_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Paldea_Cortondo_EventScript_GateS_Open::
+	setflag FLAG_PALDEA_GATE_SUL6
+	goto Regions_EventScript_GateOpens
 
 Paldea_Cortondo_EventScript_GateS_Text::
 	.string "Neblina fechada adiante.\p"

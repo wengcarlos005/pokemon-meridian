@@ -1274,7 +1274,8 @@
     "Orange_Kumquat_Mart",
     "Orange_Pomelo_E1",
     "Orange_Pomelo_Center",
-    "Orange_Pomelo_Mart"
+    "Orange_Pomelo_Mart",
+    "Orange_Pinkan_Colecionador"
   ],
   "gMapGroup_Sinnoh": [
     "Sinnoh_Sandgem",
@@ -1351,7 +1352,10 @@
     "Sinnoh_Liga_E4",
     "Sinnoh_Liga_E5",
     "Sinnoh_Liga_Center",
-    "Sinnoh_Liga_Mart"
+    "Sinnoh_Liga_Mart",
+    "Sinnoh_Rota208_ColunaLanca",
+    "Sinnoh_Rota208_Distorcao",
+    "Sinnoh_Rota223_MonteDuro"
   ],
   "gMapGroup_Unova": [
     "Unova_Nuvema",
@@ -1429,7 +1433,11 @@
     "Unova_Liga_E4",
     "Unova_Liga_E5",
     "Unova_Liga_Center",
-    "Unova_Liga_Mart"
+    "Unova_Liga_Mart",
+    "Unova_Liga_E6",
+    "Unova_Castelia_Liberdade",
+    "Unova_Icirrus_TorreDragao",
+    "Unova_Liga_CasteloN"
   ],
   "gMapGroup_Kalos": [
     "Kalos_Aquacorde",
@@ -1504,7 +1512,8 @@
     "Kalos_Liga_E4",
     "Kalos_Liga_E5",
     "Kalos_Liga_Center",
-    "Kalos_Liga_Mart"
+    "Kalos_Liga_Mart",
+    "Kalos_Rota11_Arma"
   ],
   "gMapGroup_Alola": [
     "Alola_Iki",
@@ -1574,7 +1583,10 @@
     "Alola_Liga_E4",
     "Alola_Liga_E5",
     "Alola_Liga_Center",
-    "Alola_Liga_Mart"
+    "Alola_Liga_Mart",
+    "Alola_Konikoni_ParaisoAether",
+    "Alola_Malie_Aether",
+    "Alola_Canion_Altar"
   ],
   "gMapGroup_Galar": [
     "Galar_Postwick",
@@ -1642,7 +1654,8 @@
     "Galar_Wyndon_E3",
     "Galar_Wyndon_E4",
     "Galar_Wyndon_Center",
-    "Galar_Wyndon_Mart"
+    "Galar_Wyndon_Mart",
+    "Galar_Hammerlocke_NoiteNegra"
   ],
   "gMapGroup_Paldea": [
     "Paldea_Poco",
@@ -1713,7 +1726,8 @@
     "Paldea_Liga_E4",
     "Paldea_Liga_E5",
     "Paldea_Liga_Center",
-    "Paldea_Liga_Mart"
+    "Paldea_Liga_Mart",
+    "Paldea_Cratera_AreaZero"
   ],
   "gMapGroup_Hisui": [
     "Hisui_Jubileu",
@@ -1773,6 +1787,7 @@
     "Hisui_Templo_E4",
     "Hisui_Templo_E5",
     "Hisui_Templo_Center",
-    "Hisui_Templo_Mart"
+    "Hisui_Templo_Mart",
+    "Hisui_Coronet2_FendaCeu"
   ]
 }

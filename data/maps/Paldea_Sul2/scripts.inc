@@ -1,5 +1,10 @@
 Paldea_Sul2_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Paldea_Sul2_OnTransition
 	.byte 0
+
+Paldea_Sul2_OnTransition::
+	call Paldea_Sul2_ShowGiacomo
+	end
 
 Paldea_Sul2_EventScript_Sign1::
 	msgbox Paldea_Sul2_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -88,4 +93,51 @@ Paldea_Sul2_EventScript_Item1::
 Paldea_Sul2_EventScript_Item2::
 	finditem ITEM_GREAT_BALL
 	end
+
+Paldea_Sul2_ShowGiacomo::
+	goto_if_set FLAG_PALDEA_TALE_GIACOMO, Paldea_Sul2_HideGiacomo
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 1, Paldea_Sul2_HideGiacomo
+	clearflag FLAG_TEMP_14
+	return
+
+Paldea_Sul2_HideGiacomo::
+	setflag FLAG_TEMP_14
+	return
+
+Paldea_Sul2_EventScript_TaleGiacomo::
+	lock
+	faceplayer
+	msgbox Paldea_Sul2_EventScript_TaleGiacomo_Text, MSGBOX_DEFAULT
+	goto_if_defeated TRAINER_PALDEA_TALE_GIACOMO, Paldea_Sul2_EventScript_TaleGiacomo_F1
+	trainerbattle_no_intro TRAINER_PALDEA_TALE_GIACOMO, Paldea_Sul2_EventScript_TaleGiacomo_F1_Lose
+Paldea_Sul2_EventScript_TaleGiacomo_F1::
+	giveitem ITEM_BLACK_GLASSES
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox Paldea_Sul2_EventScript_TaleGiacomo_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_PALDEA_TALE_GIACOMO
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Paldea_Sul2_EventScript_TaleGiacomo_Text::
+	.string "GIACOMO: Eu sou o GIACOMO, o DJ da\n"
+	.string "SEGIN, a turma das TREVAS da EQUIPE\l"
+	.string "STAR!\p"
+	.string "Mandaram você acabar com a gente? A\n"
+	.string "CASSIOPEIA? Quem é essa?\p"
+	.string "Solta o som! O REVAVROOM é o palco!$"
+
+Paldea_Sul2_EventScript_TaleGiacomo_F1_Lose::
+	.string "GIACOMO: Fim da música...$"
+
+Paldea_Sul2_EventScript_TaleGiacomo_After::
+	.string "GIACOMO: Regra da STAR: quem perde,\n"
+	.string "entrega o posto. Eu cumpro.\p"
+	.string "A gente era zoado na escola, sabia? A\n"
+	.string "STAR nasceu para dar um basta. A gente\l"
+	.string "só queria um lugar.$"
 

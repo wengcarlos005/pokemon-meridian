@@ -23,8 +23,17 @@ Alola_Tapu_EventScript_Sign2_Text::
 	.string "Princesa dos fantasmas!$"
 
 Alola_Tapu_EventScript_GateE::
-	msgbox Alola_Tapu_EventScript_GateE_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 6, Alola_Tapu_EventScript_GateE_Open
+	msgbox Alola_Tapu_EventScript_GateE_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Alola_Tapu_EventScript_GateE_Open::
+	setflag FLAG_ALOLA_GATE_ROTA17
+	goto Regions_EventScript_GateOpens
 
 Alola_Tapu_EventScript_GateE_Text::
 	.string "Estou contando os treinadores que\n"

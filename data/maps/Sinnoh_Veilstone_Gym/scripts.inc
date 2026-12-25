@@ -41,6 +41,7 @@ Sinnoh_Veilstone_Gym_EventScript_Leader::
 	cleartrainerflag TRAINER_SINNOH_LEADER_MAYLENE
 	trainerbattle_no_intro TRAINER_SINNOH_LEADER_MAYLENE, Sinnoh_Veilstone_Gym_EventScript_Leader_Lose
 	setflag FLAG_BADGE04_GET
+	setflag FLAG_SINNOH_GATE_ROTA214
 	message Sinnoh_Veilstone_Gym_EventScript_Leader_Badge
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE

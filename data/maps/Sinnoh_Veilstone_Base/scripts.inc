@@ -23,19 +23,23 @@ Sinnoh_Veilstone_Base_EventScript_Grunt2::
 	end
 
 Sinnoh_Veilstone_Base_EventScript_Grunt2_Intro::
-	.string "Você é o tal CAMPEÃO de fora? Sou a\n"
-	.string "comandante MARS!$"
+	.string "MESPRIT, AZELF e UXIE estão nas\n"
+	.string "máquinas, ali atrás. Eles gritam o dia\l"
+	.string "todo.\p"
+	.string "Eu, SATURN, só guardo a porta.$"
 
 Sinnoh_Veilstone_Base_EventScript_Grunt2_Lose::
-	.string "PURUGLY, não!$"
+	.string "O botão... é aquele. Solte-os.$"
 
 Sinnoh_Veilstone_Base_EventScript_Grunt2_After::
-	.string "O chefe está logo atrás. Boa sorte. Vai\n"
-	.string "precisar.$"
+	.string "O chefe já tem o que queria: a CORRENTE\n"
+	.string "VERMELHA. Ele vai para o MONTE CORONET.$"
 
 Sinnoh_Veilstone_Base_EventScript_Boss::
 	lock
 	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 7, Regions_EventScript_NotYet
 	msgbox Sinnoh_Veilstone_Base_EventScript_Boss_Intro, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_SINNOH_BOSS, Sinnoh_Veilstone_Base_EventScript_Boss_Lose
 	msgbox Sinnoh_Veilstone_Base_EventScript_Boss_After, MSGBOX_DEFAULT
@@ -51,18 +55,19 @@ Sinnoh_Veilstone_Base_EventScript_Boss::
 	end
 
 Sinnoh_Veilstone_Base_EventScript_Boss_Intro::
-	.string "CYRUS: A emoção é um defeito. Raiva,\n"
-	.string "alegria, saudade... tudo isso machuca.\p"
-	.string "Vou apagar este mundo e fazer outro,\n"
-	.string "sem espírito. Comece por não sentir a\l"
-	.string "derrota.$"
+	.string "CYRUS: Dos cristais dos três POKéMON eu\n"
+	.string "fiz a CORRENTE VERMELHA. Eles não\l"
+	.string "servem mais.\p"
+	.string "A emoção é um defeito. Raiva, alegria,\n"
+	.string "saudade... tudo isso machuca. Vou fazer\l"
+	.string "um mundo sem espírito.$"
 
 Sinnoh_Veilstone_Base_EventScript_Boss_Lose::
-	.string "CYRUS: O que é... isto que eu sinto?$"
+	.string "CYRUS: Interessante. E curioso.$"
 
 Sinnoh_Veilstone_Base_EventScript_Boss_After::
-	.string "CYRUS: O seu laço com eles não cabe nas\n"
-	.string "minhas contas.\p"
-	.string "Eu vou procurar um lugar vazio. Fique\n"
-	.string "com o seu mundo barulhento.$"
+	.string "CYRUS: Leve isto. E solte os três dos\n"
+	.string "lagos, se faz questão.\p"
+	.string "Eu vou ao topo do MONTE CORONET criar o\n"
+	.string "meu mundo. Você não vai me alcançar.$"
 

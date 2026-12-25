@@ -1,8 +1,8 @@
 {
   "id": "MAP_UNOVA_UNDELLA_MANSAO",
   "name": "Unova_Undella_Mansao",
-  "layout": "LAYOUT_SOOTOPOLIS_CITY_HOUSE2",
-  "music": "MUS_LITTLEROOT",
+  "layout": "LAYOUT_HOUSE3_FRLG",
+  "music": "MUS_RG_PEWTER",
   "region": "REGION_UNOVA",
   "region_map_section": "MAPSEC_SAGA_UNOVA",
   "requires_flash": false,
@@ -19,8 +19,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG",
-      "x": 5,
-      "y": 5,
+      "x": 1,
+      "y": 6,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -33,15 +33,8 @@
   ],
   "warp_events": [
     {
-      "x": 3,
-      "y": 6,
-      "elevation": 0,
-      "dest_map": "MAP_UNOVA_UNDELLA",
-      "dest_warp_id": "0"
-    },
-    {
       "x": 4,
-      "y": 6,
+      "y": 7,
       "elevation": 0,
       "dest_map": "MAP_UNOVA_UNDELLA",
       "dest_warp_id": "0"

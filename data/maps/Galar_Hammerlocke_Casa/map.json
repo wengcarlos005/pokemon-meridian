@@ -1,7 +1,7 @@
 {
   "id": "MAP_GALAR_HAMMERLOCKE_CASA",
   "name": "Galar_Hammerlocke_Casa",
-  "layout": "LAYOUT_PACIFIDLOG_TOWN_HOUSE1",
+  "layout": "LAYOUT_HOUSE3",
   "music": "MUS_LITTLEROOT",
   "region": "REGION_GALAR",
   "region_map_section": "MAPSEC_SAGA_GALAR",
@@ -19,8 +19,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_WOMAN_1_FRLG",
-      "x": 6,
-      "y": 6,
+      "x": 0,
+      "y": 5,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -33,15 +33,15 @@
   ],
   "warp_events": [
     {
-      "x": 4,
-      "y": 8,
+      "x": 3,
+      "y": 7,
       "elevation": 0,
       "dest_map": "MAP_GALAR_HAMMERLOCKE",
       "dest_warp_id": "2"
     },
     {
-      "x": 5,
-      "y": 8,
+      "x": 4,
+      "y": 7,
       "elevation": 0,
       "dest_map": "MAP_GALAR_HAMMERLOCKE",
       "dest_warp_id": "2"

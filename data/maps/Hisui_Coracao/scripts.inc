@@ -23,8 +23,17 @@ Hisui_Coracao_EventScript_Sign2_Text::
 	.string "Fale baixo com ele.$"
 
 Hisui_Coracao_EventScript_GateW::
-	msgbox Hisui_Coracao_EventScript_GateW_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 1, Hisui_Coracao_EventScript_GateW_Open
+	msgbox Hisui_Coracao_EventScript_GateW_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Hisui_Coracao_EventScript_GateW_Open::
+	setflag FLAG_HISUI_GATE_CAMPOS2
+	goto Regions_EventScript_GateOpens
 
 Hisui_Coracao_EventScript_GateW_Text::
 	.string "A trilha é perigosa depois daqui.\p"
@@ -32,8 +41,17 @@ Hisui_Coracao_EventScript_GateW_Text::
 	.string "prazer.$"
 
 Hisui_Coracao_EventScript_GateE::
-	msgbox Hisui_Coracao_EventScript_GateE_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 2, Hisui_Coracao_EventScript_GateE_Open
+	msgbox Hisui_Coracao_EventScript_GateE_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Hisui_Coracao_EventScript_GateE_Open::
+	setflag FLAG_HISUI_GATE_CHARCO1
+	goto Regions_EventScript_GateOpens
 
 Hisui_Coracao_EventScript_GateE_Text::
 	.string "POKéMON bravos lá na frente!\p"
@@ -41,8 +59,17 @@ Hisui_Coracao_EventScript_GateE_Text::
 	.string "desta região.$"
 
 Hisui_Coracao_EventScript_GateN::
-	msgbox Hisui_Coracao_EventScript_GateN_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 4, Hisui_Coracao_EventScript_GateN_Open
+	msgbox Hisui_Coracao_EventScript_GateN_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Hisui_Coracao_EventScript_GateN_Open::
+	setflag FLAG_HISUI_GATE_CORONET1
+	goto Regions_EventScript_GateOpens
 
 Hisui_Coracao_EventScript_GateN_Text::
 	.string "Ordem da LIGA: daqui para a frente, só\n"

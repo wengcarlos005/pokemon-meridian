@@ -58,8 +58,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1",
-      "x": 38,
-      "y": 11,
+      "x": 19,
+      "y": 19,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -72,8 +72,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_PICNICKER_FRLG",
-      "x": 18,
-      "y": 19,
+      "x": 32,
+      "y": 14,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -86,7 +86,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(VANILLITE)",
-      "x": 29,
+      "x": 32,
       "y": 11,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -96,6 +96,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Unova_Icirrus_EventScript_Pet1",
       "flag": "0"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER_FRLG",
+      "x": 24,
+      "y": 22,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Unova_Icirrus_EventScript_TaleTorreDragao",
+      "flag": "FLAG_TEMP_14"
     }
   ],
   "warp_events": [
@@ -148,8 +162,8 @@
     },
     {
       "type": "sign",
-      "x": 29,
-      "y": 34,
+      "x": 26,
+      "y": 11,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Unova_Icirrus_EventScript_Sign2"

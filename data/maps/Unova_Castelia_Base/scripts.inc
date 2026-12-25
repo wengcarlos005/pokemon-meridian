@@ -23,8 +23,8 @@ Unova_Castelia_Base_EventScript_Grunt2::
 	end
 
 Unova_Castelia_Base_EventScript_Grunt2_Intro::
-	.string "Silêncio. O senhor GHETSIS está falando\n"
-	.string "com o futuro.$"
+	.string "Silêncio. Os SETE SÁBIOS estão em\n"
+	.string "reunião.$"
 
 Unova_Castelia_Base_EventScript_Grunt2_Lose::
 	.string "Que frio nos ossos.$"
@@ -50,17 +50,19 @@ Unova_Castelia_Base_EventScript_Boss::
 	end
 
 Unova_Castelia_Base_EventScript_Boss_Intro::
-	.string "GHETSIS: Libertar os POKéMON? Que belo\n"
-	.string "discurso, não? Fui eu que escrevi.\p"
-	.string "Quando ninguém mais tiver POKéMON, só\n"
-	.string "eu terei. É simples. Ajoelhe-se!$"
+	.string "GORM: Eu sou GORM, um dos SETE SÁBIOS\n"
+	.string "da EQUIPE PLASMA. Roubamos o MUNNA\l"
+	.string "daquela mocinha para libertá-lo.\p"
+	.string "Bem ao lado do GINÁSIO. Ninguém olha\n"
+	.string "onde é óbvio demais!$"
 
 Unova_Castelia_Base_EventScript_Boss_Lose::
-	.string "GHETSIS: Impossível! Eu sou perfeito!\n"
-	.string "PERFEITO!$"
+	.string "GORM: Ora! E o esconderijo era tão bom.$"
 
 Unova_Castelia_Base_EventScript_Boss_After::
-	.string "GHETSIS: N... aquele menino sem coração\n"
-	.string "humano. Vocês dois arruinaram tudo!\p"
-	.string "Guardem as palavras. Eu volto.$"
+	.string "GORM: GHETSIS: Paciência, GORM. Meu\n"
+	.string "jovem, sabe a lenda do herói e do dragão\l"
+	.string "que fundaram UNOVA?\p"
+	.string "Nós vamos trazê-la de volta. Devolvam o\n"
+	.string "MUNNA. Vamos embora.$"
 

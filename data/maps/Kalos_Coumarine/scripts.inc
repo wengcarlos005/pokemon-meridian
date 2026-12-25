@@ -23,13 +23,22 @@ Kalos_Coumarine_EventScript_Sign2_Text::
 	.string "O jardineiro de folhas afiadas!$"
 
 Kalos_Coumarine_EventScript_GateE::
-	msgbox Kalos_Coumarine_EventScript_GateE_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 4, Kalos_Coumarine_EventScript_GateE_Open
+	msgbox Kalos_Coumarine_EventScript_GateE_Text, MSGBOX_DEFAULT
+	release
 	end
 
+Kalos_Coumarine_EventScript_GateE_Open::
+	setflag FLAG_KALOS_GATE_ROTA13
+	goto Regions_EventScript_GateOpens
+
 Kalos_Coumarine_EventScript_GateE_Text::
-	.string "Estou contando os treinadores que\n"
-	.string "passam.\p"
-	.string "Hoje só conto quem tem 4 INSÍGNIAs.$"
+	.string "A trilha é perigosa depois daqui.\p"
+	.string "Volte com 4 INSÍGNIAs e eu abro com\n"
+	.string "prazer.$"
 
 Kalos_Coumarine_EventScript_Npc1::
 	msgbox Kalos_Coumarine_EventScript_Npc1_Text, MSGBOX_NPC

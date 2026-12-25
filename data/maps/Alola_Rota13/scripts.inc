@@ -1,5 +1,10 @@
 Alola_Rota13_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Alola_Rota13_OnTransition
 	.byte 0
+
+Alola_Rota13_OnTransition::
+	call Alola_Rota13_ShowNulo
+	end
 
 Alola_Rota13_EventScript_Sign1::
 	msgbox Alola_Rota13_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -73,8 +78,17 @@ Alola_Rota13_EventScript_LegendTapu_Fini::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Alola_Rota13_EventScript_LegendTapu_Fini_Fainted
 	setflag FLAG_ALOLA_HIDE_TAPU_FINI
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+Alola_Rota13_EventScript_LegendTapu_Fini_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag FLAG_ALOLA_HIDE_TAPU_FINI
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 
@@ -96,4 +110,48 @@ Alola_Rota13_EventScript_Item1::
 Alola_Rota13_EventScript_Item2::
 	finditem ITEM_BIG_NUGGET
 	end
+
+Alola_Rota13_ShowNulo::
+	goto_if_set FLAG_ALOLA_TALE_NULO, Alola_Rota13_HideNulo
+	goto_if_unset FLAG_ALOLA_TALE_AETHER, Alola_Rota13_HideNulo
+	clearflag FLAG_TEMP_14
+	return
+
+Alola_Rota13_HideNulo::
+	setflag FLAG_TEMP_14
+	return
+
+Alola_Rota13_EventScript_TaleNulo::
+	lock
+	faceplayer
+	msgbox Alola_Rota13_EventScript_TaleNulo_Text, MSGBOX_DEFAULT
+	givemon SPECIES_TYPE_NULL, 649
+	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Regions_EventScript_NoRoom
+	playfanfare MUS_OBTAIN_ITEM
+	message Alola_Rota13_EventScript_TaleNulo_Got0
+	waitmessage
+	waitfanfare
+	msgbox Alola_Rota13_EventScript_TaleNulo_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_ALOLA_TALE_NULO
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Alola_Rota13_EventScript_TaleNulo_Text::
+	.string "GLADION: Eu procurei nos arquivos da\n"
+	.string "AETHER. Fizeram TRÊS deles.\p"
+	.string "O meu tem a mim. Este aqui nunca teve\n"
+	.string "ninguém.\p"
+	.string "Você ensina a ele o que é um amigo?$"
+
+Alola_Rota13_EventScript_TaleNulo_After::
+	.string "GLADION: Quando ele confiar em você, a\n"
+	.string "máscara vai quebrar sozinha. Você vai\l"
+	.string "ver.$"
+
+Alola_Rota13_EventScript_TaleNulo_Got0::
+	.string "{PLAYER} recebeu TYPE!$"
 

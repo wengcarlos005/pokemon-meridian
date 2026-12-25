@@ -33,8 +33,17 @@ Hisui_Celestica_EventScript_GateW_Text::
 	.string "CELÉSTICA.$"
 
 Hisui_Celestica_EventScript_GateE::
-	msgbox Hisui_Celestica_EventScript_GateE_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 6, Hisui_Celestica_EventScript_GateE_Open
+	msgbox Hisui_Celestica_EventScript_GateE_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Hisui_Celestica_EventScript_GateE_Open::
+	setflag FLAG_HISUI_GATE_GELO1
+	goto Regions_EventScript_GateOpens
 
 Hisui_Celestica_EventScript_GateE_Text::
 	.string "A estrada está em obras.\p"
@@ -42,8 +51,17 @@ Hisui_Celestica_EventScript_GateE_Text::
 	.string "capacete!$"
 
 Hisui_Celestica_EventScript_GateN::
-	msgbox Hisui_Celestica_EventScript_GateN_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 8, Hisui_Celestica_EventScript_GateN_Open
+	msgbox Hisui_Celestica_EventScript_GateN_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Hisui_Celestica_EventScript_GateN_Open::
+	setflag FLAG_HISUI_GATE_CORONET2
+	goto Regions_EventScript_GateOpens
 
 Hisui_Celestica_EventScript_GateN_Text::
 	.string "Neblina fechada adiante.\p"

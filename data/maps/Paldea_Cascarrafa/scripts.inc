@@ -19,8 +19,17 @@ Paldea_Cascarrafa_EventScript_Sign2_Text::
 	.string "O chef que esqueceu a carteira!$"
 
 Paldea_Cascarrafa_EventScript_GateW::
-	msgbox Paldea_Cascarrafa_EventScript_GateW_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 4, Paldea_Cascarrafa_EventScript_GateW_Open
+	msgbox Paldea_Cascarrafa_EventScript_GateW_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Paldea_Cascarrafa_EventScript_GateW_Open::
+	setflag FLAG_PALDEA_GATE_OESTE2
+	goto Regions_EventScript_GateOpens
 
 Paldea_Cascarrafa_EventScript_GateW_Text::
 	.string "A estrada está em obras.\p"

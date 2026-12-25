@@ -23,15 +23,15 @@ Galar_Spikemuth_Base_EventScript_Grunt2::
 	end
 
 Galar_Spikemuth_Base_EventScript_Grunt2_Intro::
-	.string "O presidente não recebe crianças. Saia.\n"
-	.string "AGORA.$"
+	.string "O LEON está em reunião com o\n"
+	.string "presidente. Vai demorar.$"
 
 Galar_Spikemuth_Base_EventScript_Grunt2_Lose::
-	.string "O meu cabelo... O MEU PLANO!$"
+	.string "A reunião... acabou.$"
 
 Galar_Spikemuth_Base_EventScript_Grunt2_After::
-	.string "Ele... ele só quer ajudar. Por favor,\n"
-	.string "pare-o.$"
+	.string "Eles gritavam lá dentro. O LEON nunca\n"
+	.string "grita.$"
 
 Galar_Spikemuth_Base_EventScript_Boss::
 	lock
@@ -53,19 +53,20 @@ Galar_Spikemuth_Base_EventScript_Boss::
 	end
 
 Galar_Spikemuth_Base_EventScript_Boss_Intro::
-	.string "ROSE: Daqui a mil anos, GALAR ficará sem\n"
-	.string "energia. MIL anos! Eu não posso esperar\l"
-	.string "nem um dia.\p"
-	.string "Acordei a NOITE NEGRA. Alguém precisa\n"
-	.string "ter coragem. Você entende, não\l"
-	.string "entende?$"
+	.string "OLEANA: Eu sou OLEANA, vice-presidente.\n"
+	.string "O LEON não vai a jantar nenhum hoje.\p"
+	.string "O senhor ROSE precisa falar de um\n"
+	.string "problema daqui a MIL anos. Quem\l"
+	.string "interrompe, eu REMOVO!$"
 
 Galar_Spikemuth_Base_EventScript_Boss_Lose::
-	.string "ROSE: Mil anos... e eu esqueci de hoje.$"
+	.string "OLEANA: O meu cabelo... O MEU PLANO!$"
 
 Galar_Spikemuth_Base_EventScript_Boss_After::
-	.string "ROSE: O LEON me pediu um dia. UM dia. E eu\n"
-	.string "não dei.\p"
-	.string "Vou me entregar. Cuide do dia de hoje\n"
-	.string "por mim.$"
+	.string "OLEANA: ROSE: Ah, OLEANA. Deixe. O LEON e\n"
+	.string "eu já terminamos de conversar.\p"
+	.string "LEON: Desculpe o atraso! O presidente\n"
+	.string "está preocupado com a energia, mas\l"
+	.string "nada muda na final. Vá buscar a última\l"
+	.string "INSÍGNIA!$"
 

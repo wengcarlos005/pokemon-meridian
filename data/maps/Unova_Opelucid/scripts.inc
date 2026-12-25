@@ -23,8 +23,17 @@ Unova_Opelucid_EventScript_Sign2_Text::
 	.string "Senhor dos dragões, prefeito da cidade!$"
 
 Unova_Opelucid_EventScript_GateN::
-	msgbox Unova_Opelucid_EventScript_GateN_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 8, Unova_Opelucid_EventScript_GateN_Open
+	msgbox Unova_Opelucid_EventScript_GateN_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Unova_Opelucid_EventScript_GateN_Open::
+	setflag FLAG_UNOVA_GATE_ROTA10
+	goto Regions_EventScript_GateOpens
 
 Unova_Opelucid_EventScript_GateN_Text::
 	.string "Neblina fechada adiante.\p"
@@ -32,8 +41,17 @@ Unova_Opelucid_EventScript_GateN_Text::
 	.string "outros esperam.$"
 
 Unova_Opelucid_EventScript_GateS::
-	msgbox Unova_Opelucid_EventScript_GateS_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 7, Unova_Opelucid_EventScript_GateS_Open
+	msgbox Unova_Opelucid_EventScript_GateS_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Unova_Opelucid_EventScript_GateS_Open::
+	setflag FLAG_UNOVA_GATE_ROTA9
+	goto Regions_EventScript_GateOpens
 
 Unova_Opelucid_EventScript_GateS_Text::
 	.string "Neblina fechada adiante.\p"

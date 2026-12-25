@@ -25,8 +25,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_REPORTER_M",
-      "x": 26,
-      "y": 27,
+      "x": 36,
+      "y": 19,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -39,8 +39,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG",
-      "x": 27,
-      "y": 38,
+      "x": 23,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -53,8 +53,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(YAMPER)",
-      "x": 30,
-      "y": 37,
+      "x": 35,
+      "y": 28,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -179,8 +179,8 @@
     },
     {
       "type": "sign",
-      "x": 55,
-      "y": 21,
+      "x": 5,
+      "y": 20,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Galar_Wyndon_EventScript_Sign2"

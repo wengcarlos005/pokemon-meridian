@@ -76,3 +76,48 @@ Kalos_Rota12_EventScript_Item2::
 	finditem ITEM_BIG_PEARL
 	end
 
+Kalos_Rota12_EventScript_TaleDiamante::
+	lock
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Kalos_Rota12_EventScript_TaleDiamante_Asleep
+	goto_if_unset FLAG_KALOS_RIFT_DIANCIE, Kalos_Rota12_EventScript_TaleDiamante_0
+	msgbox Kalos_Rota12_EventScript_TaleDiamante_Empty, MSGBOX_DEFAULT
+	release
+	end
+
+Kalos_Rota12_EventScript_TaleDiamante_Asleep::
+	msgbox Kalos_Rota12_EventScript_TaleDiamante_Hint, MSGBOX_DEFAULT
+	release
+	end
+
+Kalos_Rota12_EventScript_TaleDiamante_0::
+	bufferspeciesname STR_VAR_1, SPECIES_DIANCIE
+	msgbox Kalos_Rota12_EventScript_TaleDiamante_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_DIANCIE, 71
+	playmoncry SPECIES_DIANCIE, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_KALOS_RIFT_DIANCIE
+	setflag FLAG_KALOS_TALE_DIAMANTE
+	release
+	end
+
+Kalos_Rota12_EventScript_TaleDiamante_Text::
+	.string "A gruta inteira ficou cor-de-rosa. É a\n"
+	.string "{STR_VAR_1}, a princesa dos CARBINK!\l"
+	.string "Ela aceita um duelo. E você?$"
+
+Kalos_Rota12_EventScript_TaleDiamante_Hint::
+	.string "Um diamante cor-de-rosa preso na\n"
+	.string "rocha. Vale um reino. Só se abre para um\l"
+	.string "CAMPEÃO.$"
+
+Kalos_Rota12_EventScript_TaleDiamante_Empty::
+	.string "Os CARBINK fizeram uma festa. Tudo\n"
+	.string "brilha.$"
+

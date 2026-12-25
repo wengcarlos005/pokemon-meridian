@@ -61,3 +61,48 @@ Sinnoh_Rota209_EventScript_Item2::
 	finditem ITEM_RARE_CANDY
 	end
 
+Sinnoh_Rota209_EventScript_TaleSpiritomb::
+	lock
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 3, Sinnoh_Rota209_EventScript_TaleSpiritomb_Asleep
+	goto_if_unset FLAG_SINNOH_RIFT_SPIRITOMB, Sinnoh_Rota209_EventScript_TaleSpiritomb_0
+	msgbox Sinnoh_Rota209_EventScript_TaleSpiritomb_Empty, MSGBOX_DEFAULT
+	release
+	end
+
+Sinnoh_Rota209_EventScript_TaleSpiritomb_Asleep::
+	msgbox Sinnoh_Rota209_EventScript_TaleSpiritomb_Hint, MSGBOX_DEFAULT
+	release
+	end
+
+Sinnoh_Rota209_EventScript_TaleSpiritomb_0::
+	bufferspeciesname STR_VAR_1, SPECIES_SPIRITOMB
+	msgbox Sinnoh_Rota209_EventScript_TaleSpiritomb_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_SPIRITOMB, 28
+	playmoncry SPECIES_SPIRITOMB, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_SINNOH_RIFT_SPIRITOMB
+	setflag FLAG_SINNOH_TALE_SPIRITOMB
+	release
+	end
+
+Sinnoh_Rota209_EventScript_TaleSpiritomb_Text::
+	.string "Uma torre baixa de pedras, rachada. De\n"
+	.string "dentro saem cento e oito vozes.\p"
+	.string "É o {STR_VAR_1}! Quer chegar mais\n"
+	.string "perto?$"
+
+Sinnoh_Rota209_EventScript_TaleSpiritomb_Hint::
+	.string "Uma torre baixa de pedras. Alguém\n"
+	.string "deixou uma flor.$"
+
+Sinnoh_Rota209_EventScript_TaleSpiritomb_Empty::
+	.string "A torre está em silêncio.$"
+

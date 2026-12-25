@@ -23,8 +23,17 @@ Hisui_Solaceon_EventScript_Sign2_Text::
 	.string "Dança e tesoura!$"
 
 Hisui_Solaceon_EventScript_GateS::
-	msgbox Hisui_Solaceon_EventScript_GateS_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 3, Hisui_Solaceon_EventScript_GateS_Open
+	msgbox Hisui_Solaceon_EventScript_GateS_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Hisui_Solaceon_EventScript_GateS_Open::
+	setflag FLAG_HISUI_GATE_CHARCO2
+	goto Regions_EventScript_GateOpens
 
 Hisui_Solaceon_EventScript_GateS_Text::
 	.string "Estou contando os treinadores que\n"

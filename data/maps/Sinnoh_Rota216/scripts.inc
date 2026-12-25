@@ -1,5 +1,10 @@
 Sinnoh_Rota216_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Sinnoh_Rota216_OnTransition
 	.byte 0
+
+Sinnoh_Rota216_OnTransition::
+	call Sinnoh_Rota216_ShowLagoAcuidade
+	end
 
 Sinnoh_Rota216_EventScript_Sign1::
 	msgbox Sinnoh_Rota216_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -57,9 +62,8 @@ Sinnoh_Rota216_EventScript_T3_After::
 Sinnoh_Rota216_EventScript_LegendUxie::
 	lock
 	faceplayer
-	callnative Saga_CountBadgesHere
-	goto_if_lt VAR_RESULT, 7, Sinnoh_Rota216_EventScript_LegendUxie_Asleep
-	setwildbattle SPECIES_UXIE, 53
+	goto_if_unset FLAG_SINNOH_TALE_COLUNALANCA, Sinnoh_Rota216_EventScript_LegendUxie_Asleep
+	setwildbattle SPECIES_UXIE, 59
 	waitse
 	playmoncry SPECIES_UXIE, CRY_MODE_ENCOUNTER
 	message Text_Gyaoo
@@ -74,8 +78,17 @@ Sinnoh_Rota216_EventScript_LegendUxie::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Sinnoh_Rota216_EventScript_LegendUxie_Fainted
 	setflag FLAG_SINNOH_HIDE_UXIE
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+Sinnoh_Rota216_EventScript_LegendUxie_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag FLAG_SINNOH_HIDE_UXIE
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 
@@ -86,9 +99,7 @@ Sinnoh_Rota216_EventScript_LegendUxie_Asleep::
 
 Sinnoh_Rota216_EventScript_LegendUxie_Text::
 	.string "De olhos fechados, alguém o observa do\n"
-	.string "fundo do lago gelado.\p"
-	.string "Talvez ele repare em você com 7\n"
-	.string "INSÍGNIAS desta região.$"
+	.string "fundo do lago gelado.$"
 
 Sinnoh_Rota216_EventScript_Item1::
 	finditem ITEM_ICICLE_PLATE
@@ -101,4 +112,45 @@ Sinnoh_Rota216_EventScript_Item2::
 Sinnoh_Rota216_EventScript_Item3::
 	finditem ITEM_MAX_REVIVE
 	end
+
+Sinnoh_Rota216_ShowLagoAcuidade::
+	goto_if_set FLAG_SINNOH_TALE_LAGOACUIDADE, Sinnoh_Rota216_HideLagoAcuidade
+	goto_if_unset FLAG_SINNOH_TALE_LAGOVERDADE2, Sinnoh_Rota216_HideLagoAcuidade
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 6, Sinnoh_Rota216_HideLagoAcuidade
+	clearflag FLAG_TEMP_14
+	return
+
+Sinnoh_Rota216_HideLagoAcuidade::
+	setflag FLAG_TEMP_14
+	return
+
+Sinnoh_Rota216_EventScript_TaleLagoAcuidade::
+	lock
+	faceplayer
+	msgbox Sinnoh_Rota216_EventScript_TaleLagoAcuidade_Text, MSGBOX_DEFAULT
+	giveitem ITEM_FULL_RESTORE, 2
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox Sinnoh_Rota216_EventScript_TaleLagoAcuidade_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_SINNOH_TALE_LAGOACUIDADE
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Sinnoh_Rota216_EventScript_TaleLagoAcuidade_Text::
+	.string "BARRY: ...Eu perdi. A JUPITER levou o\n"
+	.string "UXIE e riu de mim.\p"
+	.string "Eu corri tanto... e cheguei só para\n"
+	.string "assistir.\p"
+	.string "Escuta: eles vão para o QG de\n"
+	.string "VEILSTONE. Você tem que ir. Por mim. Por\l"
+	.string "eles!$"
+
+Sinnoh_Rota216_EventScript_TaleLagoAcuidade_After::
+	.string "BARRY: Eu vou ficar forte. Forte de\n"
+	.string "verdade. Dez milhões de multa se você\l"
+	.string "perder!$"
 

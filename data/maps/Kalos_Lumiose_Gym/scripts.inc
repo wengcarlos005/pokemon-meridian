@@ -32,13 +32,13 @@ Kalos_Lumiose_Gym_EventScript_T2_After::
 Kalos_Lumiose_Gym_EventScript_Leader::
 	lock
 	faceplayer
-	goto_if_set FLAG_BADGE06_GET, Kalos_Lumiose_Gym_EventScript_Leader_Beaten
+	goto_if_set FLAG_BADGE05_GET, Kalos_Lumiose_Gym_EventScript_Leader_Beaten
 	callnative Saga_CountBadgesHere
-	goto_if_lt VAR_RESULT, 5, Regions_EventScript_NotYet
+	goto_if_lt VAR_RESULT, 4, Regions_EventScript_NotYet
 	msgbox Kalos_Lumiose_Gym_EventScript_Leader_Intro, MSGBOX_DEFAULT
 	cleartrainerflag TRAINER_KALOS_LEADER_CLEMONT
 	trainerbattle_no_intro TRAINER_KALOS_LEADER_CLEMONT, Kalos_Lumiose_Gym_EventScript_Leader_Lose
-	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE05_GET
 	message Kalos_Lumiose_Gym_EventScript_Leader_Badge
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE
@@ -60,9 +60,10 @@ Kalos_Lumiose_Gym_EventScript_Leader_Lose::
 	.string "gravou.$"
 
 Kalos_Lumiose_Gym_EventScript_Leader_After::
-	.string "CLEMONT: A INSÍGNIA VOLTAGEM é sua!\n"
-	.string "Mas a EQUIPE FLARE bloqueou o leste.\l"
-	.string "Eles estão bem aqui, em LUMIOSE!$"
+	.string "CLEMONT: A INSÍGNIA VOLTAGEM é sua! A\n"
+	.string "sua próxima parada é LAVERRE, pelo\l"
+	.string "brejo da ROTA 14. Lá tudo é\l"
+	.string "cor-de-rosa!$"
 
 Kalos_Lumiose_Gym_EventScript_Leader_Badge::
 	.string "{PLAYER} recebeu a INSÍGNIA VOLTAGEM\n"

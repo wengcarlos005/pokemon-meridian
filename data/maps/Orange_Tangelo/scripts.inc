@@ -1,5 +1,10 @@
 Orange_Tangelo_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Orange_Tangelo_OnTransition
 	.byte 0
+
+Orange_Tangelo_OnTransition::
+	call Orange_Tangelo_ShowRocket
+	end
 
 Orange_Tangelo_EventScript_Sign1::
 	msgbox Orange_Tangelo_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -104,4 +109,62 @@ Orange_Tangelo_EventScript_Item1::
 Orange_Tangelo_EventScript_Item2::
 	finditem ITEM_PP_UP
 	end
+
+Orange_Tangelo_ShowRocket::
+	goto_if_set FLAG_ORANGE_TALE_ROCKET, Orange_Tangelo_HideRocket
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 1, Orange_Tangelo_HideRocket
+	clearflag FLAG_TEMP_14
+	return
+
+Orange_Tangelo_HideRocket::
+	setflag FLAG_TEMP_14
+	return
+
+Orange_Tangelo_EventScript_TaleRocket::
+	lock
+	faceplayer
+	msgbox Orange_Tangelo_EventScript_TaleRocket_Text, MSGBOX_DEFAULT
+	goto_if_defeated TRAINER_ORANGE_TALE_ROCKET, Orange_Tangelo_EventScript_TaleRocket_F1
+	trainerbattle_no_intro TRAINER_ORANGE_TALE_ROCKET, Orange_Tangelo_EventScript_TaleRocket_F1_Lose
+Orange_Tangelo_EventScript_TaleRocket_F1::
+	goto_if_defeated TRAINER_ORANGE_TALE_ROCKET_2, Orange_Tangelo_EventScript_TaleRocket_F2
+	msgbox Orange_Tangelo_EventScript_TaleRocket_F2_Intro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_ORANGE_TALE_ROCKET_2, Orange_Tangelo_EventScript_TaleRocket_F2_Lose
+Orange_Tangelo_EventScript_TaleRocket_F2::
+	giveitem ITEM_SUPER_POTION, 3
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	giveitem ITEM_LAVA_COOKIE, 3
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox Orange_Tangelo_EventScript_TaleRocket_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_ORANGE_TALE_ROCKET
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Orange_Tangelo_EventScript_TaleRocket_Text::
+	.string "Para proteger o mundo da devastação...\p"
+	.string "...e unir as pessoas da nossa nação!\p"
+	.string "JESSIE! JAMES!\p"
+	.string "MEOWTH: Miau! É isso aí! Passa o POKéMON\n"
+	.string "raro, moleque!$"
+
+Orange_Tangelo_EventScript_TaleRocket_F1_Lose::
+	.string "JESSIE: O meu cabelo!$"
+
+Orange_Tangelo_EventScript_TaleRocket_F2_Intro::
+	.string "JAMES: Agora eu! VICTREEBEL, NÃO A\n"
+	.string "MINHA CABEÇA!$"
+
+Orange_Tangelo_EventScript_TaleRocket_F2_Lose::
+	.string "JAMES: Me solta, VICTREEBEL!$"
+
+Orange_Tangelo_EventScript_TaleRocket_After::
+	.string "JESSIE: A equipe ROCKET está decolando\n"
+	.string "de novooooo!\p"
+	.string "(Um pontinho brilha no céu. Eles\n"
+	.string "esqueceram o almoço.)$"
 

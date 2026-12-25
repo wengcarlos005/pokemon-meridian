@@ -1,5 +1,10 @@
 Sinnoh_Canalave_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Sinnoh_Canalave_OnTransition
 	.byte 0
+
+Sinnoh_Canalave_OnTransition::
+	call Sinnoh_Canalave_ShowExplosao
+	end
 
 Sinnoh_Canalave_EventScript_Sign1::
 	msgbox Sinnoh_Canalave_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -46,4 +51,44 @@ Sinnoh_Canalave_EventScript_Pet1::
 
 Sinnoh_Canalave_EventScript_Pet1_Text::
 	.string "Prin! (Muito orgulhoso.)$"
+
+Sinnoh_Canalave_ShowExplosao::
+	goto_if_set FLAG_SINNOH_TALE_EXPLOSAO, Sinnoh_Canalave_HideExplosao
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 6, Sinnoh_Canalave_HideExplosao
+	clearflag FLAG_TEMP_14
+	return
+
+Sinnoh_Canalave_HideExplosao::
+	setflag FLAG_TEMP_14
+	return
+
+Sinnoh_Canalave_EventScript_TaleExplosao::
+	lock
+	faceplayer
+	msgbox Sinnoh_Canalave_EventScript_TaleExplosao_Text, MSGBOX_DEFAULT
+	giveitem ITEM_MAX_POTION, 3
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox Sinnoh_Canalave_EventScript_TaleExplosao_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_SINNOH_TALE_EXPLOSAO
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Sinnoh_Canalave_EventScript_TaleExplosao_Text::
+	.string "ROWAN: Você sentiu? O chão tremeu! A\n"
+	.string "televisão diz: explodiu o LAGO VALOR!\p"
+	.string "Três POKéMON dormem nos três lagos:\n"
+	.string "MESPRIT, AZELF e UXIE. A EQUIPE\l"
+	.string "GALÁCTICA quer os três!\p"
+	.string "Vá ao VALOR, na ROTA 214. Depois ao\n"
+	.string "VERDADE, na ROTA 202. O BARRY correu\l"
+	.string "para o LAGO ACUIDADE, no norte!$"
+
+Sinnoh_Canalave_EventScript_TaleExplosao_After::
+	.string "ROWAN: Corra! Sessenta anos e eu nunca\n"
+	.string "tive tanto medo.$"
 

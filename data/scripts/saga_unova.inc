@@ -113,11 +113,13 @@ Unova_Text_ProfessorChampion::
 	.string "tese!$"
 
 Unova_Text_Crown::
-	.string "ALDER: O meu primeiro parceiro se foi há\n"
-	.string "muito tempo. Desde então eu\l"
-	.string "perguntava: para que ser forte?\p"
-	.string "Hoje eu vi a resposta nos seus olhos.\n"
-	.string "Obrigado. De verdade!$"
+	.string "ALDER: O N ouviu a sua própria voz, pela\n"
+	.string "primeira vez. Ele subiu no ZEKROM e foi\l"
+	.string "embora procurar mais vozes.\p"
+	.string "Antes de sair, ele disse: você tem\n"
+	.string "sonhos? Então faça deles a VERDADE.\p"
+	.string "Eu perdi para ele. Você venceu os dois.\n"
+	.string "UNOVA tem um novo CAMPEÃO!$"
 
 Unova_Text_HallOfFame::
 	.string "O seu nome e o dos seus POKéMON ficam\n"

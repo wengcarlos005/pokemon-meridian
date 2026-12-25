@@ -1,5 +1,10 @@
 Galar_Rota3_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Galar_Rota3_OnTransition
 	.byte 0
+
+Galar_Rota3_OnTransition::
+	call Galar_Rota3_ShowBede1
+	end
 
 Galar_Rota3_EventScript_Sign1::
 	msgbox Galar_Rota3_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -86,4 +91,45 @@ Galar_Rota3_EventScript_Item1::
 Galar_Rota3_EventScript_Item2::
 	finditem ITEM_HARD_STONE
 	end
+
+Galar_Rota3_ShowBede1::
+	goto_if_set FLAG_GALAR_TALE_BEDE1, Galar_Rota3_HideBede1
+	clearflag FLAG_TEMP_14
+	return
+
+Galar_Rota3_HideBede1::
+	setflag FLAG_TEMP_14
+	return
+
+Galar_Rota3_EventScript_TaleBede1::
+	lock
+	faceplayer
+	msgbox Galar_Rota3_EventScript_TaleBede1_Text, MSGBOX_DEFAULT
+	goto_if_defeated TRAINER_GALAR_TALE_BEDE1, Galar_Rota3_EventScript_TaleBede1_F1
+	trainerbattle_no_intro TRAINER_GALAR_TALE_BEDE1, Galar_Rota3_EventScript_TaleBede1_F1_Lose
+Galar_Rota3_EventScript_TaleBede1_F1::
+	msgbox Galar_Rota3_EventScript_TaleBede1_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_GALAR_TALE_BEDE1
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Galar_Rota3_EventScript_TaleBede1_Text::
+	.string "BEDE: Você é um dos desafiantes? Que\n"
+	.string "decepção.\p"
+	.string "Eu sou o BEDE. O presidente ROSE em\n"
+	.string "pessoa me escolheu. Eu recolho\l"
+	.string "ESTRELAS DO DESEJO para ele.\p"
+	.string "Permita que eu mostre a sua\n"
+	.string "insignificância.$"
+
+Galar_Rota3_EventScript_TaleBede1_F1_Lose::
+	.string "BEDE: Tch. Sorte.$"
+
+Galar_Rota3_EventScript_TaleBede1_After::
+	.string "BEDE: Eu não estava sério. Conte isso\n"
+	.string "para alguém e eu nego.$"
 

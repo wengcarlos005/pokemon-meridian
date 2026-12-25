@@ -23,8 +23,17 @@ Alola_Seafolk_EventScript_Sign2_Text::
 	.string "A menina e o seu MUDSDALE!$"
 
 Alola_Seafolk_EventScript_GateE::
-	msgbox Alola_Seafolk_EventScript_GateE_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 7, Alola_Seafolk_EventScript_GateE_Open
+	msgbox Alola_Seafolk_EventScript_GateE_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Alola_Seafolk_EventScript_GateE_Open::
+	setflag FLAG_ALOLA_GATE_CANION
+	goto Regions_EventScript_GateOpens
 
 Alola_Seafolk_EventScript_GateE_Text::
 	.string "POKéMON bravos lá na frente!\p"

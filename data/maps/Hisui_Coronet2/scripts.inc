@@ -1,5 +1,10 @@
 Hisui_Coronet2_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Hisui_Coronet2_OnTransition
 	.byte 0
+
+Hisui_Coronet2_OnTransition::
+	call Hisui_Coronet2_ShowFendaCeu
+	end
 
 Hisui_Coronet2_EventScript_Sign1::
 	msgbox Hisui_Coronet2_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -81,41 +86,6 @@ Hisui_Coronet2_EventScript_T3_Lose::
 Hisui_Coronet2_EventScript_T3_After::
 	.string "Fala para eles que eu lutei bem!$"
 
-Hisui_Coronet2_EventScript_LegendPalkia::
-	lock
-	faceplayer
-	goto_if_unset FLAG_SYS_GAME_CLEAR, Hisui_Coronet2_EventScript_LegendPalkia_Asleep
-	setwildbattle SPECIES_PALKIA, 61
-	waitse
-	playmoncry SPECIES_PALKIA, CRY_MODE_ENCOUNTER
-	message Text_Gyaoo
-	waitmessage
-	waitmoncry
-	delay 10
-	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
-	waitbuttonpress
-	setflag FLAG_SYS_CTRL_OBJ_DELETE
-	special BattleSetup_StartLegendaryBattle
-	clearflag FLAG_SYS_CTRL_OBJ_DELETE
-	specialvar VAR_RESULT, GetBattleOutcome
-	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
-	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
-	setflag FLAG_HISUI_HIDE_PALKIA
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
-	release
-	end
-
-Hisui_Coronet2_EventScript_LegendPalkia_Asleep::
-	msgbox Hisui_Coronet2_EventScript_LegendPalkia_Text, MSGBOX_DEFAULT
-	release
-	end
-
-Hisui_Coronet2_EventScript_LegendPalkia_Text::
-	.string "O horizonte dobra feito papel. No meio\n"
-	.string "da dobra, uma pérola gigante respira.\p"
-	.string "Talvez ele desperte para quem for\n"
-	.string "CAMPEÃO daqui.$"
-
 Hisui_Coronet2_EventScript_Item1::
 	finditem ITEM_PP_MAX
 	end
@@ -127,4 +97,46 @@ Hisui_Coronet2_EventScript_Item2::
 Hisui_Coronet2_EventScript_Item3::
 	finditem ITEM_STAR_PIECE
 	end
+
+Hisui_Coronet2_ShowFendaCeu::
+	goto_if_unset FLAG_HISUI_TALE_EXILIO, Hisui_Coronet2_HideFendaCeu
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 8, Hisui_Coronet2_HideFendaCeu
+	clearflag FLAG_TEMP_14
+	return
+
+Hisui_Coronet2_HideFendaCeu::
+	setflag FLAG_TEMP_14
+	return
+
+Hisui_Coronet2_EventScript_TaleFendaCeu::
+	lock
+	faceplayer
+	goto_if_set FLAG_HISUI_TALE_FENDACEU, Hisui_Coronet2_EventScript_TaleFendaCeu_Done
+	msgbox Hisui_Coronet2_EventScript_TaleFendaCeu_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	goto Hisui_Coronet2_EventScript_TaleFendaCeu_Go
+Hisui_Coronet2_EventScript_TaleFendaCeu_Done::
+	msgbox Hisui_Coronet2_EventScript_TaleFendaCeu_Again, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+Hisui_Coronet2_EventScript_TaleFendaCeu_Go::
+	closemessage
+	setdynamicwarp MAP_HISUI_CORONET2, 14, 28
+	warp MAP_HISUI_CORONET2_FENDA_CEU, 11, 17
+	waitstate
+	release
+	end
+
+Hisui_Coronet2_EventScript_TaleFendaCeu_Text::
+	.string "ADAMAN: O TEMPO está saindo pela fenda!\n"
+	.string "O nosso SINNOH, o verdadeiro!\p"
+	.string "IRIDA: O ESPAÇO também! O NOSSO\n"
+	.string "SINNOH!\p"
+	.string "Os dois se olham. ...E se o SINNOH dos\n"
+	.string "dois clãs forem DOIS POKéMON?\p"
+	.string "ADAMAN: Suba conosco. Com a corrente.\n"
+	.string "Está na hora de saber.$"
+
+Hisui_Coronet2_EventScript_TaleFendaCeu_Again::
+	.string "ADAMAN: Quer voltar à fenda?$"
 

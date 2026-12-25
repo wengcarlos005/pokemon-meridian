@@ -39,7 +39,6 @@ Kalos_Anistar_Gym_EventScript_Leader::
 	cleartrainerflag TRAINER_KALOS_LEADER_OLYMPIA
 	trainerbattle_no_intro TRAINER_KALOS_LEADER_OLYMPIA, Kalos_Anistar_Gym_EventScript_Leader_Lose
 	setflag FLAG_BADGE07_GET
-	setflag FLAG_KALOS_GATE_ROTA18
 	message Kalos_Anistar_Gym_EventScript_Leader_Badge
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE

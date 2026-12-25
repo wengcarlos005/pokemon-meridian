@@ -20,8 +20,17 @@ Sinnoh_Sunyshore_EventScript_Sign2_Text::
 	.string "cidade!$"
 
 Sinnoh_Sunyshore_EventScript_GateN::
-	msgbox Sinnoh_Sunyshore_EventScript_GateN_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 8, Sinnoh_Sunyshore_EventScript_GateN_Open
+	msgbox Sinnoh_Sunyshore_EventScript_GateN_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Sinnoh_Sunyshore_EventScript_GateN_Open::
+	setflag FLAG_SINNOH_GATE_ROTA223
+	goto Regions_EventScript_GateOpens
 
 Sinnoh_Sunyshore_EventScript_GateN_Text::
 	.string "Neblina fechada adiante.\p"

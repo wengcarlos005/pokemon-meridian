@@ -58,8 +58,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_HIKER_FRLG",
-      "x": 10,
-      "y": 22,
+      "x": 28,
+      "y": 33,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -72,8 +72,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_POLICEMAN",
-      "x": 34,
-      "y": 33,
+      "x": 28,
+      "y": 19,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -86,7 +86,7 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(VULPIX_ALOLA)",
-      "x": 16,
+      "x": 10,
       "y": 19,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -96,6 +96,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Alola_Lanakila_EventScript_Pet1",
       "flag": "0"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_MANIAC",
+      "x": 23,
+      "y": 18,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Alola_Lanakila_EventScript_TaleMagearna",
+      "flag": "FLAG_TEMP_14"
     }
   ],
   "warp_events": [
@@ -140,7 +154,7 @@
     },
     {
       "type": "sign",
-      "x": 28,
+      "x": 38,
       "y": 33,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",

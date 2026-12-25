@@ -55,6 +55,21 @@ Regions_EventScript_NeedBadges::
 	release
 	end
 
+Regions_EventScript_GateOpens::
+	msgbox Regions_Text_GateOpens, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Regions_EventScript_RiftCloses::
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
+	release
+	end
+
 Regions_EventScript_Release::
 Regions_EventScript_End::
 	closemessage
@@ -82,4 +97,13 @@ Regions_Text_NeedBadges::
 
 Regions_Text_Locked::
 	.string "A porta está trancada.$"
+
+Regions_Text_LegendFled::
+	.string "Ele se levantou e sumiu num piscar de\n"
+	.string "olhos.\p"
+	.string "Mas o ar ainda treme. Ele deve voltar\n"
+	.string "aqui.$"
+
+Regions_Text_GateOpens::
+	.string "Ah, é você! Pode passar, claro.$"
 

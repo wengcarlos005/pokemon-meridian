@@ -80,41 +80,6 @@ Galar_Rota10_EventScript_T3_Lose::
 Galar_Rota10_EventScript_T3_After::
 	.string "Tenho três repetidas, quer?$"
 
-Galar_Rota10_EventScript_LegendEternatus::
-	lock
-	faceplayer
-	goto_if_unset FLAG_SYS_GAME_CLEAR, Galar_Rota10_EventScript_LegendEternatus_Asleep
-	setwildbattle SPECIES_ETERNATUS, 64
-	waitse
-	playmoncry SPECIES_ETERNATUS, CRY_MODE_ENCOUNTER
-	message Text_Gyaoo
-	waitmessage
-	waitmoncry
-	delay 10
-	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
-	waitbuttonpress
-	setflag FLAG_SYS_CTRL_OBJ_DELETE
-	special BattleSetup_StartLegendaryBattle
-	clearflag FLAG_SYS_CTRL_OBJ_DELETE
-	specialvar VAR_RESULT, GetBattleOutcome
-	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
-	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
-	setflag FLAG_GALAR_HIDE_ETERNATUS
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
-	release
-	end
-
-Galar_Rota10_EventScript_LegendEternatus_Asleep::
-	msgbox Galar_Rota10_EventScript_LegendEternatus_Text, MSGBOX_DEFAULT
-	release
-	end
-
-Galar_Rota10_EventScript_LegendEternatus_Text::
-	.string "O céu fica vermelho num ponto só. Um\n"
-	.string "osso gigante gira devagar.\p"
-	.string "Talvez ele desperte para quem for\n"
-	.string "CAMPEÃO daqui.$"
-
 Galar_Rota10_EventScript_Item1::
 	finditem ITEM_DRACO_PLATE
 	end

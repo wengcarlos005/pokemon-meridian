@@ -191,6 +191,7 @@ static const u8 *const sPlaces_Orange[] =
     sPlace_Orange10, // Orange_Pomelo_E1
     sPlace_Orange10, // Orange_Pomelo_Center
     sPlace_Orange10, // Orange_Pomelo_Mart
+    sPlace_Orange9, // Orange_Pinkan_Colecionador
 };
 static const u8 *const sPlaces_Sinnoh[] =
 {
@@ -269,6 +270,9 @@ static const u8 *const sPlaces_Sinnoh[] =
     sPlace_Sinnoh32, // Sinnoh_Liga_E5
     sPlace_Sinnoh32, // Sinnoh_Liga_Center
     sPlace_Sinnoh32, // Sinnoh_Liga_Mart
+    sPlace_Sinnoh18, // Sinnoh_Rota208_ColunaLanca
+    sPlace_Sinnoh18, // Sinnoh_Rota208_Distorcao
+    sPlace_Sinnoh31, // Sinnoh_Rota223_MonteDuro
 };
 static const u8 *const sPlaces_Unova[] =
 {
@@ -348,6 +352,10 @@ static const u8 *const sPlaces_Unova[] =
     sPlace_Unova54, // Unova_Liga_E5
     sPlace_Unova54, // Unova_Liga_Center
     sPlace_Unova54, // Unova_Liga_Mart
+    sPlace_Unova54, // Unova_Liga_E6
+    sPlace_Unova39, // Unova_Castelia_Liberdade
+    sPlace_Unova47, // Unova_Icirrus_TorreDragao
+    sPlace_Unova54, // Unova_Liga_CasteloN
 };
 static const u8 *const sPlaces_Kalos[] =
 {
@@ -424,6 +432,7 @@ static const u8 *const sPlaces_Kalos[] =
     sPlace_Kalos76, // Kalos_Liga_E5
     sPlace_Kalos76, // Kalos_Liga_Center
     sPlace_Kalos76, // Kalos_Liga_Mart
+    sPlace_Kalos62, // Kalos_Rota11_Arma
 };
 static const u8 *const sPlaces_Alola[] =
 {
@@ -495,6 +504,9 @@ static const u8 *const sPlaces_Alola[] =
     sPlace_Alola97, // Alola_Liga_E5
     sPlace_Alola97, // Alola_Liga_Center
     sPlace_Alola97, // Alola_Liga_Mart
+    sPlace_Alola85, // Alola_Konikoni_ParaisoAether
+    sPlace_Alola87, // Alola_Malie_Aether
+    sPlace_Alola94, // Alola_Canion_Altar
 };
 static const u8 *const sPlaces_Galar[] =
 {
@@ -564,6 +576,7 @@ static const u8 *const sPlaces_Galar[] =
     sPlace_Galar116, // Galar_Wyndon_E4
     sPlace_Galar116, // Galar_Wyndon_Center
     sPlace_Galar116, // Galar_Wyndon_Mart
+    sPlace_Galar106, // Galar_Hammerlocke_NoiteNegra
 };
 static const u8 *const sPlaces_Paldea[] =
 {
@@ -636,6 +649,7 @@ static const u8 *const sPlaces_Paldea[] =
     sPlace_Paldea137, // Paldea_Liga_E5
     sPlace_Paldea137, // Paldea_Liga_Center
     sPlace_Paldea137, // Paldea_Liga_Mart
+    sPlace_Paldea136, // Paldea_Cratera_AreaZero
 };
 static const u8 *const sPlaces_Hisui[] =
 {
@@ -697,6 +711,7 @@ static const u8 *const sPlaces_Hisui[] =
     sPlace_Hisui154, // Hisui_Templo_E5
     sPlace_Hisui154, // Hisui_Templo_Center
     sPlace_Hisui154, // Hisui_Templo_Mart
+    sPlace_Hisui153, // Hisui_Coronet2_FendaCeu
 };
 static const struct SagaPlaces sSagaPlaces[] =
 {

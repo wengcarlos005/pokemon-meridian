@@ -96,6 +96,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Sinnoh_Rota209_EventScript_Item2",
       "flag": "FLAG_SINNOH_ITEM_ROTA209_2"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_METEORITE",
+      "x": 49,
+      "y": 3,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Sinnoh_Rota209_EventScript_TaleSpiritomb",
+      "flag": "0"
     }
   ],
   "warp_events": [],

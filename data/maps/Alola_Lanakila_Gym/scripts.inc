@@ -37,8 +37,8 @@ Alola_Lanakila_Gym_EventScript_Leader::
 	callnative Saga_CountBadgesHere
 	goto_if_lt VAR_RESULT, 7, Regions_EventScript_NotYet
 	msgbox Alola_Lanakila_Gym_EventScript_Leader_Intro, MSGBOX_DEFAULT
-	cleartrainerflag TRAINER_ALOLA_LEADER_NANU
-	trainerbattle_no_intro TRAINER_ALOLA_LEADER_NANU, Alola_Lanakila_Gym_EventScript_Leader_Lose
+	cleartrainerflag TRAINER_ALOLA_LEADER_MINA
+	trainerbattle_no_intro TRAINER_ALOLA_LEADER_MINA, Alola_Lanakila_Gym_EventScript_Leader_Lose
 	setflag FLAG_BADGE08_GET
 	setflag FLAG_ALOLA_GATE_ROTA15
 	message Alola_Lanakila_Gym_EventScript_Leader_Badge
@@ -52,19 +52,21 @@ Alola_Lanakila_Gym_EventScript_Leader_Beaten::
 	end
 
 Alola_Lanakila_Gym_EventScript_Leader_Intro::
-	.string "NANU: Ah, que preguiça. Tem certeza? A\n"
-	.string "LIGA não vai fugir.\p"
-	.string "Tá, tá. Mas depois eu volto a dormir.$"
+	.string "MINA: Ah, oi. Eu sou a MINA. Pinto\n"
+	.string "quadros e sou CAPITÃ.\p"
+	.string "Eu nunca preparei uma prova. Então a\n"
+	.string "prova é: me dê uma cor que eu não\l"
+	.string "conheço.$"
 
 Alola_Lanakila_Gym_EventScript_Leader_Lose::
-	.string "NANU: Hm. Acordei.$"
+	.string "MINA: Que cor é essa? Eu quero essa cor!$"
 
 Alola_Lanakila_Gym_EventScript_Leader_After::
-	.string "NANU: Toma, a GRANDE PROVA DE ULA ULA.\n"
-	.string "Com essa são oito. Sobe logo e fecha a\l"
-	.string "porta, que entra vento.$"
+	.string "MINA: Vou chamar de: cor da sua vitória.\n"
+	.string "É a oitava marca. A LIGA fica no topo,\l"
+	.string "quentinha por dentro.$"
 
 Alola_Lanakila_Gym_EventScript_Leader_Badge::
-	.string "{PLAYER} recebeu a INSÍGNIA ULA ULA de\n"
-	.string "NANU!$"
+	.string "{PLAYER} recebeu a INSÍGNIA PONI FADA\n"
+	.string "de MINA!$"
 

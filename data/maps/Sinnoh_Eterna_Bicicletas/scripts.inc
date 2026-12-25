@@ -19,5 +19,5 @@ Sinnoh_Eterna_Bicicletas_EventScript_Pet::
 	end
 
 Sinnoh_Eterna_Bicicletas_EventScript_Pet_Text::
-	.string "CHERUBI: (Ele quer brincar!)$"
+	.string "CHERUBI: Pii! Pii!$"
 

@@ -33,14 +33,13 @@ Kalos_Laverre_Gym_EventScript_T2_After::
 Kalos_Laverre_Gym_EventScript_Leader::
 	lock
 	faceplayer
-	goto_if_set FLAG_BADGE05_GET, Kalos_Laverre_Gym_EventScript_Leader_Beaten
+	goto_if_set FLAG_BADGE06_GET, Kalos_Laverre_Gym_EventScript_Leader_Beaten
 	callnative Saga_CountBadgesHere
-	goto_if_lt VAR_RESULT, 4, Regions_EventScript_NotYet
+	goto_if_lt VAR_RESULT, 5, Regions_EventScript_NotYet
 	msgbox Kalos_Laverre_Gym_EventScript_Leader_Intro, MSGBOX_DEFAULT
 	cleartrainerflag TRAINER_KALOS_LEADER_VALERIE
 	trainerbattle_no_intro TRAINER_KALOS_LEADER_VALERIE, Kalos_Laverre_Gym_EventScript_Leader_Lose
-	setflag FLAG_BADGE05_GET
-	setflag FLAG_KALOS_GATE_ROTA14
+	setflag FLAG_BADGE06_GET
 	message Kalos_Laverre_Gym_EventScript_Leader_Badge
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE
@@ -61,8 +60,9 @@ Kalos_Laverre_Gym_EventScript_Leader_Lose::
 
 Kalos_Laverre_Gym_EventScript_Leader_After::
 	.string "VALERIE: A INSÍGNIA FADA combina com\n"
-	.string "tudo. Em LUMIOSE a torre acendeu:\l"
-	.string "alguém o espera lá.$"
+	.string "tudo. A EQUIPE FLARE bloqueou a\l"
+	.string "estrada para ANISTAR. O laboratório\l"
+	.string "deles fica em LUMIOSE!$"
 
 Kalos_Laverre_Gym_EventScript_Leader_Badge::
 	.string "{PLAYER} recebeu a INSÍGNIA FADA de\n"

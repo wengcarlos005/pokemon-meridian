@@ -19,5 +19,5 @@ Sinnoh_Jubilife_Casa_EventScript_Pet::
 	end
 
 Sinnoh_Jubilife_Casa_EventScript_Pet_Text::
-	.string "CHATOT: (Ele abana o rabo.)$"
+	.string "CHATOT: Grrr... ron ron.$"
 

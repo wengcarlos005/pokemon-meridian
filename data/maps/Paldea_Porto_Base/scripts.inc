@@ -22,15 +22,15 @@ Paldea_Porto_Base_EventScript_Grunt2::
 	end
 
 Paldea_Porto_Base_EventScript_Grunt2_Intro::
-	.string "Eu sou o DJ da EQUIPE STAR! Aumenta o\n"
-	.string "grave!$"
+	.string "NAVI, a turma do VENENO, protege o\n"
+	.string "chefe ATTICUS!$"
 
 Paldea_Porto_Base_EventScript_Grunt2_Lose::
-	.string "O disco arranhou.$"
+	.string "A nossa armadura...$"
 
 Paldea_Porto_Base_EventScript_Grunt2_After::
-	.string "A CHEFONA montou a EQUIPE para a gente\n"
-	.string "não ficar sozinho.$"
+	.string "O ATTICUS costurou o meu uniforme à\n"
+	.string "mão. Ninguém tinha feito nada para mim.$"
 
 Paldea_Porto_Base_EventScript_Boss::
 	lock
@@ -50,18 +50,20 @@ Paldea_Porto_Base_EventScript_Boss::
 	end
 
 Paldea_Porto_Base_EventScript_Boss_Intro::
-	.string "PENNY: Você... chegou até a CHEFONA. Sou\n"
-	.string "eu. A menina quieta da última carteira.\p"
-	.string "Riam da gente. Então fizemos um lugar\n"
-	.string "nosso. Se é para acabar, que seja com os\l"
-	.string "meus EEVEE do lado!$"
+	.string "ATTICUS: Sou ATTICUS, o ninja, chefe da\n"
+	.string "turma NAVI da EQUIPE STAR.\p"
+	.string "Um valentão riu da nossa arte. A\n"
+	.string "CHEFONA disse: basta! Juramos esperar\l"
+	.string "por ela. Em guarda!$"
 
 Paldea_Porto_Base_EventScript_Boss_Lose::
-	.string "PENNY: Então acabou... Acabou mesmo?$"
+	.string "ATTICUS: O juramento... se desfaz como\n"
+	.string "fumaça.$"
 
 Paldea_Porto_Base_EventScript_Boss_After::
-	.string "PENNY: O diretor pediu desculpas para a\n"
-	.string "gente. PARA A GENTE.\p"
-	.string "Vamos voltar para a escola. A estrada é\n"
-	.string "sua. E... obrigada.$"
+	.string "ATTICUS: Perdi com honra. A estrada\n"
+	.string "está livre.\p"
+	.string "Se encontrares a CASSIOPEIA... diz que\n"
+	.string "o uniforme dela ainda está passado e\l"
+	.string "dobrado.$"
 

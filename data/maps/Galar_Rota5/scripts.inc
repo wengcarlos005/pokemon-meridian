@@ -1,5 +1,10 @@
 Galar_Rota5_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Galar_Rota5_OnTransition
 	.byte 0
+
+Galar_Rota5_OnTransition::
+	call Galar_Rota5_ShowYellPonte
+	end
 
 Galar_Rota5_EventScript_Sign1::
 	msgbox Galar_Rota5_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -59,4 +64,46 @@ Galar_Rota5_EventScript_Item1::
 Galar_Rota5_EventScript_Item2::
 	finditem ITEM_EVIOLITE
 	end
+
+Galar_Rota5_ShowYellPonte::
+	goto_if_set FLAG_GALAR_TALE_YELLPONTE, Galar_Rota5_HideYellPonte
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 1, Galar_Rota5_HideYellPonte
+	clearflag FLAG_TEMP_14
+	return
+
+Galar_Rota5_HideYellPonte::
+	setflag FLAG_TEMP_14
+	return
+
+Galar_Rota5_EventScript_TaleYellPonte::
+	lock
+	faceplayer
+	msgbox Galar_Rota5_EventScript_TaleYellPonte_Text, MSGBOX_DEFAULT
+	goto_if_defeated TRAINER_GALAR_TALE_YELL_PONTE, Galar_Rota5_EventScript_TaleYellPonte_F1
+	trainerbattle_no_intro TRAINER_GALAR_TALE_YELL_PONTE, Galar_Rota5_EventScript_TaleYellPonte_F1_Lose
+Galar_Rota5_EventScript_TaleYellPonte_F1::
+	giveitem ITEM_THROAT_SPRAY
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox Galar_Rota5_EventScript_TaleYellPonte_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_GALAR_TALE_YELLPONTE
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Galar_Rota5_EventScript_TaleYellPonte_Text::
+	.string "YELL: Nesta ponte só passa quem gritar\n"
+	.string "MARNIE! Mais alto! MAIS ALTO!\p"
+	.string "Não gritou direito? Então luta!$"
+
+Galar_Rota5_EventScript_TaleYellPonte_F1_Lose::
+	.string "YELL: Perdemos a voz!$"
+
+Galar_Rota5_EventScript_TaleYellPonte_After::
+	.string "YELL: Buááá! A MARNIE não pode saber\n"
+	.string "disso! Toma a bicicleta... digo, isto\l"
+	.string "aqui, e não conta!$"
 

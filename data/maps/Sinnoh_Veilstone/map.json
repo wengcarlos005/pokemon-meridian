@@ -29,7 +29,7 @@
   "object_events": [
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_AQUA_MEMBER_M",
+      "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
       "x": 32,
       "y": 42,
       "elevation": 3,
@@ -39,11 +39,11 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Sinnoh_Veilstone_EventScript_GateS",
-      "flag": "FLAG_SINNOH_VILLAIN_GONE"
+      "flag": "FLAG_SINNOH_GATE_ROTA214"
     },
     {
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_AQUA_MEMBER_M",
+      "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
       "x": 33,
       "y": 42,
       "elevation": 3,
@@ -53,12 +53,12 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Sinnoh_Veilstone_EventScript_GateS",
-      "flag": "FLAG_SINNOH_VILLAIN_GONE"
+      "flag": "FLAG_SINNOH_GATE_ROTA214"
     },
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_MAN_5",
-      "x": 37,
+      "x": 23,
       "y": 18,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -72,8 +72,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL_FRLG",
-      "x": 22,
-      "y": 27,
+      "x": 35,
+      "y": 35,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -86,8 +86,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(LUCARIO)",
-      "x": 35,
-      "y": 30,
+      "x": 33,
+      "y": 25,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -96,6 +96,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Sinnoh_Veilstone_EventScript_Pet1",
       "flag": "0"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN_FRLG",
+      "x": 30,
+      "y": 27,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Sinnoh_Veilstone_EventScript_TaleLooker",
+      "flag": "FLAG_TEMP_14"
     }
   ],
   "warp_events": [
@@ -147,8 +161,8 @@
     },
     {
       "type": "sign",
-      "x": 54,
-      "y": 20,
+      "x": 57,
+      "y": 21,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Sinnoh_Veilstone_EventScript_Sign2"

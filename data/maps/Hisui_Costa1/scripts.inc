@@ -1,5 +1,10 @@
 Hisui_Costa1_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Hisui_Costa1_OnTransition
 	.byte 0
+
+Hisui_Costa1_OnTransition::
+	call Hisui_Costa1_ShowArcanine
+	end
 
 Hisui_Costa1_EventScript_Sign1::
 	msgbox Hisui_Costa1_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -73,8 +78,17 @@ Hisui_Costa1_EventScript_LegendManaphy::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Hisui_Costa1_EventScript_LegendManaphy_Fainted
 	setflag FLAG_HISUI_HIDE_MANAPHY
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+Hisui_Costa1_EventScript_LegendManaphy_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag FLAG_HISUI_HIDE_MANAPHY
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 
@@ -96,4 +110,45 @@ Hisui_Costa1_EventScript_Item1::
 Hisui_Costa1_EventScript_Item2::
 	finditem ITEM_BIG_PEARL
 	end
+
+Hisui_Costa1_ShowArcanine::
+	goto_if_set FLAG_HISUI_TALE_ARCANINE, Hisui_Costa1_HideArcanine
+	goto_if_unset FLAG_HISUI_TALE_LILLIGANT, Hisui_Costa1_HideArcanine
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 5, Hisui_Costa1_HideArcanine
+	clearflag FLAG_TEMP_14
+	return
+
+Hisui_Costa1_HideArcanine::
+	setflag FLAG_TEMP_14
+	return
+
+Hisui_Costa1_EventScript_TaleArcanine::
+	lock
+	faceplayer
+	msgbox Hisui_Costa1_EventScript_TaleArcanine_Text, MSGBOX_DEFAULT
+	giveitem ITEM_FIRE_STONE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox Hisui_Costa1_EventScript_TaleArcanine_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_HISUI_TALE_ARCANINE
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Hisui_Costa1_EventScript_TaleArcanine_Text::
+	.string "PALINA: O pai dele morreu me salvando. E\n"
+	.string "ele, tão pequeno, virou o NOBRE desta\l"
+	.string "costa.\p"
+	.string "Hoje o raio caiu nele. A ilha pega fogo.\n"
+	.string "Ele não sabe usar essa força toda!\l"
+	.string "Pare-o antes que ele se apague!$"
+
+Hisui_Costa1_EventScript_TaleArcanine_After::
+	.string "O fogo baixa. O ARCANINE encosta a\n"
+	.string "testa na mão de PALINA.\p"
+	.string "PALINA: Ele chora como o pai rugia. Vai\n"
+	.string "ser um grande senhor.$"
 

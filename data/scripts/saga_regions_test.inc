@@ -175,6 +175,11 @@ Saga_Test_R_Orange_Pomelo_Mart::
 	waitstate
 	end
 
+Saga_Test_R_Orange_Pinkan_Colecionador::
+	warp MAP_ORANGE_PINKAN_COLECIONADOR, 7, 17
+	waitstate
+	end
+
 Saga_Test_R_Sinnoh_Sandgem::
 	warp MAP_SINNOH_SANDGEM, 14, 26
 	waitstate
@@ -301,17 +306,17 @@ Saga_Test_R_Sinnoh_Sandgem_Mart::
 	end
 
 Saga_Test_R_Sinnoh_Sandgem_Casa::
-	warp MAP_SINNOH_SANDGEM_CASA, 4, 6
+	warp MAP_SINNOH_SANDGEM_CASA, 3, 5
 	waitstate
 	end
 
 Saga_Test_R_Sinnoh_Jubilife_TV::
-	warp MAP_SINNOH_JUBILIFE_TV, 5, 7
+	warp MAP_SINNOH_JUBILIFE_TV, 4, 7
 	waitstate
 	end
 
 Saga_Test_R_Sinnoh_Jubilife_Escola::
-	warp MAP_SINNOH_JUBILIFE_ESCOLA, 3, 4
+	warp MAP_SINNOH_JUBILIFE_ESCOLA, 3, 7
 	waitstate
 	end
 
@@ -321,7 +326,7 @@ Saga_Test_R_Sinnoh_Jubilife_Center::
 	end
 
 Saga_Test_R_Sinnoh_Jubilife_Casa::
-	warp MAP_SINNOH_JUBILIFE_CASA, 4, 6
+	warp MAP_SINNOH_JUBILIFE_CASA, 3, 5
 	waitstate
 	end
 
@@ -331,7 +336,7 @@ Saga_Test_R_Sinnoh_Jubilife_Mart::
 	end
 
 Saga_Test_R_Sinnoh_Oreburgh_Museu::
-	warp MAP_SINNOH_OREBURGH_MUSEU, 3, 7
+	warp MAP_SINNOH_OREBURGH_MUSEU, 4, 7
 	waitstate
 	end
 
@@ -351,7 +356,7 @@ Saga_Test_R_Sinnoh_Oreburgh_Mart::
 	end
 
 Saga_Test_R_Sinnoh_Oreburgh_Casa::
-	warp MAP_SINNOH_OREBURGH_CASA, 3, 4
+	warp MAP_SINNOH_OREBURGH_CASA, 4, 6
 	waitstate
 	end
 
@@ -361,7 +366,7 @@ Saga_Test_R_Sinnoh_Eterna_Gym::
 	end
 
 Saga_Test_R_Sinnoh_Eterna_Bicicletas::
-	warp MAP_SINNOH_ETERNA_BICICLETAS, 4, 6
+	warp MAP_SINNOH_ETERNA_BICICLETAS, 5, 7
 	waitstate
 	end
 
@@ -371,7 +376,7 @@ Saga_Test_R_Sinnoh_Eterna_Center::
 	end
 
 Saga_Test_R_Sinnoh_Eterna_Casa::
-	warp MAP_SINNOH_ETERNA_CASA, 3, 6
+	warp MAP_SINNOH_ETERNA_CASA, 3, 4
 	waitstate
 	end
 
@@ -386,7 +391,7 @@ Saga_Test_R_Sinnoh_Hearthome_Gym::
 	end
 
 Saga_Test_R_Sinnoh_Hearthome_Concurso::
-	warp MAP_SINNOH_HEARTHOME_CONCURSO, 3, 5
+	warp MAP_SINNOH_HEARTHOME_CONCURSO, 4, 6
 	waitstate
 	end
 
@@ -396,7 +401,7 @@ Saga_Test_R_Sinnoh_Hearthome_Center::
 	end
 
 Saga_Test_R_Sinnoh_Hearthome_Casa::
-	warp MAP_SINNOH_HEARTHOME_CASA, 4, 6
+	warp MAP_SINNOH_HEARTHOME_CASA, 3, 7
 	waitstate
 	end
 
@@ -406,7 +411,7 @@ Saga_Test_R_Sinnoh_Hearthome_Mart::
 	end
 
 Saga_Test_R_Sinnoh_Veilstone_Loja::
-	warp MAP_SINNOH_VEILSTONE_LOJA, 3, 6
+	warp MAP_SINNOH_VEILSTONE_LOJA, 3, 4
 	waitstate
 	end
 
@@ -446,7 +451,7 @@ Saga_Test_R_Sinnoh_Pastoria_Mart::
 	end
 
 Saga_Test_R_Sinnoh_Pastoria_Casa::
-	warp MAP_SINNOH_PASTORIA_CASA, 3, 5
+	warp MAP_SINNOH_PASTORIA_CASA, 4, 6
 	waitstate
 	end
 
@@ -456,7 +461,7 @@ Saga_Test_R_Sinnoh_Canalave_Gym::
 	end
 
 Saga_Test_R_Sinnoh_Canalave_Biblioteca::
-	warp MAP_SINNOH_CANALAVE_BIBLIOTECA, 4, 7
+	warp MAP_SINNOH_CANALAVE_BIBLIOTECA, 3, 6
 	waitstate
 	end
 
@@ -466,7 +471,7 @@ Saga_Test_R_Sinnoh_Canalave_Center::
 	end
 
 Saga_Test_R_Sinnoh_Canalave_Casa::
-	warp MAP_SINNOH_CANALAVE_CASA, 3, 7
+	warp MAP_SINNOH_CANALAVE_CASA, 3, 5
 	waitstate
 	end
 
@@ -476,7 +481,7 @@ Saga_Test_R_Sinnoh_Canalave_Mart::
 	end
 
 Saga_Test_R_Sinnoh_Snowpoint_Templo::
-	warp MAP_SINNOH_SNOWPOINT_TEMPLO, 3, 5
+	warp MAP_SINNOH_SNOWPOINT_TEMPLO, 4, 6
 	waitstate
 	end
 
@@ -496,7 +501,7 @@ Saga_Test_R_Sinnoh_Snowpoint_Mart::
 	end
 
 Saga_Test_R_Sinnoh_Sunyshore_Farol::
-	warp MAP_SINNOH_SUNYSHORE_FAROL, 4, 7
+	warp MAP_SINNOH_SUNYSHORE_FAROL, 3, 6
 	waitstate
 	end
 
@@ -547,6 +552,21 @@ Saga_Test_R_Sinnoh_Liga_Center::
 
 Saga_Test_R_Sinnoh_Liga_Mart::
 	warp MAP_SINNOH_LIGA_MART, 3, 6
+	waitstate
+	end
+
+Saga_Test_R_Sinnoh_Rota208_ColunaLanca::
+	warp MAP_SINNOH_ROTA208_COLUNA_LANCA, 11, 17
+	waitstate
+	end
+
+Saga_Test_R_Sinnoh_Rota208_Distorcao::
+	warp MAP_SINNOH_ROTA208_DISTORCAO, 6, 17
+	waitstate
+	end
+
+Saga_Test_R_Sinnoh_Rota223_MonteDuro::
+	warp MAP_SINNOH_ROTA223_MONTE_DURO, 7, 16
 	waitstate
 	end
 
@@ -671,7 +691,7 @@ Saga_Test_R_Unova_Nuvema_Center::
 	end
 
 Saga_Test_R_Unova_Nuvema_Casa::
-	warp MAP_UNOVA_NUVEMA_CASA, 4, 7
+	warp MAP_UNOVA_NUVEMA_CASA, 3, 6
 	waitstate
 	end
 
@@ -696,7 +716,7 @@ Saga_Test_R_Unova_Striaton_Mart::
 	end
 
 Saga_Test_R_Unova_Striaton_Casa::
-	warp MAP_UNOVA_STRIATON_CASA, 3, 7
+	warp MAP_UNOVA_STRIATON_CASA, 3, 5
 	waitstate
 	end
 
@@ -711,12 +731,12 @@ Saga_Test_R_Unova_Nacrene_Center::
 	end
 
 Saga_Test_R_Unova_Nacrene_Cafe::
-	warp MAP_UNOVA_NACRENE_CAFE, 3, 5
+	warp MAP_UNOVA_NACRENE_CAFE, 4, 6
 	waitstate
 	end
 
 Saga_Test_R_Unova_Nacrene_Casa::
-	warp MAP_UNOVA_NACRENE_CASA, 4, 7
+	warp MAP_UNOVA_NACRENE_CASA, 3, 6
 	waitstate
 	end
 
@@ -731,7 +751,7 @@ Saga_Test_R_Unova_Castelia_Base::
 	end
 
 Saga_Test_R_Unova_Castelia_Torre::
-	warp MAP_UNOVA_CASTELIA_TORRE, 4, 6
+	warp MAP_UNOVA_CASTELIA_TORRE, 3, 5
 	waitstate
 	end
 
@@ -741,7 +761,7 @@ Saga_Test_R_Unova_Castelia_Gym::
 	end
 
 Saga_Test_R_Unova_Castelia_Casa::
-	warp MAP_UNOVA_CASTELIA_CASA, 5, 7
+	warp MAP_UNOVA_CASTELIA_CASA, 4, 7
 	waitstate
 	end
 
@@ -756,7 +776,7 @@ Saga_Test_R_Unova_Castelia_Mart::
 	end
 
 Saga_Test_R_Unova_Nimbasa_Estadio::
-	warp MAP_UNOVA_NIMBASA_ESTADIO, 3, 4
+	warp MAP_UNOVA_NIMBASA_ESTADIO, 3, 7
 	waitstate
 	end
 
@@ -766,7 +786,7 @@ Saga_Test_R_Unova_Nimbasa_Gym::
 	end
 
 Saga_Test_R_Unova_Nimbasa_Musical::
-	warp MAP_UNOVA_NIMBASA_MUSICAL, 4, 6
+	warp MAP_UNOVA_NIMBASA_MUSICAL, 3, 5
 	waitstate
 	end
 
@@ -781,7 +801,7 @@ Saga_Test_R_Unova_Nimbasa_Mart::
 	end
 
 Saga_Test_R_Unova_Driftveil_Mercado::
-	warp MAP_UNOVA_DRIFTVEIL_MERCADO, 3, 7
+	warp MAP_UNOVA_DRIFTVEIL_MERCADO, 4, 7
 	waitstate
 	end
 
@@ -801,12 +821,12 @@ Saga_Test_R_Unova_Driftveil_Mart::
 	end
 
 Saga_Test_R_Unova_Driftveil_Casa::
-	warp MAP_UNOVA_DRIFTVEIL_CASA, 3, 4
+	warp MAP_UNOVA_DRIFTVEIL_CASA, 4, 6
 	waitstate
 	end
 
 Saga_Test_R_Unova_Mistralton_Hangar::
-	warp MAP_UNOVA_MISTRALTON_HANGAR, 4, 6
+	warp MAP_UNOVA_MISTRALTON_HANGAR, 5, 7
 	waitstate
 	end
 
@@ -826,7 +846,7 @@ Saga_Test_R_Unova_Mistralton_Mart::
 	end
 
 Saga_Test_R_Unova_Mistralton_Casa::
-	warp MAP_UNOVA_MISTRALTON_CASA, 3, 6
+	warp MAP_UNOVA_MISTRALTON_CASA, 3, 4
 	waitstate
 	end
 
@@ -841,7 +861,7 @@ Saga_Test_R_Unova_Icirrus_Center::
 	end
 
 Saga_Test_R_Unova_Icirrus_Casa::
-	warp MAP_UNOVA_ICIRRUS_CASA, 3, 5
+	warp MAP_UNOVA_ICIRRUS_CASA, 4, 6
 	waitstate
 	end
 
@@ -861,12 +881,12 @@ Saga_Test_R_Unova_Opelucid_Center::
 	end
 
 Saga_Test_R_Unova_Opelucid_Casa::
-	warp MAP_UNOVA_OPELUCID_CASA, 4, 6
+	warp MAP_UNOVA_OPELUCID_CASA, 3, 7
 	waitstate
 	end
 
 Saga_Test_R_Unova_Opelucid_Casa2::
-	warp MAP_UNOVA_OPELUCID_CASA2, 3, 6
+	warp MAP_UNOVA_OPELUCID_CASA2, 3, 4
 	waitstate
 	end
 
@@ -876,7 +896,7 @@ Saga_Test_R_Unova_Opelucid_Mart::
 	end
 
 Saga_Test_R_Unova_Undella_Mansao::
-	warp MAP_UNOVA_UNDELLA_MANSAO, 3, 5
+	warp MAP_UNOVA_UNDELLA_MANSAO, 4, 6
 	waitstate
 	end
 
@@ -886,7 +906,7 @@ Saga_Test_R_Unova_Undella_Center::
 	end
 
 Saga_Test_R_Unova_Undella_Casa::
-	warp MAP_UNOVA_UNDELLA_CASA, 4, 7
+	warp MAP_UNOVA_UNDELLA_CASA, 3, 6
 	waitstate
 	end
 
@@ -916,7 +936,12 @@ Saga_Test_R_Unova_Liga_E4::
 	end
 
 Saga_Test_R_Unova_Liga_E5::
-	warp MAP_UNOVA_LIGA_E5, 6, 11
+	warp MAP_UNOVA_LIGA_E5, 6, 15
+	waitstate
+	end
+
+Saga_Test_R_Unova_Liga_E6::
+	warp MAP_UNOVA_LIGA_E6, 6, 11
 	waitstate
 	end
 
@@ -927,6 +952,21 @@ Saga_Test_R_Unova_Liga_Center::
 
 Saga_Test_R_Unova_Liga_Mart::
 	warp MAP_UNOVA_LIGA_MART, 3, 6
+	waitstate
+	end
+
+Saga_Test_R_Unova_Castelia_Liberdade::
+	warp MAP_UNOVA_CASTELIA_LIBERDADE, 4, 19
+	waitstate
+	end
+
+Saga_Test_R_Unova_Icirrus_TorreDragao::
+	warp MAP_UNOVA_ICIRRUS_TORRE_DRAGAO, 6, 20
+	waitstate
+	end
+
+Saga_Test_R_Unova_Liga_CasteloN::
+	warp MAP_UNOVA_LIGA_CASTELO_N, 6, 15
 	waitstate
 	end
 
@@ -1056,7 +1096,7 @@ Saga_Test_R_Kalos_Aquacorde_Mart::
 	end
 
 Saga_Test_R_Kalos_Aquacorde_Casa::
-	warp MAP_KALOS_AQUACORDE_CASA, 3, 6
+	warp MAP_KALOS_AQUACORDE_CASA, 4, 6
 	waitstate
 	end
 
@@ -1076,7 +1116,7 @@ Saga_Test_R_Kalos_Santalune_Mart::
 	end
 
 Saga_Test_R_Kalos_Santalune_Casa::
-	warp MAP_KALOS_SANTALUNE_CASA, 3, 5
+	warp MAP_KALOS_SANTALUNE_CASA, 3, 6
 	waitstate
 	end
 
@@ -1091,12 +1131,12 @@ Saga_Test_R_Kalos_Lumiose_Gym::
 	end
 
 Saga_Test_R_Kalos_Lumiose_Cafe::
-	warp MAP_KALOS_LUMIOSE_CAFE, 4, 7
+	warp MAP_KALOS_LUMIOSE_CAFE, 3, 5
 	waitstate
 	end
 
 Saga_Test_R_Kalos_Lumiose_Casa::
-	warp MAP_KALOS_LUMIOSE_CASA, 3, 7
+	warp MAP_KALOS_LUMIOSE_CASA, 4, 7
 	waitstate
 	end
 
@@ -1121,7 +1161,7 @@ Saga_Test_R_Kalos_Cyllage_Center::
 	end
 
 Saga_Test_R_Kalos_Cyllage_Casa::
-	warp MAP_KALOS_CYLLAGE_CASA, 3, 5
+	warp MAP_KALOS_CYLLAGE_CASA, 3, 7
 	waitstate
 	end
 
@@ -1136,7 +1176,7 @@ Saga_Test_R_Kalos_Shalour_Gym::
 	end
 
 Saga_Test_R_Kalos_Shalour_Torre::
-	warp MAP_KALOS_SHALOUR_TORRE, 4, 7
+	warp MAP_KALOS_SHALOUR_TORRE, 3, 5
 	waitstate
 	end
 
@@ -1151,7 +1191,7 @@ Saga_Test_R_Kalos_Shalour_Mart::
 	end
 
 Saga_Test_R_Kalos_Coumarine_Porto::
-	warp MAP_KALOS_COUMARINE_PORTO, 4, 6
+	warp MAP_KALOS_COUMARINE_PORTO, 4, 7
 	waitstate
 	end
 
@@ -1161,7 +1201,7 @@ Saga_Test_R_Kalos_Coumarine_Gym::
 	end
 
 Saga_Test_R_Kalos_Coumarine_Hotel::
-	warp MAP_KALOS_COUMARINE_HOTEL, 5, 7
+	warp MAP_KALOS_COUMARINE_HOTEL, 4, 6
 	waitstate
 	end
 
@@ -1186,12 +1226,12 @@ Saga_Test_R_Kalos_Laverre_Center::
 	end
 
 Saga_Test_R_Kalos_Laverre_Casa::
-	warp MAP_KALOS_LAVERRE_CASA, 3, 4
+	warp MAP_KALOS_LAVERRE_CASA, 5, 7
 	waitstate
 	end
 
 Saga_Test_R_Kalos_Laverre_Atelie::
-	warp MAP_KALOS_LAVERRE_ATELIE, 4, 6
+	warp MAP_KALOS_LAVERRE_ATELIE, 3, 4
 	waitstate
 	end
 
@@ -1201,7 +1241,7 @@ Saga_Test_R_Kalos_Laverre_Mart::
 	end
 
 Saga_Test_R_Kalos_Anistar_Relogio::
-	warp MAP_KALOS_ANISTAR_RELOGIO, 3, 7
+	warp MAP_KALOS_ANISTAR_RELOGIO, 4, 6
 	waitstate
 	end
 
@@ -1226,7 +1266,7 @@ Saga_Test_R_Kalos_Couriway_Center::
 	end
 
 Saga_Test_R_Kalos_Couriway_Estacao::
-	warp MAP_KALOS_COURIWAY_ESTACAO, 3, 4
+	warp MAP_KALOS_COURIWAY_ESTACAO, 3, 7
 	waitstate
 	end
 
@@ -1236,7 +1276,7 @@ Saga_Test_R_Kalos_Couriway_Mart::
 	end
 
 Saga_Test_R_Kalos_Couriway_Casa::
-	warp MAP_KALOS_COURIWAY_CASA, 4, 6
+	warp MAP_KALOS_COURIWAY_CASA, 3, 4
 	waitstate
 	end
 
@@ -1251,7 +1291,7 @@ Saga_Test_R_Kalos_Snowbelle_Center::
 	end
 
 Saga_Test_R_Kalos_Snowbelle_Casa::
-	warp MAP_KALOS_SNOWBELLE_CASA, 3, 6
+	warp MAP_KALOS_SNOWBELLE_CASA, 4, 6
 	waitstate
 	end
 
@@ -1292,6 +1332,11 @@ Saga_Test_R_Kalos_Liga_Center::
 
 Saga_Test_R_Kalos_Liga_Mart::
 	warp MAP_KALOS_LIGA_MART, 3, 6
+	waitstate
+	end
+
+Saga_Test_R_Kalos_Rota11_Arma::
+	warp MAP_KALOS_ROTA11_ARMA, 7, 17
 	waitstate
 	end
 
@@ -1436,7 +1481,7 @@ Saga_Test_R_Alola_Hauoli_Mart::
 	end
 
 Saga_Test_R_Alola_Hauoli_Casa::
-	warp MAP_ALOLA_HAUOLI_CASA, 3, 4
+	warp MAP_ALOLA_HAUOLI_CASA, 3, 5
 	waitstate
 	end
 
@@ -1446,7 +1491,7 @@ Saga_Test_R_Alola_Heahea_Gym::
 	end
 
 Saga_Test_R_Alola_Heahea_Hotel::
-	warp MAP_ALOLA_HEAHEA_HOTEL, 4, 6
+	warp MAP_ALOLA_HEAHEA_HOTEL, 4, 7
 	waitstate
 	end
 
@@ -1471,7 +1516,7 @@ Saga_Test_R_Alola_Paniola_Center::
 	end
 
 Saga_Test_R_Alola_Paniola_Rancho::
-	warp MAP_ALOLA_PANIOLA_RANCHO, 3, 6
+	warp MAP_ALOLA_PANIOLA_RANCHO, 4, 6
 	waitstate
 	end
 
@@ -1491,7 +1536,7 @@ Saga_Test_R_Alola_Konikoni_Center::
 	end
 
 Saga_Test_R_Alola_Konikoni_Farol::
-	warp MAP_ALOLA_KONIKONI_FAROL, 3, 5
+	warp MAP_ALOLA_KONIKONI_FAROL, 5, 7
 	waitstate
 	end
 
@@ -1511,7 +1556,7 @@ Saga_Test_R_Alola_Malie_Center::
 	end
 
 Saga_Test_R_Alola_Malie_Biblioteca::
-	warp MAP_ALOLA_MALIE_BIBLIOTECA, 4, 6
+	warp MAP_ALOLA_MALIE_BIBLIOTECA, 3, 4
 	waitstate
 	end
 
@@ -1531,12 +1576,12 @@ Saga_Test_R_Alola_Tapu_Center::
 	end
 
 Saga_Test_R_Alola_Tapu_Mercado::
-	warp MAP_ALOLA_TAPU_MERCADO, 3, 6
+	warp MAP_ALOLA_TAPU_MERCADO, 4, 6
 	waitstate
 	end
 
 Saga_Test_R_Alola_Tapu_Casa::
-	warp MAP_ALOLA_TAPU_CASA, 3, 5
+	warp MAP_ALOLA_TAPU_CASA, 3, 7
 	waitstate
 	end
 
@@ -1551,7 +1596,7 @@ Saga_Test_R_Alola_Po_Center::
 	end
 
 Saga_Test_R_Alola_Po_Casa::
-	warp MAP_ALOLA_PO_CASA, 4, 7
+	warp MAP_ALOLA_PO_CASA, 3, 4
 	waitstate
 	end
 
@@ -1561,7 +1606,7 @@ Saga_Test_R_Alola_Po_Mart::
 	end
 
 Saga_Test_R_Alola_Seafolk_Barco::
-	warp MAP_ALOLA_SEAFOLK_BARCO, 3, 7
+	warp MAP_ALOLA_SEAFOLK_BARCO, 4, 6
 	waitstate
 	end
 
@@ -1581,7 +1626,7 @@ Saga_Test_R_Alola_Seafolk_Mart::
 	end
 
 Saga_Test_R_Alola_Lanakila_Gym::
-	warp MAP_ALOLA_LANAKILA_GYM, 6, 18
+	warp MAP_ALOLA_LANAKILA_GYM, 5, 21
 	waitstate
 	end
 
@@ -1591,7 +1636,7 @@ Saga_Test_R_Alola_Lanakila_Center::
 	end
 
 Saga_Test_R_Alola_Lanakila_Abrigo::
-	warp MAP_ALOLA_LANAKILA_ABRIGO, 3, 5
+	warp MAP_ALOLA_LANAKILA_ABRIGO, 3, 6
 	waitstate
 	end
 
@@ -1632,6 +1677,21 @@ Saga_Test_R_Alola_Liga_Center::
 
 Saga_Test_R_Alola_Liga_Mart::
 	warp MAP_ALOLA_LIGA_MART, 3, 6
+	waitstate
+	end
+
+Saga_Test_R_Alola_Konikoni_ParaisoAether::
+	warp MAP_ALOLA_KONIKONI_PARAISO_AETHER, 5, 21
+	waitstate
+	end
+
+Saga_Test_R_Alola_Malie_Aether::
+	warp MAP_ALOLA_MALIE_AETHER, 5, 18
+	waitstate
+	end
+
+Saga_Test_R_Alola_Canion_Altar::
+	warp MAP_ALOLA_CANION_ALTAR, 6, 11
 	waitstate
 	end
 
@@ -1741,7 +1801,7 @@ Saga_Test_R_Galar_Postwick_Center::
 	end
 
 Saga_Test_R_Galar_Postwick_Casa::
-	warp MAP_GALAR_POSTWICK_CASA, 4, 6
+	warp MAP_GALAR_POSTWICK_CASA, 5, 7
 	waitstate
 	end
 
@@ -1751,7 +1811,7 @@ Saga_Test_R_Galar_Postwick_Mart::
 	end
 
 Saga_Test_R_Galar_Motostoke_Oficina::
-	warp MAP_GALAR_MOTOSTOKE_OFICINA, 3, 6
+	warp MAP_GALAR_MOTOSTOKE_OFICINA, 3, 4
 	waitstate
 	end
 
@@ -1761,7 +1821,7 @@ Saga_Test_R_Galar_Motostoke_Gym::
 	end
 
 Saga_Test_R_Galar_Motostoke_Hotel::
-	warp MAP_GALAR_MOTOSTOKE_HOTEL, 3, 5
+	warp MAP_GALAR_MOTOSTOKE_HOTEL, 4, 6
 	waitstate
 	end
 
@@ -1786,7 +1846,7 @@ Saga_Test_R_Galar_Turffield_Center::
 	end
 
 Saga_Test_R_Galar_Turffield_Casa::
-	warp MAP_GALAR_TURFFIELD_CASA, 4, 7
+	warp MAP_GALAR_TURFFIELD_CASA, 3, 7
 	waitstate
 	end
 
@@ -1806,7 +1866,7 @@ Saga_Test_R_Galar_Hulbury_Center::
 	end
 
 Saga_Test_R_Galar_Hulbury_Farol::
-	warp MAP_GALAR_HULBURY_FAROL, 3, 7
+	warp MAP_GALAR_HULBURY_FAROL, 3, 4
 	waitstate
 	end
 
@@ -1816,7 +1876,7 @@ Saga_Test_R_Galar_Hulbury_Mart::
 	end
 
 Saga_Test_R_Galar_Hammerlocke_Castelo::
-	warp MAP_GALAR_HAMMERLOCKE_CASTELO, 3, 5
+	warp MAP_GALAR_HAMMERLOCKE_CASTELO, 4, 6
 	waitstate
 	end
 
@@ -1826,7 +1886,7 @@ Saga_Test_R_Galar_Hammerlocke_Gym::
 	end
 
 Saga_Test_R_Galar_Hammerlocke_Casa::
-	warp MAP_GALAR_HAMMERLOCKE_CASA, 4, 7
+	warp MAP_GALAR_HAMMERLOCKE_CASA, 3, 6
 	waitstate
 	end
 
@@ -1851,7 +1911,7 @@ Saga_Test_R_Galar_Stow_Center::
 	end
 
 Saga_Test_R_Galar_Stow_Feira::
-	warp MAP_GALAR_STOW_FEIRA, 4, 6
+	warp MAP_GALAR_STOW_FEIRA, 3, 5
 	waitstate
 	end
 
@@ -1871,7 +1931,7 @@ Saga_Test_R_Galar_Ballonlea_Center::
 	end
 
 Saga_Test_R_Galar_Ballonlea_Casa::
-	warp MAP_GALAR_BALLONLEA_CASA, 5, 7
+	warp MAP_GALAR_BALLONLEA_CASA, 4, 6
 	waitstate
 	end
 
@@ -1886,7 +1946,7 @@ Saga_Test_R_Galar_Circhester_Gym::
 	end
 
 Saga_Test_R_Galar_Circhester_Hotel::
-	warp MAP_GALAR_CIRCHESTER_HOTEL, 3, 4
+	warp MAP_GALAR_CIRCHESTER_HOTEL, 3, 6
 	waitstate
 	end
 
@@ -1896,7 +1956,7 @@ Saga_Test_R_Galar_Circhester_Center::
 	end
 
 Saga_Test_R_Galar_Circhester_Casa::
-	warp MAP_GALAR_CIRCHESTER_CASA, 4, 6
+	warp MAP_GALAR_CIRCHESTER_CASA, 3, 5
 	waitstate
 	end
 
@@ -1921,7 +1981,7 @@ Saga_Test_R_Galar_Spikemuth_Center::
 	end
 
 Saga_Test_R_Galar_Spikemuth_Casa::
-	warp MAP_GALAR_SPIKEMUTH_CASA, 3, 7
+	warp MAP_GALAR_SPIKEMUTH_CASA, 4, 7
 	waitstate
 	end
 
@@ -1931,7 +1991,7 @@ Saga_Test_R_Galar_Spikemuth_Mart::
 	end
 
 Saga_Test_R_Galar_Wyndon_Torre::
-	warp MAP_GALAR_WYNDON_TORRE, 3, 4
+	warp MAP_GALAR_WYNDON_TORRE, 3, 7
 	waitstate
 	end
 
@@ -1962,6 +2022,11 @@ Saga_Test_R_Galar_Wyndon_Center::
 
 Saga_Test_R_Galar_Wyndon_Mart::
 	warp MAP_GALAR_WYNDON_MART, 3, 6
+	waitstate
+	end
+
+Saga_Test_R_Galar_Hammerlocke_NoiteNegra::
+	warp MAP_GALAR_HAMMERLOCKE_NOITE_NEGRA, 7, 16
 	waitstate
 	end
 
@@ -2081,7 +2146,7 @@ Saga_Test_R_Paldea_Poco_Center::
 	end
 
 Saga_Test_R_Paldea_Poco_Casa::
-	warp MAP_PALDEA_POCO_CASA, 4, 6
+	warp MAP_PALDEA_POCO_CASA, 3, 5
 	waitstate
 	end
 
@@ -2091,12 +2156,12 @@ Saga_Test_R_Paldea_Poco_Mart::
 	end
 
 Saga_Test_R_Paldea_Mesagoza_Academia::
-	warp MAP_PALDEA_MESAGOZA_ACADEMIA, 3, 6
+	warp MAP_PALDEA_MESAGOZA_ACADEMIA, 4, 7
 	waitstate
 	end
 
 Saga_Test_R_Paldea_Mesagoza_Casa::
-	warp MAP_PALDEA_MESAGOZA_CASA, 3, 5
+	warp MAP_PALDEA_MESAGOZA_CASA, 3, 7
 	waitstate
 	end
 
@@ -2126,7 +2191,7 @@ Saga_Test_R_Paldea_Cortondo_Center::
 	end
 
 Saga_Test_R_Paldea_Cortondo_Doceria::
-	warp MAP_PALDEA_CORTONDO_DOCERIA, 4, 7
+	warp MAP_PALDEA_CORTONDO_DOCERIA, 3, 5
 	waitstate
 	end
 
@@ -2146,7 +2211,7 @@ Saga_Test_R_Paldea_Artazon_Center::
 	end
 
 Saga_Test_R_Paldea_Artazon_Casa::
-	warp MAP_PALDEA_ARTAZON_CASA, 3, 7
+	warp MAP_PALDEA_ARTAZON_CASA, 4, 7
 	waitstate
 	end
 
@@ -2156,7 +2221,7 @@ Saga_Test_R_Paldea_Artazon_Mart::
 	end
 
 Saga_Test_R_Paldea_Levincia_Radio::
-	warp MAP_PALDEA_LEVINCIA_RADIO, 3, 5
+	warp MAP_PALDEA_LEVINCIA_RADIO, 4, 6
 	waitstate
 	end
 
@@ -2176,7 +2241,7 @@ Saga_Test_R_Paldea_Levincia_Mart::
 	end
 
 Saga_Test_R_Paldea_Cascarrafa_Loja::
-	warp MAP_PALDEA_CASCARRAFA_LOJA, 4, 7
+	warp MAP_PALDEA_CASCARRAFA_LOJA, 5, 7
 	waitstate
 	end
 
@@ -2196,7 +2261,7 @@ Saga_Test_R_Paldea_Cascarrafa_Mart::
 	end
 
 Saga_Test_R_Paldea_Porto_Leilao::
-	warp MAP_PALDEA_PORTO_LEILAO, 4, 6
+	warp MAP_PALDEA_PORTO_LEILAO, 3, 4
 	waitstate
 	end
 
@@ -2221,7 +2286,7 @@ Saga_Test_R_Paldea_Medali_Gym::
 	end
 
 Saga_Test_R_Paldea_Medali_Restaurante::
-	warp MAP_PALDEA_MEDALI_RESTAURANTE, 5, 7
+	warp MAP_PALDEA_MEDALI_RESTAURANTE, 4, 6
 	waitstate
 	end
 
@@ -2246,7 +2311,7 @@ Saga_Test_R_Paldea_Montenevera_Center::
 	end
 
 Saga_Test_R_Paldea_Montenevera_Casa::
-	warp MAP_PALDEA_MONTENEVERA_CASA, 3, 4
+	warp MAP_PALDEA_MONTENEVERA_CASA, 3, 7
 	waitstate
 	end
 
@@ -2266,7 +2331,7 @@ Saga_Test_R_Paldea_Alfornada_Center::
 	end
 
 Saga_Test_R_Paldea_Alfornada_Forno::
-	warp MAP_PALDEA_ALFORNADA_FORNO, 4, 6
+	warp MAP_PALDEA_ALFORNADA_FORNO, 3, 4
 	waitstate
 	end
 
@@ -2307,6 +2372,11 @@ Saga_Test_R_Paldea_Liga_Center::
 
 Saga_Test_R_Paldea_Liga_Mart::
 	warp MAP_PALDEA_LIGA_MART, 3, 6
+	waitstate
+	end
+
+Saga_Test_R_Paldea_Cratera_AreaZero::
+	warp MAP_PALDEA_CRATERA_AREA_ZERO, 5, 18
 	waitstate
 	end
 
@@ -2597,6 +2667,11 @@ Saga_Test_R_Hisui_Templo_Center::
 
 Saga_Test_R_Hisui_Templo_Mart::
 	warp MAP_HISUI_TEMPLO_MART, 3, 6
+	waitstate
+	end
+
+Saga_Test_R_Hisui_Coronet2_FendaCeu::
+	warp MAP_HISUI_CORONET2_FENDA_CEU, 11, 17
 	waitstate
 	end
 

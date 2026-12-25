@@ -1,5 +1,10 @@
 Paldea_Cratera_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Paldea_Cratera_OnTransition
 	.byte 0
+
+Paldea_Cratera_OnTransition::
+	call Paldea_Cratera_ShowAreaZero
+	end
 
 Paldea_Cratera_EventScript_Sign1::
 	msgbox Paldea_Cratera_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -101,8 +106,17 @@ Paldea_Cratera_EventScript_LegendTerapagos_Normal::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Paldea_Cratera_EventScript_LegendTerapagos_Normal_Fainted
 	setflag FLAG_PALDEA_HIDE_TERAPAGOS_NORMAL
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+Paldea_Cratera_EventScript_LegendTerapagos_Normal_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag FLAG_PALDEA_HIDE_TERAPAGOS_NORMAL
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 
@@ -128,4 +142,251 @@ Paldea_Cratera_EventScript_Item2::
 Paldea_Cratera_EventScript_Item3::
 	finditem ITEM_STAR_PIECE
 	end
+
+Paldea_Cratera_ShowAreaZero::
+	goto_if_unset FLAG_PALDEA_TALE_TITAN5, Paldea_Cratera_HideAreaZero
+	goto_if_unset FLAG_PALDEA_TALE_CASSIOPEIA, Paldea_Cratera_HideAreaZero
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 8, Paldea_Cratera_HideAreaZero
+	clearflag FLAG_TEMP_14
+	return
+
+Paldea_Cratera_HideAreaZero::
+	setflag FLAG_TEMP_14
+	return
+
+Paldea_Cratera_EventScript_TaleAreaZero::
+	lock
+	faceplayer
+	goto_if_set FLAG_PALDEA_TALE_AREAZERO, Paldea_Cratera_EventScript_TaleAreaZero_Done
+	msgbox Paldea_Cratera_EventScript_TaleAreaZero_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	goto Paldea_Cratera_EventScript_TaleAreaZero_Go
+Paldea_Cratera_EventScript_TaleAreaZero_Done::
+	msgbox Paldea_Cratera_EventScript_TaleAreaZero_Again, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+Paldea_Cratera_EventScript_TaleAreaZero_Go::
+	closemessage
+	setdynamicwarp MAP_PALDEA_CRATERA, 13, 23
+	warp MAP_PALDEA_CRATERA_AREA_ZERO, 5, 18
+	waitstate
+	release
+	end
+
+Paldea_Cratera_EventScript_TaleAreaZero_Text::
+	.string "ARVEN: A NEMONA e a PENNY já desceram. É\n"
+	.string "o caminho para casa da minha mãe.\p"
+	.string "Lá embaixo os POKéMON são do passado...\n"
+	.string "e do futuro. Nenhum livro explica.\p"
+	.string "Eu quero saber a verdade, seja qual for.\n"
+	.string "Você vem comigo?$"
+
+Paldea_Cratera_EventScript_TaleAreaZero_Again::
+	.string "ARVEN: Quer descer de novo à ÁREA ZERO?$"
+
+Paldea_Cratera_EventScript_TaleParadoxo::
+	lock
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Paldea_Cratera_EventScript_TaleParadoxo_Asleep
+	goto_if_unset FLAG_PALDEA_RIFT_IRON_JUGULIS, Paldea_Cratera_EventScript_TaleParadoxo_0
+	goto_if_unset FLAG_PALDEA_RIFT_IRON_MOTH, Paldea_Cratera_EventScript_TaleParadoxo_1
+	goto_if_unset FLAG_PALDEA_RIFT_IRON_THORNS, Paldea_Cratera_EventScript_TaleParadoxo_2
+	goto_if_unset FLAG_PALDEA_RIFT_IRON_VALIANT, Paldea_Cratera_EventScript_TaleParadoxo_3
+	goto_if_unset FLAG_PALDEA_RIFT_WALKING_WAKE, Paldea_Cratera_EventScript_TaleParadoxo_4
+	goto_if_unset FLAG_PALDEA_RIFT_IRON_LEAVES, Paldea_Cratera_EventScript_TaleParadoxo_5
+	goto_if_unset FLAG_PALDEA_RIFT_GOUGING_FIRE, Paldea_Cratera_EventScript_TaleParadoxo_6
+	goto_if_unset FLAG_PALDEA_RIFT_RAGING_BOLT, Paldea_Cratera_EventScript_TaleParadoxo_7
+	goto_if_unset FLAG_PALDEA_RIFT_IRON_BOULDER, Paldea_Cratera_EventScript_TaleParadoxo_8
+	goto_if_unset FLAG_PALDEA_RIFT_IRON_CROWN, Paldea_Cratera_EventScript_TaleParadoxo_9
+	msgbox Paldea_Cratera_EventScript_TaleParadoxo_Empty, MSGBOX_DEFAULT
+	release
+	end
+
+Paldea_Cratera_EventScript_TaleParadoxo_Asleep::
+	msgbox Paldea_Cratera_EventScript_TaleParadoxo_Hint, MSGBOX_DEFAULT
+	release
+	end
+
+Paldea_Cratera_EventScript_TaleParadoxo_0::
+	bufferspeciesname STR_VAR_1, SPECIES_IRON_JUGULIS
+	msgbox Paldea_Cratera_EventScript_TaleParadoxo_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_IRON_JUGULIS, 65
+	playmoncry SPECIES_IRON_JUGULIS, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_PALDEA_RIFT_IRON_JUGULIS
+	release
+	end
+
+Paldea_Cratera_EventScript_TaleParadoxo_1::
+	bufferspeciesname STR_VAR_1, SPECIES_IRON_MOTH
+	msgbox Paldea_Cratera_EventScript_TaleParadoxo_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_IRON_MOTH, 65
+	playmoncry SPECIES_IRON_MOTH, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_PALDEA_RIFT_IRON_MOTH
+	release
+	end
+
+Paldea_Cratera_EventScript_TaleParadoxo_2::
+	bufferspeciesname STR_VAR_1, SPECIES_IRON_THORNS
+	msgbox Paldea_Cratera_EventScript_TaleParadoxo_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_IRON_THORNS, 65
+	playmoncry SPECIES_IRON_THORNS, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_PALDEA_RIFT_IRON_THORNS
+	release
+	end
+
+Paldea_Cratera_EventScript_TaleParadoxo_3::
+	bufferspeciesname STR_VAR_1, SPECIES_IRON_VALIANT
+	msgbox Paldea_Cratera_EventScript_TaleParadoxo_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_IRON_VALIANT, 65
+	playmoncry SPECIES_IRON_VALIANT, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_PALDEA_RIFT_IRON_VALIANT
+	release
+	end
+
+Paldea_Cratera_EventScript_TaleParadoxo_4::
+	bufferspeciesname STR_VAR_1, SPECIES_WALKING_WAKE
+	msgbox Paldea_Cratera_EventScript_TaleParadoxo_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_WALKING_WAKE, 65
+	playmoncry SPECIES_WALKING_WAKE, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_PALDEA_RIFT_WALKING_WAKE
+	release
+	end
+
+Paldea_Cratera_EventScript_TaleParadoxo_5::
+	bufferspeciesname STR_VAR_1, SPECIES_IRON_LEAVES
+	msgbox Paldea_Cratera_EventScript_TaleParadoxo_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_IRON_LEAVES, 65
+	playmoncry SPECIES_IRON_LEAVES, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_PALDEA_RIFT_IRON_LEAVES
+	release
+	end
+
+Paldea_Cratera_EventScript_TaleParadoxo_6::
+	bufferspeciesname STR_VAR_1, SPECIES_GOUGING_FIRE
+	msgbox Paldea_Cratera_EventScript_TaleParadoxo_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_GOUGING_FIRE, 65
+	playmoncry SPECIES_GOUGING_FIRE, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_PALDEA_RIFT_GOUGING_FIRE
+	release
+	end
+
+Paldea_Cratera_EventScript_TaleParadoxo_7::
+	bufferspeciesname STR_VAR_1, SPECIES_RAGING_BOLT
+	msgbox Paldea_Cratera_EventScript_TaleParadoxo_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_RAGING_BOLT, 65
+	playmoncry SPECIES_RAGING_BOLT, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_PALDEA_RIFT_RAGING_BOLT
+	release
+	end
+
+Paldea_Cratera_EventScript_TaleParadoxo_8::
+	bufferspeciesname STR_VAR_1, SPECIES_IRON_BOULDER
+	msgbox Paldea_Cratera_EventScript_TaleParadoxo_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_IRON_BOULDER, 65
+	playmoncry SPECIES_IRON_BOULDER, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_PALDEA_RIFT_IRON_BOULDER
+	release
+	end
+
+Paldea_Cratera_EventScript_TaleParadoxo_9::
+	bufferspeciesname STR_VAR_1, SPECIES_IRON_CROWN
+	msgbox Paldea_Cratera_EventScript_TaleParadoxo_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_IRON_CROWN, 65
+	playmoncry SPECIES_IRON_CROWN, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_PALDEA_RIFT_IRON_CROWN
+	setflag FLAG_PALDEA_TALE_PARADOXO
+	release
+	end
+
+Paldea_Cratera_EventScript_TaleParadoxo_Text::
+	.string "Os cristais daqui repetem um rugido de\n"
+	.string "outro tempo. É {STR_VAR_1}! Quer\l"
+	.string "enfrentar?$"
+
+Paldea_Cratera_EventScript_TaleParadoxo_Hint::
+	.string "Cristais que zumbem. Dentro deles\n"
+	.string "passam imagens de cães e espadachins\l"
+	.string "que não existem. Ainda.$"
+
+Paldea_Cratera_EventScript_TaleParadoxo_Empty::
+	.string "Os cristais se calaram.$"
 

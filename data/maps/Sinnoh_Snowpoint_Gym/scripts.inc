@@ -39,7 +39,6 @@ Sinnoh_Snowpoint_Gym_EventScript_Leader::
 	cleartrainerflag TRAINER_SINNOH_LEADER_CANDICE
 	trainerbattle_no_intro TRAINER_SINNOH_LEADER_CANDICE, Sinnoh_Snowpoint_Gym_EventScript_Leader_Lose
 	setflag FLAG_BADGE07_GET
-	setflag FLAG_SINNOH_GATE_ROTA222
 	message Sinnoh_Snowpoint_Gym_EventScript_Leader_Badge
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE

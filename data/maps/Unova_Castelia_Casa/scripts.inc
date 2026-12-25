@@ -19,5 +19,5 @@ Unova_Castelia_Casa_EventScript_Pet::
 	end
 
 Unova_Castelia_Casa_EventScript_Pet_Text::
-	.string "EMOLGA: Huuum!$"
+	.string "EMOLGA: Guu?$"
 

@@ -1,5 +1,10 @@
 Sinnoh_Rota223_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Sinnoh_Rota223_OnTransition
 	.byte 0
+
+Sinnoh_Rota223_OnTransition::
+	call Sinnoh_Rota223_ShowMonteDuro
+	end
 
 Sinnoh_Rota223_EventScript_Sign1::
 	msgbox Sinnoh_Rota223_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -78,41 +83,6 @@ Sinnoh_Rota223_EventScript_T3_Lose::
 Sinnoh_Rota223_EventScript_T3_After::
 	.string "Se achar um chapéu, é meu.$"
 
-Sinnoh_Rota223_EventScript_LegendGiratina::
-	lock
-	faceplayer
-	goto_if_unset FLAG_SYS_GAME_CLEAR, Sinnoh_Rota223_EventScript_LegendGiratina_Asleep
-	setwildbattle SPECIES_GIRATINA, 65
-	waitse
-	playmoncry SPECIES_GIRATINA, CRY_MODE_ENCOUNTER
-	message Text_Gyaoo
-	waitmessage
-	waitmoncry
-	delay 10
-	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
-	waitbuttonpress
-	setflag FLAG_SYS_CTRL_OBJ_DELETE
-	special BattleSetup_StartLegendaryBattle
-	clearflag FLAG_SYS_CTRL_OBJ_DELETE
-	specialvar VAR_RESULT, GetBattleOutcome
-	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
-	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
-	setflag FLAG_SINNOH_HIDE_GIRATINA
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
-	release
-	end
-
-Sinnoh_Rota223_EventScript_LegendGiratina_Asleep::
-	msgbox Sinnoh_Rota223_EventScript_LegendGiratina_Text, MSGBOX_DEFAULT
-	release
-	end
-
-Sinnoh_Rota223_EventScript_LegendGiratina_Text::
-	.string "A sua sombra na água se mexe sozinha.\n"
-	.string "Do outro lado, alguém olha.\p"
-	.string "Talvez ele desperte para quem for\n"
-	.string "CAMPEÃO daqui.$"
-
 Sinnoh_Rota223_EventScript_Item1::
 	finditem ITEM_PP_MAX
 	end
@@ -120,4 +90,87 @@ Sinnoh_Rota223_EventScript_Item1::
 Sinnoh_Rota223_EventScript_Item2::
 	finditem ITEM_DRACO_PLATE
 	end
+
+Sinnoh_Rota223_ShowMonteDuro::
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Sinnoh_Rota223_HideMonteDuro
+	clearflag FLAG_TEMP_14
+	return
+
+Sinnoh_Rota223_HideMonteDuro::
+	setflag FLAG_TEMP_14
+	return
+
+Sinnoh_Rota223_EventScript_TaleMonteDuro::
+	lock
+	faceplayer
+	goto_if_set FLAG_SINNOH_TALE_MONTEDURO, Sinnoh_Rota223_EventScript_TaleMonteDuro_Done
+	msgbox Sinnoh_Rota223_EventScript_TaleMonteDuro_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	goto Sinnoh_Rota223_EventScript_TaleMonteDuro_Go
+Sinnoh_Rota223_EventScript_TaleMonteDuro_Done::
+	msgbox Sinnoh_Rota223_EventScript_TaleMonteDuro_Again, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+Sinnoh_Rota223_EventScript_TaleMonteDuro_Go::
+	closemessage
+	setdynamicwarp MAP_SINNOH_ROTA223, 19, 12
+	warp MAP_SINNOH_ROTA223_MONTE_DURO, 7, 16
+	waitstate
+	release
+	end
+
+Sinnoh_Rota223_EventScript_TaleMonteDuro_Text::
+	.string "BUCK: E aí, CAMPEÃO! Eu sou o BUCK,\n"
+	.string "caçador de tesouros!\p"
+	.string "O doutor CHARON, que sobrou da EQUIPE\n"
+	.string "GALÁCTICA, roubou a PEDRA DE MAGMA de\l"
+	.string "um vulcão, o MONTE DURO. O vulcão\l"
+	.string "acordou furioso!\p"
+	.string "Eu tenho barco. Vamos lá?$"
+
+Sinnoh_Rota223_EventScript_TaleMonteDuro_Again::
+	.string "BUCK: Quer voltar ao MONTE DURO?$"
+
+Sinnoh_Rota223_EventScript_TaleFlores::
+	lock
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Sinnoh_Rota223_EventScript_TaleFlores_Asleep
+	goto_if_unset FLAG_SINNOH_RIFT_SHAYMIN_LAND, Sinnoh_Rota223_EventScript_TaleFlores_0
+	msgbox Sinnoh_Rota223_EventScript_TaleFlores_Empty, MSGBOX_DEFAULT
+	release
+	end
+
+Sinnoh_Rota223_EventScript_TaleFlores_Asleep::
+	msgbox Sinnoh_Rota223_EventScript_TaleFlores_Hint, MSGBOX_DEFAULT
+	release
+	end
+
+Sinnoh_Rota223_EventScript_TaleFlores_0::
+	bufferspeciesname STR_VAR_1, SPECIES_SHAYMIN_LAND
+	msgbox Sinnoh_Rota223_EventScript_TaleFlores_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_SHAYMIN_LAND, 69
+	playmoncry SPECIES_SHAYMIN_LAND, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_SINNOH_RIFT_SHAYMIN_LAND
+	setflag FLAG_SINNOH_TALE_FLORES
+	release
+	end
+
+Sinnoh_Rota223_EventScript_TaleFlores_Text::
+	.string "Uma moita de flores cor-de-rosa...\n"
+	.string "respirou! É o {STR_VAR_1}! Quer dizer\l"
+	.string "obrigado a ele?$"
+
+Sinnoh_Rota223_EventScript_TaleFlores_Hint::
+	.string "Aqui nada cresce. Um viajante plantou\n"
+	.string "uma GRACÍDEA e escreveu: volto quando\l"
+	.string "for CAMPEÃO.$"
+
+Sinnoh_Rota223_EventScript_TaleFlores_Empty::
+	.string "O campo inteiro está florido.$"
 

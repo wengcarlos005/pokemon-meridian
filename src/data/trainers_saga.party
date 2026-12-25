@@ -1295,6 +1295,39 @@ Level: 14
 SPECIES_VENONAT
 Level: 15
 
+=== TRAINER_ORANGE_TALE_ROCKET ===
+Name: JESSIE
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ARBOK
+Level: 17
+
+SPECIES_LICKITUNG
+Level: 18
+
+=== TRAINER_ORANGE_TALE_ROCKET_2 ===
+Name: JAMES
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WEEZING
+Level: 17
+
+SPECIES_VICTREEBEL
+Level: 17
+
+SPECIES_MEOWTH
+Level: 18
+
 === TRAINER_ORANGE_MANDARIN_T1 ===
 Name: DIEGO
 Class: Sailor Frlg
@@ -1739,6 +1772,31 @@ Level: 57
 SPECIES_DRAGONITE @ ITEM_DRAGONINITE
 Level: 58
 
+=== TRAINER_ORANGE_TALE_COLECIONADOR ===
+Name: LAWRENCE
+Class: Boss Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MAGNEZONE
+Level: 50
+
+SPECIES_ALAKAZAM
+Level: 50
+
+SPECIES_KANGASKHAN
+Level: 51
+
+SPECIES_GYARADOS
+Level: 51
+
+SPECIES_DRAGONITE
+Level: 52
+
 === TRAINER_SINNOH_ROTA202_T1 ===
 Name: LIA
 Class: Lass Frlg
@@ -1787,6 +1845,25 @@ Level: 5
 SPECIES_KRICKETOT
 Level: 6
 
+=== TRAINER_SINNOH_TALE_LAGO_VERDADE2 ===
+Name: MARS
+Class: Team Aqua
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_GOLBAT
+Level: 44
+
+SPECIES_BRONZONG
+Level: 44
+
+SPECIES_PURUGLY
+Level: 45
+
 === TRAINER_SINNOH_RIVAL_1 ===
 Name: BARRY
 Class: Cooltrainer Frlg
@@ -1814,7 +1891,7 @@ Music: Rich
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BUDEW
+SPECIES_STARLY
 Level: 5
 
 SPECIES_KRICKETOT
@@ -1829,10 +1906,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_STARLY
+SPECIES_BUDEW
 Level: 5
 
-SPECIES_BUDEW
+SPECIES_YAMPER
 Level: 6
 
 === TRAINER_SINNOH_ROTA203_T3 ===
@@ -1844,13 +1921,13 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BUDEW
+SPECIES_BIDOOF
 Level: 5
 
-SPECIES_KRICKETOT
+SPECIES_STARLY
 Level: 5
 
-SPECIES_LILLIPUP
+SPECIES_SHINX
 Level: 6
 
 === TRAINER_SINNOH_ROTA204_T1 ===
@@ -1862,10 +1939,10 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BUNNELBY
+SPECIES_BUDEW
 Level: 11
 
-SPECIES_BUDEW
+SPECIES_SENTRET
 Level: 12
 
 === TRAINER_SINNOH_ROTA204_T2 ===
@@ -1877,10 +1954,10 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_YAMPER
+SPECIES_BIDOOF
 Level: 11
 
-SPECIES_SHINX
+SPECIES_LILLIPUP
 Level: 12
 
 === TRAINER_SINNOH_ROTA204_T3 ===
@@ -1895,7 +1972,7 @@ AI: Basic Trainer
 SPECIES_SHINX
 Level: 11
 
-SPECIES_LILLIPUP
+SPECIES_STARLY
 Level: 12
 
 === TRAINER_SINNOH_ROTA204_T4 ===
@@ -1907,14 +1984,44 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BUDEW
+SPECIES_KRICKETOT
 Level: 11
 
 SPECIES_STARLY
 Level: 11
 
-SPECIES_KRICKETOT
+SPECIES_YAMPER
 Level: 12
+
+=== TRAINER_SINNOH_TALE_EOLICA ===
+Name: MARS
+Class: Team Aqua
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ZUBAT
+Level: 14
+
+SPECIES_PURUGLY
+Level: 15
+
+=== TRAINER_SINNOH_TALE_PREDIO_ETERNA ===
+Name: JUPITER
+Class: Team Aqua
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GOLBAT
+Level: 20
+
+SPECIES_SKUNTANK
+Level: 21
 
 === TRAINER_SINNOH_ROTA208_T1 ===
 Name: IVAN
@@ -1925,10 +2032,10 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_STARAVIA
+SPECIES_SHIELDON
 Level: 16
 
-SPECIES_DOUBLADE
+SPECIES_LUXIO
 Level: 17
 
 === TRAINER_SINNOH_ROTA208_T2 ===
@@ -1973,13 +2080,13 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SHIELDON
-Level: 22
-
 SPECIES_CRANIDOS
 Level: 22
 
-SPECIES_LYCANROC
+SPECIES_CORVISQUIRE
+Level: 22
+
+SPECIES_PACHIRISU
 Level: 23
 
 === TRAINER_SINNOH_ROTA209_T2 ===
@@ -1994,10 +2101,10 @@ AI: Basic Trainer
 SPECIES_KROKOROK
 Level: 22
 
-SPECIES_CRANIDOS
+SPECIES_BUIZEL
 Level: 22
 
-SPECIES_SHIELDON
+SPECIES_CRANIDOS
 Level: 23
 
 === TRAINER_SINNOH_ROTA209_T3 ===
@@ -2009,17 +2116,36 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SHIELDON
+SPECIES_PACHIRISU
 Level: 21
-
-SPECIES_STARAVIA
-Level: 22
 
 SPECIES_CRANIDOS
 Level: 22
 
-SPECIES_PACHIRISU
+SPECIES_STARAVIA
+Level: 22
+
+SPECIES_SHIELDON
 Level: 23
+
+=== TRAINER_SINNOH_TALE_LOOKER ===
+Name: GALÁCTICO
+Class: Team Aqua
+Pic: Scientist Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_GLAMEOW
+Level: 32
+
+SPECIES_STUNKY
+Level: 32
+
+SPECIES_CROAGUNK
+Level: 33
 
 === TRAINER_SINNOH_ROTA214_T1 ===
 Name: SAULO
@@ -2033,10 +2159,10 @@ AI: Basic Trainer
 SPECIES_GOODRA
 Level: 28
 
-SPECIES_STUNKY
+SPECIES_CROAGUNK
 Level: 28
 
-SPECIES_DRIFLOON
+SPECIES_BRONZOR
 Level: 29
 
 === TRAINER_SINNOH_ROTA214_T2 ===
@@ -2048,13 +2174,13 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_HIPPOPOTAS
+Level: 28
+
 SPECIES_GOODRA
 Level: 28
 
 SPECIES_CROAGUNK
-Level: 28
-
-SPECIES_HIPPOPOTAS
 Level: 29
 
 === TRAINER_SINNOH_ROTA214_T3 ===
@@ -2066,17 +2192,55 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_HIPPOPOTAS
+SPECIES_STUNKY
 Level: 27
 
-SPECIES_GIBLE
+SPECIES_CROAGUNK
 Level: 28
 
-SPECIES_DRIFLOON
+SPECIES_HIPPOPOTAS
 Level: 28
 
-SPECIES_TINKATON
+SPECIES_BRONZOR
 Level: 29
+
+=== TRAINER_SINNOH_TALE_LAGO_VALOR ===
+Name: SATURN
+Class: Team Aqua
+Pic: Gentleman Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_KADABRA
+Level: 44
+
+SPECIES_BRONZONG
+Level: 44
+
+SPECIES_TOXICROAK
+Level: 45
+
+=== TRAINER_SINNOH_TALE_BOMBA ===
+Name: GALÁCTICO
+Class: Team Aqua
+Pic: Scientist Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_BRONZOR
+Level: 38
+
+SPECIES_CROAGUNK
+Level: 38
+
+SPECIES_PURUGLY
+Level: 39
 
 === TRAINER_SINNOH_RIVAL_2 ===
 Name: BARRY
@@ -2109,13 +2273,13 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_HIPPOPOTAS
-Level: 28
-
-SPECIES_BRONZOR
-Level: 28
-
 SPECIES_DRIFLOON
+Level: 28
+
+SPECIES_CROAGUNK
+Level: 28
+
+SPECIES_GOODRA
 Level: 29
 
 === TRAINER_SINNOH_ROTA212_T2 ===
@@ -2130,10 +2294,10 @@ AI: Basic Trainer
 SPECIES_GIBLE
 Level: 28
 
-SPECIES_BRONZOR
+SPECIES_STUNKY
 Level: 28
 
-SPECIES_TINKATON
+SPECIES_HIPPOPOTAS
 Level: 29
 
 === TRAINER_SINNOH_ROTA212_T3 ===
@@ -2145,10 +2309,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CROAGUNK
+SPECIES_DRIFLOON
 Level: 27
 
-SPECIES_STUNKY
+SPECIES_CROAGUNK
 Level: 28
 
 SPECIES_HIPPOPOTAS
@@ -2169,10 +2333,10 @@ AI: Basic Trainer
 SPECIES_LUXRAY
 Level: 34
 
-SPECIES_LUCARIO
+SPECIES_SKORUPI
 Level: 34
 
-SPECIES_SNOVER
+SPECIES_GABITE
 Level: 35
 
 === TRAINER_SINNOH_ROTA218_T2 ===
@@ -2184,13 +2348,13 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_GABITE
+Level: 34
+
 SPECIES_SKORUPI
 Level: 34
 
-SPECIES_STARAPTOR
-Level: 34
-
-SPECIES_SNOVER
+SPECIES_LUXRAY
 Level: 35
 
 === TRAINER_SINNOH_ROTA218_T3 ===
@@ -2202,16 +2366,16 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_LUCARIO
+SPECIES_GABITE
 Level: 33
 
-SPECIES_GABITE
-Level: 34
-
-SPECIES_SKORUPI
+SPECIES_STARAPTOR
 Level: 34
 
 SPECIES_LUXRAY
+Level: 34
+
+SPECIES_SKORUPI
 Level: 35
 
 === TRAINER_SINNOH_ROTA216_T1 ===
@@ -2223,13 +2387,13 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_LUCARIO
-Level: 39
-
 SPECIES_LUXRAY
 Level: 39
 
 SPECIES_GABITE
+Level: 39
+
+SPECIES_LUCARIO
 Level: 40
 
 === TRAINER_SINNOH_ROTA216_T2 ===
@@ -2241,13 +2405,13 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SKORUPI
+SPECIES_SNOVER
 Level: 39
 
-SPECIES_GABITE
+SPECIES_DRAGAPULT
 Level: 39
 
-SPECIES_GOODRA
+SPECIES_STARAPTOR
 Level: 40
 
 === TRAINER_SINNOH_ROTA216_T3 ===
@@ -2259,16 +2423,16 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_STARAPTOR
+SPECIES_LUXRAY
 Level: 38
 
-SPECIES_LUXRAY
+SPECIES_SKORUPI
 Level: 39
 
-SPECIES_SNOVER
+SPECIES_STARAPTOR
 Level: 39
 
-SPECIES_LUCARIO
+SPECIES_GABITE
 Level: 40
 
 === TRAINER_SINNOH_ROTA222_T1 ===
@@ -2280,13 +2444,13 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DRAPION
-Level: 45
-
 SPECIES_MAGMORTAR
 Level: 45
 
 SPECIES_WEAVILE
+Level: 45
+
+SPECIES_ABOMASNOW
 Level: 46
 
 === TRAINER_SINNOH_ROTA222_T2 ===
@@ -2298,10 +2462,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_WEAVILE
+SPECIES_ABOMASNOW
 Level: 45
 
-SPECIES_ABOMASNOW
+SPECIES_WEAVILE
 Level: 45
 
 SPECIES_ELECTIVIRE
@@ -2316,16 +2480,16 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_WEAVILE
+SPECIES_MAGMORTAR
 Level: 44
 
-SPECIES_ELECTIVIRE
+SPECIES_DRAPION
 Level: 45
 
-SPECIES_HIPPOWDON
+SPECIES_GOODRA
 Level: 45
 
-SPECIES_DRAGAPULT
+SPECIES_ABOMASNOW
 Level: 46
 
 === TRAINER_SINNOH_RIVAL_3 ===
@@ -2362,13 +2526,13 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_ELECTIVIRE
+SPECIES_GOODRA
 Level: 51
 
 SPECIES_DRAPION
 Level: 51
 
-SPECIES_HYDREIGON
+SPECIES_MAGMORTAR
 Level: 52
 
 === TRAINER_SINNOH_ROTA223_T2 ===
@@ -2380,13 +2544,13 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_WEAVILE
-Level: 51
-
-SPECIES_TINKATON
+SPECIES_ABOMASNOW
 Level: 51
 
 SPECIES_ELECTIVIRE
+Level: 51
+
+SPECIES_DRAGAPULT
 Level: 52
 
 === TRAINER_SINNOH_ROTA223_T3 ===
@@ -2398,16 +2562,16 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_WEAVILE
+SPECIES_HIPPOWDON
 Level: 50
 
+SPECIES_MAGMORTAR
+Level: 51
+
+SPECIES_WEAVILE
+Level: 51
+
 SPECIES_ELECTIVIRE
-Level: 51
-
-SPECIES_HIPPOWDON
-Level: 51
-
-SPECIES_ABOMASNOW
 Level: 52
 
 === TRAINER_SINNOH_LEADER_ROARK ===
@@ -2459,7 +2623,7 @@ AI: Basic Trainer
 SPECIES_GEODUDE
 Level: 7
 
-SPECIES_SHIELDON
+SPECIES_BONSLY
 Level: 8
 
 === TRAINER_SINNOH_LEADER_GARDENIA ===
@@ -2493,10 +2657,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_TANGROWTH
+SPECIES_CARNIVINE
 Level: 13
 
-SPECIES_CHERUBI
+SPECIES_TANGROWTH
 Level: 14
 
 === TRAINER_SINNOH_ETERNA_GYM_T2 ===
@@ -2508,10 +2672,10 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CARNIVINE
+SPECIES_TANGROWTH
 Level: 13
 
-SPECIES_CHERUBI
+SPECIES_CARNIVINE
 Level: 14
 
 === TRAINER_SINNOH_LEADER_FANTINA ===
@@ -2545,10 +2709,10 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DRIFLOON
+SPECIES_DUSKULL
 Level: 19
 
-SPECIES_MISDREAVUS
+SPECIES_HAUNTER
 Level: 20
 
 === TRAINER_SINNOH_HEARTHOME_GYM_T2 ===
@@ -2560,10 +2724,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DRIFLOON
+SPECIES_MISDREAVUS
 Level: 19
 
-SPECIES_DUSKULL
+SPECIES_DRIFLOON
 Level: 20
 
 === TRAINER_SINNOH_GRUNT_1 ===
@@ -2576,31 +2740,31 @@ Double Battle: No
 AI: Basic Trainer
 
 SPECIES_STUNKY
-Level: 25
+Level: 50
 
 SPECIES_GLAMEOW
-Level: 25
+Level: 50
 
 SPECIES_BRONZOR
-Level: 26
+Level: 51
 
 === TRAINER_SINNOH_GRUNT_2 ===
-Name: MARS
+Name: SATURN
 Class: Team Aqua
-Pic: Cooltrainer F Frlg
-Gender: Female
+Pic: Gentleman Frlg
+Gender: Male
 Music: Aqua
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_GOLBAT
-Level: 25
+SPECIES_KADABRA
+Level: 50
 
-SPECIES_BRONZOR
-Level: 25
+SPECIES_BRONZONG
+Level: 50
 
-SPECIES_PURUGLY
-Level: 26
+SPECIES_TOXICROAK
+Level: 51
 
 === TRAINER_SINNOH_BOSS ===
 Name: CYRUS
@@ -2613,19 +2777,19 @@ Double Battle: No
 AI: Smart Trainer / Smart Switching
 
 SPECIES_HOUNDOOM
-Level: 27
+Level: 51
 
 SPECIES_HONCHKROW
-Level: 27
+Level: 51
 
 SPECIES_CROBAT
-Level: 28
+Level: 52
 
 SPECIES_GYARADOS
-Level: 28
+Level: 52
 
 SPECIES_WEAVILE
-Level: 29
+Level: 53
 
 === TRAINER_SINNOH_LEADER_MAYLENE ===
 Name: MAYLENE
@@ -2658,7 +2822,7 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MEDITITE
+SPECIES_MACHOKE
 Level: 26
 
 SPECIES_CROAGUNK
@@ -2673,10 +2837,10 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CROAGUNK
+SPECIES_RIOLU
 Level: 26
 
-SPECIES_RIOLU
+SPECIES_CROAGUNK
 Level: 27
 
 === TRAINER_SINNOH_LEADER_CWAKE ===
@@ -2710,10 +2874,10 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_FLOATZEL
+SPECIES_BUIZEL
 Level: 32
 
-SPECIES_WOOPER
+SPECIES_QUAGSIRE
 Level: 33
 
 === TRAINER_SINNOH_PASTORIA_GYM_T2 ===
@@ -2725,10 +2889,10 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_WOOPER
+SPECIES_FLOATZEL
 Level: 32
 
-SPECIES_QUAGSIRE
+SPECIES_BUIZEL
 Level: 33
 
 === TRAINER_SINNOH_LEADER_BYRON ===
@@ -2762,7 +2926,7 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MAGNETON
+SPECIES_SHIELDON
 Level: 38
 
 SPECIES_BRONZOR
@@ -2777,10 +2941,10 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MAGNETON
+SPECIES_SHIELDON
 Level: 38
 
-SPECIES_SHIELDON
+SPECIES_BRONZOR
 Level: 39
 
 === TRAINER_SINNOH_LEADER_CANDICE ===
@@ -2814,10 +2978,10 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SNOVER
+SPECIES_SNEASEL
 Level: 44
 
-SPECIES_SNEASEL
+SPECIES_PILOSWINE
 Level: 45
 
 === TRAINER_SINNOH_SNOWPOINT_GYM_T2 ===
@@ -2829,10 +2993,10 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_PILOSWINE
+SPECIES_GLALIE
 Level: 44
 
-SPECIES_GLALIE
+SPECIES_SNEASEL
 Level: 45
 
 === TRAINER_SINNOH_LEADER_VOLKNER ===
@@ -2866,10 +3030,10 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_LUXIO
+SPECIES_MAGNETON
 Level: 50
 
-SPECIES_PACHIRISU
+SPECIES_ELECTABUZZ
 Level: 51
 
 === TRAINER_SINNOH_SUNYSHORE_GYM_T2 ===
@@ -2881,7 +3045,7 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_PACHIRISU
+SPECIES_LUXIO
 Level: 50
 
 SPECIES_ELECTABUZZ
@@ -3015,6 +3179,114 @@ Level: 65
 SPECIES_GARCHOMP @ ITEM_GARCHOMPITE
 Level: 66
 
+=== TRAINER_SINNOH_COLUNA_LANCA_G1 ===
+Name: MARS
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BRONZONG
+Level: 48
+
+SPECIES_GOLBAT
+Level: 48
+
+SPECIES_PURUGLY
+Level: 49
+
+=== TRAINER_SINNOH_COLUNA_LANCA_G2 ===
+Name: JUPITER
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BRONZONG
+Level: 48
+
+SPECIES_GOLBAT
+Level: 48
+
+SPECIES_SKUNTANK
+Level: 49
+
+=== TRAINER_SINNOH_TALE_COLUNA_LANCA ===
+Name: CYRUS
+Class: Boss Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_HONCHKROW
+Level: 51
+
+SPECIES_CROBAT
+Level: 51
+
+SPECIES_HOUNDOOM
+Level: 52
+
+SPECIES_GYARADOS
+Level: 52
+
+SPECIES_WEAVILE
+Level: 53
+
+=== TRAINER_SINNOH_TALE_DISTORCAO ===
+Name: CYRUS
+Class: Boss Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_HOUNDOOM @ ITEM_HOUNDOOMINITE
+Level: 52
+
+SPECIES_HONCHKROW
+Level: 52
+
+SPECIES_CROBAT
+Level: 53
+
+SPECIES_GYARADOS
+Level: 53
+
+SPECIES_WEAVILE
+Level: 54
+
+=== TRAINER_SINNOH_TALE_MONTE_DURO ===
+Name: CHARON
+Class: Team Aqua
+Pic: Scientist Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_ROTOM
+Level: 66
+
+SPECIES_MAGNEZONE
+Level: 67
+
+SPECIES_BRONZONG
+Level: 67
+
+SPECIES_TOXICROAK
+Level: 68
+
 === TRAINER_UNOVA_ROTA1_T1 ===
 Name: SAULO
 Class: Cooltrainer Frlg
@@ -3063,6 +3335,39 @@ Level: 4
 SPECIES_PURRLOIN
 Level: 5
 
+=== TRAINER_UNOVA_TALE_BIANCA ===
+Name: BIANCA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_LILLIPUP
+Level: 7
+
+SPECIES_MUNNA
+Level: 8
+
+=== TRAINER_UNOVA_TALE_PATIO_SONHOS ===
+Name: PLASMA
+Class: Team Magma
+Pic: Pokemon Ranger M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PATRAT
+Level: 12
+
+SPECIES_PURRLOIN
+Level: 12
+
+SPECIES_LILLIPUP
+Level: 13
+
 === TRAINER_UNOVA_RIVAL_1 ===
 Name: N
 Class: Psychic Frlg
@@ -3093,7 +3398,7 @@ AI: Basic Trainer
 SPECIES_PATRAT
 Level: 10
 
-SPECIES_LILLIPUP
+SPECIES_ROGGENROLA
 Level: 11
 
 === TRAINER_UNOVA_ROTA3_T2 ===
@@ -3105,10 +3410,10 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SHINX
+SPECIES_PIDOVE
 Level: 10
 
-SPECIES_ROGGENROLA
+SPECIES_ZIGZAGOON
 Level: 11
 
 === TRAINER_UNOVA_ROTA3_T3 ===
@@ -3120,7 +3425,7 @@ Music: Dangerous
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_PURRLOIN
+SPECIES_ROGGENROLA
 Level: 10
 
 SPECIES_PATRAT
@@ -3138,10 +3443,10 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_TRANQUILL
+SPECIES_HERDIER
 Level: 15
 
-SPECIES_WOOBAT
+SPECIES_LUXIO
 Level: 16
 
 === TRAINER_UNOVA_PONTE_FLECHA_T2 ===
@@ -3153,7 +3458,7 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CROBAT
+SPECIES_LUXIO
 Level: 15
 
 SPECIES_BLITZLE
@@ -3168,14 +3473,32 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_VENIPEDE
+Level: 15
+
 SPECIES_WOOBAT
 Level: 15
 
 SPECIES_TRANQUILL
-Level: 15
-
-SPECIES_BLITZLE
 Level: 16
+
+=== TRAINER_UNOVA_TALE_CAVEIRA_DRAGAO ===
+Name: PLASMA
+Class: Team Magma
+Pic: Pokemon Ranger F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SANDILE
+Level: 18
+
+SPECIES_SCRAGGY
+Level: 18
+
+SPECIES_TRUBBISH
+Level: 19
 
 === TRAINER_UNOVA_ROTA4_T1 ===
 Name: NILO
@@ -3189,10 +3512,10 @@ AI: Basic Trainer
 SPECIES_SCRAGGY
 Level: 20
 
-SPECIES_TRUBBISH
+SPECIES_DARUMAKA
 Level: 20
 
-SPECIES_YAMASK
+SPECIES_AEGISLASH
 Level: 21
 
 === TRAINER_UNOVA_ROTA4_T2 ===
@@ -3204,13 +3527,13 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_YAMASK
-Level: 20
-
-SPECIES_SCRAGGY
+SPECIES_ZORUA
 Level: 20
 
 SPECIES_TRUBBISH
+Level: 20
+
+SPECIES_SCRAGGY
 Level: 21
 
 === TRAINER_UNOVA_ROTA4_T3 ===
@@ -3222,17 +3545,58 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SANDILE
+SPECIES_TRUBBISH
 Level: 19
 
 SPECIES_DARUMAKA
 Level: 20
 
-SPECIES_SCRAGGY
+SPECIES_YAMASK
 Level: 20
 
-SPECIES_TRUBBISH
+SPECIES_SCRAGGY
 Level: 21
+
+=== TRAINER_UNOVA_TALE_CASTELO_AREIA ===
+Name: PLASMA
+Class: Team Magma
+Pic: Expert M
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_GOLBAT
+Level: 45
+
+SPECIES_KROOKODILE
+Level: 45
+
+SPECIES_GARBODOR
+Level: 46
+
+=== TRAINER_UNOVA_TALE_RODA_GIGANTE ===
+Name: N
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SANDILE
+Level: 22
+
+SPECIES_DARUMAKA
+Level: 23
+
+SPECIES_SIGILYPH
+Level: 23
+
+SPECIES_SCRAGGY
+Level: 24
 
 === TRAINER_UNOVA_ROTA5_T1 ===
 Name: WANDA
@@ -3246,10 +3610,10 @@ AI: Basic Trainer
 SPECIES_DRILBUR
 Level: 25
 
-SPECIES_KLINK
+SPECIES_ELGYEM
 Level: 25
 
-SPECIES_ELGYEM
+SPECIES_FERROSEED
 Level: 26
 
 === TRAINER_UNOVA_ROTA5_T2 ===
@@ -3264,10 +3628,10 @@ AI: Basic Trainer
 SPECIES_DRILBUR
 Level: 25
 
-SPECIES_ELGYEM
+SPECIES_CORVIKNIGHT
 Level: 25
 
-SPECIES_FERROSEED
+SPECIES_JOLTIK
 Level: 26
 
 === TRAINER_UNOVA_ROTA5_T3 ===
@@ -3279,17 +3643,36 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DRILBUR
+SPECIES_JOLTIK
 Level: 24
 
-SPECIES_FOONGUS
+SPECIES_KLINK
+Level: 25
+
+SPECIES_DRILBUR
 Level: 25
 
 SPECIES_ELGYEM
-Level: 25
-
-SPECIES_JOLTIK
 Level: 26
+
+=== TRAINER_UNOVA_TALE_FRIGORIFICO ===
+Name: PLASMA
+Class: Team Magma
+Pic: Pokemon Ranger M
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_GOLBAT
+Level: 29
+
+SPECIES_CRYOGONAL
+Level: 29
+
+SPECIES_LIEPARD
+Level: 30
 
 === TRAINER_UNOVA_RIVAL_2 ===
 Name: N
@@ -3322,13 +3705,13 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_KLINK
+Level: 30
+
 SPECIES_ELGYEM
 Level: 30
 
-SPECIES_TOGEKISS
-Level: 30
-
-SPECIES_FERROSEED
+SPECIES_CORVIKNIGHT
 Level: 31
 
 === TRAINER_UNOVA_ROTA6_T2 ===
@@ -3340,13 +3723,13 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_KLINK
+SPECIES_CORVIKNIGHT
 Level: 30
 
 SPECIES_ELGYEM
 Level: 30
 
-SPECIES_CORVIKNIGHT
+SPECIES_FOONGUS
 Level: 31
 
 === TRAINER_UNOVA_ROTA6_T3 ===
@@ -3358,17 +3741,39 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_KLINK
+SPECIES_FERROSEED
 Level: 29
+
+SPECIES_CORVIKNIGHT
+Level: 30
 
 SPECIES_FOONGUS
 Level: 30
 
-SPECIES_DRILBUR
-Level: 30
-
-SPECIES_FERROSEED
+SPECIES_ELGYEM
 Level: 31
+
+=== TRAINER_UNOVA_TALE_CHEREN_FORCA ===
+Name: CHEREN
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_UNFEZANT
+Level: 33
+
+SPECIES_LIEPARD
+Level: 34
+
+SPECIES_SIMISEAR
+Level: 34
+
+SPECIES_DEWOTT
+Level: 35
 
 === TRAINER_UNOVA_ROTA7_T1 ===
 Name: PAULO
@@ -3379,13 +3784,13 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_TOGEKISS
-Level: 35
-
-SPECIES_CRYOGONAL
-Level: 35
-
 SPECIES_BOUFFALANT
+Level: 35
+
+SPECIES_DEINO
+Level: 35
+
+SPECIES_CUBCHOO
 Level: 36
 
 === TRAINER_UNOVA_ROTA7_T2 ===
@@ -3397,10 +3802,10 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CUBCHOO
+SPECIES_PAWNIARD
 Level: 35
 
-SPECIES_MIENFOO
+SPECIES_BOUFFALANT
 Level: 35
 
 SPECIES_DEINO
@@ -3421,7 +3826,7 @@ Level: 34
 SPECIES_CUBCHOO
 Level: 35
 
-SPECIES_DEINO
+SPECIES_MIENFOO
 Level: 35
 
 SPECIES_BOUFFALANT
@@ -3436,13 +3841,13 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_EXCADRILL
+Level: 40
+
 SPECIES_HAXORUS
 Level: 40
 
-SPECIES_BRAVIARY
-Level: 40
-
-SPECIES_CHANDELURE
+SPECIES_TOGEKISS
 Level: 41
 
 === TRAINER_UNOVA_ROTA8_T2 ===
@@ -3457,10 +3862,10 @@ AI: Basic Trainer
 SPECIES_BRAVIARY
 Level: 40
 
-SPECIES_AEGISLASH
+SPECIES_TOGEKISS
 Level: 40
 
-SPECIES_HAXORUS
+SPECIES_EXCADRILL
 Level: 41
 
 === TRAINER_UNOVA_ROTA8_T3 ===
@@ -3472,16 +3877,16 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_ZOROARK
+SPECIES_CHANDELURE
 Level: 39
 
-SPECIES_TOGEKISS
+SPECIES_ZOROARK
 Level: 40
 
-SPECIES_CHANDELURE
+SPECIES_CORVIKNIGHT
 Level: 40
 
-SPECIES_HAXORUS
+SPECIES_BRAVIARY
 Level: 41
 
 === TRAINER_UNOVA_ROTA9_T1 ===
@@ -3493,13 +3898,13 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BRAVIARY
-Level: 40
-
 SPECIES_ZOROARK
 Level: 40
 
-SPECIES_HAXORUS
+SPECIES_BRAVIARY
+Level: 40
+
+SPECIES_CHANDELURE
 Level: 41
 
 === TRAINER_UNOVA_ROTA9_T2 ===
@@ -3514,10 +3919,10 @@ AI: Basic Trainer
 SPECIES_BRAVIARY
 Level: 40
 
-SPECIES_TOGEKISS
+SPECIES_ZOROARK
 Level: 40
 
-SPECIES_ZOROARK
+SPECIES_CHANDELURE
 Level: 41
 
 === TRAINER_UNOVA_ROTA9_T3 ===
@@ -3529,16 +3934,16 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CHANDELURE
+SPECIES_ZOROARK
 Level: 39
 
 SPECIES_BRAVIARY
 Level: 40
 
-SPECIES_EXCADRILL
+SPECIES_HAXORUS
 Level: 40
 
-SPECIES_HAXORUS
+SPECIES_EXCADRILL
 Level: 41
 
 === TRAINER_UNOVA_ROTA11_T1 ===
@@ -3550,13 +3955,13 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_ZOROARK
+Level: 40
+
 SPECIES_AEGISLASH
 Level: 40
 
-SPECIES_CHANDELURE
-Level: 40
-
-SPECIES_ZOROARK
+SPECIES_BRAVIARY
 Level: 41
 
 === TRAINER_UNOVA_ROTA11_T2 ===
@@ -3568,13 +3973,13 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_EXCADRILL
-Level: 40
-
-SPECIES_AEGISLASH
-Level: 40
-
 SPECIES_BRAVIARY
+Level: 40
+
+SPECIES_CHANDELURE
+Level: 40
+
+SPECIES_ZOROARK
 Level: 41
 
 === TRAINER_UNOVA_ROTA11_T3 ===
@@ -3586,42 +3991,45 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CHANDELURE
+SPECIES_EXCADRILL
 Level: 39
 
-SPECIES_CORVIKNIGHT
+SPECIES_HAXORUS
 Level: 40
 
-SPECIES_ZOROARK
+SPECIES_BRAVIARY
 Level: 40
 
-SPECIES_EXCADRILL
+SPECIES_CHANDELURE
 Level: 41
 
-=== TRAINER_UNOVA_RIVAL_3 ===
-Name: N
-Class: Psychic Frlg
-Pic: Psychic M Frlg
+=== TRAINER_UNOVA_TALE_ALDER_VOLTA ===
+Name: ALDER
+Class: Champion Frlg
+Pic: Palace Maven Spenser
 Gender: Male
 Music: Male
 Items: Hyper Potion
 Double Battle: No
 AI: Smart Trainer / Smart Switching
 
-SPECIES_CARRACOSTA
-Level: 49
+SPECIES_ACCELGOR
+Level: 58
 
-SPECIES_ARCHEOPS
-Level: 49
+SPECIES_BOUFFALANT
+Level: 59
+
+SPECIES_ESCAVALIER
+Level: 59
 
 SPECIES_VANILLUXE
-Level: 50
+Level: 60
 
-SPECIES_KLINKLANG
-Level: 50
+SPECIES_BRAVIARY
+Level: 60
 
-SPECIES_ZOROARK
-Level: 51
+SPECIES_VOLCARONA @ ITEM_FIRIUM_Z
+Level: 61
 
 === TRAINER_UNOVA_ROTA10_T1 ===
 Name: DANILO
@@ -3632,13 +4040,13 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_BRAVIARY
+Level: 45
+
 SPECIES_EXCADRILL
 Level: 45
 
-SPECIES_HAXORUS
-Level: 45
-
-SPECIES_GARCHOMP
+SPECIES_AEGISLASH
 Level: 46
 
 === TRAINER_UNOVA_ROTA10_T2 ===
@@ -3650,13 +4058,13 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_EXCADRILL
+SPECIES_BRAVIARY
 Level: 45
 
 SPECIES_CHANDELURE
 Level: 45
 
-SPECIES_CORVIKNIGHT
+SPECIES_ZOROARK
 Level: 46
 
 === TRAINER_UNOVA_ROTA10_T3 ===
@@ -3668,17 +4076,42 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_EXCADRILL
+SPECIES_ZOROARK
 Level: 44
-
-SPECIES_CORVIKNIGHT
-Level: 45
 
 SPECIES_CHANDELURE
 Level: 45
 
 SPECIES_HAXORUS
+Level: 45
+
+SPECIES_BRAVIARY
 Level: 46
+
+=== TRAINER_UNOVA_TALE_CHEREN_FINAL ===
+Name: CHEREN
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_UNFEZANT
+Level: 49
+
+SPECIES_LIEPARD
+Level: 49
+
+SPECIES_SIMISEAR
+Level: 50
+
+SPECIES_GIGALITH
+Level: 50
+
+SPECIES_SAMUROTT
+Level: 51
 
 === TRAINER_UNOVA_LEADER_CILAN ===
 Name: CILAN
@@ -3714,7 +4147,7 @@ AI: Basic Trainer
 SPECIES_PANPOUR
 Level: 6
 
-SPECIES_PANSEAR
+SPECIES_LILLIPUP
 Level: 7
 
 === TRAINER_UNOVA_STRIATON_GYM_T2 ===
@@ -3729,7 +4162,7 @@ AI: Basic Trainer
 SPECIES_LILLIPUP
 Level: 6
 
-SPECIES_PANSEAR
+SPECIES_PANPOUR
 Level: 7
 
 === TRAINER_UNOVA_LEADER_LENORA ===
@@ -3763,10 +4196,10 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_PATRAT
+SPECIES_HERDIER
 Level: 11
 
-SPECIES_MINCCINO
+SPECIES_AUDINO
 Level: 12
 
 === TRAINER_UNOVA_NACRENE_GYM_T2 ===
@@ -3778,10 +4211,10 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_HERDIER
+SPECIES_AUDINO
 Level: 11
 
-SPECIES_MINCCINO
+SPECIES_HERDIER
 Level: 12
 
 === TRAINER_UNOVA_GRUNT_1 ===
@@ -3821,9 +4254,9 @@ SPECIES_SCRAFTY
 Level: 18
 
 === TRAINER_UNOVA_BOSS ===
-Name: GHETSIS
+Name: GORM
 Class: Boss Frlg
-Pic: Cue Ball Frlg
+Pic: Palace Maven Spenser
 Gender: Male
 Music: Magma
 Items: Hyper Potion / Hyper Potion
@@ -3833,16 +4266,13 @@ AI: Smart Trainer / Smart Switching
 SPECIES_COFAGRIGUS
 Level: 18
 
-SPECIES_SEISMITOAD
-Level: 18
-
-SPECIES_BOUFFALANT
+SPECIES_GOLBAT
 Level: 19
 
-SPECIES_EELEKTROSS
+SPECIES_SCRAFTY
 Level: 19
 
-SPECIES_HYDREIGON
+SPECIES_KROKOROK
 Level: 20
 
 === TRAINER_UNOVA_LEADER_BURGH ===
@@ -3876,10 +4306,10 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SEWADDLE
+SPECIES_DWEBBLE
 Level: 17
 
-SPECIES_WHIRLIPEDE
+SPECIES_SEWADDLE
 Level: 18
 
 === TRAINER_UNOVA_CASTELIA_GYM_T2 ===
@@ -3891,10 +4321,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_KARRABLAST
+SPECIES_DWEBBLE
 Level: 17
 
-SPECIES_SEWADDLE
+SPECIES_KARRABLAST
 Level: 18
 
 === TRAINER_UNOVA_LEADER_ELESA ===
@@ -3928,10 +4358,10 @@ Music: Rich
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_EELEKTRIK
+SPECIES_EMOLGA
 Level: 22
 
-SPECIES_EMOLGA
+SPECIES_EELEKTRIK
 Level: 23
 
 === TRAINER_UNOVA_NIMBASA_GYM_T2 ===
@@ -3943,7 +4373,7 @@ Music: Rich
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_EMOLGA
+SPECIES_BLITZLE
 Level: 22
 
 SPECIES_EELEKTRIK
@@ -3980,7 +4410,7 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DRILBUR
+SPECIES_GOLETT
 Level: 28
 
 SPECIES_KROKOROK
@@ -3995,7 +4425,7 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_GOLETT
+SPECIES_KROKOROK
 Level: 28
 
 SPECIES_PALPITOAD
@@ -4035,10 +4465,10 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DUCKLETT
+SPECIES_TRANQUILL
 Level: 33
 
-SPECIES_SIGILYPH
+SPECIES_SWOOBAT
 Level: 34
 
 === TRAINER_UNOVA_MISTRALTON_GYM_T2 ===
@@ -4050,10 +4480,10 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SWOOBAT
+SPECIES_SIGILYPH
 Level: 33
 
-SPECIES_DUCKLETT
+SPECIES_SWOOBAT
 Level: 34
 
 === TRAINER_UNOVA_LEADER_BRYCEN ===
@@ -4090,7 +4520,7 @@ AI: Basic Trainer
 SPECIES_CRYOGONAL
 Level: 39
 
-SPECIES_CUBCHOO
+SPECIES_VANILLISH
 Level: 40
 
 === TRAINER_UNOVA_ICIRRUS_GYM_T2 ===
@@ -4105,7 +4535,7 @@ AI: Basic Trainer
 SPECIES_CUBCHOO
 Level: 39
 
-SPECIES_CRYOGONAL
+SPECIES_VANILLISH
 Level: 40
 
 === TRAINER_UNOVA_LEADER_DRAYDEN ===
@@ -4145,7 +4575,7 @@ AI: Basic Trainer
 SPECIES_ZWEILOUS
 Level: 44
 
-SPECIES_DRUDDIGON
+SPECIES_FRAXURE
 Level: 45
 
 === TRAINER_UNOVA_OPELUCID_GYM_T2 ===
@@ -4157,10 +4587,10 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DRUDDIGON
+SPECIES_FRAXURE
 Level: 44
 
-SPECIES_FRAXURE
+SPECIES_DRUDDIGON
 Level: 45
 
 === TRAINER_UNOVA_LEAGUE_SHAUNTAL ===
@@ -4263,33 +4693,174 @@ Level: 54
 SPECIES_MIENSHAO @ ITEM_FIGHTINIUM_Z
 Level: 55
 
-=== TRAINER_UNOVA_LEAGUE_ALDER ===
-Name: ALDER
-Class: Champion Frlg
-Pic: Palace Maven Spenser
+=== TRAINER_UNOVA_LEAGUE_N ===
+Name: N
+Class: Elite Four Frlg
+Pic: Psychic M Frlg
 Gender: Male
 Music: Intense
 Items: Full Restore / Full Restore
 Double Battle: No
 AI: Smart Trainer / Smart Switching
 
-SPECIES_ACCELGOR
+SPECIES_ZOROARK
+Level: 54
+
+SPECIES_CARRACOSTA
+Level: 55
+
+SPECIES_ARCHEOPS
+Level: 55
+
+SPECIES_VANILLUXE
 Level: 56
+
+SPECIES_KLINKLANG
+Level: 56
+
+SPECIES_ZEKROM
+Level: 57
+
+=== TRAINER_UNOVA_LEAGUE_GHETSIS ===
+Name: GHETSIS
+Class: Champion Frlg
+Pic: Cue Ball Frlg
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_COFAGRIGUS
+Level: 56
+
+SPECIES_SEISMITOAD
+Level: 57
 
 SPECIES_BOUFFALANT
 Level: 57
 
-SPECIES_ESCAVALIER
-Level: 57
-
-SPECIES_VANILLUXE
+SPECIES_EELEKTROSS
 Level: 58
 
-SPECIES_BRAVIARY
+SPECIES_BISHARP
 Level: 58
 
-SPECIES_VOLCARONA @ ITEM_FIRIUM_Z
+SPECIES_HYDREIGON @ ITEM_DRAGONIUM_Z
 Level: 59
+
+=== TRAINER_UNOVA_LIBERDADE_G1 ===
+Name: PLASMA
+Class: Pkmn Ranger
+Pic: Pokemon Ranger M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WATCHOG
+Level: 21
+
+SPECIES_LIEPARD
+Level: 22
+
+=== TRAINER_UNOVA_LIBERDADE_G2 ===
+Name: PLASMA
+Class: Pkmn Ranger
+Pic: Pokemon Ranger F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SCRAGGY
+Level: 21
+
+SPECIES_TRUBBISH
+Level: 21
+
+SPECIES_SANDILE
+Level: 22
+
+=== TRAINER_UNOVA_TALE_LIBERDADE ===
+Name: PLASMA
+Class: Team Magma
+Pic: Expert M
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_GOLBAT
+Level: 23
+
+SPECIES_WATCHOG
+Level: 23
+
+SPECIES_KROKOROK
+Level: 24
+
+=== TRAINER_UNOVA_TORRE_DRAGAO_G1 ===
+Name: PLASMA
+Class: Pkmn Ranger
+Pic: Pokemon Ranger M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WATCHOG
+Level: 43
+
+SPECIES_GOLBAT
+Level: 43
+
+SPECIES_KROKOROK
+Level: 44
+
+=== TRAINER_UNOVA_TORRE_DRAGAO_G2 ===
+Name: PLASMA
+Class: Pkmn Ranger
+Pic: Pokemon Ranger F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GARBODOR
+Level: 43
+
+SPECIES_LIEPARD
+Level: 43
+
+SPECIES_SCRAFTY
+Level: 44
+
+=== TRAINER_UNOVA_TALE_CASTELO_N ===
+Name: SÁBIO
+Class: Team Magma
+Pic: Expert M
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_GOLBAT
+Level: 49
+
+SPECIES_CRYOGONAL
+Level: 49
+
+SPECIES_COFAGRIGUS
+Level: 50
+
+SPECIES_SCRAFTY
+Level: 50
+
+SPECIES_KROOKODILE
+Level: 51
 
 === TRAINER_KALOS_ROTA3_T1 ===
 Name: DANILO
@@ -4405,6 +4976,25 @@ Level: 11
 SPECIES_BUNNELBY
 Level: 12
 
+=== TRAINER_KALOS_TALE_AZ ===
+Name: AZ
+Class: Champion Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_TORKOAL
+Level: 69
+
+SPECIES_GOLURK
+Level: 69
+
+SPECIES_SIGILYPH
+Level: 70
+
 === TRAINER_KALOS_ROTA5_T1 ===
 Name: JANAINA
 Class: Triathlete
@@ -4414,7 +5004,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_FLABEBE_RED
+SPECIES_LITLEO
 Level: 11
 
 SPECIES_BUNNELBY
@@ -4444,14 +5034,29 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BUNNELBY
-Level: 11
-
-SPECIES_LITLEO
+SPECIES_FLABEBE_RED
 Level: 11
 
 SPECIES_SCATTERBUG
+Level: 11
+
+SPECIES_LITLEO
 Level: 12
+
+=== TRAINER_KALOS_TALE_GRUTA_BRILHO ===
+Name: FLARE
+Class: Team Magma
+Pic: Gentleman Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_HOUNDOUR
+Level: 14
+
+SPECIES_CROAGUNK
+Level: 15
 
 === TRAINER_KALOS_ROTA11_T1 ===
 Name: IGOR
@@ -4462,7 +5067,7 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SWIRLIX
+SPECIES_PANCHAM
 Level: 17
 
 SPECIES_SKIDDO
@@ -4477,7 +5082,7 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_PANCHAM
+SPECIES_HONEDGE
 Level: 17
 
 SPECIES_SWIRLIX
@@ -4492,14 +5097,27 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_FLAAFFY
-Level: 17
-
 SPECIES_ESPURR
 Level: 17
 
-SPECIES_HONEDGE
+SPECIES_STARAPTOR
+Level: 17
+
+SPECIES_PANCHAM
 Level: 18
+
+=== TRAINER_KALOS_TALE_TORRE_MEGA ===
+Name: KORRINA
+Class: Leader Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_LUCARIO @ ITEM_LUCARIONITE
+Level: 28
 
 === TRAINER_KALOS_ROTA12_T1 ===
 Name: LIA
@@ -4510,10 +5128,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DEDENNE
+SPECIES_BINACLE
 Level: 23
 
-SPECIES_BINACLE
+SPECIES_FURFROU
 Level: 23
 
 SPECIES_FLETCHINDER
@@ -4528,13 +5146,13 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_HELIOPTILE
+Level: 23
+
 SPECIES_DEDENNE
 Level: 23
 
-SPECIES_CHANDELURE
-Level: 23
-
-SPECIES_FLETCHINDER
+SPECIES_FURFROU
 Level: 24
 
 === TRAINER_KALOS_ROTA12_T3 ===
@@ -4546,13 +5164,13 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_FURFROU
+SPECIES_HELIOPTILE
+Level: 23
+
+SPECIES_INKAY
 Level: 23
 
 SPECIES_BINACLE
-Level: 23
-
-SPECIES_HELIOPTILE
 Level: 24
 
 === TRAINER_KALOS_ROTA12_T4 ===
@@ -4564,16 +5182,16 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DEDENNE
+SPECIES_FLETCHINDER
 Level: 22
+
+SPECIES_HELIOPTILE
+Level: 23
 
 SPECIES_INKAY
 Level: 23
 
-SPECIES_BINACLE
-Level: 23
-
-SPECIES_HELIOPTILE
+SPECIES_FURFROU
 Level: 24
 
 === TRAINER_KALOS_ROTA13_T1 ===
@@ -4585,13 +5203,13 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_PHANTUMP
-Level: 29
-
-SPECIES_CARBINK
-Level: 29
-
 SPECIES_PUMPKABOO
+Level: 29
+
+SPECIES_HAWLUCHA
+Level: 29
+
+SPECIES_KINGAMBIT
 Level: 30
 
 === TRAINER_KALOS_ROTA13_T2 ===
@@ -4606,10 +5224,10 @@ AI: Basic Trainer
 SPECIES_HAWLUCHA
 Level: 29
 
-SPECIES_KLEFKI
+SPECIES_PUMPKABOO
 Level: 29
 
-SPECIES_METAGROSS
+SPECIES_CARBINK
 Level: 30
 
 === TRAINER_KALOS_ROTA13_T3 ===
@@ -4621,17 +5239,68 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CARBINK
+SPECIES_KLEFKI
 Level: 28
 
 SPECIES_PHANTUMP
 Level: 29
 
-SPECIES_HAWLUCHA
+SPECIES_PUMPKABOO
 Level: 29
 
-SPECIES_DRAGONITE
+SPECIES_CARBINK
 Level: 30
+
+=== TRAINER_KALOS_TALE_USINA ===
+Name: ALIANA
+Class: Team Magma
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_HOUNDOOM
+Level: 33
+
+SPECIES_MIGHTYENA
+Level: 33
+
+SPECIES_DRUDDIGON
+Level: 34
+
+=== TRAINER_KALOS_TALE_FABRICA_BOLAS ===
+Name: CELOSIA
+Class: Team Magma
+Pic: Channeler Frlg
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MANECTRIC
+Level: 46
+
+SPECIES_DRAPION
+Level: 47
+
+=== TRAINER_KALOS_TALE_FABRICA_BOLAS_2 ===
+Name: BRYONY
+Class: Team Magma
+Pic: Pokemon Ranger F
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_LIEPARD
+Level: 46
+
+SPECIES_BISHARP
+Level: 47
 
 === TRAINER_KALOS_RIVAL_2 ===
 Name: SERENA
@@ -4664,13 +5333,13 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_PHANTUMP
-Level: 35
-
-SPECIES_PUMPKABOO
-Level: 35
-
 SPECIES_CARBINK
+Level: 35
+
+SPECIES_KINGAMBIT
+Level: 35
+
+SPECIES_HAWLUCHA
 Level: 36
 
 === TRAINER_KALOS_ROTA14_T2 ===
@@ -4685,10 +5354,10 @@ AI: Basic Trainer
 SPECIES_PHANTUMP
 Level: 35
 
-SPECIES_HAWLUCHA
+SPECIES_PUMPKABOO
 Level: 35
 
-SPECIES_CARBINK
+SPECIES_HAWLUCHA
 Level: 36
 
 === TRAINER_KALOS_ROTA14_T3 ===
@@ -4703,10 +5372,10 @@ AI: Basic Trainer
 SPECIES_PHANTUMP
 Level: 34
 
-SPECIES_PUMPKABOO
+SPECIES_HAWLUCHA
 Level: 35
 
-SPECIES_HAWLUCHA
+SPECIES_PUMPKABOO
 Level: 35
 
 SPECIES_CARBINK
@@ -4724,10 +5393,10 @@ AI: Basic Trainer
 SPECIES_BERGMITE
 Level: 40
 
-SPECIES_NOIBAT
+SPECIES_DOUBLADE
 Level: 40
 
-SPECIES_GOOMY
+SPECIES_NOIBAT
 Level: 41
 
 === TRAINER_KALOS_ROTA16_T2 ===
@@ -4739,13 +5408,13 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_GOOMY
-Level: 40
-
-SPECIES_NOIBAT
+SPECIES_GOGOAT
 Level: 40
 
 SPECIES_DOUBLADE
+Level: 40
+
+SPECIES_BERGMITE
 Level: 41
 
 === TRAINER_KALOS_ROTA16_T3 ===
@@ -4757,13 +5426,13 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_DOUBLADE
+Level: 40
+
 SPECIES_BERGMITE
 Level: 40
 
 SPECIES_GOOMY
-Level: 40
-
-SPECIES_DRAGONITE
 Level: 41
 
 === TRAINER_KALOS_ROTA16_T4 ===
@@ -4775,16 +5444,16 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_NOIBAT
+SPECIES_GOOMY
 Level: 39
 
-SPECIES_GOGOAT
-Level: 40
-
-SPECIES_GOOMY
+SPECIES_NOIBAT
 Level: 40
 
 SPECIES_DOUBLADE
+Level: 40
+
+SPECIES_KINGAMBIT
 Level: 41
 
 === TRAINER_KALOS_ROTA18_T1 ===
@@ -4796,13 +5465,13 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_PANGORO
-Level: 46
-
-SPECIES_NOIVERN
+SPECIES_SLIGGOO
 Level: 46
 
 SPECIES_AVALUGG
+Level: 46
+
+SPECIES_NOIVERN
 Level: 47
 
 === TRAINER_KALOS_ROTA18_T2 ===
@@ -4814,13 +5483,13 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_PANGORO
+Level: 46
+
 SPECIES_TALONFLAME
 Level: 46
 
-SPECIES_KINGAMBIT
-Level: 46
-
-SPECIES_AVALUGG
+SPECIES_CHANDELURE
 Level: 47
 
 === TRAINER_KALOS_ROTA18_T3 ===
@@ -4832,16 +5501,16 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_NOIVERN
+SPECIES_PANGORO
 Level: 45
+
+SPECIES_TALONFLAME
+Level: 46
 
 SPECIES_SLIGGOO
 Level: 46
 
-SPECIES_AVALUGG
-Level: 46
-
-SPECIES_DRAGONITE
+SPECIES_NOIVERN
 Level: 47
 
 === TRAINER_KALOS_ROTA19_T1 ===
@@ -4853,7 +5522,7 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_METAGROSS
+SPECIES_NOIVERN
 Level: 46
 
 SPECIES_PANGORO
@@ -4871,13 +5540,13 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_AVALUGG
-Level: 46
-
-SPECIES_PANGORO
-Level: 46
-
 SPECIES_TALONFLAME
+Level: 46
+
+SPECIES_SLIGGOO
+Level: 46
+
+SPECIES_AVALUGG
 Level: 47
 
 === TRAINER_KALOS_ROTA19_T3 ===
@@ -4889,16 +5558,16 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_NOIVERN
+SPECIES_SLIGGOO
 Level: 45
 
-SPECIES_AVALUGG
+SPECIES_TALONFLAME
 Level: 46
 
-SPECIES_PANGORO
+SPECIES_NOIVERN
 Level: 46
 
-SPECIES_SLIGGOO
+SPECIES_DRAGONITE
 Level: 47
 
 === TRAINER_KALOS_RIVAL_3 ===
@@ -4935,13 +5604,13 @@ Music: Dangerous
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_NOIVERN
+Level: 52
+
 SPECIES_TALONFLAME
 Level: 52
 
-SPECIES_AVALUGG
-Level: 52
-
-SPECIES_NOIVERN
+SPECIES_SLIGGOO
 Level: 53
 
 === TRAINER_KALOS_ROTA21_T2 ===
@@ -4953,13 +5622,13 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_AVALUGG
-Level: 52
-
-SPECIES_NOIVERN
+SPECIES_TALONFLAME
 Level: 52
 
 SPECIES_PANGORO
+Level: 52
+
+SPECIES_NOIVERN
 Level: 53
 
 === TRAINER_KALOS_ROTA21_T3 ===
@@ -4971,16 +5640,16 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_TALONFLAME
+SPECIES_PANGORO
 Level: 51
 
+SPECIES_SLIGGOO
+Level: 52
+
+SPECIES_TALONFLAME
+Level: 52
+
 SPECIES_NOIVERN
-Level: 52
-
-SPECIES_AVALUGG
-Level: 52
-
-SPECIES_CHANDELURE
 Level: 53
 
 === TRAINER_KALOS_LEADER_VIOLA ===
@@ -5014,10 +5683,10 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SPEWPA
+SPECIES_SCATTERBUG
 Level: 8
 
-SPECIES_SCATTERBUG
+SPECIES_SPEWPA
 Level: 9
 
 === TRAINER_KALOS_SANTALUNE_GYM_T2 ===
@@ -5029,10 +5698,10 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DWEBBLE
+SPECIES_SPEWPA
 Level: 8
 
-SPECIES_SPEWPA
+SPECIES_SCATTERBUG
 Level: 9
 
 === TRAINER_KALOS_GRUNT_1 ===
@@ -5101,16 +5770,16 @@ Double Battle: No
 AI: Smart Trainer / Smart Switching
 
 SPECIES_EMOLGA
-Level: 41
+Level: 35
 
 SPECIES_MAGNEZONE
-Level: 42
+Level: 36
 
 SPECIES_DEDENNE
-Level: 42
+Level: 36
 
 SPECIES_HELIOLISK @ ITEM_ELECTRIUM_Z
-Level: 43
+Level: 37
 
 === TRAINER_KALOS_LUMIOSE_GYM_T1 ===
 Name: ISIS
@@ -5122,10 +5791,10 @@ Double Battle: No
 AI: Basic Trainer
 
 SPECIES_MAGNETON
-Level: 39
+Level: 33
 
-SPECIES_HELIOPTILE
-Level: 40
+SPECIES_EMOLGA
+Level: 34
 
 === TRAINER_KALOS_LUMIOSE_GYM_T2 ===
 Name: LUCIO
@@ -5136,11 +5805,11 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DEDENNE
-Level: 39
+SPECIES_MAGNETON
+Level: 33
 
 SPECIES_EMOLGA
-Level: 40
+Level: 34
 
 === TRAINER_KALOS_LEADER_GRANT ===
 Name: GRANT
@@ -5173,10 +5842,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_TYRUNT
+SPECIES_BINACLE
 Level: 14
 
-SPECIES_AMAURA
+SPECIES_ONIX
 Level: 15
 
 === TRAINER_KALOS_CYLLAGE_GYM_T2 ===
@@ -5188,10 +5857,10 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_TYRUNT
+SPECIES_ONIX
 Level: 14
 
-SPECIES_BINACLE
+SPECIES_AMAURA
 Level: 15
 
 === TRAINER_KALOS_LEADER_KORRINA ===
@@ -5225,10 +5894,10 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MIENFOO
+SPECIES_HAWLUCHA
 Level: 20
 
-SPECIES_MACHOKE
+SPECIES_PANCHAM
 Level: 21
 
 === TRAINER_KALOS_SHALOUR_GYM_T2 ===
@@ -5243,7 +5912,7 @@ AI: Basic Trainer
 SPECIES_MIENFOO
 Level: 20
 
-SPECIES_HAWLUCHA
+SPECIES_PANCHAM
 Level: 21
 
 === TRAINER_KALOS_LEADER_RAMOS ===
@@ -5277,10 +5946,10 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CARNIVINE
+SPECIES_SKIDDO
 Level: 26
 
-SPECIES_SKIDDO
+SPECIES_CARNIVINE
 Level: 27
 
 === TRAINER_KALOS_COUMARINE_GYM_T2 ===
@@ -5292,10 +5961,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_WEEPINBELL
+SPECIES_CARNIVINE
 Level: 26
 
-SPECIES_SKIDDO
+SPECIES_WEEPINBELL
 Level: 27
 
 === TRAINER_KALOS_LEADER_VALERIE ===
@@ -5309,16 +5978,16 @@ Double Battle: No
 AI: Smart Trainer / Smart Switching
 
 SPECIES_MAWILE @ ITEM_MAWILITE
-Level: 35
+Level: 41
 
 SPECIES_MR_MIME
-Level: 36
+Level: 42
 
 SPECIES_GARDEVOIR
-Level: 36
+Level: 42
 
 SPECIES_SYLVEON
-Level: 37
+Level: 43
 
 === TRAINER_KALOS_LAVERRE_GYM_T1 ===
 Name: ALICE
@@ -5330,10 +5999,10 @@ Double Battle: No
 AI: Basic Trainer
 
 SPECIES_SPRITZEE
-Level: 33
+Level: 39
 
-SPECIES_DEDENNE
-Level: 34
+SPECIES_SWIRLIX
+Level: 40
 
 === TRAINER_KALOS_LAVERRE_GYM_T2 ===
 Name: DEBORA
@@ -5345,10 +6014,10 @@ Double Battle: No
 AI: Basic Trainer
 
 SPECIES_KIRLIA
-Level: 33
+Level: 39
 
 SPECIES_SPRITZEE
-Level: 34
+Level: 40
 
 === TRAINER_KALOS_LEADER_OLYMPIA ===
 Name: OLYMPIA
@@ -5381,7 +6050,7 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MEDITITE
+SPECIES_ESPURR
 Level: 45
 
 SPECIES_SIGILYPH
@@ -5399,7 +6068,7 @@ AI: Basic Trainer
 SPECIES_ESPURR
 Level: 45
 
-SPECIES_SLOWBRO
+SPECIES_MEDITITE
 Level: 46
 
 === TRAINER_KALOS_LEADER_WULFRIC ===
@@ -5433,7 +6102,7 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BERGMITE
+SPECIES_CRYOGONAL
 Level: 52
 
 SPECIES_SNOVER
@@ -5448,10 +6117,10 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SNOVER
+SPECIES_BERGMITE
 Level: 52
 
-SPECIES_BERGMITE
+SPECIES_CRYOGONAL
 Level: 53
 
 === TRAINER_KALOS_LEAGUE_MALVA ===
@@ -5570,6 +6239,61 @@ Level: 67
 SPECIES_GARDEVOIR @ ITEM_GARDEVOIRITE
 Level: 68
 
+=== TRAINER_KALOS_ARMA_G1 ===
+Name: ALIANA
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DRUDDIGON
+Level: 50
+
+SPECIES_HOUNDOOM
+Level: 51
+
+=== TRAINER_KALOS_ARMA_G2 ===
+Name: MABLE
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_HOUNDOOM
+Level: 50
+
+SPECIES_WEAVILE
+Level: 50
+
+SPECIES_MIGHTYENA
+Level: 51
+
+=== TRAINER_KALOS_TALE_ARMA ===
+Name: LYSANDRE
+Class: Boss Frlg
+Pic: Pyramid King Brandon
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MIENSHAO
+Level: 53
+
+SPECIES_HONCHKROW
+Level: 54
+
+SPECIES_PYROAR
+Level: 54
+
+SPECIES_GYARADOS @ ITEM_GYARADOSITE
+Level: 55
+
 === TRAINER_ALOLA_ROTA1_T1 ===
 Name: BIA
 Class: Tuber F
@@ -5579,10 +6303,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_RATTATA_ALOLA
+SPECIES_YUNGOOS
 Level: 5
 
-SPECIES_YUNGOOS
+SPECIES_CUTIEFLY
 Level: 6
 
 === TRAINER_ALOLA_ROTA1_T2 ===
@@ -5594,10 +6318,10 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CUTIEFLY
+SPECIES_GRUBBIN
 Level: 5
 
-SPECIES_YUNGOOS
+SPECIES_HOPPIP
 Level: 6
 
 === TRAINER_ALOLA_ROTA1_T3 ===
@@ -5609,14 +6333,32 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_GRUBBIN
+Level: 5
+
 SPECIES_CUTIEFLY
 Level: 5
 
 SPECIES_PIKIPEK
-Level: 5
-
-SPECIES_GRUBBIN
 Level: 6
+
+=== TRAINER_ALOLA_TALE_HALA ===
+Name: HALA
+Class: Leader Frlg
+Pic: Expert M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MACHOP
+Level: 12
+
+SPECIES_CRABRAWLER
+Level: 12
+
+SPECIES_HARIYAMA @ ITEM_FIGHTINIUM_Z
+Level: 13
 
 === TRAINER_ALOLA_RIVAL_1 ===
 Name: HAU
@@ -5645,10 +6387,10 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_PIKIPEK
+SPECIES_YUNGOOS
 Level: 10
 
-SPECIES_RATTATA_ALOLA
+SPECIES_GRUBBIN
 Level: 11
 
 === TRAINER_ALOLA_ROTA2_T2 ===
@@ -5660,10 +6402,10 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_PIKIPEK
+SPECIES_YUNGOOS
 Level: 10
 
-SPECIES_GRUBBIN
+SPECIES_CUTIEFLY
 Level: 11
 
 === TRAINER_ALOLA_ROTA2_T3 ===
@@ -5678,7 +6420,7 @@ AI: Basic Trainer
 SPECIES_RATTATA_ALOLA
 Level: 10
 
-SPECIES_GRUBBIN
+SPECIES_HOPPIP
 Level: 10
 
 SPECIES_CUTIEFLY
@@ -5693,10 +6435,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_ORICORIO_BAILE
+SPECIES_MUDBRAY
 Level: 15
 
-SPECIES_CRABRAWLER
+SPECIES_FLOATZEL
 Level: 16
 
 === TRAINER_ALOLA_ROTA5_T2 ===
@@ -5708,10 +6450,10 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_ORICORIO_BAILE
+SPECIES_DRAKLOAK
 Level: 15
 
-SPECIES_MUDBRAY
+SPECIES_STUFFUL
 Level: 16
 
 === TRAINER_ALOLA_ROTA5_T3 ===
@@ -5723,14 +6465,32 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_ROCKRUFF
+SPECIES_FLOATZEL
 Level: 15
 
-SPECIES_MUDBRAY
+SPECIES_ORICORIO_BAILE
 Level: 15
 
-SPECIES_BRELOOM
+SPECIES_STUFFUL
 Level: 16
+
+=== TRAINER_ALOLA_TALE_GLADION ===
+Name: GLADION
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ZUBAT
+Level: 18
+
+SPECIES_ZORUA
+Level: 18
+
+SPECIES_TYPE_NULL
+Level: 19
 
 === TRAINER_ALOLA_ROTA8_T1 ===
 Name: YURI
@@ -5741,13 +6501,13 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MORELULL
-Level: 20
-
 SPECIES_FOMANTIS
 Level: 20
 
-SPECIES_BOUNSWEET
+SPECIES_WIMPOD
+Level: 20
+
+SPECIES_MORELULL
 Level: 21
 
 === TRAINER_ALOLA_ROTA8_T2 ===
@@ -5759,13 +6519,13 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_FOMANTIS
-Level: 20
-
 SPECIES_WIMPOD
 Level: 20
 
-SPECIES_MORELULL
+SPECIES_SALANDIT
+Level: 20
+
+SPECIES_BOUNSWEET
 Level: 21
 
 === TRAINER_ALOLA_ROTA8_T3 ===
@@ -5780,13 +6540,13 @@ AI: Basic Trainer
 SPECIES_WIMPOD
 Level: 19
 
-SPECIES_SALANDIT
-Level: 20
-
-SPECIES_BOUNSWEET
+SPECIES_BAXCALIBUR
 Level: 20
 
 SPECIES_MORELULL
+Level: 20
+
+SPECIES_SALANDIT
 Level: 21
 
 === TRAINER_ALOLA_RIVAL_2 ===
@@ -5820,10 +6580,10 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SALAMENCE
+SPECIES_SANDYGAST
 Level: 25
 
-SPECIES_TOGEDEMARU
+SPECIES_ELECTIVIRE
 Level: 25
 
 SPECIES_MINIOR_METEOR_RED
@@ -5838,13 +6598,13 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SANDYGAST
-Level: 25
-
-SPECIES_ELECTIVIRE
-Level: 25
-
 SPECIES_MINIOR_METEOR_RED
+Level: 25
+
+SPECIES_KOMALA
+Level: 25
+
+SPECIES_MIMIKYU_DISGUISED
 Level: 26
 
 === TRAINER_ALOLA_ROTA10_T3 ===
@@ -5874,16 +6634,16 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MINIOR_METEOR_RED
+SPECIES_MIMIKYU_DISGUISED
 Level: 24
 
-SPECIES_MIMIKYU_DISGUISED
-Level: 25
-
-SPECIES_TOGEDEMARU
+SPECIES_KOMALA
 Level: 25
 
 SPECIES_SANDYGAST
+Level: 25
+
+SPECIES_MINIOR_METEOR_RED
 Level: 26
 
 === TRAINER_ALOLA_ROTA12_T1 ===
@@ -5895,10 +6655,10 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MINIOR_METEOR_RED
+SPECIES_TYRANTRUM
 Level: 30
 
-SPECIES_TOGEDEMARU
+SPECIES_MIMIKYU_DISGUISED
 Level: 30
 
 SPECIES_KOMALA
@@ -5913,13 +6673,13 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_TOGEDEMARU
-Level: 30
-
-SPECIES_ELECTIVIRE
-Level: 30
-
 SPECIES_KOMALA
+Level: 30
+
+SPECIES_MINIOR_METEOR_RED
+Level: 30
+
+SPECIES_MIMIKYU_DISGUISED
 Level: 31
 
 === TRAINER_ALOLA_ROTA12_T3 ===
@@ -5934,13 +6694,13 @@ AI: Basic Trainer
 SPECIES_MINIOR_METEOR_RED
 Level: 29
 
-SPECIES_ELECTIVIRE
-Level: 30
-
-SPECIES_KOMALA
-Level: 30
-
 SPECIES_MIMIKYU_DISGUISED
+Level: 30
+
+SPECIES_BAXCALIBUR
+Level: 30
+
+SPECIES_SANDYGAST
 Level: 31
 
 === TRAINER_ALOLA_ROTA17_T1 ===
@@ -5952,10 +6712,10 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_ELECTIVIRE
+SPECIES_DRAMPA
 Level: 36
 
-SPECIES_ORANGURU
+SPECIES_TURTONATOR
 Level: 36
 
 SPECIES_JANGMO_O
@@ -5970,13 +6730,13 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_ELECTIVIRE
-Level: 36
-
-SPECIES_TURTONATOR
-Level: 36
-
 SPECIES_JANGMO_O
+Level: 36
+
+SPECIES_ORANGURU
+Level: 36
+
+SPECIES_DRAMPA
 Level: 37
 
 === TRAINER_ALOLA_ROTA17_T3 ===
@@ -5988,17 +6748,39 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_JANGMO_O
+SPECIES_TURTONATOR
 Level: 35
 
-SPECIES_PASSIMIAN
+SPECIES_ORANGURU
 Level: 36
 
 SPECIES_DRAMPA
 Level: 36
 
-SPECIES_ORANGURU
+SPECIES_PASSIMIAN
 Level: 37
+
+=== TRAINER_ALOLA_TALE_NANU ===
+Name: NANU
+Class: Leader Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SABLEYE
+Level: 39
+
+SPECIES_KROKOROK
+Level: 40
+
+SPECIES_HONCHKROW
+Level: 40
+
+SPECIES_PERSIAN_ALOLA @ ITEM_DARKINIUM_Z
+Level: 41
 
 === TRAINER_ALOLA_ROTA13_T1 ===
 Name: DUDA
@@ -6009,13 +6791,13 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_BAXCALIBUR
+Level: 36
+
 SPECIES_ORANGURU
 Level: 36
 
 SPECIES_JANGMO_O
-Level: 36
-
-SPECIES_DRAMPA
 Level: 37
 
 === TRAINER_ALOLA_ROTA13_T2 ===
@@ -6027,13 +6809,13 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DRAMPA
+SPECIES_TURTONATOR
+Level: 36
+
+SPECIES_ORANGURU
 Level: 36
 
 SPECIES_PASSIMIAN
-Level: 36
-
-SPECIES_TURTONATOR
 Level: 37
 
 === TRAINER_ALOLA_ROTA13_T3 ===
@@ -6045,7 +6827,7 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DRAMPA
+SPECIES_ORANGURU
 Level: 35
 
 SPECIES_PASSIMIAN
@@ -6054,7 +6836,7 @@ Level: 36
 SPECIES_JANGMO_O
 Level: 36
 
-SPECIES_TURTONATOR
+SPECIES_DRAMPA
 Level: 37
 
 === TRAINER_ALOLA_CANION_T1 ===
@@ -6069,10 +6851,10 @@ AI: Basic Trainer
 SPECIES_VIKAVOLT
 Level: 41
 
-SPECIES_LYCANROC_MIDDAY
+SPECIES_GOLISOPOD
 Level: 41
 
-SPECIES_BAXCALIBUR
+SPECIES_HAKAMO_O
 Level: 42
 
 === TRAINER_ALOLA_CANION_T2 ===
@@ -6084,13 +6866,13 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_VIKAVOLT
+SPECIES_LYCANROC_MIDDAY
+Level: 41
+
+SPECIES_TSAREENA
 Level: 41
 
 SPECIES_GOLISOPOD
-Level: 41
-
-SPECIES_HAKAMO_O
 Level: 42
 
 === TRAINER_ALOLA_CANION_T3 ===
@@ -6105,13 +6887,13 @@ AI: Basic Trainer
 SPECIES_TSAREENA
 Level: 40
 
-SPECIES_HAKAMO_O
-Level: 41
-
 SPECIES_VIKAVOLT
 Level: 41
 
-SPECIES_GOLISOPOD
+SPECIES_HAKAMO_O
+Level: 41
+
+SPECIES_LYCANROC_MIDDAY
 Level: 42
 
 === TRAINER_ALOLA_RIVAL_3 ===
@@ -6148,13 +6930,13 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_TYRANTRUM
+SPECIES_LYCANROC_MIDDAY
 Level: 46
 
-SPECIES_GOLISOPOD
+SPECIES_VIKAVOLT
 Level: 46
 
-SPECIES_TSAREENA
+SPECIES_HAKAMO_O
 Level: 47
 
 === TRAINER_ALOLA_ROTA15_T2 ===
@@ -6166,13 +6948,13 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_VIKAVOLT
+SPECIES_HAKAMO_O
 Level: 46
 
 SPECIES_TSAREENA
 Level: 46
 
-SPECIES_HAKAMO_O
+SPECIES_BAXCALIBUR
 Level: 47
 
 === TRAINER_ALOLA_ROTA15_T3 ===
@@ -6184,16 +6966,16 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_TSAREENA
+SPECIES_GOLISOPOD
 Level: 45
 
-SPECIES_GOLISOPOD
-Level: 46
-
-SPECIES_HAKAMO_O
+SPECIES_TSAREENA
 Level: 46
 
 SPECIES_LYCANROC_MIDDAY
+Level: 46
+
+SPECIES_HAKAMO_O
 Level: 47
 
 === TRAINER_ALOLA_LEADER_ILIMA ===
@@ -6230,7 +7012,7 @@ AI: Basic Trainer
 SPECIES_YUNGOOS
 Level: 6
 
-SPECIES_KOMALA
+SPECIES_RATTATA_ALOLA
 Level: 7
 
 === TRAINER_ALOLA_HAUOLI_GYM_T2 ===
@@ -6242,10 +7024,10 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_YUNGOOS
+SPECIES_RATTATA_ALOLA
 Level: 6
 
-SPECIES_SMEARGLE
+SPECIES_KOMALA
 Level: 7
 
 === TRAINER_ALOLA_LEADER_LANA ===
@@ -6279,10 +7061,10 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_WISHIWASHI_SCHOOL
+SPECIES_BRUXISH
 Level: 12
 
-SPECIES_MAREANIE
+SPECIES_PSYDUCK
 Level: 13
 
 === TRAINER_ALOLA_HEAHEA_GYM_T2 ===
@@ -6294,7 +7076,7 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_WISHIWASHI_SCHOOL
+SPECIES_MAREANIE
 Level: 12
 
 SPECIES_BRUXISH
@@ -6331,10 +7113,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BOUNSWEET
+SPECIES_TREVENANT
 Level: 17
 
-SPECIES_FOMANTIS
+SPECIES_MORELULL
 Level: 18
 
 === TRAINER_ALOLA_PANIOLA_GYM_T2 ===
@@ -6349,7 +7131,7 @@ AI: Basic Trainer
 SPECIES_TREVENANT
 Level: 17
 
-SPECIES_BOUNSWEET
+SPECIES_MORELULL
 Level: 18
 
 === TRAINER_ALOLA_LEADER_OLIVIA ===
@@ -6386,10 +7168,10 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CARBINK
+SPECIES_NOSEPASS
 Level: 23
 
-SPECIES_BOLDORE
+SPECIES_ROCKRUFF
 Level: 24
 
 === TRAINER_ALOLA_KONIKONI_GYM_T2 ===
@@ -6401,10 +7183,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BOLDORE
+SPECIES_ROCKRUFF
 Level: 23
 
-SPECIES_NOSEPASS
+SPECIES_BOLDORE
 Level: 24
 
 === TRAINER_ALOLA_LEADER_SOPHOCLES ===
@@ -6438,10 +7220,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MAGNETON
+SPECIES_GRUBBIN
 Level: 28
 
-SPECIES_GRUBBIN
+SPECIES_ELECTRODE
 Level: 29
 
 === TRAINER_ALOLA_MALIE_GYM_T2 ===
@@ -6453,10 +7235,10 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MAGNETON
+SPECIES_TOGEDEMARU
 Level: 28
 
-SPECIES_ELECTRODE
+SPECIES_MAGNETON
 Level: 29
 
 === TRAINER_ALOLA_LEADER_ACEROLA ===
@@ -6493,7 +7275,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DRIFLOON
+SPECIES_HAUNTER
 Level: 34
 
 SPECIES_SHUPPET
@@ -6508,7 +7290,7 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DRIFLOON
+SPECIES_SHUPPET
 Level: 34
 
 SPECIES_SANDYGAST
@@ -6612,7 +7394,7 @@ AI: Basic Trainer
 SPECIES_DUGTRIO_ALOLA
 Level: 39
 
-SPECIES_SANDYGAST
+SPECIES_MUDBRAY
 Level: 40
 
 === TRAINER_ALOLA_SEAFOLK_GYM_T2 ===
@@ -6624,65 +7406,65 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_GASTRODON_EAST
+SPECIES_MUDBRAY
 Level: 39
 
-SPECIES_MUDBRAY
+SPECIES_DUGTRIO_ALOLA
 Level: 40
 
-=== TRAINER_ALOLA_LEADER_NANU ===
-Name: NANU
+=== TRAINER_ALOLA_LEADER_MINA ===
+Name: MINA
 Class: Leader Frlg
-Pic: Palace Maven Spenser
-Gender: Male
+Pic: Painter Frlg
+Gender: Female
 Music: Intense
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Smart Trainer / Smart Switching
 
-SPECIES_SABLEYE @ ITEM_SABLENITE
+SPECIES_MAWILE @ ITEM_MAWILITE
 Level: 47
 
-SPECIES_KROOKODILE
+SPECIES_GRANBULL
 Level: 47
 
-SPECIES_HONCHKROW
+SPECIES_WIGGLYTUFF
 Level: 48
 
-SPECIES_ABSOL
+SPECIES_SHIINOTIC
 Level: 48
 
-SPECIES_PERSIAN_ALOLA @ ITEM_DARKINIUM_Z
+SPECIES_RIBOMBEE @ ITEM_FAIRIUM_Z
 Level: 49
 
 === TRAINER_ALOLA_LANAKILA_GYM_T1 ===
 Name: OLGA
-Class: Hex Maniac
-Pic: Hex Maniac
+Class: Beauty Frlg
+Pic: Beauty Frlg
 Gender: Female
-Music: Suspicious
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_KROKOROK
+SPECIES_SNUBBULL
 Level: 45
 
-SPECIES_SNEASEL
+SPECIES_FLABEBE_RED
 Level: 46
 
 === TRAINER_ALOLA_LANAKILA_GYM_T2 ===
-Name: RUI
-Class: Biker Frlg
-Pic: Biker Frlg
-Gender: Male
-Music: Dangerous
+Name: VIVI
+Class: Parasol Lady
+Pic: Parasol Lady
+Gender: Female
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MEOWTH_ALOLA
+SPECIES_CUTIEFLY
 Level: 45
 
-SPECIES_SABLEYE
+SPECIES_FLABEBE_RED
 Level: 46
 
 === TRAINER_ALOLA_LEAGUE_MOLAYNE ===
@@ -6813,6 +7595,113 @@ Level: 59
 SPECIES_INCINEROAR @ ITEM_INCINIUM_Z
 Level: 60
 
+=== TRAINER_ALOLA_AETHER_G1 ===
+Name: FABA
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BRUXISH
+Level: 38
+
+SPECIES_HYPNO
+Level: 38
+
+SPECIES_CLAYDOL
+Level: 39
+
+=== TRAINER_ALOLA_AETHER_G2 ===
+Name: GUZMA
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MASQUERAIN
+Level: 38
+
+SPECIES_GOLISOPOD
+Level: 38
+
+SPECIES_PINSIR
+Level: 39
+
+=== TRAINER_ALOLA_TALE_AETHER ===
+Name: LUSAMINE
+Class: Boss Frlg
+Pic: Lady Frlg
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_CLEFABLE
+Level: 40
+
+SPECIES_LILLIGANT
+Level: 40
+
+SPECIES_MISMAGIUS
+Level: 41
+
+SPECIES_MILOTIC
+Level: 41
+
+SPECIES_BEWEAR
+Level: 42
+
+=== TRAINER_ALOLA_ALTAR_G1 ===
+Name: GUZMA
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GOLISOPOD
+Level: 43
+
+SPECIES_MASQUERAIN
+Level: 44
+
+SPECIES_SCIZOR
+Level: 44
+
+SPECIES_PINSIR
+Level: 45
+
+=== TRAINER_ALOLA_TALE_ALTAR ===
+Name: LUSAMINE
+Class: Boss Frlg
+Pic: Pike Queen Lucy
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_CLEFABLE
+Level: 48
+
+SPECIES_LILLIGANT
+Level: 48
+
+SPECIES_MISMAGIUS
+Level: 49
+
+SPECIES_MILOTIC
+Level: 49
+
+SPECIES_BEWEAR
+Level: 50
+
 === TRAINER_GALAR_ROTA1_T1 ===
 Name: DANILO
 Class: Camper Frlg
@@ -6860,6 +7749,24 @@ Level: 5
 
 SPECIES_BLIPBUG
 Level: 6
+
+=== TRAINER_GALAR_TALE_MARNIE1 ===
+Name: MARNIE
+Class: School Kid
+Pic: School Kid F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CROAGUNK
+Level: 19
+
+SPECIES_SCRAGGY
+Level: 19
+
+SPECIES_MORPEKO_FULL_BELLY
+Level: 20
 
 === TRAINER_GALAR_RIVAL_1 ===
 Name: HOP
@@ -6927,6 +7834,24 @@ Level: 5
 SPECIES_STARLY
 Level: 6
 
+=== TRAINER_GALAR_TALE_BEDE1 ===
+Name: BEDE
+Class: Rich Boy
+Pic: Rich Boy
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SOLOSIS
+Level: 7
+
+SPECIES_GOTHITA
+Level: 7
+
+SPECIES_HATENNA
+Level: 8
+
 === TRAINER_GALAR_ROTA5_T1 ===
 Name: VITOR
 Class: Sailor Frlg
@@ -6974,6 +7899,40 @@ Level: 11
 
 SPECIES_SKWOVET
 Level: 12
+
+=== TRAINER_GALAR_TALE_YELL_PONTE ===
+Name: YELL
+Class: Team Magma
+Pic: Rocker Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ZIGZAGOON_GALAR
+Level: 13
+
+SPECIES_NICKIT
+Level: 14
+
+=== TRAINER_GALAR_TALE_MUSTARD ===
+Name: MUSTARD
+Class: Black Belt Frlg
+Pic: Expert M
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MIENSHAO
+Level: 38
+
+SPECIES_LUXRAY
+Level: 38
+
+SPECIES_CORVIKNIGHT
+Level: 39
 
 === TRAINER_GALAR_SELVAGEM_T1 ===
 Name: NOEMI
@@ -7120,13 +8079,13 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SINISTEA_PHONY
-Level: 27
-
 SPECIES_IMPIDIMP
 Level: 27
 
-SPECIES_VOLCARONA
+SPECIES_SINISTEA_PHONY
+Level: 27
+
+SPECIES_MILCERY
 Level: 28
 
 === TRAINER_GALAR_BOSQUE_T2 ===
@@ -7138,13 +8097,13 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SINISTEA_PHONY
-Level: 27
-
 SPECIES_PONYTA_GALAR
 Level: 27
 
-SPECIES_HATENNA
+SPECIES_SINISTEA_PHONY
+Level: 27
+
+SPECIES_MILCERY
 Level: 28
 
 === TRAINER_GALAR_BOSQUE_T3 ===
@@ -7156,17 +8115,61 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MILCERY
+SPECIES_VOLCARONA
 Level: 26
 
-SPECIES_KOMMO_O
-Level: 27
-
-SPECIES_IMPIDIMP
+SPECIES_PONYTA_GALAR
 Level: 27
 
 SPECIES_HATENNA
+Level: 27
+
+SPECIES_IMPIDIMP
 Level: 28
+
+=== TRAINER_GALAR_TALE_HEROIS ===
+Name: SORDWARD
+Class: Rich Boy
+Pic: Rich Boy
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SIRFETCHD
+Level: 65
+
+SPECIES_DOUBLADE
+Level: 66
+
+SPECIES_BISHARP
+Level: 66
+
+SPECIES_GOLISOPOD
+Level: 67
+
+=== TRAINER_GALAR_TALE_HEROIS_2 ===
+Name: SHIELBERT
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SIRFETCHD
+Level: 65
+
+SPECIES_KLINKLANG
+Level: 66
+
+SPECIES_BRONZONG
+Level: 66
+
+SPECIES_FALINKS
+Level: 67
 
 === TRAINER_GALAR_ROTA8_T1 ===
 Name: ALINE
@@ -7177,13 +8180,13 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_VOLCARONA
+SPECIES_PONYTA_GALAR
 Level: 33
 
 SPECIES_MILCERY
 Level: 33
 
-SPECIES_SINISTEA_PHONY
+SPECIES_HATENNA
 Level: 34
 
 === TRAINER_GALAR_ROTA8_T2 ===
@@ -7195,13 +8198,13 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MILCERY
-Level: 33
-
 SPECIES_HATENNA
 Level: 33
 
-SPECIES_VOLCARONA
+SPECIES_SINISTEA_PHONY
+Level: 33
+
+SPECIES_WEAVILE
 Level: 34
 
 === TRAINER_GALAR_ROTA8_T3 ===
@@ -7216,13 +8219,13 @@ AI: Basic Trainer
 SPECIES_MILCERY
 Level: 32
 
-SPECIES_IMPIDIMP
-Level: 33
-
 SPECIES_SINISTEA_PHONY
 Level: 33
 
-SPECIES_HATENNA
+SPECIES_IMPIDIMP
+Level: 33
+
+SPECIES_PONYTA_GALAR
 Level: 34
 
 === TRAINER_GALAR_ROTA9_T1 ===
@@ -7234,13 +8237,13 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SNOM
+SPECIES_STONJOURNER
+Level: 39
+
+SPECIES_EISCUE_ICE
 Level: 39
 
 SPECIES_CUFANT
-Level: 39
-
-SPECIES_INDEEDEE_M
 Level: 40
 
 === TRAINER_GALAR_ROTA9_T2 ===
@@ -7252,13 +8255,13 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SNOM
+SPECIES_INDEEDEE_M
 Level: 39
 
-SPECIES_STONJOURNER
+SPECIES_CUFANT
 Level: 39
 
-SPECIES_EISCUE_ICE
+SPECIES_MORPEKO_FULL_BELLY
 Level: 40
 
 === TRAINER_GALAR_ROTA9_T3 ===
@@ -7270,17 +8273,36 @@ Music: Swimmer
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_EISCUE_ICE
+SPECIES_INDEEDEE_M
 Level: 38
 
-SPECIES_INDEEDEE_M
+SPECIES_SNOM
 Level: 39
 
-SPECIES_CUFANT
+SPECIES_STONJOURNER
 Level: 39
 
 SPECIES_MORPEKO_FULL_BELLY
 Level: 40
+
+=== TRAINER_GALAR_TALE_MARNIE_YELL ===
+Name: YELL
+Class: Team Magma
+Pic: Rocker Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_LINOONE_GALAR
+Level: 44
+
+SPECIES_THIEVUL
+Level: 44
+
+SPECIES_TOXTRICITY_AMPED
+Level: 45
 
 === TRAINER_GALAR_RIVAL_3 ===
 Name: HOP
@@ -7318,13 +8340,13 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_THIEVUL
+Level: 44
+
 SPECIES_DRAKLOAK
 Level: 44
 
 SPECIES_CORVIKNIGHT
-Level: 44
-
-SPECIES_COPPERAJAH
 Level: 45
 
 === TRAINER_GALAR_ROTA10_T2 ===
@@ -7336,13 +8358,13 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_THIEVUL
+Level: 44
+
 SPECIES_DUBWOOL
 Level: 44
 
 SPECIES_CORVIKNIGHT
-Level: 44
-
-SPECIES_GARGANACL
 Level: 45
 
 === TRAINER_GALAR_ROTA10_T3 ===
@@ -7357,13 +8379,13 @@ AI: Basic Trainer
 SPECIES_COALOSSAL
 Level: 43
 
-SPECIES_COPPERAJAH
+SPECIES_CORVIKNIGHT
 Level: 44
 
-SPECIES_VOLCARONA
+SPECIES_WEAVILE
 Level: 44
 
-SPECIES_DRAKLOAK
+SPECIES_DUBWOOL
 Level: 45
 
 === TRAINER_GALAR_LEADER_KABU ===
@@ -7399,7 +8421,7 @@ Music: Dangerous
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SIZZLIPEDE
+SPECIES_VULPIX
 Level: 19
 
 SPECIES_GROWLITHE
@@ -7414,10 +8436,10 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SIZZLIPEDE
+SPECIES_LITWICK
 Level: 19
 
-SPECIES_VULPIX
+SPECIES_SIZZLIPEDE
 Level: 20
 
 === TRAINER_GALAR_LEADER_MILO ===
@@ -7452,10 +8474,10 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_APPLIN
+SPECIES_CHERUBI
 Level: 7
 
-SPECIES_CHERUBI
+SPECIES_ROSELIA
 Level: 8
 
 === TRAINER_GALAR_TURFFIELD_GYM_T2 ===
@@ -7467,10 +8489,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_APPLIN
+SPECIES_GOSSIFLEUR
 Level: 7
 
-SPECIES_ROSELIA
+SPECIES_CHERUBI
 Level: 8
 
 === TRAINER_GALAR_LEADER_NESSA ===
@@ -7509,7 +8531,7 @@ AI: Basic Trainer
 SPECIES_PINCURCHIN
 Level: 13
 
-SPECIES_GOLDEEN
+SPECIES_CHEWTLE
 Level: 14
 
 === TRAINER_GALAR_HULBURY_GYM_T2 ===
@@ -7521,10 +8543,10 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CHEWTLE
+SPECIES_GOLDEEN
 Level: 13
 
-SPECIES_ARROKUDA
+SPECIES_PINCURCHIN
 Level: 14
 
 === TRAINER_GALAR_LEADER_RAIHAN ===
@@ -7566,10 +8588,10 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SLIGGOO
+SPECIES_TURTONATOR
 Level: 49
 
-SPECIES_FLYGON
+SPECIES_SLIGGOO
 Level: 50
 
 === TRAINER_GALAR_HAMMERLOCKE_GYM_T2 ===
@@ -7581,10 +8603,10 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DRAKLOAK
+SPECIES_FLYGON
 Level: 49
 
-SPECIES_SLIGGOO
+SPECIES_DRAKLOAK
 Level: 50
 
 === TRAINER_GALAR_LEADER_BEA ===
@@ -7623,7 +8645,7 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MACHOKE
+SPECIES_PANGORO
 Level: 25
 
 SPECIES_CLOBBOPUS
@@ -7638,10 +8660,10 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CLOBBOPUS
+SPECIES_MACHOKE
 Level: 25
 
-SPECIES_HITMONTOP
+SPECIES_PANGORO
 Level: 26
 
 === TRAINER_GALAR_LEADER_OPAL ===
@@ -7695,7 +8717,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_PONYTA_GALAR
+SPECIES_IMPIDIMP
 Level: 31
 
 SPECIES_SWIRLIX
@@ -7737,10 +8759,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SHUCKLE
+SPECIES_BARBARACLE
 Level: 37
 
-SPECIES_BARBARACLE
+SPECIES_ROLYCOLY
 Level: 38
 
 === TRAINER_GALAR_CIRCHESTER_GYM_T2 ===
@@ -7752,10 +8774,10 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_ROLYCOLY
+SPECIES_SHUCKLE
 Level: 37
 
-SPECIES_SHUCKLE
+SPECIES_ROLYCOLY
 Level: 38
 
 === TRAINER_GALAR_GRUNT_1 ===
@@ -7777,51 +8799,46 @@ SPECIES_DURALUDON
 Level: 50
 
 === TRAINER_GALAR_GRUNT_2 ===
-Name: OLEANA
+Name: COSMOS
 Class: Scientist Frlg
-Pic: Lady Frlg
+Pic: Cooltrainer F Frlg
 Gender: Female
 Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_FROSLASS
-Level: 48
-
-SPECIES_TSAREENA
+SPECIES_KLANG
 Level: 49
 
-SPECIES_SALAZZLE
+SPECIES_CUFANT
 Level: 49
 
-SPECIES_GARBODOR
+SPECIES_DURALUDON
 Level: 50
-Dynamax Level: 10
-Gigantamax: Yes
 
 === TRAINER_GALAR_BOSS ===
-Name: ROSE
-Class: Gentleman Frlg
-Pic: Gentleman Frlg
-Gender: Male
+Name: OLEANA
+Class: Scientist Frlg
+Pic: Lady Frlg
+Gender: Female
 Music: Suspicious
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Smart Trainer / Smart Switching
 
-SPECIES_ESCAVALIER
+SPECIES_FROSLASS
 Level: 50
 
-SPECIES_FERROTHORN
+SPECIES_TSAREENA
 Level: 50
 
-SPECIES_PERRSERKER
+SPECIES_SALAZZLE
 Level: 51
 
-SPECIES_KLINKLANG
+SPECIES_MILOTIC
 Level: 51
 
-SPECIES_COPPERAJAH
+SPECIES_GARBODOR
 Level: 52
 Dynamax Level: 10
 Gigantamax: Yes
@@ -7860,7 +8877,7 @@ Music: Dangerous
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MALAMAR
+SPECIES_SCRAFTY
 Level: 43
 
 SPECIES_NICKIT
@@ -7875,7 +8892,7 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SCRAFTY
+SPECIES_LINOONE_GALAR
 Level: 43
 
 SPECIES_MALAMAR
@@ -7992,6 +9009,63 @@ Level: 65
 Dynamax Level: 10
 Gigantamax: Yes
 
+=== TRAINER_GALAR_NOITE_NEGRA_G1 ===
+Name: COSMOS
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_KLINKLANG
+Level: 54
+
+SPECIES_BISHARP
+Level: 55
+
+=== TRAINER_GALAR_NOITE_NEGRA_G2 ===
+Name: COSMOS
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FERROTHORN
+Level: 54
+
+SPECIES_DURALUDON
+Level: 55
+
+=== TRAINER_GALAR_TALE_NOITE_NEGRA ===
+Name: ROSE
+Class: Boss Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_ESCAVALIER
+Level: 56
+
+SPECIES_FERROTHORN
+Level: 56
+
+SPECIES_KLINKLANG
+Level: 57
+
+SPECIES_PERRSERKER
+Level: 57
+
+SPECIES_COPPERAJAH
+Level: 58
+Dynamax Level: 10
+Gigantamax: Yes
+
 === TRAINER_PALDEA_SUL1_T1 ===
 Name: LUCIO
 Class: Camper Frlg
@@ -8039,6 +9113,34 @@ Level: 5
 
 SPECIES_PAWMI
 Level: 6
+
+=== TRAINER_PALDEA_TALE_CASSIOPEIA ===
+Name: PENNY
+Class: Boss Frlg
+Pic: School Kid F
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_UMBREON
+Level: 39
+
+SPECIES_VAPOREON
+Level: 40
+
+SPECIES_JOLTEON
+Level: 40
+
+SPECIES_FLAREON
+Level: 41
+
+SPECIES_LEAFEON
+Level: 41
+
+SPECIES_SYLVEON
+Level: 42
 
 === TRAINER_PALDEA_RIVAL_1 ===
 Name: NEMONA
@@ -8105,6 +9207,24 @@ Level: 5
 
 SPECIES_LECHONK
 Level: 6
+
+=== TRAINER_PALDEA_TALE_GIACOMO ===
+Name: GIACOMO
+Class: Team Aqua
+Pic: Guitarist
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PAWNIARD
+Level: 13
+
+SPECIES_HOUNDOOM
+Level: 13
+
+SPECIES_REVAVROOM
+Level: 14
 
 === TRAINER_PALDEA_SUL3_T1 ===
 Name: SAULO
@@ -8202,6 +9322,25 @@ Level: 15
 SPECIES_MASCHIFF
 Level: 16
 
+=== TRAINER_PALDEA_TALE_MELA ===
+Name: MELA
+Class: Team Aqua
+Pic: Biker Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_TORKOAL
+Level: 24
+
+SPECIES_HOUNDOOM
+Level: 24
+
+SPECIES_REVAVROOM
+Level: 25
+
 === TRAINER_PALDEA_OESTE1_T1 ===
 Name: ISIS
 Class: Cooltrainer Frlg
@@ -8211,13 +9350,13 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_NACLI
+SPECIES_KLAWF
 Level: 21
 
-SPECIES_TYRANITAR
+SPECIES_RELLOR
 Level: 21
 
-SPECIES_CHARCADET
+SPECIES_HAXORUS
 Level: 22
 
 === TRAINER_PALDEA_OESTE1_T2 ===
@@ -8229,10 +9368,10 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_TYRANITAR
+SPECIES_DRAGAPULT
 Level: 21
 
-SPECIES_CHARCADET
+SPECIES_KLAWF
 Level: 21
 
 SPECIES_BRAMBLIN
@@ -8247,16 +9386,16 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_RELLOR
+SPECIES_TYRANITAR
 Level: 20
 
-SPECIES_DRAGAPULT
+SPECIES_CAPSAKID
+Level: 21
+
+SPECIES_RELLOR
 Level: 21
 
 SPECIES_BRAMBLIN
-Level: 21
-
-SPECIES_KLAWF
 Level: 22
 
 === TRAINER_PALDEA_RIVAL_2 ===
@@ -8293,10 +9432,10 @@ AI: Basic Trainer
 SPECIES_BOMBIRDIER
 Level: 26
 
-SPECIES_SALAMENCE
+SPECIES_TINKATINK
 Level: 26
 
-SPECIES_FLITTLE
+SPECIES_GREAVARD
 Level: 27
 
 === TRAINER_PALDEA_OESTE2_T2 ===
@@ -8308,13 +9447,13 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_WIGLETT
-Level: 26
-
 SPECIES_TADBULB
 Level: 26
 
-SPECIES_GREAVARD
+SPECIES_TYRANITAR
+Level: 26
+
+SPECIES_WIGLETT
 Level: 27
 
 === TRAINER_PALDEA_OESTE2_T3 ===
@@ -8332,10 +9471,10 @@ Level: 25
 SPECIES_TADBULB
 Level: 26
 
-SPECIES_FLITTLE
+SPECIES_WIGLETT
 Level: 26
 
-SPECIES_GREAVARD
+SPECIES_FLITTLE
 Level: 27
 
 === TRAINER_PALDEA_OESTE3_T1 ===
@@ -8347,13 +9486,13 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_WIGLETT
+Level: 26
+
 SPECIES_BOMBIRDIER
 Level: 26
 
 SPECIES_TINKATINK
-Level: 26
-
-SPECIES_SALAMENCE
 Level: 27
 
 === TRAINER_PALDEA_OESTE3_T2 ===
@@ -8365,13 +9504,13 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BOMBIRDIER
-Level: 26
-
-SPECIES_GREAVARD
-Level: 26
-
 SPECIES_WIGLETT
+Level: 26
+
+SPECIES_TADBULB
+Level: 26
+
+SPECIES_FLITTLE
 Level: 27
 
 === TRAINER_PALDEA_OESTE3_T3 ===
@@ -8383,17 +9522,42 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_GREAVARD
+SPECIES_TINKATINK
 Level: 25
 
-SPECIES_BOMBIRDIER
-Level: 26
-
-SPECIES_TINKATINK
-Level: 26
-
 SPECIES_WIGLETT
+Level: 26
+
+SPECIES_FLITTLE
+Level: 26
+
+SPECIES_TADBULB
 Level: 27
+
+=== TRAINER_PALDEA_TALE_KIERAN ===
+Name: KIERAN
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_POLIWRATH
+Level: 62
+
+SPECIES_YANMEGA
+Level: 62
+
+SPECIES_GLISCOR
+Level: 63
+
+SPECIES_DRAGONITE
+Level: 63
+
+SPECIES_HYDRAPPLE
+Level: 64
 
 === TRAINER_PALDEA_GLASEADO_T1 ===
 Name: DUDA
@@ -8404,13 +9568,13 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_SALAMENCE
+Level: 31
+
 SPECIES_TINKATINK
 Level: 31
 
-SPECIES_DRAGAPULT
-Level: 31
-
-SPECIES_BOMBIRDIER
+SPECIES_GREAVARD
 Level: 32
 
 === TRAINER_PALDEA_GLASEADO_T2 ===
@@ -8422,10 +9586,10 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_FLITTLE
+SPECIES_TINKATINK
 Level: 31
 
-SPECIES_TINKATINK
+SPECIES_WIGLETT
 Level: 31
 
 SPECIES_TADBULB
@@ -8440,17 +9604,39 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BOMBIRDIER
+SPECIES_DRAGAPULT
 Level: 30
-
-SPECIES_FLITTLE
-Level: 31
 
 SPECIES_GREAVARD
 Level: 31
 
-SPECIES_TYRANITAR
+SPECIES_TADBULB
+Level: 31
+
+SPECIES_FLITTLE
 Level: 32
+
+=== TRAINER_PALDEA_TALE_ORTEGA ===
+Name: ORTEGA
+Class: Team Aqua
+Pic: Rich Boy
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_AZUMARILL
+Level: 35
+
+SPECIES_DACHSBUN
+Level: 36
+
+SPECIES_HATTERENE
+Level: 36
+
+SPECIES_REVAVROOM
+Level: 37
 
 === TRAINER_PALDEA_SUL6_T1 ===
 Name: TAIS
@@ -8461,13 +9647,13 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CETODDLE
+SPECIES_ORTHWORM
 Level: 37
 
-SPECIES_GLIMMET
+SPECIES_VAROOM
 Level: 37
 
-SPECIES_GIMMIGHOUL_CHEST
+SPECIES_FRIGIBAX
 Level: 38
 
 === TRAINER_PALDEA_SUL6_T2 ===
@@ -8479,13 +9665,13 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CETODDLE
+SPECIES_FRIGIBAX
+Level: 37
+
+SPECIES_GIMMIGHOUL_CHEST
 Level: 37
 
 SPECIES_VAROOM
-Level: 37
-
-SPECIES_SALAMENCE
 Level: 38
 
 === TRAINER_PALDEA_SUL6_T3 ===
@@ -8497,13 +9683,13 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_FRIGIBAX
+SPECIES_GIMMIGHOUL_CHEST
+Level: 37
+
+SPECIES_HAXORUS
 Level: 37
 
 SPECIES_VAROOM
-Level: 37
-
-SPECIES_GLIMMET
 Level: 38
 
 === TRAINER_PALDEA_SUL6_T4 ===
@@ -8515,17 +9701,42 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_FRIGIBAX
+SPECIES_GLIMMET
 Level: 36
 
-SPECIES_HAXORUS
-Level: 37
-
-SPECIES_CETODDLE
-Level: 37
-
 SPECIES_ORTHWORM
+Level: 37
+
+SPECIES_FRIGIBAX
+Level: 37
+
+SPECIES_VAROOM
 Level: 38
+
+=== TRAINER_PALDEA_TALE_ERI ===
+Name: ERI
+Class: Team Aqua
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_TOXICROAK
+Level: 40
+
+SPECIES_PASSIMIAN
+Level: 40
+
+SPECIES_LUCARIO
+Level: 41
+
+SPECIES_ANNIHILAPE
+Level: 41
+
+SPECIES_REVAVROOM
+Level: 42
 
 === TRAINER_PALDEA_RIVAL_3 ===
 Name: NEMONA
@@ -8565,10 +9776,10 @@ AI: Basic Trainer
 SPECIES_ARCTIBAX
 Level: 47
 
-SPECIES_KILOWATTREL
+SPECIES_MABOSSTIFF
 Level: 47
 
-SPECIES_BAXCALIBUR
+SPECIES_KILOWATTREL
 Level: 48
 
 === TRAINER_PALDEA_CRATERA_T2 ===
@@ -8580,13 +9791,13 @@ Music: Dangerous
 Double Battle: No
 AI: Basic Trainer
 
+SPECIES_MABOSSTIFF
+Level: 47
+
+SPECIES_ARCTIBAX
+Level: 47
+
 SPECIES_KILOWATTREL
-Level: 47
-
-SPECIES_TINKATON
-Level: 47
-
-SPECIES_HAXORUS
 Level: 48
 
 === TRAINER_PALDEA_CRATERA_T3 ===
@@ -8598,16 +9809,16 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MABOSSTIFF
+SPECIES_GARGANACL
 Level: 46
 
-SPECIES_GARGANACL
-Level: 47
-
-SPECIES_BAXCALIBUR
-Level: 47
-
 SPECIES_ARCTIBAX
+Level: 47
+
+SPECIES_DRAGAPULT
+Level: 47
+
+SPECIES_KILOWATTREL
 Level: 48
 
 === TRAINER_PALDEA_LEADER_GRUSHA ===
@@ -8648,7 +9859,7 @@ AI: Basic Trainer
 SPECIES_FRIGIBAX
 Level: 47
 
-SPECIES_BEARTIC
+SPECIES_CETODDLE
 Level: 48
 
 === TRAINER_PALDEA_MESAGOZA_GYM_T2 ===
@@ -8660,10 +9871,10 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BEARTIC
+SPECIES_SNOM
 Level: 47
 
-SPECIES_SNOM
+SPECIES_FRIGIBAX
 Level: 48
 
 === TRAINER_PALDEA_LEADER_KATY ===
@@ -8698,10 +9909,10 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_TAROUNTULA
+SPECIES_NYMBLE
 Level: 7
 
-SPECIES_NYMBLE
+SPECIES_RELLOR
 Level: 8
 
 === TRAINER_PALDEA_CORTONDO_GYM_T2 ===
@@ -8751,10 +9962,10 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SUNFLORA
+SPECIES_PETILIL
 Level: 12
 
-SPECIES_PETILIL
+SPECIES_SMOLIV
 Level: 13
 
 === TRAINER_PALDEA_ARTAZON_GYM_T2 ===
@@ -8766,10 +9977,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_PETILIL
+SPECIES_SMOLIV
 Level: 12
 
-SPECIES_SUNFLORA
+SPECIES_PETILIL
 Level: 13
 
 === TRAINER_PALDEA_LEADER_IONO ===
@@ -8804,10 +10015,10 @@ Music: Rich
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_WATTREL
+SPECIES_TADBULB
 Level: 18
 
-SPECIES_TADBULB
+SPECIES_WATTREL
 Level: 19
 
 === TRAINER_PALDEA_LEVINCIA_GYM_T2 ===
@@ -8819,7 +10030,7 @@ Music: Rich
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_LUXIO
+SPECIES_WATTREL
 Level: 18
 
 SPECIES_TADBULB
@@ -8857,7 +10068,7 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_FINIZEN
+SPECIES_VELUZA
 Level: 24
 
 SPECIES_WIGLETT
@@ -8897,49 +10108,43 @@ SPECIES_HOUNDOUR
 Level: 30
 
 === TRAINER_PALDEA_GRUNT_2 ===
-Name: GIACOMO
+Name: STAR
 Class: Biker Frlg
-Pic: Rocker Frlg
-Gender: Male
+Pic: School Kid F
+Gender: Female
 Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MASCHIFF
+SPECIES_SHROODLE
 Level: 29
 
-SPECIES_PAWNIARD
+SPECIES_GRIMER
 Level: 29
 
-SPECIES_REVAVROOM
+SPECIES_SKORUPI
 Level: 30
 
 === TRAINER_PALDEA_BOSS ===
-Name: PENNY
+Name: ATTICUS
 Class: Hex Maniac
-Pic: Channeler Frlg
-Gender: Female
+Pic: Ninja Boy
+Gender: Male
 Music: Suspicious
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Smart Trainer / Smart Switching
 
-SPECIES_UMBREON
-Level: 30
-
-SPECIES_VAPOREON
+SPECIES_SKUNTANK
 Level: 31
 
-SPECIES_JOLTEON
-Level: 31
-
-SPECIES_FLAREON
+SPECIES_REVAVROOM
 Level: 32
 
-SPECIES_LEAFEON
+SPECIES_MUK
 Level: 32
 
-SPECIES_SYLVEON
+SPECIES_TOXAPEX
 Level: 33
 
 === TRAINER_PALDEA_LEADER_LARRY ===
@@ -8974,10 +10179,10 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DUNSPARCE
+SPECIES_TANDEMAUS
 Level: 29
 
-SPECIES_KOMALA
+SPECIES_DUNSPARCE
 Level: 30
 
 === TRAINER_PALDEA_MEDALI_GYM_T2 ===
@@ -8989,7 +10194,7 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_TANDEMAUS
+SPECIES_DUNSPARCE
 Level: 29
 
 SPECIES_LECHONK
@@ -9042,10 +10247,10 @@ Music: Rich
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SHUPPET
+SPECIES_GREAVARD
 Level: 35
 
-SPECIES_BRAMBLIN
+SPECIES_SHUPPET
 Level: 36
 
 === TRAINER_PALDEA_LEADER_TULIP ===
@@ -9080,10 +10285,10 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_FLITTLE
+SPECIES_RABSCA
 Level: 41
 
-SPECIES_RABSCA
+SPECIES_KIRLIA
 Level: 42
 
 === TRAINER_PALDEA_ALFORNADA_GYM_T2 ===
@@ -9095,10 +10300,10 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_GOTHORITA
+SPECIES_KIRLIA
 Level: 41
 
-SPECIES_FLITTLE
+SPECIES_RABSCA
 Level: 42
 
 === TRAINER_PALDEA_LEAGUE_RIKA ===
@@ -9233,6 +10438,62 @@ Level: 61
 SPECIES_GLIMMORA
 Level: 62
 Tera Type: Rock
+
+=== TRAINER_PALDEA_TALE_AREA_ZERO ===
+Name: IA SADA
+Class: Boss Frlg
+Pic: Aroma Lady
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SLITHER_WING
+Level: 53
+
+SPECIES_SCREAM_TAIL
+Level: 54
+
+SPECIES_BRUTE_BONNET
+Level: 54
+
+SPECIES_FLUTTER_MANE
+Level: 55
+
+SPECIES_SANDY_SHOCKS
+Level: 55
+
+SPECIES_ROARING_MOON
+Level: 56
+
+=== TRAINER_PALDEA_TALE_AREA_ZERO_2 ===
+Name: IA TURO
+Class: Boss Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_IRON_TREADS
+Level: 53
+
+SPECIES_IRON_BUNDLE
+Level: 54
+
+SPECIES_IRON_HANDS
+Level: 54
+
+SPECIES_IRON_JUGULIS
+Level: 55
+
+SPECIES_IRON_MOTH
+Level: 55
+
+SPECIES_IRON_VALIANT
+Level: 56
 
 === TRAINER_HISUI_CAMPOS1_T1 ===
 Name: SOFIA
@@ -10377,4 +11638,42 @@ Level: 61
 
 SPECIES_GARCHOMP @ ITEM_GARCHOMPITE
 Level: 62
+
+=== TRAINER_HISUI_TALE_FENDA_CEU ===
+Name: ADAMAN
+Class: Leader Frlg
+Pic: Dragon Tamer
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_LEAFEON
+Level: 53
+
+SPECIES_SHIFTRY
+Level: 53
+
+SPECIES_URSALUNA
+Level: 54
+
+=== TRAINER_HISUI_TALE_FENDA_CEU_2 ===
+Name: IRIDA
+Class: Leader Frlg
+Pic: Aroma Lady
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_GLACEON
+Level: 53
+
+SPECIES_GALLADE
+Level: 53
+
+SPECIES_LILLIGANT_HISUI
+Level: 54
 /* Regions end */

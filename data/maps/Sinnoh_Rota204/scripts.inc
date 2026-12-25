@@ -1,5 +1,10 @@
 Sinnoh_Rota204_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Sinnoh_Rota204_OnTransition
 	.byte 0
+
+Sinnoh_Rota204_OnTransition::
+	call Sinnoh_Rota204_ShowEolica
+	end
 
 Sinnoh_Rota204_EventScript_Sign1::
 	msgbox Sinnoh_Rota204_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -69,9 +74,8 @@ Sinnoh_Rota204_EventScript_T4_After::
 Sinnoh_Rota204_EventScript_LegendMesprit::
 	lock
 	faceplayer
-	callnative Saga_CountBadgesHere
-	goto_if_lt VAR_RESULT, 5, Sinnoh_Rota204_EventScript_LegendMesprit_Asleep
-	setwildbattle SPECIES_MESPRIT, 40
+	goto_if_unset FLAG_SINNOH_TALE_COLUNALANCA, Sinnoh_Rota204_EventScript_LegendMesprit_Asleep
+	setwildbattle SPECIES_MESPRIT, 59
 	waitse
 	playmoncry SPECIES_MESPRIT, CRY_MODE_ENCOUNTER
 	message Text_Gyaoo
@@ -86,8 +90,17 @@ Sinnoh_Rota204_EventScript_LegendMesprit::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Sinnoh_Rota204_EventScript_LegendMesprit_Fainted
 	setflag FLAG_SINNOH_HIDE_MESPRIT
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+Sinnoh_Rota204_EventScript_LegendMesprit_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag FLAG_SINNOH_HIDE_MESPRIT
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 
@@ -98,9 +111,7 @@ Sinnoh_Rota204_EventScript_LegendMesprit_Asleep::
 
 Sinnoh_Rota204_EventScript_LegendMesprit_Text::
 	.string "No meio do lago, uma luz rosa sobe e\n"
-	.string "desce, como se respirasse.\p"
-	.string "Talvez ele repare em você com 5\n"
-	.string "INSÍGNIAS desta região.$"
+	.string "desce, como se respirasse.$"
 
 Sinnoh_Rota204_EventScript_Item1::
 	finditem ITEM_LEAF_STONE
@@ -109,4 +120,54 @@ Sinnoh_Rota204_EventScript_Item1::
 Sinnoh_Rota204_EventScript_Item2::
 	finditem ITEM_HONEY
 	end
+
+Sinnoh_Rota204_ShowEolica::
+	goto_if_set FLAG_SINNOH_TALE_EOLICA, Sinnoh_Rota204_HideEolica
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 1, Sinnoh_Rota204_HideEolica
+	clearflag FLAG_TEMP_14
+	return
+
+Sinnoh_Rota204_HideEolica::
+	setflag FLAG_TEMP_14
+	return
+
+Sinnoh_Rota204_EventScript_TaleEolica::
+	lock
+	faceplayer
+	msgbox Sinnoh_Rota204_EventScript_TaleEolica_Text, MSGBOX_DEFAULT
+	goto_if_defeated TRAINER_SINNOH_TALE_EOLICA, Sinnoh_Rota204_EventScript_TaleEolica_F1
+	trainerbattle_no_intro TRAINER_SINNOH_TALE_EOLICA, Sinnoh_Rota204_EventScript_TaleEolica_F1_Lose
+Sinnoh_Rota204_EventScript_TaleEolica_F1::
+	giveitem ITEM_HONEY, 3
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox Sinnoh_Rota204_EventScript_TaleEolica_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_SINNOH_TALE_EOLICA
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Sinnoh_Rota204_EventScript_TaleEolica_Text::
+	.string "MARS: A USINA EÓLICA do vale agora é da\n"
+	.string "EQUIPE GALÁCTICA!\p"
+	.string "Prendemos o engenheiro lá dentro. A\n"
+	.string "menina dele não para de chorar. Que\l"
+	.string "barulho!\p"
+	.string "Vamos resolver numa luta. Se eu perder,\n"
+	.string "eu saio.$"
+
+Sinnoh_Rota204_EventScript_TaleEolica_F1_Lose::
+	.string "MARS: O meu PURUGLY... perdeu para\n"
+	.string "isso?!$"
+
+Sinnoh_Rota204_EventScript_TaleEolica_After::
+	.string "MARS: Tudo bem, já temos energia de\n"
+	.string "sobra para o chefe.\p"
+	.string "Lembre de mim: MARS, comandante\n"
+	.string "GALÁCTICA!\p"
+	.string "(Uma menina corre e abraça o pai. Ela\n"
+	.string "deixa um presente na sua mão.)$"
 

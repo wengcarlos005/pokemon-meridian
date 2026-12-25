@@ -1,7 +1,7 @@
 {
   "id": "MAP_KALOS_LUMIOSE_CASA",
   "name": "Kalos_Lumiose_Casa",
-  "layout": "LAYOUT_HOUSE1",
+  "layout": "LAYOUT_PACIFIDLOG_TOWN_HOUSE2",
   "music": "MUS_LITTLEROOT",
   "region": "REGION_KALOS",
   "region_map_section": "MAPSEC_SAGA_KALOS",
@@ -19,8 +19,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN_FRLG",
-      "x": 4,
-      "y": 6,
+      "x": 0,
+      "y": 7,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -33,14 +33,14 @@
   ],
   "warp_events": [
     {
-      "x": 3,
+      "x": 4,
       "y": 8,
       "elevation": 0,
       "dest_map": "MAP_KALOS_LUMIOSE",
       "dest_warp_id": "3"
     },
     {
-      "x": 4,
+      "x": 5,
       "y": 8,
       "elevation": 0,
       "dest_map": "MAP_KALOS_LUMIOSE",

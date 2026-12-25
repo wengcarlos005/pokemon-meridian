@@ -1,5 +1,10 @@
 Alola_Canion_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Alola_Canion_OnTransition
 	.byte 0
+
+Alola_Canion_OnTransition::
+	call Alola_Canion_ShowAltar
+	end
 
 Alola_Canion_EventScript_Sign1::
 	msgbox Alola_Canion_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -70,8 +75,17 @@ Alola_Canion_EventScript_LegendNecrozma::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Alola_Canion_EventScript_LegendNecrozma_Fainted
 	setflag FLAG_ALOLA_HIDE_NECROZMA
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+Alola_Canion_EventScript_LegendNecrozma_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag FLAG_ALOLA_HIDE_NECROZMA
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 
@@ -97,4 +111,45 @@ Alola_Canion_EventScript_Item2::
 Alola_Canion_EventScript_Item3::
 	finditem ITEM_RARE_CANDY
 	end
+
+Alola_Canion_ShowAltar::
+	goto_if_unset FLAG_ALOLA_TALE_AETHER, Alola_Canion_HideAltar
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 7, Alola_Canion_HideAltar
+	clearflag FLAG_TEMP_14
+	return
+
+Alola_Canion_HideAltar::
+	setflag FLAG_TEMP_14
+	return
+
+Alola_Canion_EventScript_TaleAltar::
+	lock
+	faceplayer
+	goto_if_set FLAG_ALOLA_TALE_ALTAR, Alola_Canion_EventScript_TaleAltar_Done
+	msgbox Alola_Canion_EventScript_TaleAltar_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	goto Alola_Canion_EventScript_TaleAltar_Go
+Alola_Canion_EventScript_TaleAltar_Done::
+	msgbox Alola_Canion_EventScript_TaleAltar_Again, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+Alola_Canion_EventScript_TaleAltar_Go::
+	closemessage
+	setdynamicwarp MAP_ALOLA_CANION, 14, 8
+	warp MAP_ALOLA_CANION_ALTAR, 6, 11
+	waitstate
+	release
+	end
+
+Alola_Canion_EventScript_TaleAltar_Text::
+	.string "LILLIE: Eu trouxe as duas FLAUTAS. A\n"
+	.string "HAPU me ensinou a tocar.\p"
+	.string "No ALTAR, se o sol e a lua ouvirem, o\n"
+	.string "NEBBY vai acordar... e nos levar até a\l"
+	.string "mamãe.\p"
+	.string "Eu cortei o cabelo... digo, prendi! Força\n"
+	.string "total! Vamos?$"
+
+Alola_Canion_EventScript_TaleAltar_Again::
+	.string "LILLIE: Vamos ao ALTAR outra vez?$"
 

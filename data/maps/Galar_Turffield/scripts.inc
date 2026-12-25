@@ -23,8 +23,17 @@ Galar_Turffield_EventScript_Sign2_Text::
 	.string "O fazendeiro lutador!$"
 
 Galar_Turffield_EventScript_GateN::
-	msgbox Galar_Turffield_EventScript_GateN_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 1, Galar_Turffield_EventScript_GateN_Open
+	msgbox Galar_Turffield_EventScript_GateN_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Galar_Turffield_EventScript_GateN_Open::
+	setflag FLAG_GALAR_GATE_ROTA5
+	goto Regions_EventScript_GateOpens
 
 Galar_Turffield_EventScript_GateN_Text::
 	.string "POKéMON bravos lá na frente!\p"

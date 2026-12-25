@@ -1,8 +1,8 @@
 {
   "id": "MAP_SINNOH_SNOWPOINT_TEMPLO",
   "name": "Sinnoh_Snowpoint_Templo",
-  "layout": "LAYOUT_SOOTOPOLIS_CITY_HOUSE1",
-  "music": "MUS_LITTLEROOT",
+  "layout": "LAYOUT_HOUSE1_FRLG",
+  "music": "MUS_RG_PEWTER",
   "region": "REGION_SINNOH",
   "region_map_section": "MAPSEC_SAGA_SINNOH",
   "requires_flash": false,
@@ -19,8 +19,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_OLD_WOMAN_FRLG",
-      "x": 2,
-      "y": 3,
+      "x": 8,
+      "y": 7,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -33,15 +33,8 @@
   ],
   "warp_events": [
     {
-      "x": 3,
-      "y": 6,
-      "elevation": 0,
-      "dest_map": "MAP_SINNOH_SNOWPOINT",
-      "dest_warp_id": "0"
-    },
-    {
       "x": 4,
-      "y": 6,
+      "y": 7,
       "elevation": 0,
       "dest_map": "MAP_SINNOH_SNOWPOINT",
       "dest_warp_id": "0"

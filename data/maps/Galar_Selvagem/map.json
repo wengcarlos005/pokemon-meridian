@@ -138,6 +138,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Galar_Selvagem_EventScript_Item3",
       "flag": "FLAG_GALAR_ITEM_SELVAGEM_3"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_METEORITE",
+      "x": 6,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Galar_Selvagem_EventScript_TaleAvesCoroa",
+      "flag": "0"
     }
   ],
   "warp_events": [],

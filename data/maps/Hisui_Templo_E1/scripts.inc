@@ -1,11 +1,22 @@
 Hisui_Templo_E1_MapScripts::
 	.byte 0
 
+Hisui_Templo_E1_EventScript_Master_Wait::
+	msgbox Hisui_Templo_E1_EventScript_Master_WaitText, MSGBOX_DEFAULT
+	release
+	end
+
+Hisui_Templo_E1_EventScript_Master_WaitText::
+	.string "O portão do templo não abre. O céu ainda\n"
+	.string "está rasgado! Os líderes dos clãs\l"
+	.string "esperam por você na trilha do CORONET.$"
+
 Hisui_Templo_E1_EventScript_Master::
 	lock
 	faceplayer
 	callnative Saga_CountBadgesHere
 	goto_if_lt VAR_RESULT, 8, Regions_EventScript_NeedBadges
+	goto_if_unset FLAG_HISUI_TALE_FENDACEU, Hisui_Templo_E1_EventScript_Master_Wait
 	msgbox Hisui_Templo_E1_EventScript_Master_Intro, MSGBOX_DEFAULT
 	cleartrainerflag TRAINER_HISUI_LEAGUE_ADAMAN
 	trainerbattle_no_intro TRAINER_HISUI_LEAGUE_ADAMAN, Hisui_Templo_E1_EventScript_Master_Lose

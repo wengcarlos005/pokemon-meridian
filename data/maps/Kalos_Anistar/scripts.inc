@@ -27,9 +27,9 @@ Kalos_Anistar_EventScript_GateS::
 	end
 
 Kalos_Anistar_EventScript_GateS_Text::
-	.string "Caiu uma pedra enorme no caminho.\p"
-	.string "Estamos tirando! Com 7 INSÍGNIAs você\n"
-	.string "ajuda a gente.$"
+	.string "A flor de cristal de GEOSENGE se abriu, e\n"
+	.string "o céu tem riscos vermelhos! Ninguém sai\l"
+	.string "da cidade até alguém parar aquilo!$"
 
 Kalos_Anistar_EventScript_Npc1::
 	msgbox Kalos_Anistar_EventScript_Npc1_Text, MSGBOX_NPC

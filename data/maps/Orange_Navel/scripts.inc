@@ -19,8 +19,17 @@ Orange_Navel_EventScript_Sign2_Text::
 	.string "Suba sem ajuda. Se conseguir!$"
 
 Orange_Navel_EventScript_GateE::
-	msgbox Orange_Navel_EventScript_GateE_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 2, Orange_Navel_EventScript_GateE_Open
+	msgbox Orange_Navel_EventScript_GateE_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Orange_Navel_EventScript_GateE_Open::
+	setflag FLAG_ORANGE_GATE_MANDARIN
+	goto Regions_EventScript_GateOpens
 
 Orange_Navel_EventScript_GateE_Text::
 	.string "Estou contando os treinadores que\n"

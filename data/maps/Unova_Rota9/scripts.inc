@@ -60,3 +60,47 @@ Unova_Rota9_EventScript_Item2::
 	finditem ITEM_PP_UP
 	end
 
+Unova_Rota9_EventScript_TaleMelodia::
+	lock
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Unova_Rota9_EventScript_TaleMelodia_Asleep
+	goto_if_unset FLAG_UNOVA_RIFT_MELOETTA_ARIA, Unova_Rota9_EventScript_TaleMelodia_0
+	msgbox Unova_Rota9_EventScript_TaleMelodia_Empty, MSGBOX_DEFAULT
+	release
+	end
+
+Unova_Rota9_EventScript_TaleMelodia_Asleep::
+	msgbox Unova_Rota9_EventScript_TaleMelodia_Hint, MSGBOX_DEFAULT
+	release
+	end
+
+Unova_Rota9_EventScript_TaleMelodia_0::
+	bufferspeciesname STR_VAR_1, SPECIES_MELOETTA_ARIA
+	msgbox Unova_Rota9_EventScript_TaleMelodia_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_MELOETTA_ARIA, 62
+	playmoncry SPECIES_MELOETTA_ARIA, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_UNOVA_RIFT_MELOETTA_ARIA
+	setflag FLAG_UNOVA_TALE_MELODIA
+	release
+	end
+
+Unova_Rota9_EventScript_TaleMelodia_Text::
+	.string "Alguém canta uma canção muito antiga. É\n"
+	.string "a {STR_VAR_1}! Quer dançar com ela?$"
+
+Unova_Rota9_EventScript_TaleMelodia_Hint::
+	.string "O músico daqui esqueceu uma canção. Ele\n"
+	.string "diz que só um CAMPEÃO pode trazer ela\l"
+	.string "de volta.$"
+
+Unova_Rota9_EventScript_TaleMelodia_Empty::
+	.string "A canção ficou na sua cabeça o dia\n"
+	.string "inteiro.$"
+

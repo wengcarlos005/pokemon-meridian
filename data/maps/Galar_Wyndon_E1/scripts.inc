@@ -1,11 +1,22 @@
 Galar_Wyndon_E1_MapScripts::
 	.byte 0
 
+Galar_Wyndon_E1_EventScript_Master_Wait::
+	msgbox Galar_Wyndon_E1_EventScript_Master_WaitText, MSGBOX_DEFAULT
+	release
+	end
+
+Galar_Wyndon_E1_EventScript_Master_WaitText::
+	.string "O estádio está vazio e o céu ficou roxo!\n"
+	.string "Algo despertou debaixo do castelo de\l"
+	.string "HAMMERLOCKE. O HOP correu para lá!$"
+
 Galar_Wyndon_E1_EventScript_Master::
 	lock
 	faceplayer
 	callnative Saga_CountBadgesHere
 	goto_if_lt VAR_RESULT, 8, Regions_EventScript_NeedBadges
+	goto_if_unset FLAG_GALAR_TALE_NOITENEGRA, Galar_Wyndon_E1_EventScript_Master_Wait
 	msgbox Galar_Wyndon_E1_EventScript_Master_Intro, MSGBOX_DEFAULT
 	cleartrainerflag TRAINER_GALAR_LEAGUE_MARNIE
 	trainerbattle_no_intro TRAINER_GALAR_LEAGUE_MARNIE, Galar_Wyndon_E1_EventScript_Master_Lose

@@ -1,5 +1,10 @@
 Sinnoh_Rota214_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Sinnoh_Rota214_OnTransition
 	.byte 0
+
+Sinnoh_Rota214_OnTransition::
+	call Sinnoh_Rota214_ShowLagoValor
+	end
 
 Sinnoh_Rota214_EventScript_Sign1::
 	msgbox Sinnoh_Rota214_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -55,9 +60,8 @@ Sinnoh_Rota214_EventScript_T3_After::
 Sinnoh_Rota214_EventScript_LegendAzelf::
 	lock
 	faceplayer
-	callnative Saga_CountBadgesHere
-	goto_if_lt VAR_RESULT, 6, Sinnoh_Rota214_EventScript_LegendAzelf_Asleep
-	setwildbattle SPECIES_AZELF, 47
+	goto_if_unset FLAG_SINNOH_TALE_COLUNALANCA, Sinnoh_Rota214_EventScript_LegendAzelf_Asleep
+	setwildbattle SPECIES_AZELF, 59
 	waitse
 	playmoncry SPECIES_AZELF, CRY_MODE_ENCOUNTER
 	message Text_Gyaoo
@@ -72,8 +76,17 @@ Sinnoh_Rota214_EventScript_LegendAzelf::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Sinnoh_Rota214_EventScript_LegendAzelf_Fainted
 	setflag FLAG_SINNOH_HIDE_AZELF
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+Sinnoh_Rota214_EventScript_LegendAzelf_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag FLAG_SINNOH_HIDE_AZELF
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 
@@ -84,9 +97,7 @@ Sinnoh_Rota214_EventScript_LegendAzelf_Asleep::
 
 Sinnoh_Rota214_EventScript_LegendAzelf_Text::
 	.string "Uma marca de três pontas brilha na\n"
-	.string "pedra. A sua coragem formiga.\p"
-	.string "Talvez ele repare em você com 6\n"
-	.string "INSÍGNIAS desta região.$"
+	.string "pedra. A sua coragem formiga.$"
 
 Sinnoh_Rota214_EventScript_Item1::
 	finditem ITEM_ZOOM_LENS
@@ -95,4 +106,48 @@ Sinnoh_Rota214_EventScript_Item1::
 Sinnoh_Rota214_EventScript_Item2::
 	finditem ITEM_STAR_PIECE
 	end
+
+Sinnoh_Rota214_ShowLagoValor::
+	goto_if_set FLAG_SINNOH_TALE_LAGOVALOR, Sinnoh_Rota214_HideLagoValor
+	goto_if_unset FLAG_SINNOH_TALE_EXPLOSAO, Sinnoh_Rota214_HideLagoValor
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 6, Sinnoh_Rota214_HideLagoValor
+	clearflag FLAG_TEMP_14
+	return
+
+Sinnoh_Rota214_HideLagoValor::
+	setflag FLAG_TEMP_14
+	return
+
+Sinnoh_Rota214_EventScript_TaleLagoValor::
+	lock
+	faceplayer
+	msgbox Sinnoh_Rota214_EventScript_TaleLagoValor_Text, MSGBOX_DEFAULT
+	goto_if_defeated TRAINER_SINNOH_TALE_LAGO_VALOR, Sinnoh_Rota214_EventScript_TaleLagoValor_F1
+	trainerbattle_no_intro TRAINER_SINNOH_TALE_LAGO_VALOR, Sinnoh_Rota214_EventScript_TaleLagoValor_F1_Lose
+Sinnoh_Rota214_EventScript_TaleLagoValor_F1::
+	msgbox Sinnoh_Rota214_EventScript_TaleLagoValor_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_SINNOH_TALE_LAGOVALOR
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Sinnoh_Rota214_EventScript_TaleLagoValor_Text::
+	.string "O lago secou. Há MAGIKARP por toda\n"
+	.string "parte, batendo na lama.\p"
+	.string "SATURN: Missão cumprida. O AZELF está a\n"
+	.string "caminho do QG.\p"
+	.string "SATURN: Você quer salvar um lago vazio?\n"
+	.string "Que emoção inútil.$"
+
+Sinnoh_Rota214_EventScript_TaleLagoValor_F1_Lose::
+	.string "SATURN: Eu... ganhei tempo. É o que\n"
+	.string "importa.$"
+
+Sinnoh_Rota214_EventScript_TaleLagoValor_After::
+	.string "SATURN: Hm. O chefe não vai gostar. Mas\n"
+	.string "já é tarde para o LAGO VERDADE também.$"
 

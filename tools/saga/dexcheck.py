@@ -9,14 +9,18 @@ R = os.path.abspath(os.path.join(os.path.dirname(__file__), '../..')); read = la
 info = '\n'.join(open(f).read() for f in sorted(files('src/data/pokemon/species_info/gen_*_families.h')))
 dex, evo = {}, collections.defaultdict(list)
 macro = {}
+def tail(s):
+    """The form a macro pastes: SCATTERBUG_POLAR grows into SPEWPA_ and POLAR."""
+    return s.split('_', 2)[2] if s.count('_') > 1 else ''
 for m in re.finditer(r'^[ \t]*#define[ \t]+(\w+)((?:[^\n]*\\\n)*[^\n]*)', info, re.M): macro[m[1]] = m[0]
 for m in re.finditer(r'^    \[(SPECIES_\w+)\] *= *(?:\n    \{(.*?)\n    \},?|[^\n]*)', info, re.S | re.M):
     b, seen = m[0], set()
     while (more := {w for w in re.findall(r'\b([A-Z][A-Z0-9_]+)\b', b) if w in macro}-seen): seen |= more; b += ''.join('\n'+macro[w] for w in more)
-    n = re.search(r'natDexNum = (NATIONAL_DEX_\w+)', b); dex[m[1]] = n[1] if n else None
-    e = re.search(r'\.evolutions = EVOLUTION\((.*?)\),\s*(?:\\\s*)?\n', b, re.S)
+    b += '\n'; n = re.search(r'natDexNum = (NATIONAL_DEX_\w+)', b); dex[m[1]] = n[1] if n else None
+    e = re.search(r'\.evolutions = EVOLUTION\((.*?)\),?\s*(?:\\\s*)?\n', b, re.S)
     if e:
         own = [w for w in re.findall(r'SPECIES_\w+', m[0].split('\n')[0]) if w != m[1]] or [m[1]]
+        e = {1: re.sub(r'(SPECIES_\w+_) ?##\w+', lambda x: x[1]+tail(m[1]), e[1])}
         for t in re.finditer(r'\{(EVO_\w+),\s*(\w+),\s*(\w+)((?:[^{}]|\{[^{}]*\})*)\}', e[1]): evo[m[1]].append((t[1], t[2], t[3] if t[3].startswith('SPECIES') else own[-1], re.findall(r'IF_\w+[^{}]*', t[4])))
 order = re.findall(r'^\s*(NATIONAL_DEX_\w+)', read('include/constants/pokedex.h'), re.M)[1:]
 alias = dict(re.findall(r'^\s*#?(?:define )?\s*(SPECIES_\w+)\s*=?\s+(SPECIES_\w+)\b', re.sub(r'=', ' = ', read('include/constants/species.h')), re.M)); full = lambda s: alias.get(s, s)

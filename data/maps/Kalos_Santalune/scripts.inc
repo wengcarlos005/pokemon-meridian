@@ -23,8 +23,17 @@ Kalos_Santalune_EventScript_Sign2_Text::
 	.string "Fotógrafa de insetos!$"
 
 Kalos_Santalune_EventScript_GateN::
-	msgbox Kalos_Santalune_EventScript_GateN_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 1, Kalos_Santalune_EventScript_GateN_Open
+	msgbox Kalos_Santalune_EventScript_GateN_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Kalos_Santalune_EventScript_GateN_Open::
+	setflag FLAG_KALOS_GATE_ROTA4
+	goto Regions_EventScript_GateOpens
 
 Kalos_Santalune_EventScript_GateN_Text::
 	.string "A estrada está em obras.\p"

@@ -1,5 +1,10 @@
 Hisui_Campos2_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Hisui_Campos2_OnTransition
 	.byte 0
+
+Hisui_Campos2_OnTransition::
+	call Hisui_Campos2_ShowKleavor
+	end
 
 Hisui_Campos2_EventScript_Sign1::
 	msgbox Hisui_Campos2_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -89,4 +94,43 @@ Hisui_Campos2_EventScript_Item1::
 Hisui_Campos2_EventScript_Item2::
 	finditem ITEM_SILVER_POWDER
 	end
+
+Hisui_Campos2_ShowKleavor::
+	goto_if_set FLAG_HISUI_TALE_KLEAVOR, Hisui_Campos2_HideKleavor
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 1, Hisui_Campos2_HideKleavor
+	clearflag FLAG_TEMP_14
+	return
+
+Hisui_Campos2_HideKleavor::
+	setflag FLAG_TEMP_14
+	return
+
+Hisui_Campos2_EventScript_TaleKleavor::
+	lock
+	faceplayer
+	msgbox Hisui_Campos2_EventScript_TaleKleavor_Text, MSGBOX_DEFAULT
+	giveitem ITEM_BLACK_AUGURITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox Hisui_Campos2_EventScript_TaleKleavor_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_HISUI_TALE_KLEAVOR
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Hisui_Campos2_EventScript_TaleKleavor_Text::
+	.string "LIAN: O NOBRE dos bosques, o KLEAVOR,\n"
+	.string "está dourado e em FÚRIA! Um raio caiu da\l"
+	.string "fenda em cima dele!\p"
+	.string "Eu sou o guardião dele. Dói tanto ver\n"
+	.string "assim... Acalme-o, por favor!$"
+
+Hisui_Campos2_EventScript_TaleKleavor_After::
+	.string "A luz dourada se desfaz. O KLEAVOR\n"
+	.string "abaixa os machados e olha para LIAN.\p"
+	.string "LIAN: Ele voltou! Obrigado, gente do\n"
+	.string "céu!$"
 

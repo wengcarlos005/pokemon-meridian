@@ -1,7 +1,7 @@
 {
   "id": "MAP_ALOLA_KONIKONI_FAROL",
   "name": "Alola_Konikoni_Farol",
-  "layout": "LAYOUT_SOOTOPOLIS_CITY_HOUSE3",
+  "layout": "LAYOUT_RUSTBORO_CITY_HOUSE",
   "music": "MUS_LITTLEROOT",
   "region": "REGION_ALOLA",
   "region_map_section": "MAPSEC_SAGA_ALOLA",
@@ -19,8 +19,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SCIENTIST_1",
-      "x": 4,
-      "y": 2,
+      "x": 10,
+      "y": 8,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -33,15 +33,15 @@
   ],
   "warp_events": [
     {
-      "x": 3,
-      "y": 6,
+      "x": 5,
+      "y": 8,
       "elevation": 0,
       "dest_map": "MAP_ALOLA_KONIKONI",
       "dest_warp_id": "2"
     },
     {
-      "x": 4,
-      "y": 6,
+      "x": 6,
+      "y": 8,
       "elevation": 0,
       "dest_map": "MAP_ALOLA_KONIKONI",
       "dest_warp_id": "2"

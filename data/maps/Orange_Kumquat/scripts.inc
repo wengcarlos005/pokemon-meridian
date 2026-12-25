@@ -20,8 +20,17 @@ Orange_Kumquat_EventScript_Sign2_Text::
 	.string "Sincronia é tudo.$"
 
 Orange_Kumquat_EventScript_GateW::
-	msgbox Orange_Kumquat_EventScript_GateW_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 4, Orange_Kumquat_EventScript_GateW_Open
+	msgbox Orange_Kumquat_EventScript_GateW_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Orange_Kumquat_EventScript_GateW_Open::
+	setflag FLAG_ORANGE_GATE_PINKAN
+	goto Regions_EventScript_GateOpens
 
 Orange_Kumquat_EventScript_GateW_Text::
 	.string "Ordem da LIGA: daqui para a frente, só\n"

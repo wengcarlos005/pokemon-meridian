@@ -23,8 +23,17 @@ Paldea_Artazon_EventScript_Sign2_Text::
 	.string "O verdugo da arte!$"
 
 Paldea_Artazon_EventScript_GateN::
-	msgbox Paldea_Artazon_EventScript_GateN_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 2, Paldea_Artazon_EventScript_GateN_Open
+	msgbox Paldea_Artazon_EventScript_GateN_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Paldea_Artazon_EventScript_GateN_Open::
+	setflag FLAG_PALDEA_GATE_LESTE1
+	goto Regions_EventScript_GateOpens
 
 Paldea_Artazon_EventScript_GateN_Text::
 	.string "A trilha é perigosa depois daqui.\p"

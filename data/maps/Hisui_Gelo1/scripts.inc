@@ -1,5 +1,10 @@
 Hisui_Gelo1_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Hisui_Gelo1_OnTransition
 	.byte 0
+
+Hisui_Gelo1_OnTransition::
+	call Hisui_Gelo1_ShowAvalugg
+	end
 
 Hisui_Gelo1_EventScript_Sign1::
 	msgbox Hisui_Gelo1_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -72,8 +77,17 @@ Hisui_Gelo1_EventScript_LegendRegigigas::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Hisui_Gelo1_EventScript_LegendRegigigas_Fainted
 	setflag FLAG_HISUI_HIDE_REGIGIGAS
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+Hisui_Gelo1_EventScript_LegendRegigigas_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag FLAG_HISUI_HIDE_REGIGIGAS
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 
@@ -95,4 +109,43 @@ Hisui_Gelo1_EventScript_Item1::
 Hisui_Gelo1_EventScript_Item2::
 	finditem ITEM_RAZOR_CLAW
 	end
+
+Hisui_Gelo1_ShowAvalugg::
+	goto_if_set FLAG_HISUI_TALE_AVALUGG, Hisui_Gelo1_HideAvalugg
+	goto_if_unset FLAG_HISUI_TALE_ELECTRODE, Hisui_Gelo1_HideAvalugg
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 6, Hisui_Gelo1_HideAvalugg
+	clearflag FLAG_TEMP_14
+	return
+
+Hisui_Gelo1_HideAvalugg::
+	setflag FLAG_TEMP_14
+	return
+
+Hisui_Gelo1_EventScript_TaleAvalugg::
+	lock
+	faceplayer
+	msgbox Hisui_Gelo1_EventScript_TaleAvalugg_Text, MSGBOX_DEFAULT
+	giveitem ITEM_ICE_STONE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox Hisui_Gelo1_EventScript_TaleAvalugg_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_HISUI_TALE_AVALUGG
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Hisui_Gelo1_EventScript_TaleAvalugg_Text::
+	.string "GAERIC: O NOBRE do gelo é do tamanho de\n"
+	.string "uma montanha! E está em FÚRIA!\p"
+	.string "GRAAAH! Os meus músculos não bastam!\n"
+	.string "Os seus também não! Mas o seu CORAÇÃO,\l"
+	.string "talvez!$"
+
+Hisui_Gelo1_EventScript_TaleAvalugg_After::
+	.string "A montanha se deita. A neve cai mansa.\p"
+	.string "GAERIC: Os cinco NOBRES estão calmos!\n"
+	.string "...Então por que o céu ficou VERMELHO?$"
 

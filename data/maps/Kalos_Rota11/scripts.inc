@@ -1,5 +1,10 @@
 Kalos_Rota11_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Kalos_Rota11_OnTransition
 	.byte 0
+
+Kalos_Rota11_OnTransition::
+	call Kalos_Rota11_ShowArma
+	end
 
 Kalos_Rota11_EventScript_Sign1::
 	msgbox Kalos_Rota11_EventScript_Sign1_Text, MSGBOX_SIGN
@@ -74,8 +79,17 @@ Kalos_Rota11_EventScript_LegendZygarde_10::
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Kalos_Rota11_EventScript_LegendZygarde_10_Fainted
 	setflag FLAG_KALOS_HIDE_ZYGARDE_10
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+Kalos_Rota11_EventScript_LegendZygarde_10_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag FLAG_KALOS_HIDE_ZYGARDE_10
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 
@@ -97,4 +111,46 @@ Kalos_Rota11_EventScript_Item1::
 Kalos_Rota11_EventScript_Item2::
 	finditem ITEM_EVERSTONE
 	end
+
+Kalos_Rota11_ShowArma::
+	goto_if_unset FLAG_KALOS_VILLAIN_GONE, Kalos_Rota11_HideArma
+	callnative Saga_CountBadgesHere
+	goto_if_lt VAR_RESULT, 7, Kalos_Rota11_HideArma
+	clearflag FLAG_TEMP_14
+	return
+
+Kalos_Rota11_HideArma::
+	setflag FLAG_TEMP_14
+	return
+
+Kalos_Rota11_EventScript_TaleArma::
+	lock
+	faceplayer
+	goto_if_set FLAG_KALOS_TALE_ARMA, Kalos_Rota11_EventScript_TaleArma_Done
+	msgbox Kalos_Rota11_EventScript_TaleArma_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	goto Kalos_Rota11_EventScript_TaleArma_Go
+Kalos_Rota11_EventScript_TaleArma_Done::
+	msgbox Kalos_Rota11_EventScript_TaleArma_Again, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+Kalos_Rota11_EventScript_TaleArma_Go::
+	closemessage
+	setdynamicwarp MAP_KALOS_ROTA11, 12, 21
+	warp MAP_KALOS_ROTA11_ARMA, 7, 17
+	waitstate
+	release
+	end
+
+Kalos_Rota11_EventScript_TaleArma_Text::
+	.string "SERENA: Aqueles menires... são túmulos!\n"
+	.string "E embaixo deles existe uma ARMA de três\l"
+	.string "mil anos!\p"
+	.string "A EQUIPE FLARE vai dispará-la com a\n"
+	.string "vida de um POKéMON lendário. KALOS\l"
+	.string "inteira ia virar uma flor murcha.\p"
+	.string "Eu achei a entrada. Vamos?$"
+
+Kalos_Rota11_EventScript_TaleArma_Again::
+	.string "SERENA: O buraco de GEOSENGE ainda\n"
+	.string "está aberto. Quer descer?$"
 

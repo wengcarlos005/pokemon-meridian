@@ -19,8 +19,17 @@ Orange_Mikan_EventScript_Sign2_Text::
 	.string "Pontaria e ondas grandes!$"
 
 Orange_Mikan_EventScript_GateN::
-	msgbox Orange_Mikan_EventScript_GateN_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 1, Orange_Mikan_EventScript_GateN_Open
+	msgbox Orange_Mikan_EventScript_GateN_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Orange_Mikan_EventScript_GateN_Open::
+	setflag FLAG_ORANGE_GATE_TANGELO
+	goto Regions_EventScript_GateOpens
 
 Orange_Mikan_EventScript_GateN_Text::
 	.string "A estrada está em obras.\p"

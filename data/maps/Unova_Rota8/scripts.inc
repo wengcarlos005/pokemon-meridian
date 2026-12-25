@@ -60,3 +60,48 @@ Unova_Rota8_EventScript_Item2::
 	finditem ITEM_BIG_PEARL
 	end
 
+Unova_Rota8_EventScript_TaleMusgo::
+	lock
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Unova_Rota8_EventScript_TaleMusgo_Asleep
+	goto_if_unset FLAG_UNOVA_RIFT_KELDEO_ORDINARY, Unova_Rota8_EventScript_TaleMusgo_0
+	msgbox Unova_Rota8_EventScript_TaleMusgo_Empty, MSGBOX_DEFAULT
+	release
+	end
+
+Unova_Rota8_EventScript_TaleMusgo_Asleep::
+	msgbox Unova_Rota8_EventScript_TaleMusgo_Hint, MSGBOX_DEFAULT
+	release
+	end
+
+Unova_Rota8_EventScript_TaleMusgo_0::
+	bufferspeciesname STR_VAR_1, SPECIES_KELDEO_ORDINARY
+	msgbox Unova_Rota8_EventScript_TaleMusgo_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_KELDEO_ORDINARY, 62
+	playmoncry SPECIES_KELDEO_ORDINARY, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_UNOVA_RIFT_KELDEO_ORDINARY
+	setflag FLAG_UNOVA_TALE_MUSGO
+	release
+	end
+
+Unova_Rota8_EventScript_TaleMusgo_Text::
+	.string "Pegadas de casco sobre a água, sem\n"
+	.string "molhar nada. É o {STR_VAR_1}! Ele quer\l"
+	.string "treinar. Aceita?$"
+
+Unova_Rota8_EventScript_TaleMusgo_Hint::
+	.string "Três mestres ensinaram um potrinho a\n"
+	.string "lutar neste brejo. Ele volta para\l"
+	.string "desafiar CAMPEÕES.$"
+
+Unova_Rota8_EventScript_TaleMusgo_Empty::
+	.string "O potro cresceu. Os mestres sorriem, em\n"
+	.string "algum lugar.$"
+

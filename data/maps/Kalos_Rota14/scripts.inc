@@ -89,3 +89,47 @@ Kalos_Rota14_EventScript_Item2::
 	finditem ITEM_DUSK_STONE
 	end
 
+Kalos_Rota14_EventScript_TaleVapor::
+	lock
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Kalos_Rota14_EventScript_TaleVapor_Asleep
+	goto_if_unset FLAG_KALOS_RIFT_VOLCANION, Kalos_Rota14_EventScript_TaleVapor_0
+	msgbox Kalos_Rota14_EventScript_TaleVapor_Empty, MSGBOX_DEFAULT
+	release
+	end
+
+Kalos_Rota14_EventScript_TaleVapor_Asleep::
+	msgbox Kalos_Rota14_EventScript_TaleVapor_Hint, MSGBOX_DEFAULT
+	release
+	end
+
+Kalos_Rota14_EventScript_TaleVapor_0::
+	bufferspeciesname STR_VAR_1, SPECIES_VOLCANION
+	msgbox Kalos_Rota14_EventScript_TaleVapor_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Regions_EventScript_End
+	closemessage
+	setwildbattle SPECIES_VOLCANION, 71
+	playmoncry SPECIES_VOLCANION, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
+	special BattleSetup_StartLegendaryBattle
+	waitstate
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses
+	setflag FLAG_KALOS_RIFT_VOLCANION
+	setflag FLAG_KALOS_TALE_VAPOR
+	release
+	end
+
+Kalos_Rota14_EventScript_TaleVapor_Text::
+	.string "O brejo ferve! No meio do vapor, dois\n"
+	.string "braços enormes. É o {STR_VAR_1}! Quer\l"
+	.string "enfrentar?$"
+
+Kalos_Rota14_EventScript_TaleVapor_Hint::
+	.string "A água daqui está morna. Um GUARDA diz\n"
+	.string "que, há anos, uma montanha explodiu e\l"
+	.string "ninguém viu por quê.$"
+
+Kalos_Rota14_EventScript_TaleVapor_Empty::
+	.string "A água voltou a ser fria.$"
+

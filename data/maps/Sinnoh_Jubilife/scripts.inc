@@ -22,8 +22,17 @@ Sinnoh_Jubilife_EventScript_Sign2_Text::
 	.string "Assista ao que ninguém viu!$"
 
 Sinnoh_Jubilife_EventScript_GateN::
-	msgbox Sinnoh_Jubilife_EventScript_GateN_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 1, Sinnoh_Jubilife_EventScript_GateN_Open
+	msgbox Sinnoh_Jubilife_EventScript_GateN_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Sinnoh_Jubilife_EventScript_GateN_Open::
+	setflag FLAG_SINNOH_GATE_ROTA204
+	goto Regions_EventScript_GateOpens
 
 Sinnoh_Jubilife_EventScript_GateN_Text::
 	.string "POKéMON bravos lá na frente!\p"
@@ -31,8 +40,17 @@ Sinnoh_Jubilife_EventScript_GateN_Text::
 	.string "desta região.$"
 
 Sinnoh_Jubilife_EventScript_GateW::
-	msgbox Sinnoh_Jubilife_EventScript_GateW_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 5, Sinnoh_Jubilife_EventScript_GateW_Open
+	msgbox Sinnoh_Jubilife_EventScript_GateW_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Sinnoh_Jubilife_EventScript_GateW_Open::
+	setflag FLAG_SINNOH_GATE_ROTA218
+	goto Regions_EventScript_GateOpens
 
 Sinnoh_Jubilife_EventScript_GateW_Text::
 	.string "A trilha é perigosa depois daqui.\p"

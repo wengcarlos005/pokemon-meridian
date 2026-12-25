@@ -19,8 +19,17 @@ Orange_Trovita_EventScript_Sign2_Text::
 	.string "Luta é dança!$"
 
 Orange_Trovita_EventScript_GateS::
-	msgbox Orange_Trovita_EventScript_GateS_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	callnative Saga_CountBadgesHere
+	goto_if_ge VAR_RESULT, 3, Orange_Trovita_EventScript_GateS_Open
+	msgbox Orange_Trovita_EventScript_GateS_Text, MSGBOX_DEFAULT
+	release
 	end
+
+Orange_Trovita_EventScript_GateS_Open::
+	setflag FLAG_ORANGE_GATE_SUNBURST
+	goto Regions_EventScript_GateOpens
 
 Orange_Trovita_EventScript_GateS_Text::
 	.string "Neblina fechada adiante.\p"

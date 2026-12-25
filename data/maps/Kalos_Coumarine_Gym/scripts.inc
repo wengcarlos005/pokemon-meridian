@@ -40,6 +40,7 @@ Kalos_Coumarine_Gym_EventScript_Leader::
 	cleartrainerflag TRAINER_KALOS_LEADER_RAMOS
 	trainerbattle_no_intro TRAINER_KALOS_LEADER_RAMOS, Kalos_Coumarine_Gym_EventScript_Leader_Lose
 	setflag FLAG_BADGE04_GET
+	setflag FLAG_KALOS_GATE_ROTA14
 	setflag FLAG_KALOS_GATE_ROTA13
 	message Kalos_Coumarine_Gym_EventScript_Leader_Badge
 	waitmessage
