@@ -56,6 +56,7 @@
 #include "pokemon_summary_screen.h"
 #include "pokerus.h"
 #include "region_map.h"
+#include "saga_map.h"
 #include "reshow_battle_screen.h"
 #include "safari_zone.h"
 #include "scanline_effect.h"
@@ -4158,7 +4159,7 @@ static void CursorCb_FieldMove(u8 taskId)
             sPartyMenuInternal->data[0] = fieldMove;
             break;
         case FIELD_MOVE_FLY:
-            gPartyMenu.exitCallback = CB2_OpenFlyMap;
+            gPartyMenu.exitCallback = CB2_OpenSagaFlyMap;
             Task_ClosePartyMenu(taskId);
             break;
         default:

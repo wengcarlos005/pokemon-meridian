@@ -9,10 +9,10 @@
 - Pokédex completável: 1025 de 1025 espécies e as 133 formas Mega, Primitivas e Gigantamax têm como ser obtidas (`dexcheck`).
 - Equipes de treinadores e Pokémon selvagens diferentes dos originais desde as primeiras rotas.
 - Mapa de todas as regiões no menu START (MAPA), com a posição do jogador.
+- Voar em todas as regiões e entre elas, para cidades já visitadas.
 - Textos em português: história, menus, batalha, concursos, telefone e Pokédex.
 
 ## Próximo
 1. Jogar cada região do início ao fim: os testes cobrem mapas, scripts e equipes, não uma partida inteira.
 2. Letreiros que são desenho, e não texto, ainda em inglês: abas e títulos da Pokédex e da tela de dados, e as etiquetas de tipo.
-3. Fly em Johto e nas regiões novas.
-4. Fachadas próprias para os ginásios de Johto e janelas acesas à noite.
+3. Fachadas próprias para os ginásios de Johto e janelas acesas à noite.

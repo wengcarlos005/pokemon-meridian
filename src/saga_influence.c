@@ -15,6 +15,7 @@
 #include "pokemon.h"
 #include "random.h"
 #include "region_map.h"
+#include "saga_map.h"
 #include "regions.h"
 #include "roamer.h"
 #include "rtc.h"
@@ -668,5 +669,5 @@ void Saga_CanTakeSkyRoute(void)
 void Saga_PowerSkyRoute(void)
 {
     CleanupOverworldWindowsAndTilemaps();
-    SetMainCallback2(CB2_OpenFlyMap);
+    SetMainCallback2(CB2_OpenSagaFlyMap);
 }

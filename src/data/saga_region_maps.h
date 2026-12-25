@@ -109,7 +109,7 @@ static const u8 sMapOrange_Grid[MAP_ROWS][MAP_COLUMNS] =
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
 };
-static const struct SagaMapSpot sMapOrange_Spots[] = {{0, 3, 12}, {1, 6, 12}, {2, 9, 12}, {3, 9, 8}, {4, 9, 4}, {5, 15, 4}, {6, 21, 4}, {7, 21, 8}, {8, 21, 12}, {9, 17, 12}, {10, 13, 12}};
+static const struct SagaMapSpot sMapOrange_Spots[] = {{0, 3, 12, 0, 255}, {1, 6, 12, 255, 255}, {2, 9, 12, 1, 0}, {3, 9, 8, 255, 255}, {4, 9, 4, 2, 1}, {5, 15, 4, 255, 255}, {6, 21, 4, 3, 2}, {7, 21, 8, 255, 255}, {8, 21, 12, 4, 3}, {9, 17, 12, 255, 255}, {10, 13, 12, 5, 255}};
 static const u32 sMapJohto_Gfx[] = INCGFX_U32("graphics/saga/regionmap/johto.png", ".8bpp.smol");
 static const u32 sMapJohto_Tilemap[] = INCGFX_U32("graphics/saga/regionmap/johto.bin", ".smolTM");
 static const u16 sMapJohto_Pal[] = INCGFX_U16("graphics/saga/regionmap/johto.pal", ".gbapal");
@@ -132,7 +132,7 @@ static const u8 sMapJohto_Grid[MAP_ROWS][MAP_COLUMNS] =
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
 };
-static const struct SagaMapSpot sMapJohto_Spots[] = {{0, 22, 10}, {1, 20, 10}, {2, 18, 10}, {3, 18, 6}, {4, 14, 6}, {5, 14, 12}, {6, 9, 12}, {7, 9, 10}, {8, 9, 8}, {9, 9, 5}, {10, 9, 3}, {11, 6, 3}, {12, 4, 3}, {13, 2, 10}, {14, 13, 3}, {15, 16, 3}, {16, 19, 3}, {17, 22, 3}, {18, 22, 7}, {19, 25, 10}};
+static const struct SagaMapSpot sMapJohto_Spots[] = {{0, 22, 10, 0, 255}, {1, 20, 10, 255, 255}, {2, 18, 10, 1, 255}, {3, 18, 6, 255, 255}, {4, 14, 6, 2, 0}, {5, 14, 12, 255, 255}, {6, 9, 12, 3, 1}, {7, 9, 10, 255, 255}, {8, 9, 8, 4, 2}, {9, 9, 5, 255, 255}, {10, 9, 3, 5, 3}, {11, 6, 3, 255, 255}, {12, 4, 3, 6, 5}, {13, 2, 10, 7, 4}, {14, 13, 3, 255, 255}, {15, 16, 3, 8, 6}, {16, 19, 3, 255, 255}, {17, 22, 3, 9, 7}, {18, 22, 7, 255, 255}, {19, 25, 10, 255, 255}};
 static const u32 sMapHoenn_Gfx[] = INCGFX_U32("graphics/saga/regionmap/hoenn.png", ".8bpp.smol");
 static const u32 sMapHoenn_Tilemap[] = INCGFX_U32("graphics/saga/regionmap/hoenn.bin", ".smolTM");
 static const u16 sMapHoenn_Pal[] = INCGFX_U16("graphics/saga/regionmap/hoenn.pal", ".gbapal");
@@ -177,7 +177,7 @@ static const u8 sMapSinnoh_Grid[MAP_ROWS][MAP_COLUMNS] =
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
 };
-static const struct SagaMapSpot sMapSinnoh_Spots[] = {{0, 6, 12}, {1, 6, 10}, {2, 6, 8}, {3, 8, 8}, {4, 10, 8}, {5, 6, 6}, {6, 6, 4}, {7, 12, 8}, {8, 14, 8}, {9, 17, 8}, {10, 19, 8}, {11, 19, 10}, {12, 19, 12}, {13, 14, 12}, {14, 4, 8}, {15, 2, 8}, {16, 9, 2}, {17, 11, 0}, {18, 22, 12}, {19, 24, 12}, {20, 24, 9}, {21, 24, 6}};
+static const struct SagaMapSpot sMapSinnoh_Spots[] = {{0, 6, 12, 0, 255}, {1, 6, 10, 255, 255}, {2, 6, 8, 1, 255}, {3, 8, 8, 255, 255}, {4, 10, 8, 2, 0}, {5, 6, 6, 255, 255}, {6, 6, 4, 3, 1}, {7, 12, 8, 255, 255}, {8, 14, 8, 4, 2}, {9, 17, 8, 255, 255}, {10, 19, 8, 5, 3}, {11, 19, 10, 255, 255}, {12, 19, 12, 6, 4}, {13, 14, 12, 255, 255}, {14, 4, 8, 255, 255}, {15, 2, 8, 7, 5}, {16, 9, 2, 255, 255}, {17, 11, 0, 8, 6}, {18, 22, 12, 255, 255}, {19, 24, 12, 9, 7}, {20, 24, 9, 255, 255}, {21, 24, 6, 10, 255}};
 static const u32 sMapHisui_Gfx[] = INCGFX_U32("graphics/saga/regionmap/hisui.png", ".8bpp.smol");
 static const u32 sMapHisui_Tilemap[] = INCGFX_U32("graphics/saga/regionmap/hisui.bin", ".smolTM");
 static const u16 sMapHisui_Pal[] = INCGFX_U16("graphics/saga/regionmap/hisui.pal", ".gbapal");
@@ -200,7 +200,7 @@ static const u8 sMapHisui_Grid[MAP_ROWS][MAP_COLUMNS] =
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
 };
-static const struct SagaMapSpot sMapHisui_Spots[] = {{0, 10, 13}, {1, 10, 11}, {2, 10, 9}, {3, 7, 9}, {4, 4, 9}, {5, 13, 9}, {6, 16, 9}, {7, 16, 11}, {8, 16, 13}, {9, 10, 7}, {10, 10, 5}, {11, 7, 5}, {12, 4, 5}, {13, 14, 5}, {14, 18, 5}, {15, 10, 3}, {16, 10, 1}};
+static const struct SagaMapSpot sMapHisui_Spots[] = {{0, 10, 13, 0, 7}, {1, 10, 11, 255, 255}, {2, 10, 9, 1, 0}, {3, 7, 9, 255, 255}, {4, 4, 9, 2, 1}, {5, 13, 9, 255, 255}, {6, 16, 9, 3, 2}, {7, 16, 11, 255, 255}, {8, 16, 13, 4, 3}, {9, 10, 7, 255, 255}, {10, 10, 5, 5, 4}, {11, 7, 5, 255, 255}, {12, 4, 5, 6, 5}, {13, 14, 5, 255, 255}, {14, 18, 5, 7, 6}, {15, 10, 3, 255, 255}, {16, 10, 1, 8, 255}};
 static const u32 sMapUnova_Gfx[] = INCGFX_U32("graphics/saga/regionmap/unova.png", ".8bpp.smol");
 static const u32 sMapUnova_Tilemap[] = INCGFX_U32("graphics/saga/regionmap/unova.bin", ".smolTM");
 static const u16 sMapUnova_Pal[] = INCGFX_U16("graphics/saga/regionmap/unova.pal", ".gbapal");
@@ -223,7 +223,7 @@ static const u8 sMapUnova_Grid[MAP_ROWS][MAP_COLUMNS] =
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0},
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0},
 };
-static const struct SagaMapSpot sMapUnova_Spots[] = {{0, 22, 14}, {1, 22, 12}, {2, 22, 11}, {3, 19, 11}, {4, 17, 11}, {5, 14, 11}, {6, 12, 11}, {7, 12, 9}, {8, 12, 7}, {9, 9, 7}, {10, 6, 7}, {11, 6, 6}, {12, 6, 5}, {13, 6, 4}, {14, 6, 3}, {15, 9, 3}, {16, 12, 3}, {17, 12, 5}, {18, 16, 3}, {19, 19, 3}, {20, 12, 1}, {21, 12, 0}};
+static const struct SagaMapSpot sMapUnova_Spots[] = {{0, 22, 14, 0, 255}, {1, 22, 12, 255, 255}, {2, 22, 11, 1, 0}, {3, 19, 11, 255, 255}, {4, 17, 11, 2, 1}, {5, 14, 11, 255, 255}, {6, 12, 11, 3, 2}, {7, 12, 9, 255, 255}, {8, 12, 7, 4, 3}, {9, 9, 7, 255, 255}, {10, 6, 7, 5, 4}, {11, 6, 6, 255, 255}, {12, 6, 5, 6, 5}, {13, 6, 4, 255, 255}, {14, 6, 3, 7, 6}, {15, 9, 3, 255, 255}, {16, 12, 3, 8, 7}, {17, 12, 5, 255, 255}, {18, 16, 3, 255, 255}, {19, 19, 3, 9, 255}, {20, 12, 1, 255, 255}, {21, 12, 0, 10, 255}};
 static const u32 sMapKalos_Gfx[] = INCGFX_U32("graphics/saga/regionmap/kalos.png", ".8bpp.smol");
 static const u32 sMapKalos_Tilemap[] = INCGFX_U32("graphics/saga/regionmap/kalos.bin", ".smolTM");
 static const u16 sMapKalos_Pal[] = INCGFX_U16("graphics/saga/regionmap/kalos.pal", ".gbapal");
@@ -246,7 +246,7 @@ static const u8 sMapKalos_Grid[MAP_ROWS][MAP_COLUMNS] =
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
 };
-static const struct SagaMapSpot sMapKalos_Spots[] = {{0, 13, 14}, {1, 13, 12}, {2, 13, 10}, {3, 13, 8}, {4, 13, 6}, {5, 9, 6}, {6, 5, 6}, {7, 5, 4}, {8, 5, 2}, {9, 7, 2}, {10, 9, 2}, {11, 11, 2}, {12, 13, 2}, {13, 13, 4}, {14, 16, 6}, {15, 19, 6}, {16, 19, 8}, {17, 19, 10}, {18, 22, 10}, {19, 24, 10}, {20, 24, 7}, {21, 24, 5}};
+static const struct SagaMapSpot sMapKalos_Spots[] = {{0, 13, 14, 0, 255}, {1, 13, 12, 255, 255}, {2, 13, 10, 1, 0}, {3, 13, 8, 255, 255}, {4, 13, 6, 2, 4}, {5, 9, 6, 255, 255}, {6, 5, 6, 3, 1}, {7, 5, 4, 255, 255}, {8, 5, 2, 4, 2}, {9, 7, 2, 255, 255}, {10, 9, 2, 5, 3}, {11, 11, 2, 255, 255}, {12, 13, 2, 6, 5}, {13, 13, 4, 255, 255}, {14, 16, 6, 255, 255}, {15, 19, 6, 7, 6}, {16, 19, 8, 255, 255}, {17, 19, 10, 8, 255}, {18, 22, 10, 255, 255}, {19, 24, 10, 9, 7}, {20, 24, 7, 255, 255}, {21, 24, 5, 10, 255}};
 static const u32 sMapAlola_Gfx[] = INCGFX_U32("graphics/saga/regionmap/alola.png", ".8bpp.smol");
 static const u32 sMapAlola_Tilemap[] = INCGFX_U32("graphics/saga/regionmap/alola.bin", ".smolTM");
 static const u16 sMapAlola_Pal[] = INCGFX_U16("graphics/saga/regionmap/alola.pal", ".gbapal");
@@ -269,7 +269,7 @@ static const u8 sMapAlola_Grid[MAP_ROWS][MAP_COLUMNS] =
     {0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
     {0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
 };
-static const struct SagaMapSpot sMapAlola_Spots[] = {{0, 3, 14}, {1, 3, 12}, {2, 3, 11}, {3, 6, 11}, {4, 9, 11}, {5, 9, 9}, {6, 9, 8}, {7, 9, 6}, {8, 9, 5}, {9, 13, 5}, {10, 16, 5}, {11, 16, 7}, {12, 16, 9}, {13, 18, 9}, {14, 20, 9}, {15, 16, 3}, {16, 16, 2}, {17, 19, 2}, {18, 22, 2}, {19, 22, 1}, {20, 22, 0}};
+static const struct SagaMapSpot sMapAlola_Spots[] = {{0, 3, 14, 0, 255}, {1, 3, 12, 255, 255}, {2, 3, 11, 1, 0}, {3, 6, 11, 255, 255}, {4, 9, 11, 2, 1}, {5, 9, 9, 255, 255}, {6, 9, 8, 3, 2}, {7, 9, 6, 255, 255}, {8, 9, 5, 4, 3}, {9, 13, 5, 255, 255}, {10, 16, 5, 5, 4}, {11, 16, 7, 255, 255}, {12, 16, 9, 6, 5}, {13, 18, 9, 255, 255}, {14, 20, 9, 7, 255}, {15, 16, 3, 255, 255}, {16, 16, 2, 8, 6}, {17, 19, 2, 255, 255}, {18, 22, 2, 9, 7}, {19, 22, 1, 255, 255}, {20, 22, 0, 10, 255}};
 static const u32 sMapGalar_Gfx[] = INCGFX_U32("graphics/saga/regionmap/galar.png", ".8bpp.smol");
 static const u32 sMapGalar_Tilemap[] = INCGFX_U32("graphics/saga/regionmap/galar.bin", ".smolTM");
 static const u16 sMapGalar_Pal[] = INCGFX_U16("graphics/saga/regionmap/galar.pal", ".gbapal");
@@ -292,7 +292,7 @@ static const u8 sMapGalar_Grid[MAP_ROWS][MAP_COLUMNS] =
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
 };
-static const struct SagaMapSpot sMapGalar_Spots[] = {{0, 14, 14}, {1, 14, 12}, {2, 14, 11}, {3, 11, 11}, {4, 9, 11}, {5, 9, 9}, {6, 9, 8}, {7, 14, 8}, {8, 14, 6}, {9, 11, 6}, {10, 8, 6}, {11, 8, 4}, {12, 8, 3}, {13, 17, 6}, {14, 20, 6}, {15, 20, 4}, {16, 20, 2}, {17, 14, 3}, {18, 14, 1}};
+static const struct SagaMapSpot sMapGalar_Spots[] = {{0, 14, 14, 0, 255}, {1, 14, 12, 255, 255}, {2, 14, 11, 1, 2}, {3, 11, 11, 255, 255}, {4, 9, 11, 2, 0}, {5, 9, 9, 255, 255}, {6, 9, 8, 3, 1}, {7, 14, 8, 255, 255}, {8, 14, 6, 4, 7}, {9, 11, 6, 255, 255}, {10, 8, 6, 5, 3}, {11, 8, 4, 255, 255}, {12, 8, 3, 6, 4}, {13, 17, 6, 255, 255}, {14, 20, 6, 7, 5}, {15, 20, 4, 255, 255}, {16, 20, 2, 8, 6}, {17, 14, 3, 255, 255}, {18, 14, 1, 9, 255}};
 static const u32 sMapPaldea_Gfx[] = INCGFX_U32("graphics/saga/regionmap/paldea.png", ".8bpp.smol");
 static const u32 sMapPaldea_Tilemap[] = INCGFX_U32("graphics/saga/regionmap/paldea.bin", ".smolTM");
 static const u16 sMapPaldea_Pal[] = INCGFX_U16("graphics/saga/regionmap/paldea.pal", ".gbapal");
@@ -315,7 +315,7 @@ static const u8 sMapPaldea_Grid[MAP_ROWS][MAP_COLUMNS] =
     {0, 0, 0, 0, 0, 0, 0, 0, 19, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
     {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
 };
-static const struct SagaMapSpot sMapPaldea_Spots[] = {{0, 14, 14}, {1, 14, 12}, {2, 14, 10}, {3, 11, 10}, {4, 8, 10}, {5, 17, 10}, {6, 20, 10}, {7, 20, 8}, {8, 20, 6}, {9, 8, 8}, {10, 8, 6}, {11, 5, 6}, {12, 3, 6}, {13, 10, 6}, {14, 11, 6}, {15, 11, 4}, {16, 11, 2}, {17, 8, 12}, {18, 8, 13}, {19, 14, 8}, {20, 14, 7}};
+static const struct SagaMapSpot sMapPaldea_Spots[] = {{0, 14, 14, 0, 255}, {1, 14, 12, 255, 255}, {2, 14, 10, 1, 7}, {3, 11, 10, 255, 255}, {4, 8, 10, 2, 0}, {5, 17, 10, 255, 255}, {6, 20, 10, 3, 1}, {7, 20, 8, 255, 255}, {8, 20, 6, 4, 2}, {9, 8, 8, 255, 255}, {10, 8, 6, 5, 3}, {11, 5, 6, 255, 255}, {12, 3, 6, 6, 255}, {13, 10, 6, 255, 255}, {14, 11, 6, 7, 4}, {15, 11, 4, 255, 255}, {16, 11, 2, 8, 5}, {17, 8, 12, 255, 255}, {18, 8, 13, 9, 6}, {19, 14, 8, 255, 255}, {20, 14, 7, 10, 255}};
 
 static const struct SagaMapPage sPages[] =
 {

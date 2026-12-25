@@ -452,3 +452,22 @@ Saga_Test_OaksLab::
 	warp MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB, 6, 12
 	waitstate
 	end
+
+@ Fly: a Pokemon that knows it and the badge of the region where the player is
+Saga_Test_FlyTeam::
+	givemon SPECIES_PIDGEOT, 40
+	setmonmove 0, 0, MOVE_FLY
+	setflag FLAG_SYS_POKEMON_GET
+	closemessage
+	release
+	end
+
+Saga_Test_FlyStrong::
+	givemon SPECIES_MEWTWO, 1000
+	release
+	end
+
+Saga_Test_FlyBadge::
+	setflag FLAG_BADGE03_GET
+	release
+	end

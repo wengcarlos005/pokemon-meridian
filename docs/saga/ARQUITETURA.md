@@ -79,6 +79,7 @@ Não distribua a ROM compilada nem a envie ao repositório (`.gitignore` já a e
 ## Menus e grandes poderes
 
 - `src/saga_map.c`: tela START > MAPA, uma página por região (L e R trocam). Desenhos e tabela de lugares: `tools/saga/art/regionmap.py`, que confere cada estrada com as conexões reais dos mapas. Ao criar um lugar ao ar livre numa região nova, coloque-o em `REGIONS` nesse arquivo e rode-o de novo; ele para com erro se faltar algum.
+  - A mesma tela serve ao Voar (`SagaMap_OpenFly`). Cidade visitada: em Kanto e Hoenn, as flags originais; nas outras, um bit em `VAR_SAGA_VISITED_FIRST + região`, na ordem de `towns` em `REGIONS`. Os saves usam essa ordem: só acrescente cidades no fim. Para outra região, o grupo também precisa ter um Pokémon no nível mínimo dela.
 - `src/saga_menu.c`: textura que desliza atrás dos menus (BG3) e trama das janelas. Arte: `tools/saga/art/menus.py`.
 - `src/saga_anim.c`: emblemas, cápsula, golpe crítico e entrada do treinador. Os roteiros ficam em `data/battle_anim_scripts.s` (`gBattleAnimGeneral_MegaEvolution`, `_DynamaxGrowth`, `_ZMoveActivate`, `_SagaCritical`). Arte: `tools/saga/art/emblems.py`.
 - `SAGA_TRAINER_CALL` (`include/config/saga.h`) liga a entrada do treinador.

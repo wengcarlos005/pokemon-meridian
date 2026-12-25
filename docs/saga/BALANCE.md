@@ -77,7 +77,7 @@ Ficam em `include/config/saga.h`, `include/config/overworld.h` e, para as duplas
 | Ajuste | Valor |
 |---|---|
 | Experiência recebida | +50% (`SAGA_EXP_PERCENT 150`) |
-| Shiny | cerca de 1 em 683 (`SAGA_SHINY_ROLLS 11`) |
+| Shiny | 1 em 200, também nos iniciais e presentes (`SAGA_SHINY_ROLLS 40`) |
 | Batalha em dupla | 1 em 2 treinadores fortes, 1 em 3 comuns |
 | Selvagens em dupla | 15% |
 

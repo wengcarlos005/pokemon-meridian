@@ -2515,6 +2515,23 @@ static void CB_ExitFlyMap(void)
     }
 }
 
+bool32 IsFlyTownNotVisited(u32 mapSecId)
+{
+    return GetMapsecType(mapSecId) == MAPSECTYPE_CITY_CANTFLY;
+}
+
+// The heal location where Fly lands, or HEAL_LOCATION_NONE when the place was not visited yet.
+u32 GetFlyDestinationOfMapSec(u32 mapSecId, bool32 firstCell)
+{
+    struct RegionMap place = {.mapSecId = mapSecId, .posWithinMapSec = firstCell ? 0 : 1};
+    u32 type = GetMapsecType(mapSecId), destination;
+
+    if (type != MAPSECTYPE_CITY_CANFLY && type != MAPSECTYPE_BATTLE_FRONTIER)
+        return HEAL_LOCATION_NONE;
+    destination = FilterFlyDestination(&place);
+    return destination == (u32)WARP_ID_NONE ? HEAL_LOCATION_NONE : destination;
+}
+
 u32 FilterFlyDestination(struct RegionMap* regionMap)
 {
     switch (regionMap->mapSecId)

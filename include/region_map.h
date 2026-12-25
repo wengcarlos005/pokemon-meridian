@@ -136,6 +136,8 @@ void TrySetPlayerIconBlink(void);
 void BlendRegionMap(u16 color, u32 coeff);
 void SetRegionMapDataForZoom(void);
 enum RegionMapType GetRegionMapType(u32 mapSecId);
+bool32 IsFlyTownNotVisited(u32 mapSecId);
+u32 GetFlyDestinationOfMapSec(u32 mapSecId, bool32 firstCell);
 bool32 GetPlayerPositionOnRegionMap(u16 *x, u16 *y);
 
 //Pokenav Fly funcs

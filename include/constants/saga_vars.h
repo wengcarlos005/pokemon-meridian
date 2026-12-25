@@ -19,4 +19,9 @@
 #define VAR_SAGA_DEN_DAY                    (SAGA_VARS_START + 0x08) // the day the dens were last filled, plus one
 #define VAR_SAGA_DENS_DONE                  (SAGA_VARS_START + 0x09) // one bit per den
 
+// Towns already visited, one bit per town and one var per region: Johto, then the banks of
+// Saga_GetRegionBank in order. Kanto and Hoenn have flags of their own. See src/saga_map.c
+#define VAR_SAGA_VISITED_FIRST              (SAGA_VARS_START + 0x0A)
+#define VAR_SAGA_VISITED_LAST               (SAGA_VARS_START + 0x12)
+
 #define SAGA_VARS_COUNT                     0x20

@@ -11,8 +11,8 @@
 // the last place that healed the player, never inside a wall. Everything else in it is kept.
 #define SAGA_MAP_REVISION           5
 
-// Extra chances of a wild shiny: 11 makes it 12 in 8192, about one in 683.
-#define SAGA_SHINY_ROLLS            11
+// Extra chances of a shiny, wild or gift: 40 makes it 41 in 8192, one in 200.
+#define SAGA_SHINY_ROLLS            40
 
 // Experience of every battle, in percent of what the formula gives.
 #define SAGA_EXP_PERCENT            150
