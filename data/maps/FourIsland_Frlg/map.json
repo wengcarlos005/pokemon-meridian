@@ -189,15 +189,15 @@
   ],
   "warp_events": [
     {
-      "x": 18,
-      "y": 20,
+      "x": 13,
+      "y": 17,
       "elevation": 0,
       "dest_map": "MAP_FOUR_ISLAND_POKEMON_CENTER_1F",
       "dest_warp_id": "0"
     },
     {
-      "x": 12,
-      "y": 13,
+      "x": 17,
+      "y": 20,
       "elevation": 0,
       "dest_map": "MAP_FOUR_ISLAND_POKEMON_DAY_CARE",
       "dest_warp_id": "0"
@@ -224,8 +224,8 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 25,
-      "y": 26,
+      "x": 19,
+      "y": 27,
       "elevation": 0,
       "dest_map": "MAP_FOUR_ISLAND_HOUSE2",
       "dest_warp_id": "0"
@@ -238,16 +238,14 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 22,
+      "x": 26,
       "y": 26,
       "elevation": 0,
       "dest_map": "MAP_FOUR_ISLAND_MART",
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [
-
-  ],
+  "coord_events": [],
   "bg_events": [
     {
       "type": "sign",

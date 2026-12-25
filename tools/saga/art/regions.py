@@ -13,7 +13,7 @@ from rooms import room
 import towns as plans_, remix, mend
 sys.path.insert(0, os.path.join(ROOT, 'tools/saga')); sys.path.insert(0, os.path.join(ROOT, 'tools/saga/art/regiondata'))
 from pt import lay_out
-import common
+import common, tales
 
 ORDER = ['orange', 'sinnoh', 'unova', 'kalos', 'alola', 'galar', 'paldea', 'hisui']
 BANK = dict(sinnoh=0, unova=1, kalos=2, alola=3, galar=4, paldea=5, orange=6, hisui=7)
@@ -66,7 +66,7 @@ class Region:
     def __init__(self, key):
         self.key = key; self.d = importlib.import_module(key); D = self.D = self.d.REGION; self.name = key.title(); self.bank = BANK[key]; self.const = key.upper(); self.gyms = len(D['leaders']); self.champ = BAND[key][2]
         self.trainers, self.flags, self.scripts, self.maps, self.layouts, self.wild, self.heals, self.problems, self.gates = [], [], {}, {}, [], [], [], [], {}
-        self.rng = np.random.default_rng(self.bank+500); self.places = D['places']; self.names = {}; self.order = list(self.places)
+        self.rng = np.random.default_rng(self.bank+500); self.places = D['places']; self.names = {}; self.order = list(self.places); self.tales = [dict(t) for t in tales.TALES.get(key, ())]; self.trans = {}; self.halls_ = []
         self.links = [tuple(l.split()) for l in D['links'].split(';')]; self.pool = common.trainer_pool(np.random.default_rng(self.bank+70)); self.tips = list(common.TIPS); self.rng.shuffle(self.tips); self.lines = list(common.WORKERS); self.rng.shuffle(self.lines)
     def __getstate__(self): return {k: v for k, v in self.__dict__.items() if k != 'd'}
     def __setstate__(self, v): self.__dict__ = v; self.d = importlib.import_module(self.key)
@@ -229,9 +229,11 @@ class Region:
             o = self.places[other]; g = o.get('gate')
             if g is None or o['n'] < n or (o['n'] == n and self.order.index(other) < self.order.index(k)): continue
             x, y = cell(s); step = dict(E=(-1, 0), W=(1, 0), N=(0, 1), S=(0, -1))[s]; blocks = [(x, y), (x, y+1)] if s in 'EW' else [(x, y), (x+1, y)]
-            if g == 'villain': fl = self.villain_flag(); t = self.D['villain']['gate']; gfx = self.D['villain']['gfx']
+            if str(g).startswith('tale:'): z = self.tale_of(g[5:]); fl = self.tale_flag(z['key']); t = v.get('gate_text') or o.get('gate_text') or z['wall']; gfx = o.get('gate_gfx', 'WORKER_M')
+            elif g == 'villain': fl = self.villain_flag(); t = self.D['villain']['gate']; gfx = self.D['villain']['gfx']
             else: fl = f'FLAG_{self.const}_GATE_{other.upper()}'; fl in self.flags or self.gates.setdefault(g, []).append(self.flag(f'GATE_{other}')); t = self.lines[len(self.gates) % len(self.lines)].format(n=g, s='S' if g > 1 else '', S='s' if g > 1 else ''); gfx = 'WORKER_M'
-            t = self.talk(k, f'Gate{s}', t)
+            if isinstance(g, int): n_ = f'{self.NAME(k)}_EventScript_Gate{s}'; self.scripts[k] += f'{n_}::\n\tlock\n\tfaceplayer\n\tcallnative Saga_CountBadgesHere\n\tgoto_if_ge VAR_RESULT, {g}, {n_}_Open\n\tmsgbox {n_}_Text, MSGBOX_DEFAULT\n\trelease\n\tend\n\n{n_}_Open::\n\tsetflag {fl}\n\tgoto Regions_EventScript_GateOpens\n\n'+T(n_+'_Text', t); t = n_
+            else: t = self.talk(k, f'Gate{s}', t)
             for bx, by in blocks: c = (bx+step[0], by+step[1]); used.add(c); d['object_events'].append(obj(gfx, *c, t, fl, 'MOVEMENT_TYPE_FACE_'+dict(E='LEFT', W='RIGHT', N='DOWN', S='UP')[s]))
         if k == self.D['start']:
             x, y = P.pier; c = put((x, y-1), 'boat'); d['object_events'].append(obj('SAILOR_FRLG', x, y, 'Regions_EventScript_Boat', move='MOVEMENT_TYPE_FACE_UP')); used.add((x, y)); self.arrival = c
@@ -271,20 +273,96 @@ class Region:
             c = corner('item'); fl = self.flag(f'ITEM_{k}_{i+1}'); s = f'{self.NAME(k)}_EventScript_Item{i+1}'; self.scripts[k] += f'{s}::\n\tfinditem ITEM_{it(item)}\n\tend\n\n'
             if c: d['object_events'].append(obj('ITEM_BALL', *c, s, fl))
         if 'wild' in v:
-            w = [sp(s) for s in v['wild'].split()]; lv = self.level(f*.86); slot = lambda j, t: 'SPECIES_'+t[min((0, 1, 0, 1, 2, 2, 3, 3, 4, 4, 5, 5)[j], len(t)-1)]
+            w = [sp(s) for s in v['wild'].split()]; lv = self.level(f*.86); slot = lambda j, t: 'SPECIES_'+t[min((0, 1, 0, 1, 2, 2, 3, 3, 4, 4, 5, 5)[j], len(t)-1) if len(t) < 7 else j % len(t)]
             e = dict(map=self.CONST(k), base_label='s'+self.NAME(k), land_mons=dict(encounter_rate=16, mons=[dict(min_level=max(2, lv-1+j % 2), max_level=max(3, lv+j % 3), species=slot(j, w)) for j in range(12)]))
             if (m.grid == 'w').any():
                 q = [sp(s) for s in (v.get('sea') or self.D['sea'][min(2, int(n/self.gyms*3))]).split()]; mon = lambda s, b=0: dict(min_level=max(2, lv-1+b), max_level=max(3, lv+1+b), species='SPECIES_'+s)
                 e['water_mons'] = dict(encounter_rate=4, mons=[mon(q[min(i, len(q)-1)]) for i in (0, 0, 1, 1, 2)]); e['fishing_mons'] = dict(encounter_rate=30, mons=[mon(q[min(i, len(q)-1)]) for i in (0, 0, 0, 1, 1, 1, 2, 2, 3, 3)])
             self.wild.append(e)
+        self.tell(k, d, m, f, side_cells, far, used, road, pick, corner)
         # nobody may stand in the way
         keep = m.col.copy()
         for o in d['object_events']:
-            if o['flag'] == '0' or 'ITEM' in o['flag']: m.col[o['y'], o['x']] = 1
+            if (o['flag'] == '0' or 'ITEM' in o['flag']) and not o.get('_tale'): m.col[o['y'], o['x']] = 1
         open_ = m.reach(start); m.col = keep
         for s in P.port: self.check(cell(s) in open_ or s in 'NSEW' and (cell(s)[0]+(s in 'NS'), cell(s)[1]+(s in 'EW')) in open_, k, 'somebody stands in the way to', s)
         for dest, (x, y) in m.doors.items(): self.check((x, y+1) in open_, k, 'somebody closes the door', dest)
         for o in d['object_events']: self.check(any((o['x']+a, o['y']+b) in open_ for a, b in ((0, 1), (0, -1), (1, 0), (-1, 0))), k, 'nobody can reach', o['x'], o['y'], o['graphics_id'])
+    # ---------------------------------------------------------------- the story, told by people who show up when it is their turn
+    def tale_flag(self, key):
+        self.tale_of(key); f = f'FLAG_{self.const}_TALE_{key.upper()}'
+        if f not in self.flags: self.flags.append(f)
+        return f
+    def tale_of(self, key): return next(t for t in self.tales if t['key'] == key)
+    def due(self, t, no):
+        """Jumps to `no` while it is too early for a tale."""
+        need = t.get('need', 0); return ''.join(f'\tgoto_if_unset {self.villain_flag() if a == "villain" else self.tale_flag(a)}, {no}\n' for a in t.get('prev', '').split())+(f'\tgoto_if_unset FLAG_SYS_GAME_CLEAR, {no}\n' if need > self.gyms else f'\tcallnative Saga_CountBadgesHere\n\tgoto_if_lt VAR_RESULT, {need}, {no}\n' if need else '')
+    def foes(self, s, t, f):
+        """The battles of a tale, each fought until it is won."""
+        go = say = ''
+        for i, e in enumerate(t.get('foes', ())):
+            c = self.trainer(f'TALE_{t["key"]}'+(f'_{i+1}' if i else ''), e.get('cls') or e['pic'], e['pic'], e['name'], e['sex'], e.get('music') or e['sex'], e['team'], self.level(min(f+e.get('up', .03), 1.12)), 'Hyper Potion' if f > .3 else ''); q = f'{s}_F{i+1}'
+            go += f'\tgoto_if_defeated {c}, {q}\n'+(f'\tmsgbox {q}_Intro, MSGBOX_DEFAULT\n' if e.get('intro') else '')+f'\ttrainerbattle_no_intro {c}, {q}_Lose\n{q}::\n'; say += (T(q+'_Intro', e['intro']) if e.get('intro') else '')+T(q+'_Lose', e['lose'])
+        return go, say
+    def gives(self, s, t, f):
+        go = say = ''
+        for i in t.get('items', '').split(): i, _, n = i.partition(':'); go += f'\tgiveitem ITEM_{it(i)}{", "+n if n else ""}\n\tgoto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull\n'
+        for j, m in enumerate(t.get('mons', '').split()):
+            m, _, hold = m.partition('@'); go += f'\tgivemon SPECIES_{sp(m)}, {self.real(min(f, .9))}'+(f', ITEM_{it(hold)}' if hold else '')+f'\n\tgoto_if_eq VAR_RESULT, MON_CANT_GIVE, Regions_EventScript_NoRoom\n\tplayfanfare MUS_OBTAIN_ITEM\n\tmessage {s}_Got{j}\n\twaitmessage\n\twaitfanfare\n'; say += T(f'{s}_Got{j}', f'{{PLAYER}} recebeu {sp(m).split("_")[0]}!')
+        return go, say
+    def tell(self, k, d, m, f0, side_cells, far, used, road, pick, corner):
+        """Everything of the story that happens in this place."""
+        mine = [t for t in self.tales if t['at'] == k]; lines = []
+        for n, t in enumerate(mine):
+            t['told'] = True; key = t['key']; s = f'{self.NAME(k)}_EventScript_Tale{key}'; fl = self.tale_flag(key); f = max(f0, frac(min(t.get('need', 0), self.gyms), self.gyms)) if t.get('need', 0) <= self.gyms else 1.0; stay = t.get('stay') or 'hall' in t or 'ask' in t or 'rift' in t
+            mid = lambda c: abs(c[0]-m.w/2)+abs(c[1]-m.h/2)
+            if 'rift' in t: c = corner('rift '+key); gfx = t.get('gfx', 'METEORITE')
+            else: gfx = t['gfx']; near = [c for q in ((3, 2, 1) if self.places[k]['t'] == 'town' else (2, 1)) for c in side_cells(q)]; c = pick(near[:max(12, len(near))], 'tale '+key, mid if n % 2 == 0 else None)
+            if not c: continue
+            if 'rift' in t: self.rift(k, s, t, fl, f); d['object_events'].append(dict(obj(gfx, *c, s, move='MOVEMENT_TYPE_NONE' if gfx == 'METEORITE' else 'MOVEMENT_TYPE_LOOK_AROUND'), _tale=1)); continue
+            hide = f'FLAG_TEMP_{0x14+n:X}'; self.check(n < 9, k, 'too many tales'); no = f'{self.NAME(k)}_Hide{key}'
+            if t.get('need') or t.get('prev') or not stay:
+                lines.append(f'\tcall {self.NAME(k)}_Show{key}\n'); self.scripts[k] += f'{self.NAME(k)}_Show{key}::\n'+('' if stay else f'\tgoto_if_set {fl}, {no}\n')+self.due(t, no)+f'\tclearflag {hide}\n\treturn\n\n{no}::\n\tsetflag {hide}\n\treturn\n\n'
+            else: hide = '0'
+            go, say = self.foes(s, t, f); g, w = self.gives(s, t, f); out = f'{s}::\n\tlock\n\tfaceplayer\n'+(f'\tgoto_if_set {fl}, {s}_Done\n' if stay else '')
+            if 'ask' in t:  # something to bring or to show
+                kind, what, *much = t['ask'].split(':'); much = much[0] if much else '1'
+                out += f'\tmsgbox {s}_Text, MSGBOX_DEFAULT\n'+(f'\tcheckspecies SPECIES_{sp(what)}\n\tgoto_if_eq VAR_RESULT, FALSE, {s}_Later\n' if kind == 'mon' else f'\tcheckitem ITEM_{it(what)}, {much}\n\tgoto_if_eq VAR_RESULT, FALSE, {s}_Later\n' if kind == 'item' else 1/0)+f'\tmsgbox {s}_Mid, MSGBOX_DEFAULT\n{go}{g}'+(f'\tremoveitem ITEM_{it(what)}, {much}\n' if kind == 'item' and not t.get('keep') else '')+f'\tsetflag {fl}\n{s}_Done::\n\tmsgbox {s}_After, MSGBOX_DEFAULT\n\trelease\n\tend\n\n{s}_Later::\n\tmsgbox {s}_LaterText, MSGBOX_DEFAULT\n\trelease\n\tend\n\n'
+                say += T(s+'_Mid', t['mid'])+T(s+'_LaterText', t['later'])+T(s+'_After', t['after'])
+            elif 'hall' in t:
+                out += f'\tmsgbox {s}_Text, MSGBOX_YESNO\n\tgoto_if_eq VAR_RESULT, NO, Regions_EventScript_End\n\tgoto {s}_Go\n{s}_Done::\n\tmsgbox {s}_Again, MSGBOX_YESNO\n\tgoto_if_eq VAR_RESULT, NO, Regions_EventScript_End\n{s}_Go::\n\tclosemessage\n\tsetdynamicwarp {self.CONST(k)}, @BACK@\n\twarp @HALL@\n\twaitstate\n\trelease\n\tend\n\n'
+                back = next(((c[0]+a, c[1]+b) for a, b in ((0, 1), (1, 0), (-1, 0), (0, -1)) if (c[0]+a, c[1]+b) in far and (c[0]+a, c[1]+b) not in used), None); self.check(back, k, 'no way back from', key); out = out.replace('@BACK@', '%d, %d' % (back or (0, 0))); used.add(back); say += T(s+'_Again', t.get('again', t['text'])); self.halls_.append((k, t, f, fl))
+            else:
+                out += f'\tmsgbox {s}_Text, MSGBOX_DEFAULT\n{go}{g}'+(f'\tplaymoncry SPECIES_{sp(t["cry"])}, CRY_MODE_ENCOUNTER\n' if 'cry' in t else '')+(f'\tsetflag {fl}\n{s}_Done::\n\tmsgbox {s}_After, MSGBOX_DEFAULT\n\trelease\n\tend\n\n' if stay else f'\tmsgbox {s}_After, MSGBOX_DEFAULT\n\tclosemessage\n\tfadescreen FADE_TO_BLACK\n\tremoveobject VAR_LAST_TALKED\n\tsetflag {fl}\n\tfadescreen FADE_FROM_BLACK\n\trelease\n\tend\n\n'); say += T(s+'_After', t['after'])
+            self.scripts[k] += out+T(s+'_Text', t['text'])+say+w; d['object_events'].append(dict(obj(gfx, *c, s, hide, 'MOVEMENT_TYPE_'+('FACE_DOWN' if n % 2 else 'LOOK_AROUND')), _tale=1))
+        if lines: self.trans.setdefault(k, []).extend(lines)
+    def rift(self, k, s, t, fl, f):
+        """One spot where a list of Pokemon can be met, one after the other. Whoever faints is there again the next time."""
+        mons = t['rift'].split(); lv = self.level(min(1.05, f+.05)); out = f'{s}::\n\tlock\n'+self.due(t, s+'_Asleep')
+        for i, m in enumerate(mons): out += f'\tgoto_if_unset {self.flag(f"RIFT_{sp(m)}")}, {s}_{i}\n'
+        out += f'\tmsgbox {s}_Empty, MSGBOX_DEFAULT\n\trelease\n\tend\n\n{s}_Asleep::\n\tmsgbox {s}_Hint, MSGBOX_DEFAULT\n\trelease\n\tend\n\n'
+        for i, m in enumerate(mons):
+            m = sp(m); out += f'{s}_{i}::\n\tbufferspeciesname STR_VAR_1, SPECIES_{m}\n\tmsgbox {s}_Text, MSGBOX_YESNO\n\tgoto_if_eq VAR_RESULT, NO, Regions_EventScript_End\n\tclosemessage\n\tsetwildbattle SPECIES_{m}, {lv}\n\tplaymoncry SPECIES_{m}, CRY_MODE_ENCOUNTER\n\twaitmoncry\n\tplaybgm MUS_RG_ENCOUNTER_GYM_LEADER, 0\n\tspecial BattleSetup_StartLegendaryBattle\n\twaitstate\n\tspecialvar VAR_RESULT, GetBattleOutcome\n\tgoto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Regions_EventScript_RiftCloses\n\tsetflag FLAG_{self.const}_RIFT_{m}\n'+(f'\tsetflag {fl}\n' if i == len(mons)-1 else '')+'\trelease\n\tend\n\n'
+        self.scripts[k] += out+T(s+'_Text', t['text'])+T(s+'_Hint', t['hint'])+T(s+'_Empty', t['after'])
+    def chambers(self):
+        """The rooms where the great moments happen. The one who leads there stays outside, to go again."""
+        for k, t, f, fl in self.halls_:
+            H = t['hall']; key = f'{k}_{t["key"]}'; self.scripts.setdefault(key, ''); crew = H.get('crew', ()); h = self.hall(key, H['plan'], 2 if crew else 0); n = self.NAME(key); s = n+'_EventScript_Boss'; people = []
+            for i, e in enumerate(crew[:2]):
+                x, y = h.spots[str(i+1)]; c = self.trainer(f'{t["key"]}_G{i+1}', e.get('cls') or e['pic'], e['pic'], e['name'], e['sex'], e.get('music') or e['sex'], e['team'], self.level(min(f, 1.1))); q = f'{n}_EventScript_G{i+1}'
+                self.scripts[key] += f'{q}::\n\ttrainerbattle_single {c}, {q}_Intro, {q}_Lose\n\tmsgbox {q}_After, MSGBOX_AUTOCLOSE\n\tend\n\n'+T(q+'_Intro', e['intro'])+T(q+'_Lose', e['lose'])+T(q+'_After', e['after']); people.append(obj(e['gfx'], x, y, q, fl, 'MOVEMENT_TYPE_FACE_'+('RIGHT' if x < h.w/2 else 'LEFT'), 4))
+            L = h.spots['L']; free = [(x, y) for y in range(h.h) for x in range(h.w) if not h.col[y, x] and (x, y) not in h.exits]; seen = {h.door[:2] if h.door else h.exits[0]}; near = sorted((abs(x-L[0])+abs(y-L[1]), y, x) for x, y in free if (x, y) != L and (x, y) not in h.spots.values())
+            if H.get('boss'):
+                go, say = self.foes(s, dict(key=t['key'], foes=H['boss']), f); g, w = self.gives(s, H, f); b = H['boss'][0]
+                self.scripts[key] += f'{s}::\n\tlock\n\tfaceplayer\n\tmsgbox {s}_Text, MSGBOX_DEFAULT\n{go}{g}\tmsgbox {s}_After, MSGBOX_DEFAULT\n\tclosemessage\n\tfadescreen FADE_TO_BLACK\n\tremoveobject VAR_LAST_TALKED\n'+''.join(f'\tremoveobject {i+1}\n' for i in range(len(crew)))+f'\tsetflag {fl}\n\tfadescreen FADE_FROM_BLACK\n\trelease\n\tend\n\n'+T(s+'_Text', H['text'])+say+w+T(s+'_After', H['after']); people.append(obj(H.get('gfx', b['gfx']), *L, s, fl))
+            for spec in H.get('legends', ()):
+                c = next(((x, y) for q, y, x in near if q >= 2 and all(abs(x-o['x'])+abs(y-o['y']) > 1 for o in people) and h.reach_with([(o['x'], o['y']) for o in people]+[(x, y)], L if H.get('boss') else None)), None) if (H.get('boss') or people) else L; self.check(c, key, 'no room for', spec[0])
+                if c: people.append(self.legend(key, spec, c))
+            for i, (gfx, words) in enumerate(H.get('people', ())):
+                c = next(((x, y) for q, y, x in near if q >= 2 and all(abs(x-o['x'])+abs(y-o['y']) > 1 for o in people) and h.reach_with([(o['x'], o['y']) for o in people]+[(x, y)], L)), None); self.check(c, key, 'no room for', gfx)
+                if c: people.append(obj(gfx, *c, self.talk(key, f'P{i+1}', words)))
+            d = self.header(key, self.LAYOUT(key), k, H.get('music', 'MUS_RG_VICTORY_ROAD'), 'INDOOR', weather=H.get('weather')); d['object_events'] = people; d['warp_events'] = [dict(warp(x, y, 'MAP_DYNAMIC', 'WARP_ID_DYNAMIC')) for x, y in h.exits]; self.maps[key] = d
+            door = h.door or h.exits[0]; self.scripts[k] = self.scripts[k].replace('@HALL@', f'{self.CONST(key)}, {door[0]}, {door[1]-1}', 1)
     def villain_flag(self):
         f = f'FLAG_{self.const}_VILLAIN_GONE'
         if f not in self.flags: self.flags.append(f)
@@ -294,7 +372,7 @@ class Region:
         self.scripts[k] += f'{s}::\n\tlock\n\tfaceplayer\n\tmsgbox {s}_Intro, MSGBOX_DEFAULT\n\ttrainerbattle_no_intro {tr}, {s}_Lose\n\tmsgbox {s}_After, MSGBOX_DEFAULT\n'+(f'\tgiveitem ITEM_{it(gift)}\n' if gift else '')+f'\tclosemessage\n\tfadescreen FADE_TO_BLACK\n\tremoveobject VAR_LAST_TALKED\n\tsetflag {fl}\n\tfadescreen FADE_FROM_BLACK\n\trelease\n\tend\n\n'+T(s+'_Intro', who['intro'])+T(s+'_Lose', who['lose'])+T(s+'_After', who['after'])
         if c: d['object_events'].append(obj(R['gfx'], *c, s, fl))
     def legend(self, k, spec, c):
-        mon, need, words = spec; mon = sp(mon); s = f'{self.NAME(k)}_EventScript_Legend{mon.title()}'; fl = self.flag(f'HIDE_{mon}'); lv = self.level(min(1.0, frac(need, self.gyms)+.05)); test = f'\tgoto_if_unset FLAG_SYS_GAME_CLEAR, {s}_Asleep\n' if need > self.gyms else f'\tcallnative Saga_CountBadgesHere\n\tgoto_if_lt VAR_RESULT, {need}, {s}_Asleep\n'
+        mon, need, words = spec[:3]; mon = sp(mon); s = f'{self.NAME(k)}_EventScript_Legend{mon.title()}'; fl = self.flag(f'HIDE_{mon}'); lv = self.level(min(1.0, frac(need if not isinstance(need, str) else spec[3] if len(spec) > 3 else self.gyms, self.gyms)+.05)); tale = need[5:] if isinstance(need, str) else None; test = f'\tgoto_if_unset {self.tale_flag(tale)}, {s}_Asleep\n' if tale else f'\tgoto_if_unset FLAG_SYS_GAME_CLEAR, {s}_Asleep\n' if need > self.gyms else f'\tcallnative Saga_CountBadgesHere\n\tgoto_if_lt VAR_RESULT, {need}, {s}_Asleep\n'
         self.scripts[k] += f'''{s}::
 	lock
 	faceplayer
@@ -313,8 +391,17 @@ class Region:
 	specialvar VAR_RESULT, GetBattleOutcome
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, Regions_EventScript_Release
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, Regions_EventScript_Release
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, {s}_Fainted
 	setflag {fl}
-	goto_if_eq VAR_RESULT, B_OUTCOME_WON, EventScript_RemoveStaticMon
+	release
+	end
+
+{s}_Fainted::
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	clearflag {fl}
+	fadescreen FADE_FROM_BLACK
+	msgbox Regions_Text_LegendFled, MSGBOX_DEFAULT
 	release
 	end
 
@@ -323,7 +410,7 @@ class Region:
 	release
 	end
 
-'''+T(f'{s}_Text', words+' / '+('Talvez ele desperte para quem for CAMPEÃO daqui.' if need > self.gyms else f'Talvez ele repare em você com {need} INSÍGNIA'+('S' if need > 1 else '')+' desta região.'))
+'''+T(f'{s}_Text', words if tale else words+' / '+('Talvez ele desperte para quem for CAMPEÃO daqui.' if need > self.gyms else f'Talvez ele repare em você com {need} INSÍGNIA'+('S' if need > 1 else '')+' desta região.'))
         return obj(f'SPECIES({mon})', *c, s, fl)
 
     # ---------------------------------------------------------------- interiors
@@ -395,7 +482,8 @@ class Region:
             key = f'{k}_E{i+1}'; self.scripts.setdefault(key, ''); s = f'{self.NAME(key)}_EventScript_Master'; last = i == len(E)-1; lv = self.level(1.0 if last else .88+.02*i); fl = self.flag(f'BEAT_E{i+1}')
             c = self.trainer('LEAGUE_'+e['name'], 'Champion Frlg' if last else 'Elite Four Frlg', e['pic'], e['name'], e.get('sex', 'Male'), 'Intense', e['team'], lv, 'Full Restore / Full Restore')
             nxt = halls[i+1].door if not last else None; go = f'\tclosemessage\n\twarp {self.CONST(f"{k}_E{i+2}")}, {nxt[0]}, {nxt[1]-1}\n\twaitstate\n\trelease\n\tend\n\n' if not last else f'\tgoto {self.name}_EventScript_HallOfFame\n\n'
-            gate = f'\tcallnative Saga_CountBadgesHere\n\tgoto_if_lt VAR_RESULT, {self.gyms}, Regions_EventScript_NeedBadges\n' if i == 0 else ''
+            gate = f'\tcallnative Saga_CountBadgesHere\n\tgoto_if_lt VAR_RESULT, {self.gyms}, Regions_EventScript_NeedBadges\n' if i == 0 else ''; wait = self.D.get('league_after') if i == 0 else None
+            if wait: gate += f'\tgoto_if_unset {self.tale_flag(wait[0])}, {s}_Wait\n'; self.scripts[key] += f'{s}_Wait::\n\tmsgbox {s}_WaitText, MSGBOX_DEFAULT\n\trelease\n\tend\n\n'+T(s+'_WaitText', wait[1])
             self.scripts[key] += f'{s}::\n\tlock\n\tfaceplayer\n{gate}\tmsgbox {s}_Intro, MSGBOX_DEFAULT\n\tcleartrainerflag {c}\n\ttrainerbattle_no_intro {c}, {s}_Lose\n\tsetflag {fl}\n\tmsgbox {s}_After, MSGBOX_DEFAULT\n{go}'+T(s+'_Intro', e['intro'])+T(s+'_Lose', e['lose'])+T(s+'_After', e['after'])
             d = self.header(key, self.LAYOUT(key), k, 'MUS_RG_VICTORY_ROAD' if self.bank % 2 else 'MUS_VICTORY_ROAD', 'INDOOR'); d['object_events'] = [obj(e['gfx'], *h.spots['L'], s)]; d['warp_events'] = [warp(x, y, self.CONST(k), list(self.m[k].doors).index('E1')) for x, y in h.exits]; self.maps[key] = d
 
@@ -475,7 +563,12 @@ class Region:
             for k, q in ((a, s), (b, BACK[s])): self.check(self.m[a].set is self.m[b].set or (johto.edge(self.m[k], q) < limit).all() or all(int(v) < limit or (self.m[a].set.entry(int(v)) == self.m[b].set.entry(int(v)) if int(v)-640 < min(len(self.m[a].set.meta), len(self.m[b].set.meta)) else False) for v in np.unique(johto.edge(self.m[k], q))), k, 'building too close to the edge', q)
         self.outdoors()
         for n, (k, m) in enumerate(self.m.items()): johto.dress(m, self.bank*100+n+71, {(e['x'], e['y']) for e in self.maps[k]['bg_events']})
-        self.interiors(); self.script = self.common_script()
+        self.interiors(); self.chambers(); self.script = self.common_script()
+        for k, l in self.trans.items():
+            n = f'{self.NAME(k)}_OnTransition'; l = ''.join(l)
+            if f'{n}::\n' in self.scripts[k]: self.scripts[k] = self.scripts[k].replace(f'{n}::\n', f'{n}::\n{l}', 1)
+            else: self.scripts[k] = f'{n}::\n{l}\tend\n\n'+self.scripts[k]
+        for t in self.tales: self.check(t.get('told'), 'tale not told', t['key'], t['at'])
         for k in self.scripts:
             for i in range(1, 9): self.scripts[k] = self.scripts[k].replace(f'\t@GATES{i}@\n', ''.join(f'\tsetflag {f}\n' for f in self.gates.get(i, ())))
         self.check(len(self.trainers) <= 128, 'too many trainers', len(self.trainers)); self.check(len(self.flags) <= 115, 'too many flags', len(self.flags))
@@ -512,6 +605,7 @@ class Region:
         if g not in G['group_order']: G['group_order'].append(g)
         G[g] = old+[n for n in new if n not in old]; assert set(old) <= set(new), ('map numbers are in saves: never remove one', set(old)-set(new)); self.group = G[g]; self.stand = {}
         for k in order:
+            for o in self.maps[k]['object_events']: o.pop('_tale', None)
             jdump(f'data/maps/{self.NAME(k)}/map.json', self.maps[k]); write(f'data/maps/{self.NAME(k)}/scripts.inc', f'{self.NAME(k)}_MapScripts::\n'+(f'\tmap_script MAP_SCRIPT_ON_TRANSITION, {self.NAME(k)}_OnTransition\n' if f'{self.NAME(k)}_OnTransition::' in self.scripts[k] else '')+'\t.byte 0\n\n'+self.scripts[k])
             if k in self.m: x, y = next(((x, y+1) for x, y in self.m[k].doors.values()), None) or self.plan[k].walk[len(self.plan[k].walk)//2][0]
             else: w = self.maps[k]['warp_events'][0]; x, y = w['x'], w['y']-1

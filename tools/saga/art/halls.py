@@ -21,6 +21,12 @@ class Hall(Map):
     def wet(self):
         """Water is only for swimmers."""
         beh = {int(n): self.src.art(int(n))[1] & 0x1FF for n in np.unique(self.id)}; self.rows = [''.join('w' if self.el[y, x] == 1 and beh[int(self.id[y, x])] in range(0x10, 0x18) else '.' for x in range(self.w)) for y in range(self.h)]
+    def reach_with(self, taken, near=None):
+        """Whether everybody in `taken` can still be spoken to, and nothing gets walled in, with all of them standing there."""
+        whole = self.reach(self.door); keep = self.col.copy()
+        for x, y in taken: self.col[y, x] = 1
+        now = self.reach(self.door); self.col = keep; beside = lambda c: any((c[0]+a, c[1]+b) in now for a, b in ((0, 1), (0, -1), (1, 0), (-1, 0)))
+        return whole-now <= set(taken) and all(beside(c) for c in taken) and (near is None or beside(near))
     def preview(self, path, scale=1):
         from PIL import Image
         o = np.zeros((self.h*16, self.w*16, 3), 'uint8')

@@ -48,7 +48,7 @@
       "id": "HEAL_LOCATION_RUSTBORO_CITY",
       "map": "MAP_RUSTBORO_CITY",
       "x": 16,
-      "y": 39,
+      "y": 36,
       "respawn_map": "MAP_RUSTBORO_CITY_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_RUSTBORO_NURSE"
     },
@@ -209,8 +209,8 @@
     {
       "id": "HEAL_LOCATION_PEWTER_CITY",
       "map": "MAP_PEWTER_CITY",
-      "x": 17,
-      "y": 26,
+      "x": 15,
+      "y": 31,
       "respawn_map": "MAP_PEWTER_CITY_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_PEWTER_NURSE"
     },
@@ -321,8 +321,8 @@
     {
       "id": "HEAL_LOCATION_FOUR_ISLAND",
       "map": "MAP_FOUR_ISLAND",
-      "x": 18,
-      "y": 21,
+      "x": 13,
+      "y": 18,
       "respawn_map": "MAP_FOUR_ISLAND_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_FOUR_ISLAND_NURSE"
     },

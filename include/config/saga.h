@@ -9,7 +9,7 @@
 
 // Raise it in every release that changes the shape of a map. A save made with other maps opens at
 // the last place that healed the player, never inside a wall. Everything else in it is kept.
-#define SAGA_MAP_REVISION           4
+#define SAGA_MAP_REVISION           5
 
 // Extra chances of a wild shiny: 7 makes it one in 1024 instead of 8192.
 #define SAGA_SHINY_ROLLS            7
