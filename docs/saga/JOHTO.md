@@ -13,8 +13,8 @@ Terceira região do episódio 1, níveis 200–300. O Capitão do S.S. Meridian 
 | Arquivo | O que tem |
 |---|---|
 | `tools/saga/art/johto_data.py` | mapas, textos, equipes, encontros |
-| `tools/saga/art/kanto_data.py` | cidades de Kanto redesenhadas (hoje, Viridian) |
-| `tools/saga/art/pallet.py` | Pallet Town e Rota 1 |
+| `tools/saga/art/johto_land.py` | terreno: que rota ou cidade original serve de base a cada mapa |
+| `tools/saga/art/kanto.py` | Pallet Town, Rota 1 e Viridian: originais com pequenas mudanças |
 | `tools/saga/art/original.py` | prédios, montanhas e portas, recortados dos mapas originais de FireRed e Emerald da base |
 | `tools/saga/art/halls.py` | ginásios, torres e Liga, montados com salas originais |
 
@@ -25,9 +25,9 @@ Toda a arte dos mapas vem da própria base, sem cor nem desenho alterado; só a 
 
 Depois de rodar `tools/saga/art/johto.py`, rode sempre `tools/saga/pt.py` e `tools/saga/art/texture.py`, nessa ordem.
 
-Cada conjunto de peças comporta cinco paletas de prédios: `SETS`, em `johto.py`, diz qual conjunto cada cidade usa.
+Um mapa visto a partir do vizinho é desenhado com o conjunto de peças do vizinho. Por isso, perto das saídas só entram peças do conjunto comum.
 
-Um mapa visto a partir do vizinho é desenhado com o conjunto de peças do vizinho. Por isso o que fica junto a uma saída para um mapa antigo é copiado para o conjunto comum (`share()`), e nenhum prédio pode ficar ali.
+A verificação dos mapas está em [AUDITORIA.md](AUDITORIA.md).
 
 ## Limites atuais
 

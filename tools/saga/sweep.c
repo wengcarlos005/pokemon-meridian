@@ -1,5 +1,5 @@
 // Runs every script of every map in the headless emulator and reports the ones that stop the game.
-//   sweep ROM SYMFILE JOBS [all] [MAPGROUP.MAPNUM] > report
+//   sweep ROM SYMFILE JOBS [all] [MAPGROUP.MAPNUM | GROUP-GROUP] > report
 //   sweep ROM SYMFILE JOBS cross LIST > report   walks over every border and through every door listed by crossings.py, and back
 // For each object, sign and trigger: warps next to it, runs its script twice (answering A, then B) and
 // watches for the engine's crash screen, a CPU lost outside the game, a reboot, or a script that never ends.
@@ -37,7 +37,7 @@ static void loadsyms(const char *f) {
 static uint32_t sym(const char *s) { for (int i = 0; i < nsyms; i++) if (!strcmp(syms[i].name, s)) return syms[i].addr; fprintf(stderr, "no symbol %s\n", s); exit(2); }
 static const char *nameof(uint32_t a) { int b = -1; for (int i = 0; i < nsyms; i++) if (syms[i].addr <= a && syms[i].addr >> 24 == 8 && syms[i].name[0] != '$' && (b < 0 || syms[i].addr > syms[b].addr)) b = i; return b < 0 ? "?" : syms[b].name; }
 // Layouts of the structs read here (this toolchain packs CoordEvent, BgEvent... like the ROM)
-enum { OESIZE = 36, OELOCAL = 8, CESIZE = 16, CESCRIPT = 12, BGSIZE = 12, BGU = 8, NGROUPS = 77, SBFLAGS = 4692, SBVARS = 5312 };
+enum { OESIZE = 36, OELOCAL = 8, CESIZE = 16, CESCRIPT = 12, BGSIZE = 12, BGU = 8, NGROUPS = 85, SBFLAGS = 4692, SBVARS = 5312 };
 #define R8(a) core->busRead8(core, a)
 #define R16(a) core->busRead16(core, a)
 #define R32(a) core->busRead32(core, a)
@@ -163,7 +163,7 @@ static void cross(const char *list, int job, int jobs) {
 
 int main(int argc, char **argv) {
     setvbuf(stdout, NULL, _IOLBF, 0);
-    int jobs = atoi(argv[3]), all = argc > 4 && !strcmp(argv[4], "all"), og = -1, om = -1; if (argc == 5 + all) sscanf(argv[4 + all], "%d.%d", &og, &om);
+    int jobs = atoi(argv[3]), all = argc > 4 && !strcmp(argv[4], "all"), og = -1, om = -1, g0 = 0, g1 = NGROUPS - 1; if (argc == 5 + all) { if (strchr(argv[4 + all], '-')) sscanf(argv[4 + all], "%d-%d", &g0, &g1); else sscanf(argv[4 + all], "%d.%d", &og, &om); }
     mLogSetDefaultLogger(&logger); core = mCoreFind(argv[1]); core->init(core); mCoreInitConfig(core, NULL); core->setVideoBuffer(core, (color_t *) fb, 240);
     if (!mCoreLoadFile(core, argv[1])) return 1;
     loadsyms(argv[2]); core->loadSave(core, VFileMemChunk(NULL, 0)); core->reset(core);
@@ -187,6 +187,7 @@ int main(int argc, char **argv) {
         for (int m = 0; m < 256; m++) {
             uint32_t end = g + 1 < NGROUPS ? R32(groups + g * 4 + 4) : groups; if (grp + m * 4 >= end) break;
             uint32_t h = R32(grp + m * 4), ev = R32(h + 4), lay = R32(h); if (h >> 25 != 4) break;
+            if (g < g0 || g > g1) continue;
             if (og >= 0 && (g != og || m != om)) continue;
             if (!job && n % 40 == 0) fprintf(stderr, "map %d\n", n);
             int mine = n++ % jobs == job; if (!mine) continue;

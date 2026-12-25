@@ -251,7 +251,7 @@ Saga_Test_J_Azalea_Gym::
 	end
 
 Saga_Test_J_Goldenrod_Gym::
-	warp MAP_JOHTO_GOLDENROD_GYM, 5, 19
+	warp MAP_JOHTO_GOLDENROD_GYM, 5, 18
 	waitstate
 	end
 
@@ -271,12 +271,12 @@ Saga_Test_J_Olivine_Gym::
 	end
 
 Saga_Test_J_Mahogany_Gym::
-	warp MAP_JOHTO_MAHOGANY_GYM, 6, 19
+	warp MAP_JOHTO_MAHOGANY_GYM, 6, 20
 	waitstate
 	end
 
 Saga_Test_J_Blackthorn_Gym::
-	warp MAP_JOHTO_BLACKTHORN_GYM, 6, 19
+	warp MAP_JOHTO_BLACKTHORN_GYM, 6, 20
 	waitstate
 	end
 
@@ -291,7 +291,7 @@ Saga_Test_J_Ecruteak_Tin::
 	end
 
 Saga_Test_J_SilverPath_Will::
-	warp MAP_JOHTO_SILVER_PATH_WILL, 6, 13
+	warp MAP_JOHTO_SILVER_PATH_WILL, 6, 17
 	waitstate
 	end
 
@@ -301,7 +301,7 @@ Saga_Test_J_SilverPath_Koga::
 	end
 
 Saga_Test_J_SilverPath_Bruno::
-	warp MAP_JOHTO_SILVER_PATH_BRUNO, 6, 15
+	warp MAP_JOHTO_SILVER_PATH_BRUNO, 6, 17
 	waitstate
 	end
 

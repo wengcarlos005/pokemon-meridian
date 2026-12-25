@@ -10,7 +10,7 @@ Johto_SilverPath_Koga_EventScript_KOGA::
 	setflag FLAG_SAGA_JOHTO_BEAT_KOGA
 	msgbox Johto_SilverPath_Koga_EventScript_KOGA_After, MSGBOX_DEFAULT
 	closemessage
-	warp MAP_JOHTO_SILVER_PATH_BRUNO, 6, 15
+	warp MAP_JOHTO_SILVER_PATH_BRUNO, 6, 17
 	waitstate
 	release
 	end

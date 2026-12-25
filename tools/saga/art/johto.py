@@ -6,6 +6,7 @@ from mapkit import *
 import mapkit
 from original import BUILDINGS, building, borrow, cliffs, size, source, door_table
 from halls import HALLS
+import rooms as plans
 from johto_data import *
 import texture
 
@@ -256,8 +257,30 @@ def interiors():
             elif dest == 'Lab': interior(key, 'LAYOUT_PALLET_TOWN_PROFESSOR_OAKS_LAB', [(6, 12), (7, 12), (5, 12)], k, sec, 'MUS_RG_OAK_LAB', [obj('SCIENTIST', 6, 3, 'Johto_EventScript_Elm')])
             elif key in FOLK: interior(key, 'LAYOUT_HOUSE1_FRLG', [(4, 7)], k, sec, 'MUS_RG_PEWTER', [obj(FOLK[key][0], 4, 4, talk(key, 'Resident', FOLK[key][1]))])
 
+def guards(h):
+    """Two trainers against the walls of the room, looking across it, who leave the way open."""
+    keep = h.col.copy()
+    for c, share in (('1', .7), ('2', .45)):
+        far = h.reach(h.door); best = []
+        for x, y in far:
+            d = 1 if x < h.w/2 else -1; back = (x-d, y) not in far
+            if not back or not all((x+d*i, y) in far for i in (1, 2, 3)) or not h.spots['L'][1]+3 < y < h.door[1]-3: continue
+            best.append((abs(y-share*h.h), x if c == '1' else -x, x, y))
+        for _, _, x, y in sorted(best):
+            h.col[y, x] = 1; left = h.reach(h.door); ok = h.spots['L'] in left and (x+(1 if x < h.w/2 else -1), y) in left
+            if ok and not any(abs(y-v[1]) < 3 for k, v in h.spots.items() if k != 'L'): h.spots[c] = (x, y); break
+            h.col[y, x] = keep[y, x]
+        else: h.col = keep; return False
+    h.col = keep; return True
 def halls(preview):
     rooms.update({key: plan() for key, plan in HALLS.items()})
+    for i, (key, plan) in enumerate(dict(Goldenrod_Gym=plans.parlour, Olivine_Gym=plans.foundry, Mahogany_Gym=plans.frozen, Blackthorn_Gym=plans.den, SilverPath_Will=plans.ghosts, SilverPath_Bruno=plans.stones).items()):
+        for t in range(200):  # the first plan with an open way and room for its trainers
+            h = plan(np.random.default_rng([i, t])); far = h.reach(h.door)
+            if h.spots['L'] not in far: continue
+            if key.endswith('_Gym') and not guards(h): continue
+            rooms[key] = h; break
+        else: check(False, key, 'no plan')
     for key, m in rooms.items():
         layouts.append((key, m)); k, dest = key.split('_'); n = NAME(key); scripts.setdefault(key, ''); far = m.reach(m.door); spots = m.spots
         for c, xy in spots.items(): check(xy in far, key, c)

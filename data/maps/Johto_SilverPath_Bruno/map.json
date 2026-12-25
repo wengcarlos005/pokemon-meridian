@@ -34,7 +34,7 @@
   "warp_events": [
     {
       "x": 6,
-      "y": 16,
+      "y": 18,
       "elevation": 0,
       "dest_map": "MAP_JOHTO_SILVER_PATH",
       "dest_warp_id": "0"

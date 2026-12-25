@@ -1,15 +1,8 @@
 # Episódios
 
-As nove regiões não cabem em 32 MB. A saga é dividida em cartuchos com a mesma engine, e o save passa de um para o outro.
+As dez regiões e as Ilhas Laranja cabem hoje num cartucho só, com 94% dos 32 MB ocupados. A divisão em episódios continua pronta na engine para quando faltar espaço: o save passa de um cartucho para o outro.
 
-| Episódio | Regiões | Níveis | Estado |
-|---|---|---|---|
-| 1 | Kanto, Hoenn, Johto | 1–300 | jogável |
-| 2 | Sinnoh, Unova | 300–500 | cartucho compila e recebe o save; mapas por fazer |
-| 3 | Kalos, Alola | 500–700 | planejado |
-| 4 | Galar, Paldea | 700–1050 | planejado |
-
-Hoenn vem antes de Johto porque já existe na base. Johto foi desenhada do zero e é compacta ([JOHTO.md](JOHTO.md)).
+Ordem da viagem: Kanto, Hoenn, Johto, Sinnoh, Unova, Kalos, Alola, Galar, Paldea, Hisui. As Ilhas Laranja são opcionais e abrem depois do título de Kanto.
 
 ## Para o jogador
 

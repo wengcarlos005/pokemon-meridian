@@ -19,7 +19,7 @@ def main():
             if ways: x, y, a, b = ways[len(ways)//2]; print(*num[n], x, y, KEY[d], *num[q.n], a, b, 3, f'{n} {c["direction"]} {q.n}')
         for i, w in enumerate(p.warps):
             q = W.by.get(w['dest_map']); k = str(w['dest_warp_id'])
-            if not q or not k.isdigit() or p.d['map_type'] in ('MAP_TYPE_INDOOR', 'MAP_TYPE_UNDERGROUND'): continue
+            if not q or not k.isdigit() or not p.inside(int(w['x']), int(w['y'])) or p.d['map_type'] in ('MAP_TYPE_INDOOR', 'MAP_TYPE_UNDERGROUND'): continue
             x, y = int(w['x']), int(w['y']); q = W.place(q); l = q.landing(q.warps[int(k)]); m = int(p.beh[y, x])
             if l is None or m not in STEP: continue
             print(*num[n], x, y+1, KEY['N'], *num[q.n], l[0], l[1], 1, f'{n} door {i} {q.n}')

@@ -191,7 +191,7 @@ Saga_Test_Save::
 	.align 2
 
 Saga_Test_WarpPallet::
-	warp MAP_PALLET_TOWN, 6, 4
+	warp MAP_PALLET_TOWN, 6, 8
 	waitstate
 	end
 
@@ -243,7 +243,7 @@ Saga_Test_Vir1::
 	end
 
 Saga_Test_Vir2::
-	warp MAP_VIRIDIAN_CITY, 11, 34
+	warp MAP_VIRIDIAN_CITY, 21, 34
 	waitstate
 	end
 
@@ -401,12 +401,12 @@ Saga_Test_Walk\name:
 	waitstate
 	end
 .endm
-	sagawalk Viridian, MAP_ROUTE1, 13, 9
-	sagawalk Violet, MAP_JOHTO_ROUTE31, 17, 11
-	sagawalk Ecruteak, MAP_JOHTO_ROUTE37, 14, 11
-	sagawalk Blackthorn, MAP_JOHTO_ROUTE45, 14, 11
-	sagawalk Olivine, MAP_JOHTO_ROUTE38, 11, 10
-	sagawalk Cherrygrove, MAP_JOHTO_ROUTE29, 11, 13
+	sagawalk Viridian, MAP_ROUTE1, 12, 3
+	sagawalk Violet, MAP_JOHTO_ROUTE31, 6, 28
+	sagawalk Ecruteak, MAP_JOHTO_ROUTE37, 12, 3
+	sagawalk Blackthorn, MAP_JOHTO_ROUTE45, 9, 8
+	sagawalk Olivine, MAP_JOHTO_ROUTE38, 5, 13
+	sagawalk Cherrygrove, MAP_JOHTO_ROUTE29, 6, 9
 
 @ ---- primal reversion, dens, doubles, starters
 Saga_Test_Primal::
