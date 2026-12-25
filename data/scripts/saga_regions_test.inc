@@ -21,7 +21,7 @@ Saga_Test_R_Orange_Tangelo::
 	end
 
 Saga_Test_R_Orange_Navel::
-	warp MAP_ORANGE_NAVEL, 6, 12
+	warp MAP_ORANGE_NAVEL, 6, 14
 	waitstate
 	end
 
@@ -51,7 +51,7 @@ Saga_Test_R_Orange_Pinkan::
 	end
 
 Saga_Test_R_Orange_Pomelo::
-	warp MAP_ORANGE_POMELO, 7, 12
+	warp MAP_ORANGE_POMELO, 7, 14
 	waitstate
 	end
 
@@ -221,7 +221,7 @@ Saga_Test_R_Sinnoh_Hearthome::
 	end
 
 Saga_Test_R_Sinnoh_Rota209::
-	warp MAP_SINNOH_ROTA209, 33, 5
+	warp MAP_SINNOH_ROTA209, 25, 12
 	waitstate
 	end
 
@@ -241,7 +241,7 @@ Saga_Test_R_Sinnoh_Pastoria::
 	end
 
 Saga_Test_R_Sinnoh_Rota212::
-	warp MAP_SINNOH_ROTA212, 11, 14
+	warp MAP_SINNOH_ROTA212, 11, 3
 	waitstate
 	end
 
@@ -576,7 +576,7 @@ Saga_Test_R_Unova_Nacrene::
 	end
 
 Saga_Test_R_Unova_PonteFlecha::
-	warp MAP_UNOVA_PONTE_FLECHA, 38, 7
+	warp MAP_UNOVA_PONTE_FLECHA, 47, 7
 	waitstate
 	end
 
@@ -646,7 +646,7 @@ Saga_Test_R_Unova_Rota11::
 	end
 
 Saga_Test_R_Unova_Undella::
-	warp MAP_UNOVA_UNDELLA, 16, 12
+	warp MAP_UNOVA_UNDELLA, 16, 14
 	waitstate
 	end
 
@@ -1306,7 +1306,7 @@ Saga_Test_R_Alola_Rota1::
 	end
 
 Saga_Test_R_Alola_Hauoli::
-	warp MAP_ALOLA_HAUOLI, 9, 12
+	warp MAP_ALOLA_HAUOLI, 9, 14
 	waitstate
 	end
 
@@ -1336,7 +1336,7 @@ Saga_Test_R_Alola_Rota8::
 	end
 
 Saga_Test_R_Alola_Konikoni::
-	warp MAP_ALOLA_KONIKONI, 7, 12
+	warp MAP_ALOLA_KONIKONI, 7, 14
 	waitstate
 	end
 
@@ -1351,7 +1351,7 @@ Saga_Test_R_Alola_Malie::
 	end
 
 Saga_Test_R_Alola_Rota12::
-	warp MAP_ALOLA_ROTA12, 27, 0
+	warp MAP_ALOLA_ROTA12, 27, 8
 	waitstate
 	end
 
@@ -1666,7 +1666,7 @@ Saga_Test_R_Galar_Rota5::
 	end
 
 Saga_Test_R_Galar_Hulbury::
-	warp MAP_GALAR_HULBURY, 15, 12
+	warp MAP_GALAR_HULBURY, 17, 14
 	waitstate
 	end
 
@@ -2026,7 +2026,7 @@ Saga_Test_R_Paldea_Oeste2::
 	end
 
 Saga_Test_R_Paldea_Porto::
-	warp MAP_PALDEA_PORTO, 6, 13
+	warp MAP_PALDEA_PORTO, 6, 15
 	waitstate
 	end
 

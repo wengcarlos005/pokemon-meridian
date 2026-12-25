@@ -26,7 +26,7 @@ def tileset(name, frlg):
 EXTRA = {}  # secondary tileset: {metatile: (entries, attributes)}: what the new rooms put in places the original left empty
 def extra(src, make):
     """Metatiles of the interior `src` that the originals never needed. make: name -> (entries, attributes). Returns name -> number."""
-    s = source(src); d = EXTRA.setdefault(s.secondary, {}); names = EXTRA_NAMES.setdefault(s.secondary, {}); blank = [n+s.np for n in range(len(s.sets[1][2])) if not s.sets[1][2][n].any()][::-1]
+    s = source(src); d = EXTRA.setdefault(s.secondary, {}); names = EXTRA_NAMES.setdefault(s.secondary, {}); size = len(s.sets[1][2]); blank = [n+s.np for n in range(size) if not s.sets[1][2][n].any()][::-1] if s.frlg else [n+s.np for n in range(size, 512)]
     for k, v in make.items():
         if k not in names: names[k] = blank[len(names)]; d[names[k]] = v
     return {k: names[k] for k in make}
@@ -36,7 +36,8 @@ def save_extra():
     from mapkit import ROOT
     for name, d in EXTRA.items():
         p = tileset_dir(name); m = bytearray(base(p+'metatiles.bin')); a = bytearray(base(p+'metatile_attributes.bin'))
-        for n, (e, attr) in d.items(): k = n-640; m[k*16:k*16+16] = struct.pack('<8H', *e); a[k*4:k*4+4] = struct.pack('<I', attr)
+        w = 4 if len(a)*4 >= len(m) else 2  # the two games write attributes in different sizes
+        for n, (e, attr) in sorted(d.items()): k = n-(640 if w == 4 else 512); m[k*16:k*16+16] = struct.pack('<8H', *e); a[k*w:k*w+w] = struct.pack('<I' if w == 4 else '<H', attr)
         open(os.path.join(ROOT, p, 'metatiles.bin'), 'wb').write(m); open(os.path.join(ROOT, p, 'metatile_attributes.bin'), 'wb').write(a)
 
 class Source:
@@ -86,7 +87,7 @@ BUILDINGS = {
  'harbor':    (3, 5, ('SLATEPORT_CITY', 25, 7, 31, 12)),
  'violet':    (1, 3, ('SLATEPORT_CITY', 4, 16, 7, 19)),
  'fanclub':   (2, 4, ('SLATEPORT_CITY', 2, 22, 6, 26)),
- 'casino':    (3, 4, ('MAUVILLE_CITY', 5, 10, 11, 14)),
+ 'casino':    (3, 3, ('MAUVILLE_CITY', 5, 10, 11, 14)),
  'pink':      (1, 3, ('MAUVILLE_CITY', 18, 11, 21, 14)),
  'dept':      (4, 6, ('LILYCOVE_CITY', 23, 0, 31, 6)),
  'arena':     (3, 6, ('LILYCOVE_CITY', 20, 18, 26, 24)),

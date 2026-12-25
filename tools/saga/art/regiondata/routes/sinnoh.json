@@ -26,9 +26,10 @@
 ]
 ],
 "sinnoh.Rota209": [
-"NW",
+"EW",
 [
-"r13"
+"r7",
+"r8'"
 ]
 ],
 "sinnoh.Rota214": [
@@ -103,7 +104,7 @@
 ]
 ],
 "sinnoh.Veilstone": [
-"S",
+"SW",
 [
 "saffron"
 ]

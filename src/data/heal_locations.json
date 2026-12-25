@@ -458,7 +458,7 @@
       "id": "HEAL_LOCATION_ORANGE_NAVEL",
       "map": "MAP_ORANGE_NAVEL",
       "x": 12,
-      "y": 5,
+      "y": 7,
       "respawn_map": "MAP_ORANGE_NAVEL_CENTER",
       "respawn_npc": "LOCALID_ORANGE_NAVEL_NURSE"
     },
@@ -482,7 +482,7 @@
       "id": "HEAL_LOCATION_ORANGE_POMELO",
       "map": "MAP_ORANGE_POMELO",
       "x": 12,
-      "y": 5,
+      "y": 7,
       "respawn_map": "MAP_ORANGE_POMELO_CENTER",
       "respawn_npc": "LOCALID_ORANGE_POMELO_NURSE"
     },
@@ -650,7 +650,7 @@
       "id": "HEAL_LOCATION_UNOVA_UNDELLA",
       "map": "MAP_UNOVA_UNDELLA",
       "x": 11,
-      "y": 5,
+      "y": 7,
       "respawn_map": "MAP_UNOVA_UNDELLA_CENTER",
       "respawn_npc": "LOCALID_UNOVA_UNDELLA_NURSE"
     },
@@ -762,7 +762,7 @@
       "id": "HEAL_LOCATION_ALOLA_HAUOLI",
       "map": "MAP_ALOLA_HAUOLI",
       "x": 9,
-      "y": 12,
+      "y": 14,
       "respawn_map": "MAP_ALOLA_HAUOLI_CENTER",
       "respawn_npc": "LOCALID_ALOLA_HAUOLI_NURSE"
     },
@@ -786,7 +786,7 @@
       "id": "HEAL_LOCATION_ALOLA_KONIKONI",
       "map": "MAP_ALOLA_KONIKONI",
       "x": 12,
-      "y": 5,
+      "y": 7,
       "respawn_map": "MAP_ALOLA_KONIKONI_CENTER",
       "respawn_npc": "LOCALID_ALOLA_KONIKONI_NURSE"
     },
@@ -866,7 +866,7 @@
       "id": "HEAL_LOCATION_GALAR_HULBURY",
       "map": "MAP_GALAR_HULBURY",
       "x": 9,
-      "y": 10,
+      "y": 12,
       "respawn_map": "MAP_GALAR_HULBURY_CENTER",
       "respawn_npc": "LOCALID_GALAR_HULBURY_NURSE"
     },
@@ -970,7 +970,7 @@
       "id": "HEAL_LOCATION_PALDEA_PORTO",
       "map": "MAP_PALDEA_PORTO",
       "x": 12,
-      "y": 5,
+      "y": 7,
       "respawn_map": "MAP_PALDEA_PORTO_CENTER",
       "respawn_npc": "LOCALID_PALDEA_PORTO_NURSE"
     },

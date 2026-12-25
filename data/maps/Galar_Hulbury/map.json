@@ -25,8 +25,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
-      "x": 17,
-      "y": 14,
+      "x": 11,
+      "y": 16,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -39,8 +39,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FISHER",
-      "x": 11,
-      "y": 14,
+      "x": 15,
+      "y": 16,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,
@@ -53,8 +53,8 @@
     {
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(ARROKUDA)",
-      "x": 20,
-      "y": 8,
+      "x": 13,
+      "y": 14,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -67,29 +67,29 @@
   ],
   "warp_events": [
     {
-      "x": 15,
-      "y": 11,
+      "x": 17,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_GALAR_HULBURY_GYM",
       "dest_warp_id": "0"
     },
     {
       "x": 9,
-      "y": 9,
+      "y": 11,
       "elevation": 0,
       "dest_map": "MAP_GALAR_HULBURY_CENTER",
       "dest_warp_id": "1"
     },
     {
       "x": 12,
-      "y": 4,
+      "y": 5,
       "elevation": 0,
       "dest_map": "MAP_GALAR_HULBURY_FAROL",
       "dest_warp_id": "0"
     },
     {
-      "x": 18,
-      "y": 4,
+      "x": 17,
+      "y": 6,
       "elevation": 0,
       "dest_map": "MAP_GALAR_HULBURY_MART",
       "dest_warp_id": "1"
@@ -99,16 +99,16 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 7,
-      "y": 4,
+      "x": 20,
+      "y": 14,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Galar_Hulbury_EventScript_Sign1"
     },
     {
       "type": "sign",
-      "x": 8,
-      "y": 4,
+      "x": 10,
+      "y": 6,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Galar_Hulbury_EventScript_Sign2"

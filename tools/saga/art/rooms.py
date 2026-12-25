@@ -113,7 +113,10 @@ def court(name, twice=True):
         rows = list(range(10))+(list(range(4, 10)) if twice else [])+[10, 11, 12, 13]; h = Hall(f'EVER_GRANDE_CITY_{name}_ROOM', rows, (), None, (6, 5), None, None, (6, len(rows)-1), [(6, len(rows)-1), (7, len(rows)-1)]); h.id[-1, 6:8] = 6, 7
         h.col[4:-1, 6] = 0; return h
     return f
-def crown(r): return Hall('EVER_GRANDE_CITY_CHAMPIONS_ROOM', list(range(13)), (), None, (6, 5), None, None, (6, 12), [(5, 12), (6, 12), (7, 12)])
+def crown(r):
+    c = 'EVER_GRANDE_CITY_CHAMPIONS_ROOM'; s = source(c); n = int(s.id[12, 6]); out = extra(c, {c+'out': ([int(v) for v in s.sets[1][2][n-s.np]], int(s.sets[1][3][n-s.np]) & ~0xFF | 0x65)})[c+'out']  # the original has no way back
+    h = Hall(c, list(range(13)), (), None, (6, 5), None, None, (6, 12), [(5, 12), (6, 12), (7, 12)]); h.id[12, 6] = out; return h
+crown(None)  # its new piece has to be known here, not only in the processes that draw the regions
 def psychic(r):
     s = source('SAFFRON_CITY_GYM'); full = lambda y: [(9+x, y) for x in range(11)]; ys = [8, 9, 10, 11, 13, 13]+[13]*9+[19, 20, 21, 22, 23]
     h = Hall('SAFFRON_CITY_GYM', [((9, y), (12, y), (19, y)) for y in ys], [((9, y, 19, y), [(0, i)]) for i, y in enumerate(ys)]+[((12, 13, 12, 13), [(9, ys.index(20))])], 11, (5, 3), None, None, (5, 19), [(4, 19), (5, 19), (6, 19)])
@@ -124,7 +127,7 @@ def psychic(r):
     return h
 def pool(r): return Hall('CERULEAN_CITY_GYM', list(range(20)), (), None, (8, 6), None, None, (8, 18), [(7, 18), (8, 18), (9, 18)])
 def electric(r):
-    h = Hall('MAUVILLE_CITY_GYM', list(range(21)), (), None, (4, 1), None, None, (4, 20), [(4, 20), (5, 20)]); put = putter(h); wall = [(x, y) for x in (7, 8, 9) for y in (12, 13, 14)]
+    h = Hall('MAUVILLE_CITY_GYM', list(range(21)), (), None, (5, 2), None, None, (4, 20), [(4, 20), (5, 20)]); put = putter(h); wall = [(x, y) for x in (7, 8, 9) for y in (12, 13, 14)]
     for y in range(4, 17):  # the barriers and their switches are gone
         for x in range(10):
             if y < 9 and not 3 <= x <= (8 if y == 8 else 6) or (x, y) in wall or int(h.id[y, x]) in (514, 591, 516) or y == 8 and x > 6: continue

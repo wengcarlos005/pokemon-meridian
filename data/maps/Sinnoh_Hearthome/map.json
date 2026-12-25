@@ -22,12 +22,12 @@
     },
     {
       "map": "MAP_SINNOH_ROTA209",
-      "offset": -1,
+      "offset": 6,
       "direction": "right"
     },
     {
       "map": "MAP_SINNOH_ROTA212",
-      "offset": 24,
+      "offset": 18,
       "direction": "down"
     }
   ],

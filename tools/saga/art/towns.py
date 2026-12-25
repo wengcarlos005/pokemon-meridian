@@ -22,7 +22,7 @@ PIER = dict(vermilion=(23, 34), five=(12, 14), four=(10, 28), two=(10, 8))
 GRASS = (1, 8, 9, 16, 17); LAWN = set(GRASS) | {4, 13} | set(range(189, 208))
 LOOK = dict(w='vermilion cinnabar five seven four', R='pewter two four seven lavender indigo viridian', I='pewter two lavender indigo six', T='viridian pewter cerulean celadon fuchsia saffron three six lavender')
 
-def cleared(plan, flip):
+def cleared(plan, flip, sides='NSWE'):
     """The plan without its houses: (Remix, where they stood)."""
     R = Remix("town_"+plan, False); R.first = R.n.copy(); was = {}; spots = lots.homes(plan)
     for v, c, e in zip(R.n.ravel().tolist(), R.col.ravel().tolist(), R.el.ravel().tolist()): was.setdefault(v, collections.Counter())[c, e] += 1
@@ -33,6 +33,17 @@ def cleared(plan, flip):
             if len(q) > 1: R.n[y0:y1, x0+(x0+1) % 2:x1:2] = q[1]
         else: R.new[s] = c; R.col[s], R.el[s] = (1, 0) if c in 'TB' else (0, 3); R.yard[s] = c == '.'
     for y, x in zip(*np.nonzero(np.isin(R.n, (2, 3, 352, 360, 353, 361)) & (R.new == ' '))): R.new[y, x] = '.'; R.col[y, x] = 0; R.el[y, x] = 3  # signs, letter boxes
+    def lay(s, ids=None, solid=0, el=3):  # ids: shared metatiles of the originals; without them lawn
+        R.new[s] = '.' if ids is None else ' '; R.col[s] = solid; R.el[s] = 0 if solid else el; R.flip[s] = False; R.yard[s] = ids is None
+        if ids is not None: R.n[s] = ids; R.src[s] = 'PALLET_TOWN'
+    if plan == 'cerulean':  # the ledge above Route 5, which is not here: nobody could come back from below it
+        lay(np.s_[35:40, 15:29])
+    if plan == 'saffron':  # the same above Route 6
+        lay(np.s_[23, :4], 231, 1); lay(np.s_[24, :4]); R.new[25:29, :4] = 'T'; R.col[25:29, :4] = 1; R.el[25:29, :4] = 0; R.yard[25:29, :4] = False
+    if plan == 'cinnabar' and 'N' not in sides:  # the shore that Route 21 hides
+        for k in ('n', 'col', 'el', 'src', 'new', 'yard', 'first', 'flip'): v = getattr(R, k); setattr(R, k, np.vstack([v[:1], v[:1], v]))
+        R.h += 2; spots = [(a, b+2, c, d+2) for a, b, c, d in spots]; lay(np.s_[0, :], 299, 0, 1); lay(np.s_[1, :5], 299, 0, 1); lay(np.s_[1, 17:], 299, 0, 1)
+        lay(np.s_[1, 5:16], [306]+[307]*9+[308]); lay(np.s_[1, 16], 297, 0, 1); lay(np.s_[2, 16], 298, 0, 1); lay(np.s_[2, 7:16]); lay(np.s_[2:4, 5:7])
     if flip:
         for k in ('n', 'col', 'el', 'src', 'new', 'yard', 'first'): setattr(R, k, getattr(R, k)[:, ::-1].copy())
         R.flip = ~R.flip[:, ::-1]; spots = [(R.w-c, b, R.w-a, d) for a, b, c, d in spots]
@@ -40,7 +51,7 @@ def cleared(plan, flip):
 
 def build(plan, flip, wanted, sides, rng, pier=False, fill=3, boards=False):
     """wanted: (kind, destination or None). Raises ValueError if this plan cannot hold them."""
-    R, spots = cleared(plan, flip); R.town = True; R.boards = 'NSWE' if boards else ''; R.build, R.prop, R.dead = [], [], []; h, w = R.h, R.w; stood = np.zeros((h, w), bool); foot = set()
+    R, spots = cleared(plan, flip, sides); R.town = True; R.boards = 'NSWE' if boards else ''; R.build, R.prop, R.dead = [], [], []; h, w = R.h, R.w; stood = np.zeros((h, w), bool); foot = set()
     for a, b, c, d in spots: stood[b:d, a:c] = True; foot |= {(x, d) for x in range(a, c)}
     if plan == 'vermilion' and 'S' in sides and not pier:  # the way out to the south takes the place of the ship's gangway
         f = np.zeros((h, w), bool); f[32:, 17:29] = (R.n[32:, 17:29] if not flip else R.n[32:, w-29:w-17][:, ::-1]) >= 640; f[34:, 21:26] = True; f = f[:, ::-1] if flip else f

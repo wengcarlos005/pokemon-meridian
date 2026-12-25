@@ -17,7 +17,7 @@
   "connections": [
     {
       "map": "MAP_UNOVA_NACRENE",
-      "offset": -17,
+      "offset": -11,
       "direction": "right"
     },
     {
@@ -117,8 +117,8 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 46,
-      "y": 6,
+      "x": 61,
+      "y": 7,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Unova_PonteFlecha_EventScript_Sign1"

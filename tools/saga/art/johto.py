@@ -66,7 +66,7 @@ class JMap(Map):
     def place(self, kind, x, y, dest):
         """Puts a building with its door in column x; y is the first row below it."""
         ids, col, el, _ = stock(self.ts, kind, *self.ground(x, y)); dx, dy = BUILDINGS[kind][:2]; h, w = ids.shape; s = np.s_[y-h:y, x-(dx or 0):x-(dx or 0)+w]
-        self.id[s], self.col[s], self.el[s] = ids, col, el
+        self.id[s], self.col[s], self.el[s] = ids, col, np.where(col == 0, 3, el)  # a porch is as high as the street
         if dest is not None: self.doors[dest] = (x, y-h+dy)
 
     def ground(self, x, y): return ()

@@ -87,7 +87,7 @@
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(KOMALA)",
       "x": 38,
-      "y": 17,
+      "y": 16,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -165,7 +165,7 @@
     {
       "type": "sign",
       "x": 24,
-      "y": 5,
+      "y": 4,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Alola_Tapu_EventScript_Sign2"

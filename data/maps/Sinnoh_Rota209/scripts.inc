@@ -8,7 +8,7 @@ Sinnoh_Rota209_EventScript_Sign1::
 Sinnoh_Rota209_EventScript_Sign1_Text::
 	.string "ROTA 209\p"
 	.string "A TORRE PERDIDA guarda quem se foi.\n"
-	.string "Norte: VEILSTONE$"
+	.string "Leste: VEILSTONE$"
 
 Sinnoh_Rota209_EventScript_T1::
 	trainerbattle_single TRAINER_SINNOH_ROTA209_T1, Sinnoh_Rota209_EventScript_T1_Intro, Sinnoh_Rota209_EventScript_T1_Lose
