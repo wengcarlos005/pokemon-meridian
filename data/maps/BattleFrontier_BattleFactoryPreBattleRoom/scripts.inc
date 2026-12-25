@@ -533,7 +533,7 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFlyingType:
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPsychicType:
 	.string "Pelo visto, é um TREINADOR hábil com o\n"
-	.string "tipo PSÍQUICO.$"
+	.string "tipo HPÍQUICO.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInBugType:
 	.string "Pelo visto, é um TREINADOR hábil com o\n"

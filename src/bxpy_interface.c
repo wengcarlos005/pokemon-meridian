@@ -1648,24 +1648,24 @@ static void BXPY_PrintHelpBarText(enum BXPYWindows windowId)
 
     if (hasSelectedEnough)
     {
-        StringAppend(gStringVar4, COMPOUND_STRING("{START_BUTTON} Start Battle"));
+        StringAppend(gStringVar4, COMPOUND_STRING("{START_BUTTON} Começar Batalha"));
     }
     else
     {
         u32 pickSize = BXPY_GetPickSize();
         ConvertIntToDecimalStringN(gStringVar1,pickSize,STR_CONV_MODE_LEFT_ALIGN,CountDigits(pickSize));
-        StringAppend(gStringVar4, COMPOUND_STRING("Select {STR_VAR_1} Pokemon."));
+        StringAppend(gStringVar4, COMPOUND_STRING("Escolha {STR_VAR_1} Pokémon."));
     }
 
     if ((!onEnemy) && (!isPartnerPage))
-        StringAppend(gStringVar4,COMPOUND_STRING(" {A_BUTTON} Select"));
+        StringAppend(gStringVar4,COMPOUND_STRING(" {A_BUTTON} Escolher"));
     else if (isOTSOn == TRUE)
-        StringAppend(gStringVar4,COMPOUND_STRING(" {A_BUTTON} Summary"));
+        StringAppend(gStringVar4,COMPOUND_STRING(" {A_BUTTON} Dados"));
 
     if ((isMultiBattle == TRUE) && (!isPartnerPage))
-        StringAppend(gStringVar4,COMPOUND_STRING(" {SELECT_BUTTON} See Partners"));
+        StringAppend(gStringVar4,COMPOUND_STRING(" {SELECT_BUTTON} Ver Parceiros"));
     else if ((isMultiBattle == TRUE) && (isPartnerPage == TRUE))
-        StringAppend(gStringVar4,COMPOUND_STRING(" {SELECT_BUTTON} See {PLAYER}"));
+        StringAppend(gStringVar4,COMPOUND_STRING(" {SELECT_BUTTON} Ver {PLAYER}"));
 
     StringExpandPlaceholders(gStringVar2,gStringVar4);
 
@@ -1885,9 +1885,9 @@ void BXPY_InitializeAndSaveCallback(u32 bringSize, u32 pickSize, u32 battleFlags
     SetMainCallback2(BXPY_SetupCallback);
 }
 
-static const u8 sText_RemoveMenu[] = _("Remove\nSummary\nCancel");
-static const u8 sText_AddMenu[] = _("Add\nSummary\nCancel");
-static const u8 sText_FullMenu[] = _("Summary\nCancel");
+static const u8 sText_RemoveMenu[] = _("Tirar\nDados\nCancelar");
+static const u8 sText_AddMenu[] = _("Incluir\nDados\nCancelar");
+static const u8 sText_FullMenu[] = _("Dados\nCancelar");
 
 static bool8 BXPY_IsCursorOnSelectedMon(void)
 {

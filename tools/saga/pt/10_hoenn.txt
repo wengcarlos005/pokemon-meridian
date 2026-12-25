@@ -1111,7 +1111,7 @@ RS_MysteryEventsHouse_Text_HopeToSeeAGoodMatch: Espero ver uma boa luta!
 RS_MysteryEventsHouse_Text_BattleTie: Então deu empate. / Foi uma luta brilhante, em que ninguém cedeu um passo!
 RS_MysteryEventsHouse_Text_BattleWon: Foi magnífico! / Ora, foi como me ver de novo na juventude!
 RS_MysteryEventsHouse_Text_BattleLost: Ah, que pena! / Mas foi uma boa luta. Espero que vença da próxima vez.
-MossdeepCity_Gym_Text_GymGuideAdvice: E aí, tudo bem, futuro CAMPEÃO {PLAYER}? / Os LÍDERES daqui usam POKéMON PSÍQUICOS. / Se usar POKéMON LUTADORES ou VENENOSOS, vão sofrer um dano horrível! / E ainda vêm com ataques combinados incríveis. / Para vencer, mostre como você e seus POKéMON são unidos. Vá com tudo!
+MossdeepCity_Gym_Text_GymGuideAdvice: E aí, tudo bem, futuro CAMPEÃO {PLAYER}? / Os LÍDERES daqui usam POKéMON HPÍQUICOS. / Se usar POKéMON LUTADORES ou VENENOSOS, vão sofrer um dano horrível! / E ainda vêm com ataques combinados incríveis. / Para vencer, mostre como você e seus POKéMON são unidos. Vá com tudo!
 MossdeepCity_Gym_Text_GymGuidePostVictory: Uau, você é impressionante! Que grande TREINADOR!
 MossdeepCity_Gym_Text_PrestonIntro: A batalha depende da força do espírito! Quem tem espírito fraco nunca vence!
 MossdeepCity_Gym_Text_PrestonDefeat: Perdi! Preciso temperar meu espírito de novo!
@@ -1134,7 +1134,7 @@ MossdeepCity_Gym_Text_MauraPostBattle: Um futuro brilhante espera quem se esfor�
 MossdeepCity_Gym_Text_SylviaIntro: Vou vencer, mesmo arriscando a vida!
 MossdeepCity_Gym_Text_SylviaDefeat: O que você faz… me horroriza…
 MossdeepCity_Gym_Text_SylviaPostBattle: Como ousa me vencer… / Não será culpa minha se algo horrível lhe acontecer…
-MossdeepCity_Gym_Text_NateIntro: Hohoho. / Preciso mostrar como o tipo PSÍQUICO é persistente.
+MossdeepCity_Gym_Text_NateIntro: Hohoho. / Preciso mostrar como o tipo HPÍQUICO é persistente.
 MossdeepCity_Gym_Text_NateDefeat: Oh! Ora, ora! Seu estilo de batalha é fantástico!
 MossdeepCity_Gym_Text_NatePostBattle: E-eu não deixo a derrota me a-abalar, por p-pior que seja.
 MossdeepCity_Gym_Text_KathleenIntro: Vou lhe dar um momento perfeitamente horrível e assustador!
@@ -1145,7 +1145,7 @@ MossdeepCity_Gym_Text_CliffordDefeat: Ah, você transborda a força da juventude
 MossdeepCity_Gym_Text_CliffordPostBattle: Parece que não pude superar sua energia jovem.
 MossdeepCity_Gym_Text_MaceyIntro: Você não vai chegar ao fim! Não se eu puder evitar!
 MossdeepCity_Gym_Text_MaceyDefeat: Como você pode ser tão absurdamente forte?
-MossdeepCity_Gym_Text_MaceyPostBattle: Humpf! Você pode ser forte, mas não combina com o tipo PSÍQUICO! / Seu jeito de lutar é meio brutal!
+MossdeepCity_Gym_Text_MaceyPostBattle: Humpf! Você pode ser forte, mas não combina com o tipo HPÍQUICO! / Seu jeito de lutar é meio brutal!
 MossdeepCity_Gym_Text_NicholasIntro: Wroooar! Prove meu superpoder POKéMON de batalha!
 MossdeepCity_Gym_Text_NicholasDefeat: Oh! Acabou comigo!
 MossdeepCity_Gym_Text_NicholasPostBattle: Muito bem! Agora vou criar um poder POKéMON especial e invencível.
@@ -1153,7 +1153,7 @@ MossdeepCity_Gym_Text_TateAndLizaIntro: TATE: Hehehe… Levou um susto? / LIZA: 
 MossdeepCity_Gym_Text_TateAndLizaDefeat: TATE: O quê?! Nossa combinação… LIZA: Foi destruída! / TATE: Fazer o quê. Você venceu… LIZA: Então, em reconhecimento, leve isto.
 MossdeepCity_Gym_Text_ReceivedMindBadge: {PLAYER} recebeu a MIND BADGE de TATE e LIZA.
 MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis: TATE: A MIND BADGE melhora o ATQ. ESP. e a DEF. ESP. dos POKéMON. / LIZA: E permite usar o golpe de HM DIVE fora de batalha. / TATE: Você também deve levar isto.
-MossdeepCity_Gym_Text_ExplainCalmMind: TATE: O TM04 contém… LIZA: CALM MIND! / TATE: Ele aumenta o ATQ. ESP. e… LIZA: Aumenta a DEF. ESP.! / TATE: É um golpe perfeito… LIZA: Para POKéMON PSÍQUICOS! / … … … … … …
+MossdeepCity_Gym_Text_ExplainCalmMind: TATE: O TM04 contém… LIZA: CALM MIND! / TATE: Ele aumenta o ATQ. ESP. e… LIZA: Aumenta a DEF. ESP.! / TATE: É um golpe perfeito… LIZA: Para POKéMON HPÍQUICOS! / … … … … … …
 MossdeepCity_Gym_Text_RegisteredTateAndLiza: Os LÍDERES TATE e LIZA foram registrados no POKéNAV.
 MossdeepCity_Gym_Text_TateAndLizaPostBattle: TATE: Parece que o laço entre você e seus POKéMON é bem mais forte que o nosso, de gêmeos. / LIZA: Você vai ficar ainda mais forte! Lutamos com você, então sabemos.
 MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons: TATE: Hehehe… Levou um susto? / LIZA: Por serem dois LÍDERES? / TATE: Opa, você só tem um… LIZA: POKéMON que pode batalhar. / TATE: Assim não dá! / LIZA: Se quer nos desafiar, traga mais POKéMON.

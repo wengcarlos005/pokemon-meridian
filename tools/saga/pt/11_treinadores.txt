@@ -608,9 +608,9 @@ Route117_Text_MegRematchNotEnoughMons: MEG: Só tem um POKéMON? Então não pod
 Route117_Text_MelinaIntro: Não é gostoso batalhar olhando lindas flores?
 Route117_Text_MelinaDefeat: Oh, isso é bem impressionante!
 Route117_Text_MelinaPostBattle: É maravilhoso correr olhando as flores.
-Route117_Text_BrandiIntro: Vou demonstrar o poder oculto num POKéMON PSÍQUICO!
+Route117_Text_BrandiIntro: Vou demonstrar o poder oculto num POKéMON HPÍQUICO!
 Route117_Text_BrandiDefeat: Espantoso!
-Route117_Text_BrandiPostBattle: POKéMON PSÍQUICO são complexos. Devia capturar alguns.
+Route117_Text_BrandiPostBattle: POKéMON HPÍQUICO são complexos. Devia capturar alguns.
 Route117_Text_AishaIntro: Concentração total na vitória. É assim que batalho!
 Route117_Text_AishaDefeat: Não perco tempo com raiva de uma derrota. Prefiro treinar.
 Route117_Text_AishaPostBattle: Acho que, se você se preocupa em perder, tem mais chance de perder.

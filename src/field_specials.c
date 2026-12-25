@@ -173,14 +173,14 @@ static u16 SampleResortGorgeousReward(void);
 static void Task_ShakeScreen(u8 taskId);
 static void Task_EndScreenShake(u8 taskId);
 
-static const u8 sText_BigGuy[] = _("Big guy");
-static const u8 sText_BigGirl[] = _("Big girl");
-static const u8 sText_Son[] = _("son");
-static const u8 sText_Daughter[] = _("daughter");
-static const u8 sText_99TimesPlus[] = _("99 times +");
-static const u8 sText_1MinutePlus[] = _("1 minute +");
-static const u8 sText_SpaceSeconds[] = _(" seconds");
-static const u8 sText_SpaceTimes[] = _(" time(s)");
+static const u8 sText_BigGuy[] = _("Garotão");
+static const u8 sText_BigGirl[] = _("Garotona");
+static const u8 sText_Son[] = _("filho");
+static const u8 sText_Daughter[] = _("filha");
+static const u8 sText_99TimesPlus[] = _("mais de 99 vezes");
+static const u8 sText_1MinutePlus[] = _("mais de 1 minuto");
+static const u8 sText_SpaceSeconds[] = _(" segundos");
+static const u8 sText_SpaceTimes[] = _(" vez(es)");
 
 static const u8 sText_Wallace[] = _("WALLACE");
 static const u8 sText_Steven[] = _("STEVEN");
@@ -2521,17 +2521,17 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
     },
     [SCROLL_MULTI_POKEMON_FAN_CLUB_RATER] =
     {
-        COMPOUND_STRING("0 pts"),
-        COMPOUND_STRING("10 pts"),
-        COMPOUND_STRING("20 pts"),
-        COMPOUND_STRING("30 pts"),
-        COMPOUND_STRING("40 pts"),
-        COMPOUND_STRING("50 pts"),
-        COMPOUND_STRING("60 pts"),
-        COMPOUND_STRING("70 pts"),
-        COMPOUND_STRING("80 pts"),
-        COMPOUND_STRING("90 pts"),
-        COMPOUND_STRING("100 pts"),
+        COMPOUND_STRING("0 pt."),
+        COMPOUND_STRING("10 pts."),
+        COMPOUND_STRING("20 pts."),
+        COMPOUND_STRING("30 pts."),
+        COMPOUND_STRING("40 pts."),
+        COMPOUND_STRING("50 pts."),
+        COMPOUND_STRING("60 pts."),
+        COMPOUND_STRING("70 pts."),
+        COMPOUND_STRING("80 pts."),
+        COMPOUND_STRING("90 pts."),
+        COMPOUND_STRING("100 pts."),
         COMPOUND_STRING("?")
     },
     [SCROLL_MULTI_BF_EXCHANGE_CORNER_DECOR_VENDOR_1] =
@@ -5322,7 +5322,7 @@ static void Task_ElevatorShake(u8 taskId)
     }
 }
 
-static const u8 sText_NowOn[] = _("Now on:");
+static const u8 sText_NowOn[] = _("Agora em:");
 
 void DrawElevatorCurrentFloorWindow(void)
 {
@@ -5581,24 +5581,25 @@ void SampleResortGorgeousMonAndReward(void)
     StringCopy(gStringVar1, gSpeciesInfo[VarGet(VAR_RESORT_GORGEOUS_REQUESTED_MON)].speciesName);
 }
 
+// Asks for a species by its National Pokedex number, never for a form of its own or a disabled one
 static enum Species SampleResortGorgeousMon(void)
 {
-    u16 i;
-    enum Species species;
+    u32 i;
+    enum NationalDexOrder dexNum = 1;
+
     for (i = 0; i < 100; i++)
     {
-        species = (Random() % (NUM_SPECIES - 1)) + 1;
-        if (GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), 0) == TRUE)
-            return species;
+        dexNum = (Random() % NATIONAL_DEX_COUNT) + 1;
+        if (GetSetPokedexFlag(dexNum, FLAG_GET_SEEN))
+            return NationalPokedexNumToSpecies(dexNum);
     }
-    while (GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), 0) != TRUE)
+    for (i = 0; i < NATIONAL_DEX_COUNT; i++)
     {
-        if (species == SPECIES_BULBASAUR)
-            species = NUM_SPECIES - 1;
-        else
-            species--;
+        if (GetSetPokedexFlag(dexNum, FLAG_GET_SEEN))
+            return NationalPokedexNumToSpecies(dexNum);
+        dexNum = (dexNum == NATIONAL_DEX_COUNT) ? 1 : dexNum + 1;
     }
-    return species;
+    return SPECIES_BULBASAUR;
 }
 
 static const u16 sResortGorgeousDeluxeRewards[] = {

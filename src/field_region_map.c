@@ -231,7 +231,7 @@ static void PrintRegionMapSecName(void)
 
 static void PrintTitleWindowText(void)
 {
-    static const u8 FlyPromptText[] = _("{R_BUTTON} FLY");
+    static const u8 FlyPromptText[] = _("{R_BUTTON} VOAR");
     const u8 *region;
     if (IN_FRLG_REGION)
         region = gText_Kanto;

@@ -388,7 +388,7 @@ BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful:
 
 BattleFrontier_Lounge7_Text_SoftboiledDesc::
 	.string "Recupera até\n"
-	.string "metade do PS\n"
+	.string "metade do HP\n"
 	.string "máximo.$"
 
 BattleFrontier_Lounge7_Text_SeismicTossDesc::
@@ -397,7 +397,7 @@ BattleFrontier_Lounge7_Text_SeismicTossDesc::
 	.string "usuário.$"
 
 BattleFrontier_Lounge7_Text_DreamEaterDesc::
-	.string "Rouba PS de um\n"
+	.string "Rouba HP de um\n"
 	.string "alvo que dorme.$"
 
 BattleFrontier_Lounge7_Text_MegaPunchDesc::
@@ -452,7 +452,7 @@ BattleFrontier_Lounge7_Text_IcyWindDesc::
 
 BattleFrontier_Lounge7_Text_EndureDesc::
 	.string "Aguenta um ataque\n"
-	.string "e fica com 1 PS.$"
+	.string "e fica com 1 HP.$"
 
 BattleFrontier_Lounge7_Text_PsychUpDesc::
 	.string "Copia os efeitos\n"

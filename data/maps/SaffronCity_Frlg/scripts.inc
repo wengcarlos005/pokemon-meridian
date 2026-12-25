@@ -193,7 +193,7 @@ SaffronCity_Text_FightingDojo::
 SaffronCity_Text_GymSign::
 	.string "GINÁSIO POKéMON DE SAFFRON CITY\n"
 	.string "LÍDER: SABRINA A Mestra dos POKéMON\l"
-	.string "PSÍQUICOS!$"
+	.string "HPÍQUICOS!$"
 
 SaffronCity_Text_FullHealCuresStatus::
 	.string "DICAS DE TREINADOR\p"
@@ -212,7 +212,7 @@ SaffronCity_Text_SilphCoSign::
 	.string "SEDE DA SILPH CO.$"
 
 SaffronCity_Text_MrPsychicsHouse::
-	.string "CASA DO SR. PSÍQUICO$"
+	.string "CASA DO SR. HPÍQUICO$"
 
 SaffronCity_Text_SilphsLatestProduct::
 	.string "O novo produto da SILPH! Lançamento a\n"

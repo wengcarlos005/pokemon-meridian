@@ -1,19 +1,19 @@
 const struct EasyChatWordInfo gEasyChatGroup_Trainer[] = {
     [EC_INDEX(EC_WORD_I_CHOOSE_YOU)] =
     {
-        .text = COMPOUND_STRING("I CHOOSE YOU"),
+        .text = COMPOUND_STRING("ESCOLHO VOCÊ"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_BAG),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_GOTCHA)] =
     {
-        .text = COMPOUND_STRING("GOTCHA"),
+        .text = COMPOUND_STRING("PEGUEI"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CENTER),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TRADE)] =
     {
-        .text = COMPOUND_STRING("TRADE"),
+        .text = COMPOUND_STRING("TROCA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_EGG),
         .enabled = TRUE,
     },
@@ -25,55 +25,55 @@ const struct EasyChatWordInfo gEasyChatGroup_Trainer[] = {
     },
     [EC_INDEX(EC_WORD_EVOLVE)] =
     {
-        .text = COMPOUND_STRING("EVOLVE"),
+        .text = COMPOUND_STRING("EVOLUIR"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_ENCYCLOPEDIA),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ENCYCLOPEDIA)] =
     {
-        .text = COMPOUND_STRING("ENCYCLOPEDIA"),
+        .text = COMPOUND_STRING("ENCICLOPÉDIA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_EVOLVE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_NATURE)] =
     {
-        .text = COMPOUND_STRING("NATURE"),
+        .text = COMPOUND_STRING("NATUREZA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_FLAME),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_CENTER)] =
     {
-        .text = COMPOUND_STRING("CENTER"),
+        .text = COMPOUND_STRING("CENTRO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GET),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_EGG)] =
     {
-        .text = COMPOUND_STRING("EGG"),
+        .text = COMPOUND_STRING("OVO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GOLD),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_LINK)] =
     {
-        .text = COMPOUND_STRING("LINK"),
+        .text = COMPOUND_STRING("CONEXÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GOTCHA),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SP_ABILITY)] =
     {
-        .text = COMPOUND_STRING("SP. ABILITY"),
+        .text = COMPOUND_STRING("HABIL. ESP."),
         .alphabeticalOrder = EC_INDEX(EC_WORD_GREEN),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TRAINER)] =
     {
-        .text = COMPOUND_STRING("TRAINER"),
+        .text = COMPOUND_STRING("TREINADOR"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_I_CHOOSE_YOU),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_VERSION)] =
     {
-        .text = COMPOUND_STRING("VERSION"),
+        .text = COMPOUND_STRING("VERSÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_LEAF),
         .enabled = TRUE,
     },
@@ -91,7 +91,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Trainer[] = {
     },
     [EC_INDEX(EC_WORD_GET)] =
     {
-        .text = COMPOUND_STRING("GET"),
+        .text = COMPOUND_STRING("OBTER"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_NATURE),
         .enabled = TRUE,
     },
@@ -109,49 +109,49 @@ const struct EasyChatWordInfo gEasyChatGroup_Trainer[] = {
     },
     [EC_INDEX(EC_WORD_LEVEL)] =
     {
-        .text = COMPOUND_STRING("LEVEL"),
+        .text = COMPOUND_STRING("NÍVEL"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_POKENAV),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_RED)] =
     {
-        .text = COMPOUND_STRING("RED"),
+        .text = COMPOUND_STRING("VERMELHO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_RED),
         .enabled = FALSE,
     },
     [EC_INDEX(EC_WORD_GREEN)] =
     {
-        .text = COMPOUND_STRING("GREEN"),
+        .text = COMPOUND_STRING("VERDE"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_RUBY),
         .enabled = FALSE,
     },
     [EC_INDEX(EC_WORD_BAG)] =
     {
-        .text = COMPOUND_STRING("BAG"),
+        .text = COMPOUND_STRING("BOLSA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SAPPHIRE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_FLAME)] =
     {
-        .text = COMPOUND_STRING("FLAME"),
+        .text = COMPOUND_STRING("CHAMA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SILVER),
         .enabled = FALSE,
     },
     [EC_INDEX(EC_WORD_GOLD)] =
     {
-        .text = COMPOUND_STRING("GOLD"),
+        .text = COMPOUND_STRING("OURO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SP_ABILITY),
         .enabled = FALSE,
     },
     [EC_INDEX(EC_WORD_LEAF)] =
     {
-        .text = COMPOUND_STRING("LEAF"),
+        .text = COMPOUND_STRING("FOLHA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_TRADE),
         .enabled = FALSE,
     },
     [EC_INDEX(EC_WORD_SILVER)] =
     {
-        .text = COMPOUND_STRING("SILVER"),
+        .text = COMPOUND_STRING("PRATA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_TRAINER),
         .enabled = FALSE,
     },

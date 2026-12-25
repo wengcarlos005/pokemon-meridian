@@ -2407,13 +2407,13 @@ Route117_Text_MelinaPostBattle:
 
 Route117_Text_BrandiIntro:
 	.string "Vou demonstrar o poder oculto num\n"
-	.string "POKéMON PSÍQUICO!$"
+	.string "POKéMON HPÍQUICO!$"
 
 Route117_Text_BrandiDefeat:
 	.string "Espantoso!$"
 
 Route117_Text_BrandiPostBattle:
-	.string "POKéMON PSÍQUICO são complexos. Devia\n"
+	.string "POKéMON HPÍQUICO são complexos. Devia\n"
 	.string "capturar alguns.$"
 
 Route117_Text_AishaIntro:

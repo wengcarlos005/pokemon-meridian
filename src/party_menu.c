@@ -8441,7 +8441,7 @@ void CursorCb_MoveItemCallback(u8 taskId)
             StringExpandPlaceholders(gStringVar4, gText_XsYWereSwapped);
             if (GetStringWidth(FONT_NORMAL, gStringVar4, 0) > GetWindowAttribute(WIN_MSG, WINDOW_WIDTH) * TILE_WIDTH)
             {
-                StringAppend(buffer, COMPOUND_STRING("{STR_VAR_1}'s {STR_VAR_2}\lwere swapped!{PAUSE_UNTIL_PRESS}"));
+                StringAppend(buffer, COMPOUND_STRING("{STR_VAR_2}\lde {STR_VAR_1}: trocados!{PAUSE_UNTIL_PRESS}"));
             }
             else
             {

@@ -155,7 +155,7 @@ SaffronCity_Gym_Text_JohanDefeat::
 	.string "Isto eu não previ!$"
 
 SaffronCity_Gym_Text_JohanPostBattle::
-	.string "POKéMON PSÍQUICOS só temem fantasmas\n"
+	.string "POKéMON HPÍQUICOS só temem fantasmas\n"
 	.string "e insetos!$"
 
 SaffronCity_Gym_Text_StacyIntro::
@@ -224,7 +224,7 @@ SaffronCity_Gym_Text_GymGuyAdvice::
 	.string "Os POKéMON da SABRINA usam poder\n"
 	.string "psíquico em vez de força.\p"
 	.string "POKéMON LUTADORES são fracos contra\n"
-	.string "PSÍQUICOS.\p"
+	.string "HPÍQUICOS.\p"
 	.string "Serão destruídos antes de dar o\n"
 	.string "primeiro soco!$"
 

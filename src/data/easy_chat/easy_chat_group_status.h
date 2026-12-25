@@ -1,7 +1,7 @@
 const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     [EC_INDEX(EC_WORD_DARK)] =
     {
-        .text = COMPOUND_STRING("DARK"),
+        .text = COMPOUND_STRING("SOMBRIO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_AIR_LOCK),
         .enabled = TRUE,
     },
@@ -49,31 +49,31 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_COLOR)] =
     {
-        .text = COMPOUND_STRING("COLOR"),
+        .text = COMPOUND_STRING("COR"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CHLOROPHYLL),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ALT_COLOR)] =
     {
-        .text = COMPOUND_STRING("ALT. COLOR"),
+        .text = COMPOUND_STRING("OUTRA COR"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CLEAR_BODY),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ROCK)] =
     {
-        .text = COMPOUND_STRING("ROCK"),
+        .text = COMPOUND_STRING("PEDRA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CLOUD_NINE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_BEAUTIFUL)] =
     {
-        .text = COMPOUND_STRING("BEAUTIFUL"),
+        .text = COMPOUND_STRING("BELO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_COLOR),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_BEAUTY)] =
     {
-        .text = COMPOUND_STRING("BEAUTY"),
+        .text = COMPOUND_STRING("BELEZA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_COLOR_CHANGE),
         .enabled = TRUE,
     },
@@ -85,7 +85,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_PSYCHIC)] =
     {
-        .text = COMPOUND_STRING("PSYCHIC"),
+        .text = COMPOUND_STRING("PSÍQUICO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_COOL),
         .enabled = TRUE,
     },
@@ -97,7 +97,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_FIGHTING)] =
     {
-        .text = COMPOUND_STRING("FIGHTING"),
+        .text = COMPOUND_STRING("LUTADOR"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CUTE),
         .enabled = TRUE,
     },
@@ -109,13 +109,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_SMART)] =
     {
-        .text = COMPOUND_STRING("SMART"),
+        .text = COMPOUND_STRING("INTELIGENTE"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_CUTENESS),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_SMARTNESS)] =
     {
-        .text = COMPOUND_STRING("SMARTNESS"),
+        .text = COMPOUND_STRING("INTELIGÊNCIA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_DAMP),
         .enabled = TRUE,
     },
@@ -127,13 +127,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_COOL)] =
     {
-        .text = COMPOUND_STRING("COOL"),
+        .text = COMPOUND_STRING("ESTILOSO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_DRAGON),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_COOLNESS)] =
     {
-        .text = COMPOUND_STRING("COOLNESS"),
+        .text = COMPOUND_STRING("ESTILO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_DRIZZLE),
         .enabled = TRUE,
     },
@@ -145,13 +145,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_CUTE)] =
     {
-        .text = COMPOUND_STRING("CUTE"),
+        .text = COMPOUND_STRING("FOFO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_EARLY_BIRD),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_CUTENESS)] =
     {
-        .text = COMPOUND_STRING("CUTENESS"),
+        .text = COMPOUND_STRING("FOFURA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_EFFECT_SPORE),
         .enabled = TRUE,
     },
@@ -169,7 +169,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_GRASS)] =
     {
-        .text = COMPOUND_STRING("GRASS"),
+        .text = COMPOUND_STRING("PLANTA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_FIRE),
         .enabled = TRUE,
     },
@@ -187,13 +187,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_GHOST)] =
     {
-        .text = COMPOUND_STRING("GHOST"),
+        .text = COMPOUND_STRING("FANTASMA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_FLYING),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_ICE)] =
     {
-        .text = COMPOUND_STRING("ICE"),
+        .text = COMPOUND_STRING("GELO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_FORECAST),
         .enabled = TRUE,
     },
@@ -229,7 +229,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_GROUND)] =
     {
-        .text = COMPOUND_STRING("GROUND"),
+        .text = COMPOUND_STRING("TERRA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_HUSTLE),
         .enabled = TRUE,
     },
@@ -301,19 +301,19 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_TYPE)] =
     {
-        .text = COMPOUND_STRING("TYPE"),
+        .text = COMPOUND_STRING("TIPO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_LIQUID_OOZE),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TOUGH)] =
     {
-        .text = COMPOUND_STRING("TOUGH"),
+        .text = COMPOUND_STRING("DURÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_MAGMA_ARMOR),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_TOUGHNESS)] =
     {
-        .text = COMPOUND_STRING("TOUGHNESS"),
+        .text = COMPOUND_STRING("FORÇA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_MAGNET_PULL),
         .enabled = TRUE,
     },
@@ -343,7 +343,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_ELECTRIC)] =
     {
-        .text = COMPOUND_STRING("ELECTRIC"),
+        .text = COMPOUND_STRING("ELÉTRICO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_OBLIVIOUS),
         .enabled = TRUE,
     },
@@ -361,7 +361,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_POISON)] =
     {
-        .text = COMPOUND_STRING("POISON"),
+        .text = COMPOUND_STRING("VENENO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_PATTERN),
         .enabled = TRUE,
     },
@@ -373,7 +373,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_DRAGON)] =
     {
-        .text = COMPOUND_STRING("DRAGON"),
+        .text = COMPOUND_STRING("DRAGÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_PKRS),
         .enabled = TRUE,
     },
@@ -421,7 +421,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_STEEL)] =
     {
-        .text = COMPOUND_STRING("STEEL"),
+        .text = COMPOUND_STRING("AÇO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_ROCK),
         .enabled = TRUE,
     },
@@ -445,13 +445,13 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_SHINE)] =
     {
-        .text = COMPOUND_STRING("SHINE"),
+        .text = COMPOUND_STRING("BRILHO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SAND_STREAM),
         .enabled = TRUE,
     },
     [EC_INDEX(EC_WORD_FLYING)] =
     {
-        .text = COMPOUND_STRING("FLYING"),
+        .text = COMPOUND_STRING("VOADOR"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_SAND_VEIL),
         .enabled = TRUE,
     },
@@ -541,7 +541,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_FIRE)] =
     {
-        .text = COMPOUND_STRING("FIRE"),
+        .text = COMPOUND_STRING("FOGO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_STURDY),
         .enabled = TRUE,
     },
@@ -571,7 +571,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_WATER)] =
     {
-        .text = COMPOUND_STRING("WATER"),
+        .text = COMPOUND_STRING("ÁGUA"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_THICK_FAT),
         .enabled = TRUE,
     },
@@ -583,7 +583,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_BUG)] =
     {
-        .text = COMPOUND_STRING("BUG"),
+        .text = COMPOUND_STRING("INSETO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_TOUGH),
         .enabled = TRUE,
     },
@@ -619,7 +619,7 @@ const struct EasyChatWordInfo gEasyChatGroup_Status[] = {
     },
     [EC_INDEX(EC_WORD_PATTERN)] =
     {
-        .text = COMPOUND_STRING("PATTERN"),
+        .text = COMPOUND_STRING("PADRÃO"),
         .alphabeticalOrder = EC_INDEX(EC_WORD_VOLT_ABSORB),
         .enabled = TRUE,
     },

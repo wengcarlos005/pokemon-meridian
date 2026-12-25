@@ -94,15 +94,15 @@ static const struct SignatureZMove sSignatureZMoves[] =
     {SPECIES_SNORLAX,                 ITEM_SNORLIUM_Z,           MOVE_GIGA_IMPACT,         MOVE_PULVERIZING_PANCAKE},
 };
 
-static const u8 sText_ResetStats[] = _("Reset Lowered Stats");
-static const u8 sText_StatsPlus[] = _("+ All Stats");
-static const u8 sText_StatsPlus2[] = _("++ All Stats");
-static const u8 sText_CritHitsPlus[] = _("+ Critical Hit Chance");
+static const u8 sText_ResetStats[] = _("Restaura Atributos");
+static const u8 sText_StatsPlus[] = _("+ Todos os Atributos");
+static const u8 sText_StatsPlus2[] = _("++ Todos os Atributos");
+static const u8 sText_CritHitsPlus[] = _("+ Chance de Crítico");
 static const u8 sText_FollowMe[] = _("Follow Me");
-static const u8 sText_RecoverHP[] = _("Recover HP");
-static const u8 sText_HealAllyHP[] = _("Heal Replacement HP");
-static const u8 sText_PowerColon[] = _("Power: ");
-static const u8 sText_NoAdditionalEffect[] = _("No Additional Effect");
+static const u8 sText_RecoverHP[] = _("Recupera HP");
+static const u8 sText_HealAllyHP[] = _("Cura HP do Próximo");
+static const u8 sText_PowerColon[] = _("Poder: ");
+static const u8 sText_NoAdditionalEffect[] = _("Sem Efeito Extra");
 
 // Functions
 bool32 IsZMove(enum Move move)

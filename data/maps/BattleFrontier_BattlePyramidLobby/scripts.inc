@@ -758,9 +758,9 @@ BattleFrontier_BattlePyramidLobby_Text_HintExplosion:
 	.string "…E vejo seus POKéMON caindo por eles…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPsychic:
-	.string "Vejo POKéMON do tipo PSÍQUICO…\p"
+	.string "Vejo POKéMON do tipo HPÍQUICO…\p"
 	.string "…E vejo seus POKéMON atormentados por\n"
-	.string "golpes PSÍQUICOS…$"
+	.string "golpes HPÍQUICOS…$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintRock:
 	.string "Vejo POKéMON do tipo PEDRA…\p"

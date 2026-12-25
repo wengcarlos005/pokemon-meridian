@@ -376,7 +376,7 @@ VerdanturfTown_BattleTentLobby_Text_ExplainMoveRules:
 	.string "Há golpes de ataque, que causam dano\n"
 	.string "direto no oponente.\p"
 	.string "Há golpes de defesa, usados para se\n"
-	.string "preparar contra ataques, recuperar PS\l"
+	.string "preparar contra ataques, recuperar HP\l"
 	.string "etc.\p"
 	.string "E há golpes mais esquisitos, que\n"
 	.string "enfraquecem o oponente com problemas\l"

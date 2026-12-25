@@ -472,10 +472,10 @@ BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc::
 	.string "Aumenta a VELOCIDADE de um POKéMON.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc::
-	.string "Aumenta o PS de um POKéMON.$"
+	.string "Aumenta o HP de um POKéMON.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc::
-	.string "Segurado, recupera PS aos poucos na\n"
+	.string "Segurado, recupera HP aos poucos na\n"
 	.string "batalha.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WhiteHerbDesc::

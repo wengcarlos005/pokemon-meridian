@@ -495,7 +495,7 @@ BattleFrontier_BattleArenaLobby_Text_LandingHitsWorked:
 BattleFrontier_BattleArenaLobby_Text_MatchWasDeclaredDraw:
 	.string "Nossa partida foi declarada empate.\p"
 	.string "Quando o tempo acabou, meu POKéMON e o\n"
-	.string "do oponente tinham quase o mesmo PS.$"
+	.string "do oponente tinham quase o mesmo HP.$"
 
 BattleFrontier_BattleArenaLobby_Text_OrderOfMonsImportant:
 	.string "Na ARENA DE BATALHA, a ordem dos\n"
@@ -551,9 +551,9 @@ BattleFrontier_BattleArenaLobby_Text_ExplainSkillRules:
 
 BattleFrontier_BattleArenaLobby_Text_ExplainBodyRules:
 	.string "O terceiro critério é o “Corpo”. Ele se\n"
-	.string "baseia em quanto PS restou no fim da\l"
+	.string "baseia em quanto HP restou no fim da\l"
 	.string "batalha.\p"
-	.string "A nota considera quanto PS o POKéMON\n"
+	.string "A nota considera quanto HP o POKéMON\n"
 	.string "tinha no começo da batalha e quanto\l"
 	.string "restou no fim.$"
 

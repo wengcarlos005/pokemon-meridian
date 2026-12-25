@@ -297,12 +297,12 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerMon1: Os POKéMON que l
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerMon2Ask: um {STR_VAR_2} com {STR_VAR_1}. / Tem interesse em fazer dupla comigo?
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerAccept: Ora, obrigada! Vou fazer a inscrição agora.
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerReject: Seria bom se eu pudesse ir com você em outra ocasião.
-BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMIntro: Sou {STR_VAR_1}, e tenho dons PSÍQUICOS!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMIntro: Sou {STR_VAR_1}, e tenho dons HPÍQUICOS!
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMMon1: A dupla que ando criando é um {STR_VAR_2} com {STR_VAR_1} e
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMMon2Ask: um {STR_VAR_2} com {STR_VAR_1}. / Gostaria de formar dupla comigo?
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMAccept: Claro! Eu cuido da inscrição!
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMReject: Se nos encontrarmos de novo, aí sim quero fazer dupla com você.
-BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFIntro: Sou {STR_VAR_1}. Tenho poderes PSÍQUICOS.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFIntro: Sou {STR_VAR_1}. Tenho poderes HPÍQUICOS.
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFMon1: Um {STR_VAR_2} com {STR_VAR_1} e
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFMon2Ask: um {STR_VAR_2} com {STR_VAR_1} são meus discípulos. / A ideia de formar uma parceria em dupla não lhe intriga?
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFAccept: Obrigada. Vou cuidar da inscrição.

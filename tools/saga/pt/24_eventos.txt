@@ -1,0 +1,33 @@
+gText_PokemartSign: “Itens escolhidos para a sua comodidade!” MERCADO POKéMON
+gText_PokemonCenterSign: “Renove seus parceiros cansados!” CENTRO POKéMON
+gText_MomOrDadMightLikeThisProgram: {STR_VAR_1} talvez goste deste programa. … … … … … … … … … … … … … … … … / Melhor ir andando!
+gText_WhichFloorWouldYouLike: Boas-vindas à LOJA DE DEPARTAMENTOS DE LILYCOVE. / Para qual andar deseja ir?
+gText_SandstormIsVicious: A tempestade de areia é terrível. Não dá para seguir em frente.
+gText_SelectWithoutRegisteredItem: Um item da BOLSA pode ser registrado no botão SELECT, para usar com facilidade.
+gText_PokemonTrainerSchoolEmail: Chegou um e-mail da ESCOLA DE TREINADORES POKéMON. / … … … … … … / Um POKéMON pode aprender até quatro golpes. / A habilidade de um TREINADOR aparece nos golpes que ele escolhe para os seus POKéMON. / … … … … … …
+gText_PlayerHouseBootPC: {PLAYER} ligou o PC.
+gText_PokeblockLinkCanceled: A conexão foi cancelada.
+gText_UnusedNicknameReceivedPokemon: Quer dar um apelido a {STR_VAR_2}, que você recebeu?
+gText_PlayerWhitedOut: {PLAYER} não tem mais POKéMON para lutar! / {PLAYER} ficou sem forças!
+gText_FirstShouldRestoreMonsHealth: Primeiro, vamos recuperar toda a saúde dos seus POKéMON.
+gText_MonsHealedShouldBuyPotions: Seus POKéMON recuperaram toda a saúde. / Se a energia deles, os HP, estiver baixa, venha nos ver. / Se for longe, compre algumas POTIONS no MERCADO POKéMON. / Esperamos que você brilhe!
+gText_MonsHealed: Seus POKéMON recuperaram toda a saúde. / Esperamos que você brilhe!
+gText_HadQuiteAnExperienceTakeRest: MÃE: {PLAYER}! Que bom ver você em casa. / Parece que você passou por poucas e boas. / Que tal descansar um pouquinho?
+gText_MomExplainHPGetPotions: MÃE: Ah, que bom! Você e seus POKéMON estão ótimos. / Acabei de falar com {STR_VAR_1}. / A energia dos POKéMON, pelo que me contou, é medida em HP. / Se seus POKéMON perderem os HP, dá para recuperar em qualquer CENTRO POKéMON. / Quem é esperto e vai viajar para longe leva muitas POTIONS do MERCADO POKéMON. / Quero ter orgulho de você, meu bem! / Se cuida!
+gText_RegisteredTrainerinPokeNav: {STR_VAR_1} {STR_VAR_2} agora está no POKéNAV.
+gText_ComeBackWithSecretPower: Você conhece o TM SECRET POWER? / O nosso grupo adora o TM SECRET POWER. / Um dos nossos vai dar um a você. Volte e me mostre quando tiver. / Aí você entra para o grupo, e vendemos coisas boas em segredo.
+gText_PokerusExplanation: Seu POKéMON pode estar com POKéRUS. / Pouco se sabe sobre o POKéRUS, só que são formas de vida microscópicas que se prendem aos POKéMON. / Dizem que, com ele, os POKéMON crescem muito bem.
+gText_DoorOpenedFarAway: Parece que uma porta se abriu em algum lugar distante.
+gText_BigHoleInTheWall: Há um grande buraco na parede.
+gText_SorryWirelessClubAdjustments: Sinto muito. O CLUBE SEM FIO POKéMON está em ajustes.
+gText_UndergoingAdjustments: Parece que está em ajustes…
+gText_SorryTradeCenterInspections: Sinto muito. O CENTRO DE TROCAS está passando por uma inspeção.
+gText_SorryRecordCornerPreparation: Sinto muito. O CANTO DOS RECORDES está em preparação.
+gText_PlayerHandedOverTheItem: {PLAYER} entregou {STR_VAR_1}.
+gText_ThankYouForAccessingMysteryGift: Obrigado por usar o sistema de PRESENTE MISTERIOSO.
+gText_PlayerFoundOneTMHM: {PLAYER} achou um {STR_VAR_1} {STR_VAR_2}!
+gText_PlayerFoundTMHMs: {PLAYER} achou {STR_VAR_3} {STR_VAR_1} {STR_VAR_2}!
+gText_Sudowoodo_Attacked: A árvore estranha não gosta do WAILMER PAIL! / A árvore estranha atacou!
+gText_LegendaryFlewAway: {STR_VAR_1} voou para longe!
+gText_WantWhichFloor: Para qual andar deseja ir?
+Text_MonFlewAway: {STR_VAR_1} voou para longe!

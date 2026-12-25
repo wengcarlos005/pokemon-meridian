@@ -373,7 +373,7 @@ MossdeepCity_Gym_Text_GymGuideAdvice:
 	.string "E aí, tudo bem, futuro CAMPEÃO\n"
 	.string "{PLAYER}?\p"
 	.string "Os LÍDERES daqui usam POKéMON\n"
-	.string "PSÍQUICOS.\p"
+	.string "HPÍQUICOS.\p"
 	.string "Se usar POKéMON LUTADORES ou\n"
 	.string "VENENOSOS, vão sofrer um dano horrível!\p"
 	.string "E ainda vêm com ataques combinados\n"
@@ -479,7 +479,7 @@ MossdeepCity_Gym_Text_SylviaPostBattle:
 
 MossdeepCity_Gym_Text_NateIntro:
 	.string "Hohoho.\p"
-	.string "Preciso mostrar como o tipo PSÍQUICO é\n"
+	.string "Preciso mostrar como o tipo HPÍQUICO é\n"
 	.string "persistente.$"
 
 MossdeepCity_Gym_Text_NateDefeat:
@@ -523,7 +523,7 @@ MossdeepCity_Gym_Text_MaceyDefeat:
 
 MossdeepCity_Gym_Text_MaceyPostBattle:
 	.string "Humpf! Você pode ser forte, mas não\n"
-	.string "combina com o tipo PSÍQUICO!\p"
+	.string "combina com o tipo HPÍQUICO!\p"
 	.string "Seu jeito de lutar é meio brutal!$"
 
 MossdeepCity_Gym_Text_NicholasIntro:
@@ -573,7 +573,7 @@ MossdeepCity_Gym_Text_ExplainCalmMind:
 	.string "TATE: Ele aumenta o ATQ. ESP. e… LIZA:\n"
 	.string "Aumenta a DEF. ESP.!\p"
 	.string "TATE: É um golpe perfeito… LIZA: Para\n"
-	.string "POKéMON PSÍQUICOS!\p"
+	.string "POKéMON HPÍQUICOS!\p"
 	.string "… … … … … …$"
 
 MossdeepCity_Gym_Text_RegisteredTateAndLiza:

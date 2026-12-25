@@ -155,7 +155,7 @@ BattleFrontier_Lounge2_Text_SalonMaidenSilverMons::
 	.string "Já enfrentou a DAMA DO SALÃO?\p"
 	.string "Quando avalia o oponente, parece que\n"
 	.string "ela usa estes POKéMON:\p"
-	.string "Um POKéMON PSI do tipo PSÍQUICO, um\n"
+	.string "Um POKéMON PSI do tipo HPÍQUICO, um\n"
 	.string "POKéMON VULCÃO do tipo FOGO e um\l"
 	.string "POKéMON DORMINHOCO do tipo NORMAL.$"
 
@@ -164,7 +164,7 @@ BattleFrontier_Lounge2_Text_SalonMaidenGoldMons::
 	.string "ela está séria?\p"
 	.string "Quando batalha com tudo, parece que ela\n"
 	.string "usa estes POKéMON:\p"
-	.string "Um POKéMON ÉON DRAGÃO e PSÍQUICO, um\n"
+	.string "Um POKéMON ÉON DRAGÃO e HPÍQUICO, um\n"
 	.string "POKéMON TROVÃO do tipo ELÉTRICO e um\l"
 	.string "POKéMON DORMINHOCO do tipo NORMAL.$"
 
@@ -193,7 +193,7 @@ BattleFrontier_Lounge2_Text_DomeAceGoldMons::
 	.string "Um POKéMON ÉON de DRAGÃO e VOADOR, um\n"
 	.string "POKéMON PEIXE-LAMA de ÁGUA e TERRA e\l"
 	.string "um POKéMON PERNA DE FERRO de AÇO e\l"
-	.string "PSÍQUICO.$"
+	.string "HPÍQUICO.$"
 
 BattleFrontier_Lounge2_Text_FactoryHeadIsThere::
 	.string "Aposto que você não sabia!\p"

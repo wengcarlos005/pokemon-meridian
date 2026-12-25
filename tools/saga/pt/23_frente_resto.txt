@@ -136,7 +136,7 @@ BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFightingType: Pel
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPoisonType: Pelo visto, é um TREINADOR hábil com o tipo VENENO.
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGroundType: Pelo visto, é um TREINADOR hábil com o tipo TERRA.
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFlyingType: Pelo visto, é um TREINADOR hábil com o tipo VOADOR.
-BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPsychicType: Pelo visto, é um TREINADOR hábil com o tipo PSÍQUICO.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPsychicType: Pelo visto, é um TREINADOR hábil com o tipo HPÍQUICO.
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInBugType: Pelo visto, é um TREINADOR hábil com o tipo INSETO.
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInRockType: Pelo visto, é um TREINADOR hábil com o tipo PEDRA.
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGhostType: Pelo visto, é um TREINADOR hábil com o tipo FANTASMA.
@@ -354,8 +354,8 @@ BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc: Aumenta o ATQ. ESP. de um
 BattleFrontier_ExchangeServiceCorner_Text_IronDesc: Aumenta a DEFESA de um POKéMON.
 BattleFrontier_ExchangeServiceCorner_Text_ZincDesc: Aumenta a DEF. ESP. de um POKéMON.
 BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc: Aumenta a VELOCIDADE de um POKéMON.
-BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc: Aumenta o PS de um POKéMON.
-BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc: Segurado, recupera PS aos poucos na batalha.
+BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc: Aumenta o HP de um POKéMON.
+BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc: Segurado, recupera HP aos poucos na batalha.
 BattleFrontier_ExchangeServiceCorner_Text_WhiteHerbDesc: Segurado, restaura um atributo reduzido.
 BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc: Segurado, às vezes permite atacar primeiro.
 BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc: Segurado, livra o POKéMON da paixão.
@@ -369,7 +369,7 @@ BattleFrontier_Lounge1_Text_AverageAbility: …Hmm… / Este aqui, no geral, eu 
 BattleFrontier_Lounge1_Text_BetterThanAverageAbility: …Hmm… / Este aqui, no geral, eu diria que tem habilidade acima da média.
 BattleFrontier_Lounge1_Text_ImpressiveAbility: …Hmm… / Este aqui, no geral, eu diria que tem habilidade bem impressionante!
 BattleFrontier_Lounge1_Text_OutstandingAbility: …Hmm… / Este aqui, no geral, eu diria que tem habilidade maravilhosamente excepcional!
-BattleFrontier_Lounge1_Text_BestAspectHP: Aliás, o melhor aspecto dele, eu diria, é o PS…
+BattleFrontier_Lounge1_Text_BestAspectHP: Aliás, o melhor aspecto dele, eu diria, é o HP…
 BattleFrontier_Lounge1_Text_BestAspectAtk: Aliás, o melhor aspecto dele, eu diria, é o ATAQUE…
 BattleFrontier_Lounge1_Text_BestAspectDef: Aliás, o melhor aspecto dele, eu diria, é a DEFESA…
 BattleFrontier_Lounge1_Text_BestAspectSpAtk: Aliás, o melhor aspecto dele, eu diria, é o ATAQUE ESPECIAL…
@@ -391,11 +391,11 @@ BattleFrontier_Lounge2_Text_MyInformationsBeenUsefulRight: E então? E então? E
 BattleFrontier_Lounge2_Text_FacilityIsHottest: Vejamos… / Parece que o lugar mais quente do momento é: {STR_VAR_1}.
 BattleFrontier_Lounge2_Text_BattleTowerIsHottest: Vejamos… / Na TORRE DE BATALHA, o mais quente do momento é: {STR_VAR_1}.
 BattleFrontier_Lounge2_Text_SalonMaidenIsThere: Aposto que você não sabia! / Um dos melhores TREINADORES, que o SCOTT chama de CÉREBROS DA FRENTE, está lá. / Quem comanda o lugar é uma TREINADORA misteriosa chamada DAMA DO SALÃO.
-BattleFrontier_Lounge2_Text_SalonMaidenSilverMons: Já enfrentou a DAMA DO SALÃO? / Quando avalia o oponente, parece que ela usa estes POKéMON: / Um POKéMON PSI do tipo PSÍQUICO, um POKéMON VULCÃO do tipo FOGO e um POKéMON DORMINHOCO do tipo NORMAL.
-BattleFrontier_Lounge2_Text_SalonMaidenGoldMons: Já enfrentou a DAMA DO SALÃO quando ela está séria? / Quando batalha com tudo, parece que ela usa estes POKéMON: / Um POKéMON ÉON DRAGÃO e PSÍQUICO, um POKéMON TROVÃO do tipo ELÉTRICO e um POKéMON DORMINHOCO do tipo NORMAL.
+BattleFrontier_Lounge2_Text_SalonMaidenSilverMons: Já enfrentou a DAMA DO SALÃO? / Quando avalia o oponente, parece que ela usa estes POKéMON: / Um POKéMON PSI do tipo HPÍQUICO, um POKéMON VULCÃO do tipo FOGO e um POKéMON DORMINHOCO do tipo NORMAL.
+BattleFrontier_Lounge2_Text_SalonMaidenGoldMons: Já enfrentou a DAMA DO SALÃO quando ela está séria? / Quando batalha com tudo, parece que ela usa estes POKéMON: / Um POKéMON ÉON DRAGÃO e HPÍQUICO, um POKéMON TROVÃO do tipo ELÉTRICO e um POKéMON DORMINHOCO do tipo NORMAL.
 BattleFrontier_Lounge2_Text_DomeAceIsThere: Aposto que você não sabia! / Um dos melhores TREINADORES, que o SCOTT chama de CÉREBROS DA FRENTE, está lá. / Quem comanda o lugar é um TREINADOR extravagante chamado ÁS DO DOMO.
 BattleFrontier_Lounge2_Text_DomeAceSilverMons: Já enfrentou o ÁS DO DOMO? / Quando não leva o oponente a sério, ele usa estes três POKéMON: / Um POKéMON DRAGÃO dos tipos DRAGÃO e VOADOR, um POKéMON PEIXE-LAMA de ÁGUA e TERRA e um POKéMON CHAMA de FOGO e VOADOR.
-BattleFrontier_Lounge2_Text_DomeAceGoldMons: Já enfrentou o ÁS DO DOMO quando ele está sério? / Quando mostra sua estratégia, ele usa estes três POKéMON: / Um POKéMON ÉON de DRAGÃO e VOADOR, um POKéMON PEIXE-LAMA de ÁGUA e TERRA e um POKéMON PERNA DE FERRO de AÇO e PSÍQUICO.
+BattleFrontier_Lounge2_Text_DomeAceGoldMons: Já enfrentou o ÁS DO DOMO quando ele está sério? / Quando mostra sua estratégia, ele usa estes três POKéMON: / Um POKéMON ÉON de DRAGÃO e VOADOR, um POKéMON PEIXE-LAMA de ÁGUA e TERRA e um POKéMON PERNA DE FERRO de AÇO e HPÍQUICO.
 BattleFrontier_Lounge2_Text_FactoryHeadIsThere: Aposto que você não sabia! / Um dos melhores TREINADORES, que o SCOTT chama de CÉREBROS DA FRENTE, está lá. / Quem comanda o lugar é um TREINADOR excêntrico chamado CHEFE DA FÁBRICA.
 BattleFrontier_Lounge2_Text_FactoryHeadSilverMons: Já enfrentou o CHEFE DA FÁBRICA? / Deixe-me ver… Quando vai batalhar, ele só pega três POKéMON alugados. / Batalha quase nas mesmas condições que você.
 BattleFrontier_Lounge2_Text_FactoryHeadGoldMons: Já enfrentou o CHEFE DA FÁBRICA quando ele está sério? / Mesmo quando vai com tudo, ele pega três POKéMON alugados. / Batalha praticamente nas mesmas condições que você.
@@ -496,9 +496,9 @@ BattleFrontier_Lounge7_Text_RightTutorIntro: Ihihihi! / Sei que é difícil acre
 BattleFrontier_Lounge7_Text_RightTutorWelcomeBack: Ihihihi! / Veio aprender golpes fortes e bonitos?
 BattleFrontier_Lounge7_Text_ThinkLadiesDontGetAlong: Do jeito que essas senhoras falam mal uma da outra, você deve achar que elas não se dão bem. / Mas, se fosse verdade, não ficariam aqui juntas, ficariam?
 BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful: Quando eu era só um GAROTO, essas senhoras eram fortes e lindas. / Eram ídolos entre nós, TREINADORES. / Até hoje, a idade não diminuiu as habilidades delas. / Na verdade, os golpes dos POKéMON delas ficaram ainda mais refinados. / Mas… Por algum motivo, não consigo deixar de sentir isto… / Como o tempo é cruel…
-BattleFrontier_Lounge7_Text_SoftboiledDesc[96]: Recupera até metade do PS máximo.
+BattleFrontier_Lounge7_Text_SoftboiledDesc[96]: Recupera até metade do HP máximo.
 BattleFrontier_Lounge7_Text_SeismicTossDesc[96]: Causa dano igual ao nível do usuário.
-BattleFrontier_Lounge7_Text_DreamEaterDesc[96]: Rouba PS de um alvo que dorme.
+BattleFrontier_Lounge7_Text_DreamEaterDesc[96]: Rouba HP de um alvo que dorme.
 BattleFrontier_Lounge7_Text_MegaPunchDesc[96]: Um soco de força incrível.
 BattleFrontier_Lounge7_Text_MegaKickDesc[96]: Um chute de força extrema.
 BattleFrontier_Lounge7_Text_BodySlamDesc[96]: Joga o corpo; pode paralisar.
@@ -511,7 +511,7 @@ BattleFrontier_Lounge7_Text_SnoreDesc[96]: Ronco que só funciona dormindo.
 BattleFrontier_Lounge7_Text_MudSlapDesc[96]: Joga lama e reduz a precisão.
 BattleFrontier_Lounge7_Text_SwiftDesc[96]: Estrelas que nunca erram.
 BattleFrontier_Lounge7_Text_IcyWindDesc[96]: Vento gelado que reduz a VEL.
-BattleFrontier_Lounge7_Text_EndureDesc[96]: Aguenta um ataque e fica com 1 PS.
+BattleFrontier_Lounge7_Text_EndureDesc[96]: Aguenta um ataque e fica com 1 HP.
 BattleFrontier_Lounge7_Text_PsychUpDesc[96]: Copia os efeitos do alvo.
 BattleFrontier_Lounge7_Text_IcePunchDesc[96]: Soco de gelo; pode congelar.
 BattleFrontier_Lounge7_Text_ThunderPunchDesc[96]: Soco elétrico; pode paralisar.

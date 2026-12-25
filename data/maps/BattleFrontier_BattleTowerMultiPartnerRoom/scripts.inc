@@ -1561,7 +1561,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMIntro::
 	.string "Sou {STR_VAR_1}, e tenho dons\n"
-	.string "PSÍQUICOS!$"
+	.string "HPÍQUICOS!$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMMon1::
 	.string "A dupla que ando criando é um\n"
@@ -1580,7 +1580,7 @@ BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMReject::
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFIntro::
 	.string "Sou {STR_VAR_1}. Tenho poderes\n"
-	.string "PSÍQUICOS.$"
+	.string "HPÍQUICOS.$"
 
 BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFMon1::
 	.string "Um {STR_VAR_2} com {STR_VAR_1} e$"

@@ -259,13 +259,13 @@ gFameCheckerFlavorText_Sabrina0:: @ 0x81AE5E8
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}O que esta pessoa faz?\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LÍDER do GINÁSIO de SAFFRON CITY:\n"
 	.string "SABRINA, a Mestra dos POKéMON\l"
-	.string "PSÍQUICOS!$"
+	.string "HPÍQUICOS!$"
 
 gFameCheckerFlavorText_Sabrina1:: @ 0x81AE656
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}POKéMON favorito?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Conhece a moça que é LÍDER DO GINÁSIO\n"
 	.string "de SAFFRON CITY?\p"
-	.string "Ela usa POKéMON do tipo PSÍQUICO, não\n"
+	.string "Ela usa POKéMON do tipo HPÍQUICO, não\n"
 	.string "é?$"
 
 gFameCheckerFlavorText_Sabrina2:: @ 0x81AE6D7

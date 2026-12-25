@@ -30,7 +30,7 @@ SaffronCity_MrPsychicsHouse_Text_YouWantedThis::
 
 SaffronCity_MrPsychicsHouse_Text_ReceivedTM29FromMrPsychic::
 	.string "{PLAYER} recebeu o TM29 do SR.\n"
-	.string "PSÍQUICO.$"
+	.string "HPÍQUICO.$"
 
 SaffronCity_MrPsychicsHouse_Text_ExplainTM29::
 	.string "Você já sabe, não é? O TM29 é PSYCHIC.\p"

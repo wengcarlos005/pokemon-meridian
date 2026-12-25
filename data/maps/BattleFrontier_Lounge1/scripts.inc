@@ -185,7 +185,7 @@ BattleFrontier_Lounge1_Text_OutstandingAbility:
 
 BattleFrontier_Lounge1_Text_BestAspectHP:
 	.string "Aliás, o melhor aspecto dele, eu diria, é\n"
-	.string "o PS…$"
+	.string "o HP…$"
 
 BattleFrontier_Lounge1_Text_BestAspectAtk:
 	.string "Aliás, o melhor aspecto dele, eu diria, é\n"

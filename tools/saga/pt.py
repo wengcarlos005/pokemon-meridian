@@ -12,7 +12,8 @@ In battle messages {A} {D} {S} {E} are the attacker, defender, scripting and eff
 {T} {t}, {U} {u}, {V} {v} the attacker's, defender's and effect battler's team (capital: first word of the sentence);
 {1} {2} {3} the buffers, {M} the move, {I} the item; and ~NAME stands for STRINGID_NAME.
 Label[160]: is for windows that are 160 pixels wide and do not scroll; two spaces there leave an empty line.
-A label ending in ! is written as it is, with its own \\n \\p (menus and other small windows)."""
+A label ending in ! is written as it is, with its own \\n \\p (menus and other small windows).
+pt/c.pairs is for every other string of the C sources: after "@ file", lines "English => Portuguese" exactly as in the code."""
 import re, sys
 from pathlib import Path
 
@@ -23,7 +24,7 @@ VARS = {"PLAYER": 42, "RIVAL": 42, "KUN": 0, "PKMN": 16, "POKEBLOCK": 48}
 SCRIPT = re.compile(r'^(\w+)::?[^\n]*\n((?:[ \t]*(?:@[^\n]*)?\n)*(?:[ \t]*\.string[ \t]+"(?:[^"\\]|\\.)*"[^\n]*\n)+)', re.M)
 STRING = re.compile(r'\.string[ \t]+"((?:[^"\\]|\\.)*)"')
 SOURCE = re.compile(r'((?:\[(\w+)\][^=\n]*|\b(\w+)(?:\[[^\]\n]*\])+[^=\n]*)=\s*(?:COMPOUND_STRING|_)\()((?:\s*"(?:[^"\\]|\\.)*")+)(\s*\))')
-FILES = {"inc": [*ROOT.glob("data/maps/*/*.inc"), *ROOT.glob("data/scripts/*.inc"), *ROOT.glob("data/text/*.inc")],
+FILES = {"inc": [*ROOT.glob("data/maps/*/*.inc"), *ROOT.glob("data/scripts/*.inc"), *ROOT.glob("data/text/*.inc"), ROOT / "data/event_scripts.s"],
          "c": [ROOT / f for f in ("src/strings.c", "src/battle_message.c", "src/start_menu.c", "src/party_menu.c", "src/data/party_menu.h",
                                   "src/main_menu.c", "src/option_menu.c", "src/oak_speech.c", "src/battle_controller_oak_old_man.c", "src/saga_compass.c", "src/data/saga/influences.h")]}
 
@@ -196,9 +197,45 @@ def apply():
         new = BLOCK.sub(block, old)
         if new != old:
             (ROOT / f).write_text(new)
+    count = pairs()
     for name in sorted(set(table) - used):
         print("no such text:", name)
-    print(f"{len(used)} texts in Portuguese")
+    print(f"{len(used) + count} texts in Portuguese")
+
+
+ANY = re.compile(r'((?:\b_|COMPOUND_STRING)\()((?:\s*"(?:[^"\\]|\\.)*")+)(\s*\))')
+
+
+def pairs():
+    files, name = {}, None
+    for line in (PT / "c.pairs").read_text().splitlines():
+        if line.startswith("@ "):
+            name = line[2:]
+        elif " => " in line:
+            english, text = line.split(" => ")
+            files.setdefault(name, {})[english] = text
+    count = 0
+    for name, table in files.items():
+        old, used = (ROOT / name).read_text(), set()
+        known = {t: t for t in table.values()}
+
+        def put(m):
+            english = "".join(re.findall(r'"((?:[^"\\]|\\.)*)"', m[2]))
+            if english not in table:
+                used.add(known.get(english))
+                return m[0]
+            used.add(table[english])
+            for c in re.sub(r"\{[^}]*\}|\\.", "", table[english]):
+                if c not in WIDTH:
+                    sys.exit(f"{name}: the game has no letter {c!r} (in {table[english]!r})")
+            return f'{m[1]}"{table[english]}"{m[3]}'
+        new = ANY.sub(put, old)
+        if new != old:
+            (ROOT / name).write_text(new)
+        for text in sorted(set(table.values()) - used):
+            print(f"{name}: no such text: {text}")
+        count += len(table)
+    return count
 
 
 def dump(pattern, every=False):

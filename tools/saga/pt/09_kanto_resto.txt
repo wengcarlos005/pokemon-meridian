@@ -1538,11 +1538,11 @@ SaffronCity_Text_ImASecurityGuard: Sou segurança. / Não deixo entrar gente sus
 SaffronCity_Text_HesTakingASnooze: … Ronc… / Hah! Ele está tirando um cochilo!
 SaffronCity_Text_CitySign: SAFFRON CITY A Brilhante Terra Dourada do Comércio
 SaffronCity_Text_FightingDojo: DOJÔ DE LUTA
-SaffronCity_Text_GymSign: GINÁSIO POKéMON DE SAFFRON CITY LÍDER: SABRINA A Mestra dos POKéMON PSÍQUICOS!
+SaffronCity_Text_GymSign: GINÁSIO POKéMON DE SAFFRON CITY LÍDER: SABRINA A Mestra dos POKéMON HPÍQUICOS!
 SaffronCity_Text_FullHealCuresStatus: DICAS DE TREINADOR / FULL HEAL cura queimadura, paralisia, veneno, congelamento e sono. / Custa um pouco mais, porém é mais prático do que comprar os outros itens.
 SaffronCity_Text_GreatBallImprovedCatchRate: DICAS DE TREINADOR / A nova GREAT BALL tem mais chance de captura. / Use-a em POKéMON difíceis de pegar.
 SaffronCity_Text_SilphCoSign: SEDE DA SILPH CO.
-SaffronCity_Text_MrPsychicsHouse: CASA DO SR. PSÍQUICO
+SaffronCity_Text_MrPsychicsHouse: CASA DO SR. HPÍQUICO
 SaffronCity_Text_SilphsLatestProduct: O novo produto da SILPH! Lançamento a definir…
 SaffronCity_Text_TrainerFanClubSign: FÃ-CLUBE DE TREINADORES POKéMON / Muitos TREINADORES rabiscaram o nome nesta placa.
 SaffronCity_Text_HowCanClubNotRecognizeLance: Este FÃ-CLUBE… Ninguém aqui entende nada! / Como não reconhecem o brilho do LANCE? / Ele luta pela justiça! É frio e, ao mesmo tempo, ardente! O LANCE é o maior!
@@ -1558,7 +1558,7 @@ SaffronCity_Gym_Text_AmandaDefeat: Não foram bons o bastante!
 SaffronCity_Gym_Text_AmandaPostBattle: Entre iguais, vence quem tem mais força de vontade. / Para vencer a SABRINA, concentre-se e deseje a vitória.
 SaffronCity_Gym_Text_JohanIntro: Nosso poder invisível assusta você?
 SaffronCity_Gym_Text_JohanDefeat: Isto eu não previ!
-SaffronCity_Gym_Text_JohanPostBattle: POKéMON PSÍQUICOS só temem fantasmas e insetos!
+SaffronCity_Gym_Text_JohanPostBattle: POKéMON HPÍQUICOS só temem fantasmas e insetos!
 SaffronCity_Gym_Text_StacyIntro: Os POKéMON ficam parecidos com seus TREINADORES. / Então os seus devem ser fortes!
 SaffronCity_Gym_Text_StacyDefeat: Eu sabia!
 SaffronCity_Gym_Text_StacyPostBattle: Ainda tenho muito a aprender… / Preciso dominar PSYCHIC e ensiná-lo aos meus POKéMON…
@@ -1574,7 +1574,7 @@ SaffronCity_Gym_Text_CameronPostBattle: Antes havia dois GINÁSIOS POKéMON em S
 SaffronCity_Gym_Text_PrestonIntro: O GINÁSIO POKéMON de SAFFRON é famoso por treinar psíquicos. / Você quer ver a SABRINA, não é? Eu sei!
 SaffronCity_Gym_Text_PrestonDefeat: Arrrgh!
 SaffronCity_Gym_Text_PrestonPostBattle: Isso mesmo! Li sua mente por telepatia!
-SaffronCity_Gym_Text_GymGuyAdvice: E aí, futuro campeão! / Os POKéMON da SABRINA usam poder psíquico em vez de força. / POKéMON LUTADORES são fracos contra PSÍQUICOS. / Serão destruídos antes de dar o primeiro soco!
+SaffronCity_Gym_Text_GymGuyAdvice: E aí, futuro campeão! / Os POKéMON da SABRINA usam poder psíquico em vez de força. / POKéMON LUTADORES são fracos contra HPÍQUICOS. / Serão destruídos antes de dar o primeiro soco!
 SaffronCity_Gym_Text_GymGuyPostVictory: Poder psíquico, é? / Com ele, eu faria uma fortuna nos caça-níqueis!
 SaffronCity_Gym_Text_GymStatue: GINÁSIO POKéMON DE SAFFRON LÍDER: SABRINA / TREINADORES VENCEDORES: {RIVAL}
 SaffronCity_Gym_Text_GymStatuePlayerWon: GINÁSIO POKéMON DE SAFFRON LÍDER: SABRINA / TREINADORES VENCEDORES: {RIVAL}, {PLAYER}
@@ -1585,7 +1585,7 @@ SaffronCity_House_Text_ExplainPPUp: Ganhei um PP UP de presente. / Ele aumenta o
 SaffronCity_Mart_Text_MaxRepelMoreEffectiveThanSuper: MAX REPEL impede que POKéMON mais fracos apareçam. / O efeito dura mais que o do SUPER REPEL.
 SaffronCity_Mart_Text_ReviveIsCostly: REVIVE é caro, mas reanima POKéMON desmaiados!
 SaffronCity_MrPsychicsHouse_Text_YouWantedThis: …Espere! Não diga nada! / Você queria isto!
-SaffronCity_MrPsychicsHouse_Text_ReceivedTM29FromMrPsychic: {PLAYER} recebeu o TM29 do SR. PSÍQUICO.
+SaffronCity_MrPsychicsHouse_Text_ReceivedTM29FromMrPsychic: {PLAYER} recebeu o TM29 do SR. HPÍQUICO.
 SaffronCity_MrPsychicsHouse_Text_ExplainTM29: Você já sabe, não é? O TM29 é PSYCHIC. / É um ataque que também pode baixar os atributos especiais do alvo.
 SaffronCity_MrPsychicsHouse_Text_YouveNoRoom: Onde pretende guardar isto? Não há espaço.
 SaffronCity_PokemonCenter_1F_Text_GrowthRatesDifferBySpecies: Cada espécie de POKéMON cresce num ritmo diferente.
@@ -2099,7 +2099,7 @@ ThreeIsland_Text_Doduo: DODUO: Gigiih!
 ThreeIsland_House1_Text_YoureAlwaysSoCool: LOSTELLE: Oi, {PLAYER}! Você é sempre tão legal! / Um dia faço almoço para você também, {PLAYER}.
 ThreeIsland_House1_Text_RareRocksGemsDisplayed: Pedras e gemas raras em exposição.
 ThreeIsland_House2_Text_CantMakeThisSpoonBend: Urrrrrrrrgggghhhh… Kwaaaaah! / …Não adianta! Não consigo entortar esta colher com a mente. / Talvez eu não tenha poder psíquico nenhum.
-ThreeIsland_House2_Text_IAdmireSabrina: Conhece a LÍDER do GINÁSIO de SAFFRON CITY? / Ela usa POKéMON do tipo PSÍQUICO, certo? / Eu a admiro de verdade. / Dizem que ela é muito calma, e linda também.
+ThreeIsland_House2_Text_IAdmireSabrina: Conhece a LÍDER do GINÁSIO de SAFFRON CITY? / Ela usa POKéMON do tipo HPÍQUICO, certo? / Eu a admiro de verdade. / Dizem que ela é muito calma, e linda também.
 ThreeIsland_House3_Text_WantedToLiveSomewhereQuiet: Comprei esta casa porque queria morar num lugar calmo. / Acho que hoje vou pescar.
 ThreeIsland_House4_Text_GhostsInBerryForest: Nunca, nunca vá sozinho à BERRY FOREST. / Por quê? Tem fantasmas lá.
 ThreeIsland_House4_Text_PapaKeepsLyingToMe: Papai vive mentindo e não me deixa sair para brincar!

@@ -23,7 +23,7 @@ ThreeIsland_House2_Text_CantMakeThisSpoonBend::
 ThreeIsland_House2_Text_IAdmireSabrina::
 	.string "Conhece a LÍDER do GINÁSIO de SAFFRON\n"
 	.string "CITY?\p"
-	.string "Ela usa POKéMON do tipo PSÍQUICO,\n"
+	.string "Ela usa POKéMON do tipo HPÍQUICO,\n"
 	.string "certo?\p"
 	.string "Eu a admiro de verdade.\p"
 	.string "Dizem que ela é muito calma, e linda\n"
