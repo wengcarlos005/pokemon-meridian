@@ -7068,8 +7068,13 @@ void ApplyExperienceMultipliers(s32 *expAmount, enum PartySlot expGetterMonId, e
         u16 faintedLevel = gBattleMons[faintedBattler].level;
         u16 expGetterLevel = GetMonData(&gParties[B_TRAINER_PLAYER][expGetterMonId], MON_DATA_LEVEL);
 
+    #if IS_SAGA && !TESTING
+        // Being ahead of the foe never takes experience away; being behind still gives more. The challenge
+        // comes from the trainers, who keep up with the party: SAGA_ADAPTIVE and SAGA_BOSS_ADAPTIVE.
+        expGetterLevel = min(expGetterLevel, faintedLevel);
+    #endif
         // The table covers levels 1-100. Above that only the level *difference* matters, and it
-        // counts double: whoever is behind catches up fast, whoever is ahead stops gaining, so
+        // counts double: whoever is behind catches up fast, so
         // a team never needs to grind to follow a region's level curve.
         if (faintedLevel > 100)
         {
@@ -7085,15 +7090,6 @@ void ApplyExperienceMultipliers(s32 *expAmount, enum PartySlot expGetterMonId, e
     }
 #if IS_SAGA && !TESTING
     *expAmount = *expAmount * ((gBattleTypeFlags & BATTLE_TYPE_TRAINER) ? SAGA_EXP_PERCENT : SAGA_WILD_EXP_PERCENT) / 100;
-#endif
-#if IS_SAGA
-    // Soft ceiling: 3% less for every 1% of lead over the foe, never below 35%. The first 5 levels of
-    // lead are free, for in the first routes a level is a lot of percents. Trainers keep up with the
-    // party (SAGA_ADAPTIVE), so exploring and fighting everybody does not make the next leader trivial.
-    s32 foeLevel = gBattleMons[faintedBattler].level;
-    s32 lead = (s32)GetMonData(&gParties[B_TRAINER_PLAYER][expGetterMonId], MON_DATA_LEVEL) - foeLevel - 5;
-    if (lead > 0)
-        *expAmount = max(1, *expAmount * max(35, 100 - 300 * lead / (foeLevel + 10)) / 100);
 #endif
 }
 

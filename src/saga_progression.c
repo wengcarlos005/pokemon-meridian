@@ -141,7 +141,12 @@ u32 ScaleTrainerLevel(u32 trainerId, u32 dataLevel)
 
     // Never lowers a level: being underlevelled is answered by the catch-up experience.
     if (difficulty != DIFFICULTY_EASY && partyLevel > level)
-        level += min((partyLevel - level) / SAGA_ADAPTIVE_DIVISOR, level * SAGA_ADAPTIVE_CAP_PERCENT / 100);
+    {
+        if (level >= SAGA_BOSS_ADAPTIVE_MIN_LEVEL && Saga_GetTrainerStanding(trainerId) == STANDING_BOSS)
+            level += (partyLevel - level) * SAGA_BOSS_ADAPTIVE_PERCENT / 100;
+        else
+            level += min((partyLevel - level) / SAGA_ADAPTIVE_DIVISOR, level * SAGA_ADAPTIVE_CAP_PERCENT / 100);
+    }
 
     return max(MIN_LEVEL, min(level, MAX_LEVEL));
 #else

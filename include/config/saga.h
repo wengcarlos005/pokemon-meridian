@@ -36,8 +36,11 @@
 #define SAGA_PINNED_VARS_START      0x4200
 
 // Trainers follow part of the gap between their level and the player's best Pokemon.
-#define SAGA_ADAPTIVE_DIVISOR       3   // 1/3 of the gap...
-#define SAGA_ADAPTIVE_CAP_PERCENT   12  // ...up to 12% of the trainer's own level
+#define SAGA_ADAPTIVE_DIVISOR       2   // 1/2 of the gap...
+#define SAGA_ADAPTIVE_CAP_PERCENT   40  // ...up to 40% of the trainer's own level
+// Leaders, champions and rivals close this much of the gap, with no limit. Not in the first gym.
+#define SAGA_BOSS_ADAPTIVE_PERCENT  90
+#define SAGA_BOSS_ADAPTIVE_MIN_LEVEL 16
 
 // The strong ones are ahead of the road: leaders, champions and rivals 3% more in the first region
 // and 1.5% more in each of the next ones; veterans half of that.

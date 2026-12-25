@@ -31,6 +31,7 @@ enum SagaSaveStatus
 
 bool32 SagaEpisode_AreMapsOutdated(void);
 void SagaEpisode_UpdateSavedPlaces(void);
+void SagaEpisode_MakePartyStarterShiny(void);
 void SagaEpisode_MakeStarterShiny(void);
 void SagaEpisode_SplitStarters(void);
 void SagaEpisode_StampSave(u32 episode);

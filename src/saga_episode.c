@@ -165,14 +165,22 @@ static void MakeShinyIfOaksStarter(struct BoxPokemon *mon)
     SetBoxMonData(mon, MON_DATA_IS_SHINY, &isShiny);
 }
 
+// On every new map too: an emulator's save state skips CONTINUE.
+void SagaEpisode_MakePartyStarterShiny(void)
+{
+#if IS_SAGA && !TESTING
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+        MakeShinyIfOaksStarter(&gParties[B_TRAINER_PLAYER][i].box);
+#endif
+}
+
 // First partners are shiny now. Whoever got theirs before that has it changed on CONTINUE.
 void SagaEpisode_MakeStarterShiny(void)
 {
 #if IS_SAGA && !TESTING
     u32 i, j;
 
-    for (i = 0; i < PARTY_SIZE; i++)
-        MakeShinyIfOaksStarter(&gParties[B_TRAINER_PLAYER][i].box);
+    SagaEpisode_MakePartyStarterShiny();
     for (i = 0; i < TOTAL_BOXES_COUNT; i++)
         for (j = 0; j < IN_BOX_COUNT; j++)
             MakeShinyIfOaksStarter(&gPokemonStoragePtr->boxes[i][j]);

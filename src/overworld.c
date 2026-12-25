@@ -943,6 +943,9 @@ static void LoadMapFromWarp(bool32 a1)
     bool8 isOutdoors;
     bool8 isIndoors;
 
+#if IS_SAGA
+    SagaEpisode_MakePartyStarterShiny();
+#endif
     LoadCurrentMapData();
     if (!(sObjectEventLoadFlag & SKIP_OBJECT_EVENT_LOAD))
     {
