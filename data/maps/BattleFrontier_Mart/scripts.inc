@@ -45,21 +45,20 @@ BattleFrontier_Mart_EventScript_Boy::
 	end
 
 BattleFrontier_Mart_Text_ChaperonGrandson:
-	.string "We came here to chaperon our\n"
-	.string "grandson.\p"
-	.string "But since we're here, we thought\n"
-	.string "we should get some souvenirs.$"
+	.string "Viemos aqui acompanhar nosso neto.\p"
+	.string "Mas, já que estamos aqui, achamos que\n"
+	.string "devíamos levar umas lembrancinhas.$"
 
 BattleFrontier_Mart_Text_ProteinMakeNiceGift:
-	.string "Dear, what do you think of this?\n"
-	.string "Wouldn't this make a nice gift?\p"
-	.string "It's…PRO…TE…IN?\n"
-	.string "It sounds delicious, doesn't it?$"
+	.string "Querido, o que acha disto? Não seria um\n"
+	.string "belo presente?\p"
+	.string "É…PRO…TE…IN? Parece delicioso, não\n"
+	.string "parece?$"
 
 BattleFrontier_Mart_Text_FacilitiesDontAllowItems:
-	.string "A lot of the BATTLE FRONTIER's\n"
-	.string "facilities don't allow the use of items\l"
-	.string "during battles.\p"
-	.string "That rule makes things tougher than\n"
-	.string "they already are!$"
+	.string "Muitas instalações da FRENTE DE\n"
+	.string "BATALHA não deixam usar itens nas\l"
+	.string "batalhas.\p"
+	.string "Essa regra deixa tudo ainda mais\n"
+	.string "difícil!$"
 

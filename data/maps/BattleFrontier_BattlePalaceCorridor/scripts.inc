@@ -120,30 +120,29 @@ BattleFrontier_BattlePalaceCorridor_Movement_AttendantEnterBattleRoom:
 	step_end
 
 BattleFrontier_BattlePalaceCorridor_Text_PeopleAndMonAreSame:
-	.string "People and POKéMON, they are but\n"
-	.string "the same…\p"
-	.string "Their individual nature makes them\n"
-	.string "good at certain things, and not good\l"
-	.string "at others.$"
+	.string "Pessoas e POKéMON são todos iguais…\p"
+	.string "A natureza de cada um os faz bons em\n"
+	.string "certas coisas e ruins em outras.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_LetMonDoWhatItLikes:
-	.string "Rather than trying to make a POKéMON\n"
-	.string "do what it dislikes, try to let it do\l"
-	.string "what it likes and is good at doing.\p"
-	.string "Put yourself in the POKéMON's position\n"
-	.string "and consider what moves it would like.$"
+	.string "Em vez de forçar um POKéMON a fazer o\n"
+	.string "que não gosta, deixe que ele faça o que\l"
+	.string "gosta e sabe fazer bem.\p"
+	.string "Ponha-se no lugar do POKéMON e pense\n"
+	.string "de que golpes ele gostaria.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_MonDifferentWhenCornered:
-	.string "A POKéMON's nature is a remarkable\n"
-	.string "thing…\p"
-	.string "Some POKéMON behave in a completely\n"
-	.string "different way when they are cornered.$"
+	.string "A natureza de um POKéMON é algo\n"
+	.string "notável…\p"
+	.string "Alguns POKéMON agem de modo\n"
+	.string "totalmente diferente quando estão\l"
+	.string "encurralados.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_BeginningToUnderstandNature:
-	.string "Are you beginning to understand how\n"
-	.string "a POKéMON's nature makes it behave?$"
+	.string "Está começando a entender como a\n"
+	.string "natureza de um POKéMON o faz agir?$"
 
 BattleFrontier_BattlePalaceCorridor_Text_HeartfeltBondBetweenYouAndMons:
-	.string "Ah… I see a strong, heartfelt bond\n"
-	.string "between you and your POKéMON…$"
+	.string "Ah… Vejo um laço forte e sincero entre\n"
+	.string "você e seus POKéMON…$"
 

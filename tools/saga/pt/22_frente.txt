@@ -1,0 +1,499 @@
+BattleFrontier_BattleArenaLobby_Text_WelcomeToBattleArena: Onde o espírito de luta dos TREINADORES é posto à prova! / Boas-vindas à ARENA DE BATALHA! / Sou seu guia no Torneio de Nocautes!
+BattleFrontier_BattleArenaLobby_Text_WishToTakeChallenge: Agora, deseja encarar o desafio da ARENA DE BATALHA?
+BattleFrontier_BattleArenaLobby_Text_AwaitAnotherChallenge: Aguardamos seu desafio em outra ocasião!
+BattleFrontier_BattleArenaLobby_Text_ExplainChallenge: Na ARENA DE BATALHA, realizamos o Torneio de Nocautes. / Todos os participantes entram com uma equipe de três POKéMON. / Os três POKéMON devem ficar na ordem em que vão aparecer. / Na batalha, eles aparecem um por vez, na ordem definida. / Depois de entrar, o POKéMON fica em campo até a partida ser decidida. / Se nada se decidir em três turnos, a partida vai a julgamento. / Se quiser interromper o desafio, salve o jogo. / Sem salvar, não será possível continuar o desafio. / Se conseguir a façanha de vencer sete TREINADORES seguidos, receberá Pontos de Batalha.
+BattleFrontier_BattleArenaLobby_Text_OkayToSave: Antes de ir à ARENA DE BATALHA, é preciso salvar. Tudo bem?
+BattleFrontier_BattleArenaLobby_Text_WhichLevelMode: A ARENA DE BATALHA oferece dois níveis de desafio, Nível 50 e Nível Livre. Qual você escolhe?
+BattleFrontier_BattleArenaLobby_Text_SelectThreeMons: Muito bem, agora escolha seus três POKéMON, por favor.
+BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLvOpen: Atenção! / Você não tem os três POKéMON exigidos para entrar. / Para participar, traga três POKéMON de espécies diferentes. / Eles também não podem segurar itens iguais. / OVOS{STR_VAR_1}.
+BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsEnd: Quando terminar os preparativos, volte, por favor.
+BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLv50: Atenção! / Você não tem os três POKéMON exigidos para entrar. / Para participar, traga três POKéMON de espécies diferentes. / Os três POKéMON devem ser de Nível 50 ou menos. / Eles também não podem segurar itens iguais. / OVOS{STR_VAR_1}.
+BattleFrontier_BattleArenaLobby_Text_GuideYouToArena: Agora levarei você à ARENA DE BATALHA.
+BattleFrontier_BattleArenaLobby_Text_DidntSaveBeforeShuttingDown: Atenção! / Você não salvou o jogo antes de desligar, salvou? / É lamentável, mas isso causou sua desclassificação do desafio. / É claro que você pode começar um novo desafio.
+BattleFrontier_BattleArenaLobby_Text_CongratsOnSevenWins: Parabéns pela esplêndida série de vitórias sobre sete TREINADORES!
+BattleFrontier_BattleArenaLobby_Text_RecordAchievement: Sua façanha será registrada. Espere enquanto salvo o jogo.
+BattleFrontier_BattleArenaLobby_Text_PresentYouWithPrize: Em comemoração às suas 7 vitórias seguidas, oferecemos este prêmio.
+BattleFrontier_BattleArenaLobby_Text_ReceivedPrize: {PLAYER} recebeu o prêmio {STR_VAR_1}.
+BattleFrontier_BattleArenaLobby_Text_BagFullReturnForPrize: Oh? Sua BOLSA parece estar cheia. / Abra espaço e volte para buscar seu prêmio.
+BattleFrontier_BattleArenaLobby_Text_ThankYouWaitWhileSave: Muito obrigado por participar! / Espere enquanto salvo o jogo.
+BattleFrontier_BattleArenaLobby_Text_AwaitAnotherChallenge2: Aguardamos seu desafio em outra ocasião!
+BattleFrontier_BattleArenaLobby_Text_LookingForwardToArrivalSaveGame: Esperávamos ansiosamente sua chegada. / Antes de ir à ARENA DE BATALHA, preciso salvar o jogo. Espere, por favor.
+BattleFrontier_BattleArenaLobby_Text_RecordLastMatch: Quer que eu grave sua última partida da ARENA DE BATALHA no seu PASSE DA FRENTE?
+BattleFrontier_BattleArenaLobby_Text_BadIdeaToNotAttack: Perdi por decisão do JUIZ… / Acho que não foi boa ideia só me defender e não atacar…
+BattleFrontier_BattleArenaLobby_Text_LandingHitsWorked: Venci no julgamento! / Acertar golpes sem parar no POKéMON do oponente funcionou!
+BattleFrontier_BattleArenaLobby_Text_MatchWasDeclaredDraw: Nossa partida foi declarada empate. / Quando o tempo acabou, meu POKéMON e o do oponente tinham quase o mesmo PS.
+BattleFrontier_BattleArenaLobby_Text_OrderOfMonsImportant: Na ARENA DE BATALHA, a ordem dos POKéMON é importantíssima. / Por exemplo, se o primeiro tem fraqueza contra certos tipos, ponha em segundo um com golpes supereficazes contra eles. / Acho que é um bom jeito de montar uma equipe eficiente.
+BattleFrontier_BattleArenaLobby_Text_RulesAreListed: As regras do Torneio de Nocautes estão listadas.
+BattleFrontier_BattleArenaLobby_Text_ReadWhichHeading: Qual tópico quer ler?
+BattleFrontier_BattleArenaLobby_Text_ExplainBattleRules: O Torneio de Nocautes tem regras especiais, diferentes das batalhas normais. / Primeiro, uma batalha dura só três turnos. / Se nada se decidir em três turnos, a partida vai a julgamento. / O JUIZ escolhe o vencedor pelo modo como os POKéMON batalharam. / Além disso, não se pode trocar de POKéMON até a batalha ser decidida.
+BattleFrontier_BattleArenaLobby_Text_ExplainMindRules: O primeiro critério é a “Mente”. Ele avalia a agressividade na batalha. / O julgamento se baseia em quantas vezes os TREINADORES mandaram usar golpes de ataque.
+BattleFrontier_BattleArenaLobby_Text_ExplainSkillRules: O segundo critério é a “Técnica”. Ele avalia a eficiência no uso dos golpes. / Se um golpe funciona, a nota de Técnica sobe. / Se um golpe falha, a nota de Técnica cai. / Se for golpe de ataque, a nota sobe se ele for “supereficaz” e cai se for “pouco eficaz”. / A nota de Técnica não sobe com golpes como PROTECT e DETECT. / Se o oponente usar PROTECT ou DETECT e seu POKéMON não acertar o golpe, a nota de Técnica não cai.
+BattleFrontier_BattleArenaLobby_Text_ExplainBodyRules: O terceiro critério é o “Corpo”. Ele se baseia em quanto PS restou no fim da batalha. / A nota considera quanto PS o POKéMON tinha no começo da batalha e quanto restou no fim.
+BattleFrontier_BattleArenaLobby_Text_CongratsOnDefeatingTycoon: Uma vitória arrancada do MAGNATA DA ARENA e sete TREINADORES derrotados! / Parabéns pelo seu esplêndido desafio!
+BattleFrontier_BattleArenaLobby_Text_PleaseAcceptBattlePoints: Em reconhecimento ao seu espírito incansável, aceite estes Pontos de Batalha.
+BattleFrontier_BattleDomeLobby_Text_WelcomeSingleBattle: Onde as estratégias dos TREINADORES são postas à prova! / Boas-vindas ao DOMO DE BATALHA! / Sou seu guia no Torneio de BATALHAS SIMPLES.
+BattleFrontier_BattleDomeLobby_Text_TakeSinglesChallenge: Gostaria de desafiar o Torneio de BATALHAS SIMPLES?
+BattleFrontier_BattleDomeLobby_Text_HopeToSeeYouAgain: Esperamos ver você de novo.
+BattleFrontier_BattleDomeLobby_Text_ExplainSinglesChallenge: O Torneio de BATALHAS SIMPLES é o que o nome diz: um torneio de BATALHAS SIMPLES. / Cada TREINADOR deve inscrever três POKéMON. / Em cada batalha, um dos três POKéMON fica na reserva. / Os outros dois batalham, um por vez. / Escolha os dois que vão batalhar depois de examinar o trio do oponente. / Vence o torneio quem derrotar quatro TREINADORES. / O vencedor do torneio recebe Pontos de Batalha. / Se quiser interromper o torneio, salve o jogo. / Se não salvar antes de interromper, haverá desclassificação.
+BattleFrontier_BattleDomeLobby_Text_OkayToSaveBeforeChallenge: Antes de ir ao DOMO DE BATALHA, preciso salvar os dados. Tudo bem?
+BattleFrontier_BattleDomeLobby_Text_WhichLevelMode: O torneio oferece dois níveis de desafio, Nível 50 e Nível Livre. Qual você escolhe?
+BattleFrontier_BattleDomeLobby_Text_SelectThreeMons: Agora escolha os três POKéMON que deseja inscrever, por favor.
+BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLvOpen: Com licença! / Você não tem três POKéMON que possam participar. / Os POKéMON também devem segurar itens diferentes. / OVOS{STR_VAR_1}.
+BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsEnd: Venha falar comigo quando tudo estiver pronto.
+BattleFrontier_BattleDomeLobby_Text_NotEnoughValidMonsLv50: Com licença! / Você não tem três POKéMON que possam participar. / É preciso ter três POKéMON diferentes de Nível 50 ou menos. / Eles também devem segurar itens diferentes. / OVOS{STR_VAR_1}.
+BattleFrontier_BattleDomeLobby_Text_ShowYouToBattleDome: Agora vou levar você ao DOMO DE BATALHA.
+BattleFrontier_BattleDomeLobby_Text_DidntSaveBeforeQuitting: Com licença! / Você não salvou antes de sair do último desafio. / Por isso, seu desafio até aqui foi desclassificado. Sinto muito!
+BattleFrontier_BattleDomeLobby_Text_CongratsForWinningTourney: Parabéns por vencer seu Torneio de Batalha!
+BattleFrontier_BattleDomeLobby_Text_HereIsYourPrize: Aqui está o prêmio pela vitória no Torneio de Batalha.
+BattleFrontier_BattleDomeLobby_Text_ReceivedPrize: {PLAYER} recebeu o prêmio {STR_VAR_1}.
+BattleFrontier_BattleDomeLobby_Text_BagFullMakeRoom: Oh, sua BOLSA parece estar cheia. / Abra espaço na BOLSA e venha falar comigo.
+BattleFrontier_BattleDomeLobby_Text_ThankYouForPlaying: Obrigada por jogar!
+BattleFrontier_BattleDomeLobby_Text_RecordWillBeSaved: Seu resultado será salvo. Espere, por favor.
+BattleFrontier_BattleDomeLobby_Text_WeveBeenWaitingForYou: Esperávamos você!
+BattleFrontier_BattleDomeLobby_Text_OkayToSaveBeforeChallenge2: Antes de ir ao DOMO DE BATALHA, preciso salvar os dados. Tudo bem?
+BattleFrontier_BattleDomeLobby_Text_WelcomeDoubleBattle: Onde as estratégias dos TREINADORES são postas à prova! / Boas-vindas ao DOMO DE BATALHA! / Sou seu guia no Torneio de BATALHAS EM DUPLA.
+BattleFrontier_BattleDomeLobby_Text_TakeDoublesChallenge: Gostaria de desafiar o Torneio de BATALHAS EM DUPLA?
+BattleFrontier_BattleDomeLobby_Text_ExplainDoublesChallenge: O Torneio de BATALHAS EM DUPLA é o que o nome diz: um torneio de BATALHAS EM DUPLA. / Cada TREINADOR deve inscrever três POKéMON. / Em cada batalha, um dos três POKéMON fica na reserva. / Os outros dois participam da BATALHA EM DUPLA. / Escolha os dois que vão batalhar depois de examinar o trio do oponente. / Vence o torneio quem derrotar quatro TREINADORES. / O vencedor do torneio recebe Pontos de Batalha. / Se quiser interromper o torneio, salve o jogo. / Se não salvar antes de interromper, haverá desclassificação.
+BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLv50: São os resultados do último Torneio de BATALHAS SIMPLES de Nível 50.
+BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLv50: São os resultados do último Torneio de BATALHAS EM DUPLA de Nível 50.
+BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsSinglesLvOpen: São os resultados do último Torneio de BATALHAS SIMPLES de Nível Livre.
+BattleFrontier_BattleDomeLobby_Text_PrevTourneyResultsDoublesLvOpen: São os resultados do último Torneio de BATALHAS EM DUPLA de Nível Livre.
+BattleFrontier_BattleDomeLobby_Text_LastWinnerWasTough: Você viu? O último Torneio de Batalha? / Quem venceu foi {STR_VAR_1}, com uma força incrível. / Veja os resultados no monitor ao lado do PC.
+BattleFrontier_OutsideWest_Text_LongDreamedAboutBattleFrontier: A FRENTE DE BATALHA… Faz tempo que sonho com um lugar assim.
+BattleFrontier_OutsideWest_Text_BattleDomeSign2: DOMO DE BATALHA Seja a Superestrela Invencível!
+BattleFrontier_OutsideWest_Text_QuestionMarkUnderConstruction: O ?????? Em Construção!
+BattleFrontier_BattleDomeLobby_Text_WinnersGainReputation: Quem emenda vitórias em torneios no DOMO DE BATALHA ganha fama de estrela. / Essa fama atrai TREINADORES fortes ao DOMO DE BATALHA. / A verdadeira superestrela é quem consegue continuar vencendo torneios.
+BattleFrontier_BattleDomeLobby_Text_TrashedInFirstRound: Topei com um dos favoritos do torneio logo na primeira rodada. / Claro que levei uma surra…
+BattleFrontier_BattleDomeLobby_Text_NeedToCheckOpponentCarefully: Eu teria vencido se tivesse deixado este POKéMON na reserva. / É preciso examinar bem os POKéMON do oponente antes de escolher os seus.
+BattleFrontier_BattleDomeLobby_Text_CongratsDefeatedTucker: Parabéns! / Você derrotou o ÁS DO DOMO e venceu o Torneio de Batalha!
+BattleFrontier_BattleDomeLobby_Text_AwardTheseBattlePoints: Em reconhecimento à sua estratégia, que foi uma beleza, oferecemos estes Pontos de Batalha!
+BattleFrontier_BattleDomeLobby_Text_RecordLastMatch: Quer gravar sua última partida do DOMO DE BATALHA no seu PASSE DA FRENTE?
+BattleFrontier_BattleDomeLobby_Text_RulesAreListed: As regras do Torneio de Batalha estão listadas.
+BattleFrontier_BattleDomeLobby_Text_ReadWhichHeading: Qual tópico quer ler?
+BattleFrontier_BattleDomeLobby_Text_ExplainMatchupRules: As chaves do torneio são montadas conforme a força dos POKéMON dos TREINADORES. / Elas evitam que TREINADORES fortes se enfrentem logo de cara.
+BattleFrontier_BattleDomeLobby_Text_ExplainTourneyTree: A tabela do torneio, que chamamos de “Árvore”, pode ser vista com qualquer guia na Sala de Espera. / A Árvore do Torneio mostra vários tipos de dados. / Entre eles, os resultados do torneio anterior, os POKéMON dos TREINADORES e seus estilos de batalha.
+BattleFrontier_BattleDomeLobby_Text_ExplainDoubleKORules: Se os POKéMON desmaiarem ao mesmo tempo, num nocaute duplo, os JUÍZES analisam a partida e declaram o vencedor.
+BattleFrontier_BattleFactoryLobby_Text_WelcomeForSingleBattle: Onde a inteligência dos TREINADORES é posta à prova! / Boas-vindas à FÁBRICA DE BATALHA! / Sou seu guia no Torneio de Trocas Simples.
+BattleFrontier_BattleFactoryLobby_Text_TakeSinglesChallenge: Gostaria de encarar o desafio de Trocas Simples?
+BattleFrontier_BattleFactoryLobby_Text_ExplainSinglesChallenge: O Torneio de Trocas Simples é uma competição de BATALHAS SIMPLES só com POKéMON alugados. / Primeiro, você recebe três POKéMON emprestados só para este evento. / Com os POKéMON alugados, você trava uma BATALHA SIMPLES. / Se vencer, pode trocar um dos seus POKéMON alugados. / Repita o ciclo de batalha e troca. Com sete vitórias seguidas, você ganha Pontos de Batalha. / Se quiser interromper o desafio, salve o jogo. / Se não salvar, haverá desclassificação.
+BattleFrontier_BattleFactoryLobby_Text_LookForwardToNextVisit: Aguardamos sua próxima visita.
+BattleFrontier_BattleFactoryLobby_Text_WhichLevelMode: Que nível deseja desafiar? Nível 50 ou Nível Livre?
+BattleFrontier_BattleFactoryLobby_Text_OkayToSaveBeforeChallenge: Antes de começar o desafio, preciso salvar o jogo. Tudo bem?
+BattleFrontier_BattleFactoryLobby_Text_WillHoldMonsForSafekeeping: Certo, vou guardar seus POKéMON em segurança enquanto você compete.
+BattleFrontier_BattleFactoryLobby_Text_ReturnMonsSaveResults: Obrigada por participar! / Vou devolver seus POKéMON em troca dos alugados. / Também preciso salvar os resultados do evento. Espere, por favor.
+BattleFrontier_BattleFactoryLobby_Text_ReturnMons: Vou devolver seus POKéMON em troca dos alugados.
+BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins: Parabéns! Você venceu sete partidas seguidas no Torneio de Trocas!
+BattleFrontier_BattleFactoryLobby_Text_AwardBattlePointsForStreak: Em reconhecimento às suas 7 vitórias seguidas, oferecemos estes Pontos de Batalha.
+BattleFrontier_BattleFactoryLobby_Text_MaxBattlePoints: Oh, oh, oh! / Seus Pontos de Batalha estão no máximo. / Volte depois de usar alguns Pontos de Batalha.
+BattleFrontier_BattleFactoryLobby_Text_WaitingForYouToResume: Esperávamos você! / Antes de retomar o desafio, preciso salvar o jogo.
+BattleFrontier_BattleFactoryLobby_Text_DidntSaveBeforeQuitting: Lamento dizer, mas você não salvou antes de parar de jogar da última vez. / Por isso, houve desclassificação do desafio.
+BattleFrontier_BattleFactoryLobby_Text_WellReturnMons: Vamos devolver seus próprios POKéMON.
+BattleFrontier_BattleFactoryLobby_Text_ReceivedPrizeItem: {PLAYER} recebeu o prêmio {STR_VAR_1}.
+BattleFrontier_BattleFactoryLobby_Text_WelcomeForDoubleBattle: Onde a inteligência dos TREINADORES é posta à prova! / Boas-vindas à FÁBRICA DE BATALHA! / Sou seu guia no Torneio de Trocas em Dupla.
+BattleFrontier_BattleFactoryLobby_Text_TakeDoublesChallenge: Gostaria de encarar o desafio de Trocas em Dupla?
+BattleFrontier_BattleFactoryLobby_Text_ExplainDoublesChallenge: O Torneio de Trocas em Dupla é uma competição de BATALHAS EM DUPLA só com POKéMON alugados. / Primeiro, você recebe três POKéMON emprestados só para este evento. / Com os POKéMON alugados, você trava uma BATALHA EM DUPLA. / Se vencer, pode trocar um dos seus POKéMON alugados. / Repita o ciclo de batalha e troca. Com sete vitórias seguidas, você ganha Pontos de Batalha. / Se quiser interromper o desafio, salve o jogo. / Se não salvar antes de interromper, haverá desclassificação.
+BattleFrontier_BattleFactoryLobby_Text_CongratsForDefeatingHead: Parabéns por derrotar o CHEFE DA FÁBRICA e vencer sete partidas seguidas!
+BattleFrontier_BattleFactoryLobby_Text_AwardBattlePoints: Em reconhecimento ao seu vasto conhecimento e à sua inteligência, oferecemos estes Pontos de Batalha.
+BattleFrontier_BattleFactoryLobby_Text_ExchangeMonsAndSave: Vou trocar os POKéMON alugados pelos seus. / Preciso salvar os dados da batalha, então espere, por favor.
+BattleFrontier_BattleFactoryLobby_Text_RecordLastMatch: Quer gravar sua última partida da FÁBRICA DE BATALHA no seu PASSE DA FRENTE?
+BattleFrontier_BattleFactoryLobby_Text_NeedKnowledgeOfMonsMoves: Oi! Você, aí! / Acha que os eventos daqui são fáceis porque não precisa de uma equipe bem criada? / Eu não contaria com uma vitória tão fácil. / Sem conhecer a fundo os POKéMON e seus golpes, é duro continuar vencendo.
+BattleFrontier_BattleFactoryLobby_Text_SwappedForWeakMon: Troquei por um POKéMON fraco… Achei que era uma boa espécie… / Eles nos varreram do mapa…
+BattleFrontier_BattleFactoryLobby_Text_NeedToCheckOpponentsMons: As coisas não estão dando certo para mim. / Durante a batalha, é preciso ver se os POKéMON do oponente são bons.
+BattleFrontier_BattleFactoryLobby_Text_CantFigureOutStaffHints: Sabe que o pessoal daqui dá umas dicas sobre o próximo oponente? / Pois é, sou homem feito, mas não consigo entender as dicas.
+BattleFrontier_BattleFactoryLobby_Text_RentalMonsAreVaried: Tipo, sou muito forte, mas me canso fácil das coisas, então fiquei trocando e batalhando sem parar. / Aí, de tanto entrar nos eventos de Trocas, reparei que eles variam os POKéMON alugados.
+BattleFrontier_BattleFactoryLobby_Text_RulesAreListed: As regras do Torneio de Trocas estão listadas.
+BattleFrontier_BattleFactoryLobby_Text_ReadWhichHeading: Qual tópico quer ler?
+BattleFrontier_BattleFactoryLobby_Text_ExplainBasicRules: No Torneio de Trocas, só se usam três POKéMON. / Seja alugando ou trocando, sua equipe não pode ter dois POKéMON iguais.
+BattleFrontier_BattleFactoryLobby_Text_ExplainSwapPartnerRules: Só se pode trocar POKéMON com o TREINADOR que você acabou de derrotar. / E só pelos POKéMON que ele usou.
+BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNumberRules: Depois de cada vitória, você pode trocar por um dos POKéMON do oponente derrotado. / Não será possível trocar com o sétimo TREINADOR do evento.
+BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNotesRules: Há dois pontos importantes na troca de POKéMON. / Primeiro, na troca, não dá para ver os atributos do POKéMON que você vai receber. / Segundo, os POKéMON da equipe ficam na ordem em que foram alugados. / Essa ordem não muda, nem com as trocas.
+BattleFrontier_BattleFactoryLobby_Text_ExplainOpenLvRules: No Nível Livre, os POKéMON alugados e os dos oponentes são todos de Nível 100.
+BattleFrontier_BattlePalaceLobby_Text_WelcomeForSingleBattle: Onde o coração dos TREINADORES é posto à prova. / Boas-vindas ao PALÁCIO DE BATALHA. / Recebo desafios para os SALÕES DE BATALHA SIMPLES.
+BattleFrontier_BattlePalaceLobby_Text_TakeSingleBattleChallenge: Deseja encarar o desafio do SALÃO DE BATALHA SIMPLES?
+BattleFrontier_BattlePalaceLobby_Text_ExplainSingleBattleChallenge: No PALÁCIO DE BATALHA, há vários auditórios chamados SALÕES DE BATALHA SIMPLES. / As BATALHAS SIMPLES são como de costume, exceto por uma regra essencial, que deve ser obedecida. / Os TREINADORES só podem trocar de POKéMON. / Fora isso, é proibido dar ordens aos POKéMON. / Os POKéMON agem conforme sua natureza e batalham sozinhos. / Você deve confiar nos seus POKéMON e zelar por eles. / Se tiver a honra de vencer sete TREINADORES seguidos, receberá Pontos de Batalha. / Se quiser interromper o desafio, salve o jogo. / Se não salvar antes de interromper, haverá desclassificação.
+BattleFrontier_BattlePalaceLobby_Text_ReturnWhenFortified: Quando fortalecer seu coração e seus POKéMON, volte.
+BattleFrontier_BattlePalaceLobby_Text_WhichChallenge: Há dois SALÕES DE BATALHA, Nível 50 e Nível Livre. Qual desafio você escolhe?
+BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLv50: Ai, ai… / Você não tem os três POKéMON exigidos para o desafio. / Para entrar, traga três POKéMON de espécies diferentes. / Todos devem ser de Nível 50 ou menos. / Eles também não podem segurar itens iguais. / OVOS{STR_VAR_1}.
+BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsEnd: Volte quando terminar os preparativos.
+BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLvOpen: Ai, ai… / Você não tem os três POKéMON exigidos para o desafio. / Para entrar, traga três POKéMON de espécies diferentes. / Eles também não podem segurar itens iguais. / OVOS{STR_VAR_1}.
+BattleFrontier_BattlePalaceLobby_Text_NowSelectThreeMons: Bom. Agora, escolha seus três POKéMON.
+BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge2: Preciso salvar antes de levar você ao SALÃO DE BATALHA. Tudo bem?
+BattleFrontier_BattlePalaceLobby_Text_FollowMe: Bom. Agora, siga-me.
+BattleFrontier_BattlePalaceLobby_Text_ResultsWillBeRecorded: É um privilégio ter visto os feitos dos seus POKéMON. / Os resultados serão registrados. Espere um instante, por favor.
+BattleFrontier_BattlePalaceLobby_Text_FirmTrueBondsFor7WinStreak: Conseguir 7 vitórias seguidas… / Os laços entre seu coração e seus POKéMON parecem firmes e verdadeiros.
+BattleFrontier_BattlePalaceLobby_Text_FeatWillBeRecorded: Seu feito será registrado. Espere um instante, por favor.
+BattleFrontier_BattlePalaceLobby_Text_BattlePointsFor7WinStreak: Pela façanha das suas 7 vitórias seguidas, oferecemos estes Pontos de Batalha.
+BattleFrontier_BattlePalaceLobby_Text_NoSpaceForPrize: Parece que você não tem espaço para nosso prêmio. / Volte quando arrumar sua BOLSA.
+BattleFrontier_BattlePalaceLobby_Text_WeHaveBeenWaiting: Esperávamos você…
+BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge: Preciso salvar antes de levar você ao SALÃO DE BATALHA. Tudo bem?
+BattleFrontier_BattlePalaceLobby_Text_FailedToSaveBeforeEndingChallenge: Ai, ai… / Você não salvou antes de encerrar o último desafio. / Por isso, seu desafio foi desclassificado. É muito lamentável.
+BattleFrontier_BattlePalaceLobby_Text_ReceivedPrize: {PLAYER} recebeu o prêmio {STR_VAR_1}.
+BattleFrontier_BattlePalaceLobby_Text_LadyCanTellWhatMonsThink: Para um sujeito resistente como eu, POKéMON resistentes são os melhores. / A melhor defesa é o ataque! Atacar sem trégua é o máximo! / Mas não era disso que eu queria falar. / De vez em quando, uma moça muito linda passa por aqui. / Ela diz que sabe o que os POKéMON estão pensando. / Disso eu não sei, mas ela é linda mesmo. / Hã? Por que está me olhando assim?
+BattleFrontier_BattlePalaceLobby_Text_NatureAndMovesKeyHere: Hmm… / Parece que a natureza dos POKéMON e os golpes que aprenderam são a chave das batalhas daqui. / Mais precisamente, o que conta é se os golpes combinam com a natureza do POKéMON. / Se seu POKéMON estiver em apuros e não mostrar seu potencial, veja se os golpes combinam com a natureza dele.
+BattleFrontier_BattlePalaceLobby_Text_MonDocileButTransforms: Meu POKéMON costuma ser muito dócil. / Mas, num SALÃO DE BATALHA, às vezes parece se transformar em algo perverso! / Fica totalmente assustador. Chega a ser chocante.
+BattleFrontier_BattlePalaceLobby_Text_WhatNatureFavorsChippingAway: Que natureza teria um POKéMON que prefere enfraquecer os oponentes e desgastá-los aos poucos? / Eu me espantaria se fosse a natureza LAX. / Mas, não, não pode ser.
+BattleFrontier_BattlePalaceLobby_Text_WelcomeForDoubleBattle: Onde o coração dos TREINADORES é posto à prova. / Boas-vindas ao PALÁCIO DE BATALHA. / Recebo desafios para os SALÕES DE BATALHA EM DUPLA.
+BattleFrontier_BattlePalaceLobby_Text_TakeDoubleBattleChallenge: Deseja encarar o desafio do SALÃO DE BATALHA EM DUPLA?
+BattleFrontier_BattlePalaceLobby_Text_ExplainDoubleBattleChallenge: No PALÁCIO DE BATALHA, há vários auditórios chamados SALÕES DE BATALHA EM DUPLA. / As BATALHAS EM DUPLA são como de costume, exceto por uma regra essencial, que deve ser obedecida. / Os TREINADORES só podem trocar de POKéMON. / Fora isso, é proibido dar ordens aos POKéMON. / Os POKéMON agem conforme sua natureza e batalham sozinhos. / Você deve confiar nos seus POKéMON e zelar por eles. / Se tiver a honra de vencer sete TREINADORES seguidos, receberá Pontos de Batalha. / Se quiser interromper o desafio, salve o jogo. / Se não salvar antes de interromper, haverá desclassificação.
+BattleFrontier_BattlePalaceLobby_Text_ToDefeatMavenAnd7Trainers: Derrotar o SÁBIO DO PALÁCIO e sete TREINADORES seguidos…
+BattleFrontier_BattlePalaceLobby_Text_PresentYouWithBattlePoints: Em honra ao laço que você tem com seus POKéMON, oferecemos estes Pontos de Batalha.
+BattleFrontier_BattlePalaceLobby_Text_LikeToRecordMatch: Quer gravar sua última partida do PALÁCIO DE BATALHA no seu PASSE DA FRENTE?
+BattleFrontier_BattlePalaceLobby_Text_RulesAreListed: As regras do SALÃO DE BATALHA estão listadas.
+BattleFrontier_BattlePalaceLobby_Text_ReadWhichHeading: Qual tópico quer ler?
+BattleFrontier_BattlePalaceLobby_Text_ExplainRulesBasics: Aqui, os POKéMON devem pensar e batalhar sozinhos. / Diferente dos selvagens, os POKéMON que vivem com pessoas agem conforme sua natureza.
+BattleFrontier_BattlePalaceLobby_Text_ExplainRulesNature: Conforme a natureza, um POKéMON pode preferir atacar sempre. / Outro pode preferir se proteger de qualquer dano. / Outro ainda pode gostar de irritar ou confundir os oponentes. / Pela natureza, cada POKéMON tem golpes favoritos, que usa bem. / Também pode não gostar de certos golpes, que tem dificuldade em usar.
+BattleFrontier_BattlePalaceLobby_Text_ExplainRulesMoves: Há golpes de ataque, que causam dano direto no oponente. / Há golpes de defesa, usados para se preparar contra ataques, recuperar PS etc. / E há golpes mais esquisitos, que enfraquecem o oponente com problemas como veneno e paralisia. / Os POKéMON pensam em usar golpes destas três categorias.
+BattleFrontier_BattlePalaceLobby_Text_ExplainRulesUnderpowered: Sem ordens do TREINADOR, um POKéMON pode não conseguir usar bem certos golpes. / Um POKéMON não é bom com golpes de que não gosta. / Se só souber golpes que não combinam com sua natureza, muitas vezes não mostrará seu potencial.
+BattleFrontier_BattlePalaceLobby_Text_ExplainRulesWhenInDanger: Conforme a natureza, um POKéMON em apuros pode começar a usar golpes que não combinam com ela. / Se um POKéMON agir de modo estranho no aperto, observe com atenção.
+BattleFrontier_BattlePikeLobby_Text_WelcomeToBattlePike: Onde a sorte dos TREINADORES é posta à prova… / Boas-vindas à LANÇA DE BATALHA… / Sou seu guia na LANÇA DE BATALHA…
+BattleFrontier_BattlePikeLobby_Text_TakeChallenge: Gostaria de encarar a Batalha das Escolhas?
+BattleFrontier_BattlePikeLobby_Text_ExplainBattlePike: Aqui realizamos um evento chamado Batalha das Escolhas. / As regras são muito simples… / Escolha um de três caminhos e siga até a sala final, no fim da LANÇA DE BATALHA. Simples assim. / Porém, o que acontece no caminho escolhido depende só da sorte de quem desafia… / Se chegar ao fim, receberá Pontos de Batalha. / Se quiser interromper o desafio, fale com nossa equipe nas salas grandes do caminho. / Se não salvar antes de interromper, haverá desclassificação.
+BattleFrontier_BattlePikeLobby_Text_LookForwardToSeeingYou: Esperamos ver você em outra ocasião…
+BattleFrontier_BattlePikeLobby_Text_WhichChallengeMode: Há dois percursos, Nível 50 e Nível Livre. Qual vai desafiar?
+BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLv50: Peço perdão, mas… / Você não tem três POKéMON que possam entrar na Batalha das Escolhas. / É preciso ter três POKéMON diferentes de Nível 50 ou menos. / Eles também devem segurar itens diferentes. / OVOS{STR_VAR_1}.
+BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsEnd: Venha falar comigo quando tudo estiver pronto…
+BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLvOpen: Peço perdão, mas… / Você não tem três POKéMON que possam entrar na Batalha das Escolhas. / É preciso ter três POKéMON diferentes. / Eles também devem segurar itens diferentes. / OVOS{STR_VAR_1}.
+BattleFrontier_BattlePikeLobby_Text_PleaseChooseThreeMons: Escolha os três POKéMON que deseja levar ao desafio…
+BattleFrontier_BattlePikeLobby_Text_SaveBeforeChallenge: Antes de começar a Batalha das Escolhas, preciso salvar o jogo. Tudo bem?
+BattleFrontier_BattlePikeLobby_Text_StepThisWay: Venha por aqui, por favor…
+BattleFrontier_BattlePikeLobby_Text_ChallengeEndedRecordResults: Seu desafio terminou… / Vou registrar seus resultados. Espere, por favor…
+BattleFrontier_BattlePikeLobby_Text_PossessLuckInAbundance: Você concluiu o desafio… / Devo dizer… Parece ter sorte de sobra…
+BattleFrontier_BattlePikeLobby_Text_ShallRecordResults: Vou registrar seus resultados. Espere, por favor…
+BattleFrontier_BattlePikeLobby_Text_AwardYouTheseBattlePoints2: Em comemoração por concluir a Batalha das Escolhas, oferecemos estes Pontos de Batalha…
+BattleFrontier_BattlePikeLobby_Text_ReachedBattlePointLimit: Parece que você chegou ao limite de Pontos de Batalha… / Troque alguns por prêmios e depois volte…
+BattleFrontier_BattlePikeLobby_Text_FailedToSaveBeforeQuitting: Peço perdão, mas… / Você não salvou antes de sair do último desafio. / Por isso, seu desafio até aqui foi desclassificado. Sinto muito…
+BattleFrontier_BattlePikeLobby_Text_SnatchedVictoryFromQueen: Parabéns… / Você arrancou a vitória da RAINHA DA LANÇA e concluiu o evento…
+BattleFrontier_BattlePikeLobby_Text_AwardYouTheseBattlePoints: Em reconhecimento à sua sorte incrível, oferecemos estes Pontos de Batalha…
+BattleFrontier_BattlePikeLobby_Text_OneRoomAwayFromGoal: Aargh! Perdi minha chance! Faltava só uma sala para o fim! / Neste lugar, é melhor tomar cuidado com veneno, congelamento e tal.
+BattleFrontier_BattlePikeLobby_Text_NeverHadToBattleTrainer: Já concluí o desafio 10 vezes, mas nunca tive que enfrentar nenhum TREINADOR.
+BattleFrontier_BattlePikeLobby_Text_ThinkAbilitiesUsefulHere: Escute! Escute! / Não acha que as habilidades especiais dos POKéMON são úteis aqui?
+BattleFrontier_BattlePikeLobby_Text_TrainersWhicheverPathIChoose: Que lugar esquisito é este? Não entendo nada! / Já tentei o desafio um monte de vezes, mas só encontro TREINADORES, seja qual for o caminho.
+BattleFrontier_BattlePikeLobby_Text_RulesAreListed: As regras da Batalha das Escolhas estão listadas.
+BattleFrontier_BattlePikeLobby_Text_ReadWhichHeading: Qual tópico quer ler?
+BattleFrontier_BattlePikeLobby_Text_ExplainPokenavBagRules: Não se pode usar a BOLSA nem o POKéNAV durante a Batalha das Escolhas.
+BattleFrontier_BattlePikeLobby_Text_ExplainHeldItemRules: Durante a Batalha das Escolhas, cada FRUTA ou ERVA que os POKéMON segurarem só faz efeito uma vez.
+BattleFrontier_BattlePikeLobby_Text_ExplainMonOrderRules: Durante a Batalha das Escolhas, não se pode mudar a ordem dos POKéMON. / A ordem deve ser definida antes do desafio.
+BattlePyramid_Text_ExitHintUp1: A saída deste andar fica naquela direção: {UP_ARROW}
+BattlePyramid_Text_ExitHintLeft1: A saída deste andar fica naquela direção: {LEFT_ARROW}
+BattlePyramid_Text_ExitHintRight1: A saída deste andar fica naquela direção: {RIGHT_ARROW}
+BattlePyramid_Text_ExitHintDown1: A saída deste andar fica naquela direção: {DOWN_ARROW}
+BattlePyramid_Text_ExitHintUp2: A saída deste andar fica na direção {UP_ARROW}.
+BattlePyramid_Text_ExitHintLeft2: A saída deste andar fica na direção {LEFT_ARROW}.
+BattlePyramid_Text_ExitHintRight2: A saída deste andar fica na direção {RIGHT_ARROW}.
+BattlePyramid_Text_ExitHintDown2: A saída deste andar fica na direção {DOWN_ARROW}.
+BattlePyramid_Text_ExitHintUp3: A saída é por ali, {UP_ARROW}.
+BattlePyramid_Text_ExitHintLeft3: A saída é por ali, {LEFT_ARROW}.
+BattlePyramid_Text_ExitHintRight3: A saída é por ali, {RIGHT_ARROW}.
+BattlePyramid_Text_ExitHintDown3: A saída é por ali, {DOWN_ARROW}.
+BattlePyramid_Text_ExitHintUp4: Neste andar, a saída fica em algum lugar na direção {UP_ARROW}.
+BattlePyramid_Text_ExitHintLeft4: Neste andar, a saída fica em algum lugar na direção {LEFT_ARROW}.
+BattlePyramid_Text_ExitHintRight4: Neste andar, a saída fica em algum lugar na direção {RIGHT_ARROW}.
+BattlePyramid_Text_ExitHintDown4: Neste andar, a saída fica em algum lugar na direção {DOWN_ARROW}.
+BattlePyramid_Text_ExitHintUp5: A saída? É por ali, {UP_ARROW}.
+BattlePyramid_Text_ExitHintLeft5: A saída? É por ali, {LEFT_ARROW}.
+BattlePyramid_Text_ExitHintRight5: A saída? É por ali, {RIGHT_ARROW}.
+BattlePyramid_Text_ExitHintDown5: A saída? É por ali, {DOWN_ARROW}.
+BattlePyramid_Text_ExitHintUp6: Acontece que a saída fica na direção {UP_ARROW}.
+BattlePyramid_Text_ExitHintLeft6: Acontece que a saída fica na direção {LEFT_ARROW}.
+BattlePyramid_Text_ExitHintRight6: Acontece que a saída fica na direção {RIGHT_ARROW}.
+BattlePyramid_Text_ExitHintDown6: Acontece que a saída fica na direção {DOWN_ARROW}.
+BattlePyramid_Text_EightItemsRemaining1: Está procurando itens? / Ainda há oito itens para achar.
+BattlePyramid_Text_SevenItemsRemaining1: Está procurando itens? / Ainda há sete itens para achar.
+BattlePyramid_Text_SixItemsRemaining1: Está procurando itens? / Ainda há seis itens para achar.
+BattlePyramid_Text_FiveItemsRemaining1: Está procurando itens? / Ainda há cinco itens para achar.
+BattlePyramid_Text_FourItemsRemaining1: Está procurando itens? / Ainda há quatro itens para achar.
+BattlePyramid_Text_ThreeItemsRemaining1: Está procurando itens? / Ainda há três itens para achar.
+BattlePyramid_Text_TwoItemsRemaining1: Está procurando itens? / Ainda há dois itens para achar.
+BattlePyramid_Text_OneItemRemaining1: Está procurando itens? / Ainda há um item para achar.
+BattlePyramid_Text_ZeroItemsRemaining1: Está procurando itens? / Não há mais nada para achar!
+BattlePyramid_Text_EightItemsRemaining2: Como você venceu, vou contar um segredinho! / Ainda há oito itens por aqui.
+BattlePyramid_Text_SevenItemsRemaining2: Como você venceu, vou contar um segredinho! / Ainda há sete itens por aqui.
+BattlePyramid_Text_SixItemsRemaining2: Como você venceu, vou contar um segredinho! / Ainda há seis itens por aqui.
+BattlePyramid_Text_FiveItemsRemaining2: Como você venceu, vou contar um segredinho! / Ainda há cinco itens por aqui.
+BattlePyramid_Text_FourItemsRemaining2: Como você venceu, vou contar um segredinho! / Ainda há quatro itens por aqui.
+BattlePyramid_Text_ThreeItemsRemaining2: Como você venceu, vou contar um segredinho! / Ainda há três itens por aqui.
+BattlePyramid_Text_TwoItemsRemaining2: Como você venceu, vou contar um segredinho! / Ainda há dois itens por aqui.
+BattlePyramid_Text_OneItemRemaining2: Como você venceu, vou contar um segredinho! / Só há um item por aqui.
+BattlePyramid_Text_ZeroItemsRemaining2: Como você venceu, vou contar um segredinho! / Não sobrou nenhum item por aqui.
+BattlePyramid_Text_EightItemsRemaining3: Como anda seu estoque de itens? / Pelas minhas contas, ainda há oito itens esperando neste andar.
+BattlePyramid_Text_SevenItemsRemaining3: Como anda seu estoque de itens? / Pelas minhas contas, ainda há sete itens esperando neste andar.
+BattlePyramid_Text_SixItemsRemaining3: Como anda seu estoque de itens? / Pelas minhas contas, ainda há seis itens esperando neste andar.
+BattlePyramid_Text_FiveItemsRemaining3: Como anda seu estoque de itens? / Pelas minhas contas, ainda há cinco itens esperando neste andar.
+BattlePyramid_Text_FourItemsRemaining3: Como anda seu estoque de itens? / Pelas minhas contas, ainda há quatro itens esperando neste andar.
+BattlePyramid_Text_ThreeItemsRemaining3: Como anda seu estoque de itens? / Pelas minhas contas, ainda há três itens esperando neste andar.
+BattlePyramid_Text_TwoItemsRemaining3: Como anda seu estoque de itens? / Pelas minhas contas, ainda há dois itens esperando neste andar.
+BattlePyramid_Text_OneItemRemaining3: Como anda seu estoque de itens? / Pelas minhas contas, só há mais um item esperando neste andar.
+BattlePyramid_Text_ZeroItemsRemaining3: Como anda seu estoque de itens? / Pelas minhas contas, não há mais itens neste andar. Cuide-se bem!
+BattlePyramid_Text_EightItemsRemaining4: Você tem força, então merece uma dica! / Parece que há mais oito itens no chão.
+BattlePyramid_Text_SevenItemsRemaining4: Você tem força, então merece uma dica! / Parece que há mais sete itens no chão.
+BattlePyramid_Text_SixItemsRemaining4: Você tem força, então merece uma dica! / Parece que há mais seis itens no chão.
+BattlePyramid_Text_FiveItemsRemaining4: Você tem força, então merece uma dica! / Parece que há mais cinco itens no chão.
+BattlePyramid_Text_FourItemsRemaining4: Você tem força, então merece uma dica! / Parece que há mais quatro itens no chão.
+BattlePyramid_Text_ThreeItemsRemaining4: Você tem força, então merece uma dica! / Parece que há mais três itens no chão.
+BattlePyramid_Text_TwoItemsRemaining4: Você tem força, então merece uma dica! / Parece que há mais dois itens no chão.
+BattlePyramid_Text_OneItemRemaining4: Você tem força, então merece uma dica! / Parece que só há mais um item no chão.
+BattlePyramid_Text_ZeroItemsRemaining4: Você tem força, então merece uma dica! / Parece que não há mais itens no chão.
+BattlePyramid_Text_EightItemsRemaining5: Neste andar da PIRÂMIDE, ouvi dizer que há oito itens…
+BattlePyramid_Text_SevenItemsRemaining5: Neste andar da PIRÂMIDE, ouvi dizer que há sete itens…
+BattlePyramid_Text_SixItemsRemaining5: Neste andar da PIRÂMIDE, ouvi dizer que há seis itens…
+BattlePyramid_Text_FiveItemsRemaining5: Neste andar da PIRÂMIDE, ouvi dizer que há cinco itens…
+BattlePyramid_Text_FourItemsRemaining5: Neste andar da PIRÂMIDE, ouvi dizer que há quatro itens…
+BattlePyramid_Text_ThreeItemsRemaining5: Neste andar da PIRÂMIDE, ouvi dizer que há três itens…
+BattlePyramid_Text_TwoItemsRemaining5: Neste andar da PIRÂMIDE, ouvi dizer que há dois itens…
+BattlePyramid_Text_OneItemRemaining5: Neste andar da PIRÂMIDE, ouvi dizer que há um item…
+BattlePyramid_Text_ZeroItemsRemaining5: Neste andar da PIRÂMIDE, ouvi dizer que não há itens…
+BattlePyramid_Text_EightItemsRemaining6: Já pegou algum item? / Acho que há mais oito itens neste andar.
+BattlePyramid_Text_SevenItemsRemaining6: Já pegou algum item? / Acho que há mais sete itens neste andar.
+BattlePyramid_Text_SixItemsRemaining6: Já pegou algum item? / Acho que há mais seis itens neste andar.
+BattlePyramid_Text_FiveItemsRemaining6: Já pegou algum item? / Acho que há mais cinco itens neste andar.
+BattlePyramid_Text_FourItemsRemaining6: Já pegou algum item? / Acho que há mais quatro itens neste andar.
+BattlePyramid_Text_ThreeItemsRemaining6: Já pegou algum item? / Acho que há mais três itens neste andar.
+BattlePyramid_Text_TwoItemsRemaining6: Já pegou algum item? / Acho que há mais dois itens neste andar.
+BattlePyramid_Text_OneItemRemaining6: Já pegou algum item? / Acho que há mais um item neste andar.
+BattlePyramid_Text_ZeroItemsRemaining6: Já pegou algum item? / Acho que não há mais itens neste andar.
+BattlePyramid_Text_SevenTrainersRemaining1: Você foi incrível mesmo! / Mas, fora eu, ainda há sete TREINADORES fortes!
+BattlePyramid_Text_SixTrainersRemaining1: Você foi incrível mesmo! / Mas, fora eu, ainda há seis TREINADORES fortes!
+BattlePyramid_Text_FiveTrainersRemaining1: Você foi incrível mesmo! / Mas, fora eu, ainda há cinco TREINADORES fortes!
+BattlePyramid_Text_FourTrainersRemaining1: Você foi incrível mesmo! / Mas, fora eu, ainda há quatro TREINADORES fortes!
+BattlePyramid_Text_ThreeTrainersRemaining1: Você foi incrível mesmo! / Mas, fora eu, ainda há três TREINADORES fortes!
+BattlePyramid_Text_TwoTrainersRemaining1: Você foi incrível mesmo! / Mas, fora eu, ainda há dois TREINADORES fortes!
+BattlePyramid_Text_OneTrainersRemaining1: Você foi incrível mesmo! / Mas, fora eu, ainda há alguém forte por aqui!
+BattlePyramid_Text_ZeroTrainersRemaining1: Você foi incrível mesmo! / Não sobrou ninguém que possa vencer você!
+BattlePyramid_Text_SevenTrainersRemaining2: Que raiva! / Mas ainda há sete TREINADORES! Alguém vai lhe dar uma lição!
+BattlePyramid_Text_SixTrainersRemaining2: Que raiva! / Mas ainda há seis TREINADORES! Alguém vai lhe dar uma lição!
+BattlePyramid_Text_FiveTrainersRemaining2: Que raiva! / Mas ainda há cinco TREINADORES! Alguém vai lhe dar uma lição!
+BattlePyramid_Text_FourTrainersRemaining2: Que raiva! / Mas ainda há quatro TREINADORES! Alguém vai lhe dar uma lição!
+BattlePyramid_Text_ThreeTrainersRemaining2: Que raiva! / Mas ainda há três TREINADORES! Alguém vai lhe dar uma lição!
+BattlePyramid_Text_TwoTrainersRemaining2: Que raiva! / Mas ainda há dois TREINADORES! Alguém vai lhe dar uma lição!
+BattlePyramid_Text_OneTrainersRemaining2: Que raiva! / Mas ainda falta alguém! Com certeza vai lhe dar uma lição!
+BattlePyramid_Text_ZeroTrainersRemaining2: Que raiva! / Mas não há mais TREINADORES que possam enfrentar você!
+BattlePyramid_Text_SevenTrainersRemaining3: Impressionante! / Mas há mais sete TREINADORES neste andar. Consegue vencer todos?
+BattlePyramid_Text_SixTrainersRemaining3: Impressionante! / Mas há mais seis TREINADORES neste andar. Consegue vencer todos?
+BattlePyramid_Text_FiveTrainersRemaining3: Impressionante! / Mas há mais cinco TREINADORES neste andar. Consegue vencer todos?
+BattlePyramid_Text_FourTrainersRemaining3: Impressionante! / Mas há mais quatro TREINADORES neste andar. Consegue vencer todos?
+BattlePyramid_Text_ThreeTrainersRemaining3: Impressionante! / Mas há mais três TREINADORES neste andar. Consegue vencer todos?
+BattlePyramid_Text_TwoTrainersRemaining3: Impressionante! / Mas há mais dois TREINADORES neste andar. Consegue vencer os dois?
+BattlePyramid_Text_OneTrainersRemaining3: Impressionante! / Mas ainda falta alguém neste andar. Consegue vencer?
+BattlePyramid_Text_ZeroTrainersRemaining3: Impressionante! / Você passou por todos os TREINADORES deste andar.
+BattlePyramid_Text_SevenTrainersRemaining4: Talvez você consiga varrer os sete TREINADORES que restam neste andar.
+BattlePyramid_Text_SixTrainersRemaining4: Talvez você consiga varrer os seis TREINADORES que restam neste andar.
+BattlePyramid_Text_FiveTrainersRemaining4: Talvez você consiga varrer os cinco TREINADORES que restam neste andar.
+BattlePyramid_Text_FourTrainersRemaining4: Talvez você consiga varrer os quatro TREINADORES que restam neste andar.
+BattlePyramid_Text_ThreeTrainersRemaining4: Talvez você consiga varrer os três TREINADORES que restam neste andar.
+BattlePyramid_Text_TwoTrainersRemaining4: Talvez você consiga varrer os dois TREINADORES que restam neste andar.
+BattlePyramid_Text_OneTrainersRemaining4: Talvez você consiga vencer também quem ainda falta neste andar.
+BattlePyramid_Text_ZeroTrainersRemaining4: Não resta mais ninguém que possa derrotar você agora…
+BattlePyramid_Text_SevenTrainersRemaining5: Talvez você tenha o necessário para vencer os sete TREINADORES mestres que restam.
+BattlePyramid_Text_SixTrainersRemaining5: Talvez você tenha o necessário para vencer os seis TREINADORES mestres que restam.
+BattlePyramid_Text_FiveTrainersRemaining5: Talvez você tenha o necessário para vencer os cinco TREINADORES mestres que restam.
+BattlePyramid_Text_FourTrainersRemaining5: Talvez você tenha o necessário para vencer os quatro TREINADORES mestres que restam.
+BattlePyramid_Text_ThreeTrainersRemaining5: Talvez você tenha o necessário para vencer os três TREINADORES mestres que restam.
+BattlePyramid_Text_TwoTrainersRemaining5: Talvez você tenha o necessário para vencer os dois TREINADORES mestres que restam.
+BattlePyramid_Text_OneTrainersRemaining5: Talvez você tenha o necessário para vencer o último TREINADOR mestre que resta.
+BattlePyramid_Text_ZeroTrainersRemaining5: Sua técnica é impecável. / Não há mais TREINADORES aqui com chance de vencer você.
+BattlePyramid_Text_SevenTrainersRemaining6: Consegue continuar vencendo os sete TREINADORES que restam?
+BattlePyramid_Text_SixTrainersRemaining6: Consegue continuar vencendo os seis TREINADORES que restam?
+BattlePyramid_Text_FiveTrainersRemaining6: Consegue continuar vencendo os cinco TREINADORES que restam?
+BattlePyramid_Text_FourTrainersRemaining6: Consegue continuar vencendo os quatro TREINADORES que restam?
+BattlePyramid_Text_ThreeTrainersRemaining6: Consegue continuar vencendo os três TREINADORES que restam?
+BattlePyramid_Text_TwoTrainersRemaining6: Consegue continuar vencendo os dois TREINADORES que restam?
+BattlePyramid_Text_OneTrainersRemaining6: Consegue continuar vencendo contra o último que resta?
+BattlePyramid_Text_ZeroTrainersRemaining6: Não sobrou nenhum TREINADOR que possa encarar você agora…
+BattleFrontier_BattlePyramidLobby_Text_WelcomeToBattlePyramid: Onde a coragem dos TREINADORES é posta à prova! / Boas-vindas à PIRÂMIDE DE BATALHA! / Sou seu guia na Expedição de Batalha.
+BattleFrontier_BattlePyramidLobby_Text_EmbarkOnChallenge: Tem coragem de partir na Expedição de Batalha?
+BattleFrontier_BattlePyramidLobby_Text_AwaitFutureChallenge: Aguardamos seu desafio no futuro!
+BattleFrontier_BattlePyramidLobby_Text_ExplainBattlePyramid: A Expedição de Batalha é um evento em que você explora a PIRÂMIDE e tenta chegar ao topo. / A PIRÂMIDE tem sete andares de labirintos, cheios de TREINADORES habilidosos e também de POKéMON selvagens. / Entre com três POKéMON, nenhum deles segurando item. / Na subida, você terá uma BOLSA DE BATALHA para os itens. / Se falhar no desafio, os itens da BOLSA DE BATALHA somem. / Se quiser interromper o desafio, escolha “DESCANSAR” e salve o jogo. / Se não salvar antes de interromper, haverá desclassificação.
+BattleFrontier_BattlePyramidLobby_Text_WhichLevelMode: A PIRÂMIDE oferece dois percursos, Nível 50 e Nível Livre. Em qual vai entrar?
+BattleFrontier_BattlePyramidLobby_Text_SelectThreeMons: Muito bem. Agora, escolha os três POKéMON que deseja levar.
+BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLvOpen: Um pequeno problema na aventura! / Parece que você não tem os três POKéMON que podem participar. / Lembre-se também de tirar todos os itens dos seus POKéMON. / OVOS{STR_VAR_1}.
+BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50: Um pequeno problema na aventura! / Parece que você não tem os três POKéMON que podem participar. / Os três devem ser diferentes e nenhum acima do Nível 50. / Lembre-se também de tirar todos os itens dos seus POKéMON. / OVOS{STR_VAR_1}.
+BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsEnd: Quando tudo estiver pronto, fale comigo.
+BattleFrontier_BattlePyramidLobby_Text_OkayToSaveBeforeChallenge: Antes de entrar na PIRÂMIDE DE BATALHA, é preciso salvar o jogo. Tudo bem?
+BattleFrontier_BattlePyramidLobby_Text_ShowYouIntoPyramid: Muito bem. Agora vou levar você à PIRÂMIDE DE BATALHA.
+BattleFrontier_BattlePyramidLobby_Text_WeWillHoldBagForSafekeeping: Vamos guardar sua BOLSA em segurança, {PLAYER}, enquanto você explora.
+BattleFrontier_BattlePyramidLobby_Text_PleaseTakePreviousBattleBag: Em troca, leve esta BOLSA DE BATALHA, a mesma que usou antes.
+BattleFrontier_BattlePyramidLobby_Text_PleaseTakeThisBattleBag: Em troca, leve esta BOLSA DE BATALHA.
+BattleFrontier_BattlePyramidLobby_Text_ExchangedBagForBattleBag: {PLAYER} trocou a BOLSA pela BOLSA DE BATALHA.
+BattleFrontier_BattlePyramidLobby_Text_StepOnFloorPanel: Ao pisar neste painel do chão, você será levado a um andar mais alto da PIRÂMIDE. / Espero, para o seu bem, que a expedição corra em segurança!
+BattleFrontier_BattlePyramidLobby_Text_DidntSaveBeforeQuittingTakeBag: Um grande problema na expedição! / Você não salvou antes de encerrar o último desafio. / Por isso, lamento dizer que seu desafio foi desclassificado. / Aqui está a BOLSA que guardamos para você. / {PLAYER} recebeu a BOLSA de volta.
+BattleFrontier_BattlePyramidLobby_Text_YouveConqueredPyramid: Que bom ver você de volta! / Você conquistou a PIRÂMIDE! Que esplêndido!
+BattleFrontier_BattlePyramidLobby_Text_MonHoldingItemCannotTake: Ah, um pequeno problema. / Pelo menos um POKéMON está segurando um item. / Lamento dizer que não se pode levar os itens obtidos na PIRÂMIDE.
+BattleFrontier_BattlePyramidLobby_Text_HeldItemsMovedToBag: Todos os itens dos seus POKéMON irão para a sua BOLSA DE BATALHA, {PLAYER}.
+BattleFrontier_BattlePyramidLobby_Text_BagCannotHoldPickItemsToKeep: Lamento dizer que a BOLSA DE BATALHA não comporta todos os seus itens. / Escolha os itens que vão ficar na BOLSA DE BATALHA e com seus POKéMON.
+BattleFrontier_BattlePyramidLobby_Text_LeastOneMonHoldingItem: Pelo menos um POKéMON ainda está segurando um item.
+BattleFrontier_BattlePyramidLobby_Text_PickItemsToKeep: Escolha os itens que vão ficar na BOLSA DE BATALHA e com seus POKéMON.
+BattleFrontier_BattlePyramidLobby_Text_ReturnedEverythingMonsHeld: {PLAYER} devolveu tudo o que os POKéMON seguravam.
+BattleFrontier_BattlePyramidLobby_Text_UsedBattleBagWillBeKept: A BOLSA DE BATALHA que você usou ficará pronta para o próximo desafio. / {PLAYER} entregou a BOLSA DE BATALHA e recebeu a BOLSA de volta.
+BattleFrontier_BattlePyramidLobby_Text_RecordResultsWait: Preciso registrar seus resultados. Espere, por favor.
+BattleFrontier_BattlePyramidLobby_Text_ForConqueringPyramidTakeThis: Como lembrança por conquistar a PIRÂMIDE DE BATALHA, aceite isto.
+BattleFrontier_BattlePyramidLobby_Text_ReceivedPrizeItem: {PLAYER} recebeu o prêmio {STR_VAR_1}.
+BattleFrontier_BattlePyramidLobby_Text_BagIsFull: …Ah… Sua BOLSA parece estar cheia. / Volte depois de arrumar o conteúdo da BOLSA.
+BattleFrontier_BattlePyramidLobby_Text_DisappointingHereIsBag: Que decepção para você… / Aqui está a BOLSA que guardamos para você. / {PLAYER} recebeu a BOLSA de volta.
+BattleFrontier_BattlePyramidLobby_Text_LookForwardToNextChallenge: Aguardamos seu próximo desafio!
+BattleFrontier_BattlePyramidLobby_Text_HereIsPrize: Esperávamos ansiosamente sua chegada! / Aqui está o prêmio por conquistar a PIRÂMIDE.
+BattleFrontier_BattlePyramidLobby_Text_TellYouWhatMisfortunesAwait: Boas-vindas… / Terei prazer em contar que desgraças o aguardam na PIRÂMIDE…
+BattleFrontier_BattlePyramidLobby_Text_Aah: … … … … … … … … … … … … / … … … … … … Aah!
+BattleFrontier_BattlePyramidLobby_Text_HintParalysis: Vejo uma chuva de faíscas… / …E, nela, vejo seus POKéMON lutando contra a paralisia…
+BattleFrontier_BattlePyramidLobby_Text_HintPoison: Vejo veneno… / …E vejo seus POKéMON sofrendo os efeitos do veneno…
+BattleFrontier_BattlePyramidLobby_Text_HintBurn: Vejo chamas vermelhas e brilhantes… / …E vejo seus POKéMON sofrendo com queimaduras…
+BattleFrontier_BattlePyramidLobby_Text_HintPPWaste: Sinto a pressão tremenda de um rancor sem resposta… / É uma maldição… / …E vejo seus POKéMON sem Pontos de Poder, sem saída a não ser usar STRUGGLE…
+BattleFrontier_BattlePyramidLobby_Text_HintLevitate: Vejo POKéMON voando bem alto… / …E vejo seus POKéMON frustrados com golpes do tipo TERRA sem efeito…
+BattleFrontier_BattlePyramidLobby_Text_HintTrapAbility: Sinto uma energia terrível subindo do chão… / …E vejo seus POKéMON sem poder escapar das garras desse poder…
+BattleFrontier_BattlePyramidLobby_Text_HintIce: Vejo POKéMON do tipo GELO… / …E vejo seus POKéMON lutando contra o congelamento…
+BattleFrontier_BattlePyramidLobby_Text_HintExplosion: Vejo uma enxurrada de golpes que põem em perigo quem os usa… / …E vejo seus POKéMON caindo por eles…
+BattleFrontier_BattlePyramidLobby_Text_HintPsychic: Vejo POKéMON do tipo PSÍQUICO… / …E vejo seus POKéMON atormentados por golpes PSÍQUICOS…
+BattleFrontier_BattlePyramidLobby_Text_HintRock: Vejo POKéMON do tipo PEDRA… / …E vejo seus POKéMON sofrendo com golpes de PEDRA…
+BattleFrontier_BattlePyramidLobby_Text_HintFighting: Vejo POKéMON do tipo LUTA… / …E vejo seus POKéMON castigados por golpes de LUTA…
+BattleFrontier_BattlePyramidLobby_Text_HintWeather: RAIN DANCE… SUNNY DAY… SANDSTORM… HAIL… / Vejo POKéMON que ficam mais fortes com o tempo… / …E vejo seus POKéMON confusos com golpes de vários tipos…
+BattleFrontier_BattlePyramidLobby_Text_HintBug: Vejo POKéMON do tipo INSETO… / …E vejo seus POKéMON sofrendo com ataques de toda espécie…
+BattleFrontier_BattlePyramidLobby_Text_HintDark: Vejo POKéMON do tipo SOMBRIO… / …E vejo seus POKéMON sofrendo com golpes do tipo SOMBRIO…
+BattleFrontier_BattlePyramidLobby_Text_HintWater: Vejo POKéMON do tipo ÁGUA… / …E vejo seus POKéMON sofrendo com golpes do tipo ÁGUA…
+BattleFrontier_BattlePyramidLobby_Text_HintGhost: Vejo POKéMON do tipo FANTASMA… / …E vejo seus POKéMON sofrendo com golpes do tipo FANTASMA…
+BattleFrontier_BattlePyramidLobby_Text_HintSteel: Vejo POKéMON do tipo AÇO… / …E vejo seus POKéMON sofrendo com golpes de poder enorme…
+BattleFrontier_BattlePyramidLobby_Text_HintFlyingDragon: Vejo POKéMON voadores… / …E vejo seus POKéMON sofrendo com golpes de poder enorme…
+BattleFrontier_BattlePyramidLobby_Text_HintStoneEvolve: Vejo os que evoluíram pelo poder das pedras… / Sinto também fogo, água e eletricidade… / …E vejo seus POKéMON sofrendo com esses três poderes…
+BattleFrontier_BattlePyramidLobby_Text_HintNormal: Vejo POKéMON do tipo NORMAL… / …E vejo seus POKéMON sofrendo com golpes de poder enorme…
+BattleFrontier_BattlePyramidLobby_Text_BelieveMyFortunesOrNot: Acreditar ou não nas minhas previsões, a escolha é sua… / O futuro pode mudar a qualquer momento… Desejo-lhe uma passagem segura…
+BattleFrontier_BattlePyramidLobby_Text_TrainersNoticeRunning: Você sabia? / Quem corre chama a atenção, e os TREINADORES vêm atrás para batalhar. / Se quiser evitá-los, não cruze o olhar deles e passe de mansinho, com cuidado e em silêncio.
+BattleFrontier_BattlePyramidLobby_Text_LostLotOfItems: Aaaaaaaaargh! / Eu tinha um montão de itens, mas perdi tudo quando fui derrotado! / Aaaaaaaaargh!
+BattleFrontier_BattlePyramidLobby_Text_YouveDefeatedPyramidKing: Que bom ver você de volta! Você fez o impensável! / Derrotou o REI DA PIRÂMIDE e conquistou a PIRÂMIDE DE BATALHA!
+BattleFrontier_BattlePyramidLobby_Text_GiveYouTheseBattlePoints: Em louvor à sua coragem nesta expedição, oferecemos estes Pontos de Batalha!
+BattleFrontier_BattlePyramidLobby_Text_RulesAreListed: As regras da Expedição de Batalha estão listadas.
+BattleFrontier_BattlePyramidLobby_Text_ReadWhichHeading: Qual tópico quer ler?
+BattleFrontier_BattlePyramidLobby_Text_ExplainMonRules: Quando a PIRÂMIDE é conquistada, os POKéMON selvagens que aparecem nela mudam de espécie. / Explore, observe e aprenda que POKéMON selvagens pode encontrar.
+BattleFrontier_BattlePyramidLobby_Text_ExplainTrainerRules: TREINADORES esperam por você dentro da PIRÂMIDE. / Em cada andar, há até oito TREINADORES. / Ao derrotar um TREINADOR, você recebe uma dica útil para a aventura.
+BattleFrontier_BattlePyramidLobby_Text_ExplainMazeRules: Os labirintos da PIRÂMIDE mudam cada vez que você entra. / Eles são mal iluminados. Avance com cuidado. / A luz aumenta sempre que você derrota um POKéMON selvagem ou um TREINADOR.
+BattleFrontier_BattlePyramidLobby_Text_ExplainBagRules: Na PIRÂMIDE, a BOLSA DE BATALHA faz o papel da sua BOLSA. / Há duas BOLSAS DE BATALHA separadas: uma para o Nível 50 e outra para o Nível Livre. / Cada uma leva até 99 unidades de dez tipos de itens. / O conteúdo da BOLSA DE BATALHA se perde se a expedição falhar.
+BattleFrontier_BattleTowerLobby_Text_DirectYouToBattleRoom: Vou levar você à sua SALA DE BATALHA agora.
+BattleFrontier_BattleTowerLobby_Text_DidntSaveBeforeQuitting: Com licença! / Você não salvou antes de sair do último desafio. / Por isso, seu desafio até aqui foi desclassificado. Sinto muito!
+BattleFrontier_BattleTowerLobby_Text_CongratsBeatenSeven: Parabéns! Você venceu todos os sete TREINADORES! / 
+BattleFrontier_BattleTowerLobby_Text_EarnedFabulousPrize: Por vencer sete TREINADORES seguidos, você ganhou este prêmio fabuloso! / 
+BattleFrontier_BattleTowerLobby_Text_ReceivedPrize: {PLAYER} recebeu o prêmio {STR_VAR_1}.
+BattleFrontier_BattleTowerLobby_Text_BagFullMakeRoom: Oh, sua BOLSA parece estar cheia. / Abra espaço na BOLSA e venha falar comigo.
+BattleFrontier_BattleTowerLobby_Text_ThankYouForPlaying: Obrigada por jogar! / 
+BattleFrontier_BattleTowerLobby_Text_RecordWillBeSaved: Seu resultado será salvo. Espere, por favor.
+BattleFrontier_BattleTowerLobby_Text_WeveBeenWaitingForYou: Esperávamos você! / 
+BattleFrontier_BattleTowerLobby_Text_ProgressWillBeSaved: Antes de entrar na SALA DE BATALHA, seu progresso será salvo. Espere, por favor.
+BattleFrontier_BattleTowerLobby_Text_AboutToFace50thTrainer: Finalmente, você vai enfrentar o 50.o TREINADOR. / Daqui em diante, a cada sete vitórias seguidas, seus POKéMON receberão uma FITA comemorativa. / Boa sorte!
+BattleFrontier_BattleTowerLobby_Text_HereAreSomeRibbons: Aqui estão FITAS por vencer sete TREINADORES fortes seguidos. / {PLAYER} recebeu algumas FITAS!
+BattleFrontier_BattleTowerLobby_Text_PutRibbonOnMons: {PLAYER} pôs as FITAS nos POKéMON do desafio.
+BattleFrontier_BattleTowerLobby_Text_DescribeFeelingsAboutBattleTower: Com licença, tem um momento? / Pode descrever o que sente quando vai começar uma partida da TORRE DE BATALHA, ou quando vence ou perde uma?
+BattleFrontier_BattleTowerLobby_Text_FeelWhatWhenYouBegin: Certo, o que você sente quando vai começar uma partida?
+BattleFrontier_BattleTowerLobby_Text_FeelWhatWhenYouveWon: O que sente quando vence uma partida?
+BattleFrontier_BattleTowerLobby_Text_FeelWhatWhenYouveLost: Pode me contar o que sente quando perde uma partida?
+BattleFrontier_BattleTowerLobby_Text_DontThinkMuchAboutIt: Oh, então nem pensa muito nisso? Que sangue-frio.
+BattleFrontier_BattleTowerLobby_Text_ChangedYourMind: Hã? Mudou de ideia? Você deve ser de lua.
+BattleFrontier_BattleTowerLobby_Text_ThatsHowYouFeel: Certo, então é isso que você sente? Que original. / Obrigado!
+BattleFrontier_BattleTowerLobby_Text_WinsInRowRecorded: O número de vitórias seguidas fica registrado. / É melhor eu não perder de um jeito vergonhoso!
+BattleFrontier_BattleTowerLobby_Text_CanLeaveUntilLossOrSevenWins: Quem entra na TORRE DE BATALHA só sai quando perde ou vence sete TREINADORES seguidos. / É melhor ter certeza de que está à altura do desafio.
+BattleFrontier_BattleTowerLobby_Text_DoubleBattleRoomConstruction: Boas-vindas ao CANTO DE BATALHAS EM DUPLA da TORRE DE BATALHA! / Infelizmente, as SALAS DE BATALHA ainda estão em construção. / Volte quando a obra terminar.
+BattleFrontier_BattleTowerLobby_Text_MultiBattleRoomConstruction: Boas-vindas ao CANTO DE BATALHAS MULTI da TORRE DE BATALHA! / Infelizmente, as SALAS DE BATALHA ainda estão em construção. / Volte quando a obra terminar.
+BattleFrontier_BattleTowerLobby_Text_LookForwardToAnotherChallenge: Aguardamos você em outro desafio!
+BattleFrontier_BattleTowerLobby_Text_WhichLevelMode: A SALA DE BATALHA oferece dois níveis de desafio, Nível 50 e Nível Livre. Qual você escolhe?
+BattleFrontier_BattleTowerLobby_Text_PleaseSelectMons: Escolha os POKéMON que deseja inscrever, por favor.
+BattleFrontier_BattleTowerLobby_Text_OkayToSaveBeforeEntering: Antes de entrar na SALA DE BATALHA, é preciso salvar seu progresso. Tudo bem?
+BattleFrontier_BattleTowerLobby_Text_ShowYouToBattleRoom: Agora vou levar você à SALA DE BATALHA {STR_VAR_1}.
+BattleFrontier_BattleTowerLobby_Text_RecordLastMatch: Quer que eu grave sua última partida da TORRE DE BATALHA no seu PASSE DA FRENTE?
+BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50: Com licença! / Você não tem {STR_VAR_2} POKéMON que possam participar. / É preciso ter {STR_VAR_2} POKéMON diferentes de Nível 50 ou menos. / Eles também devem segurar itens diferentes. / OVOS{STR_VAR_1}.
+BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsEnd: Venha falar comigo quando tudo estiver pronto.
+BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpen: Com licença! / Você não tem {STR_VAR_2} POKéMON que possam participar. / É preciso ter {STR_VAR_2} POKéMON diferentes. / Eles também devem segurar itens diferentes. / OVOS{STR_VAR_1}.
+BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Singles: Com licença! / Você não tem três POKéMON que possam participar. / É preciso ter três POKéMON diferentes de Nível 50 ou menos. / Eles também devem segurar itens diferentes. / OVOS{STR_VAR_1}.
+BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenSingles: Com licença! / Você não tem três POKéMON que possam participar. / É preciso ter três POKéMON diferentes. / Eles também devem segurar itens diferentes. / OVOS{STR_VAR_1}.
+BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Doubles: Com licença! / Você não tem quatro POKéMON que possam participar. / É preciso ter quatro POKéMON diferentes de Nível 50 ou menos. / Eles também devem segurar itens diferentes. / OVOS{STR_VAR_1}.
+BattleFrontier_BattleTowerLobby_Text_WelcomSingleBattle: Onde o talento dos TREINADORES é posto à prova! / Boas-vindas à TORRE DE BATALHA! / Sou sua guia das SALAS DE BATALHA SIMPLES.
+BattleFrontier_BattleTowerLobby_Text_TakeSinglesChallenge: Gostaria de encarar o desafio da SALA DE BATALHA SIMPLES?
+BattleFrontier_BattleTowerLobby_Text_ExplainSinglesChallenge: As SALAS DE BATALHA SIMPLES da TORRE DE BATALHA são para BATALHAS SIMPLES com três POKéMON. / Há muitas SALAS DE BATALHA SIMPLES na TORRE DE BATALHA. / Em cada uma delas, sete TREINADORES aguardam seu desafio. / Se derrotar todos os sete, você ganha Pontos de Batalha. / Se quiser interromper o desafio, salve o jogo. / Se não salvar antes de interromper, haverá desclassificação.
+BattleFrontier_BattleTowerLobby_Text_SelectThreeMons: Agora escolha os três POKéMON que vão participar.
+BattleFrontier_BattleTowerLobby_Text_WelcomeDoubleBattle: Onde o talento dos TREINADORES é posto à prova! / Boas-vindas à TORRE DE BATALHA! / Sou sua guia das SALAS DE BATALHA EM DUPLA.
+BattleFrontier_BattleTowerLobby_Text_TakeDoublesChallenge: Gostaria de encarar o desafio da SALA DE BATALHA EM DUPLA?
+BattleFrontier_BattleTowerLobby_Text_ExplainDoublesChallenge: As SALAS DE BATALHA EM DUPLA da TORRE DE BATALHA são para BATALHAS EM DUPLA com quatro POKéMON. / Há muitas SALAS DE BATALHA EM DUPLA na TORRE DE BATALHA. / Em cada uma delas, sete TREINADORES aguardam seu desafio. / Se derrotar todos os sete, você ganha Pontos de Batalha. / Se quiser interromper o desafio, salve o jogo. / Se não salvar antes de interromper, haverá desclassificação.
+BattleFrontier_BattleTowerLobby_Text_WelcomeMultiBattle: Onde o talento dos TREINADORES é posto à prova! / Boas-vindas à TORRE DE BATALHA! / Sou sua guia das SALAS DE BATALHA MULTI.
+BattleFrontier_BattleTowerLobby_Text_TakeMultisChallenge: Gostaria de encarar o desafio da SALA DE BATALHA MULTI?
+BattleFrontier_BattleTowerLobby_Text_ExplainMultisChallenge: As SALAS DE BATALHA MULTI da TORRE DE BATALHA são para BATALHAS MULTI. / Nelas, você faz dupla com um TREINADOR da TORRE, e cada um entra com dois POKéMON. / Dentro da TORRE, há uma sala chamada SALÃO DE BATALHA, onde você encontra outros TREINADORES. / Lá, encontre um TREINADOR para ser seu parceiro nas BATALHAS MULTI. / Com a dupla formada, vocês vão à SALA DE BATALHA MULTI. / Na SALA DE BATALHA MULTI, sete duplas aguardam seu desafio. / Se derrotar todas as sete duplas, você ganha Pontos de Batalha. / Se quiser interromper o desafio, salve o jogo. / Se não salvar antes de interromper, haverá desclassificação.
+BattleFrontier_BattleTowerLobby_Text_WelcomeLinkMultiBattle: Onde o talento dos TREINADORES é posto à prova! / Boas-vindas à TORRE DE BATALHA! / Sou sua guia das SALAS DE BATALHA MULTI CONECTADA.
+BattleFrontier_BattleTowerLobby_Text_TakeLinkMultisChallenge: Gostaria de encarar o desafio da SALA DE BATALHA MULTI CONECTADA?
+BattleFrontier_BattleTowerLobby_Text_ExplainLinkMultisChallenge: As SALAS DE BATALHA MULTI da TORRE DE BATALHA são para BATALHAS MULTI com um amigo. / Conecte-se com seu amigo por Adaptadores Sem Fio ou por um cabo Game Link do Game Boy Advance. / Faça dupla com seu amigo e inscreva dois POKéMON de espécies diferentes. / Há muitas SALAS DE BATALHA MULTI na TORRE DE BATALHA. / Numa SALA DE BATALHA MULTI, sete duplas aguardam o desafio de vocês. / Se derrotarem todas as sete duplas, ganham Pontos de Batalha. / Atenção: diferente das outras SALAS, este desafio não pode ser interrompido. / Depois de começar, são sete BATALHAS MULTI seguidas, sem parar.
+BattleFrontier_BattleTowerLobby_Text_ChoseSameMonAsFriend: Você escolheu a mesma espécie de POKéMON que seu amigo. / Escolha dois POKéMON diferentes dos dele, combinem o nível e façam a inscrição de novo.
+BattleFrontier_BattleTowerLobby_Text_LinkMultiOnlyForTwoPlayers: O desafio da SALA DE BATALHA MULTI CONECTADA é só para dois jogadores conectados.
+BattleFrontier_BattleTowerLobby_Text_FriendAlsoSelectedMon: Seu amigo também escolheu o POKéMON {STR_VAR_1}.
+BattleFrontier_BattleTowerLobby_Text_FriendAlsoSelectedMons: Seu amigo também escolheu os POKéMON {STR_VAR_1} e {STR_VAR_2}.
+BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlMode: Seu amigo escolheu outro nível de batalha.
+BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlModeSameMon: Seu amigo escolheu outro nível de batalha. / Seu amigo também escolheu o POKéMON {STR_VAR_1}.
+BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlModeSameMons: Seu amigo escolheu outro nível de batalha. / Seu amigo também escolheu os POKéMON {STR_VAR_1} e {STR_VAR_2}.
+BattleFrontier_BattleTowerLobby_Text_ChooseDifferentMonsMatchLvlMode: Escolha dois POKéMON diferentes dos do seu amigo, combinem o nível e façam a inscrição de novo.
+BattleFrontier_BattleTowerLobby_Text_SaveGameBeforeShowingIn: Vou salvar o jogo antes de levar você. Espere, por favor.
+BattleFrontier_BattleTowerLobby_Text_CongratsDefeatedMaiden: Parabéns! Você derrotou a DAMA DO SALÃO e venceu sete TREINADORES!
+BattleFrontier_BattleTowerLobby_Text_AwardYouTheseBattlePoints: Em reconhecimento ao seu talento infinito, oferecemos estes Pontos de Batalha.
+BattleFrontier_Text_ObtainedXBattlePoints: {PLAYER} obteve {STR_VAR_1} Ponto(s) de Batalha.
+BattleFrontier_BattleTowerLobby_Text_RulesAreListed: As regras da TORRE DE BATALHA estão listadas.
+BattleFrontier_BattleTowerLobby_Text_ReadWhichHeading: Qual tópico quer ler?
+BattleFrontier_BattleTowerLobby_Text_ExplainTowerRules: Na TORRE DE BATALHA, travam-se quatro tipos de batalha: SIMPLES, EM DUPLA, MULTI e MULTI CONECTADA. / Cada tipo tem suas próprias SALAS DE BATALHA. / Fale com a guia do tipo de batalha em que deseja entrar.
+BattleFrontier_BattleTowerLobby_Text_ExplainMonRules: Conforme a SALA DE BATALHA, você precisa levar certo número de POKéMON. / A BATALHA SIMPLES exige três POKéMON. / A BATALHA EM DUPLA exige quatro, e as duas MULTI exigem dois.
+BattleFrontier_BattleTowerLobby_Text_ExplainSalonRules: No SALÃO DE BATALHA, você encontra um parceiro para o desafio da SALA DE BATALHA MULTI. / Escolha o melhor parceiro examinando os POKéMON e os golpes dos outros TREINADORES. / Você pode escolher outro parceiro depois de sete vitórias seguidas.
+BattleFrontier_BattleTowerLobby_Text_ExplainMultiLinkRules: A BATALHA MULTI CONECTADA é para dois amigos desafiarem juntos. / Vocês precisam se conectar por Adaptadores Sem Fio ou por um cabo Game Link do GBA. / Escolha dois POKéMON no balcão de inscrição. / Eles devem ser diferentes dos POKéMON do seu amigo. / Ao contrário dos outros tipos, este desafio não pode ser interrompido.
+FallarborTown_BattleTentLobby_Text_WelcomeToBattleTent: Boas-vindas à TENDA DE BATALHA DE FALLARBOR! / Sou seu guia no Torneio de Nocautes!
+FallarborTown_BattleTentLobby_Text_TakeChallenge: Agora, deseja encarar o desafio do Torneio de Nocautes?
+FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge: Aguardamos seu desafio em outra ocasião!
+FallarborTown_BattleTentLobby_Text_ExplainFallarborTent: Na TENDA DE BATALHA DE FALLARBOR, realizamos o Torneio de Nocautes. / Todos os participantes entram com uma equipe de três POKéMON. / Os três POKéMON devem ficar na ordem em que vão aparecer. / Na batalha, eles aparecem um por vez, na ordem definida. / Depois de entrar, o POKéMON fica em campo até a partida ser decidida. / Se nada se decidir em três turnos, a partida vai a julgamento. / Se quiser interromper o desafio, salve o jogo. / Sem salvar, não será possível continuar o desafio. / Se conseguir a façanha de vencer três TREINADORES seguidos, receberá um belo prêmio.
+FallarborTown_BattleTentLobby_Text_SaveBeforeChallenge: Antes de levar você à TENDA DE BATALHA, preciso salvar. Tudo bem?
+FallarborTown_BattleTentLobby_Text_WhichLevelMode: Oferecemos dois níveis de desafio, Nível 50 e Nível Livre. Qual você escolhe?
+FallarborTown_BattleTentLobby_Text_SelectThreeMons: Muito bem, agora escolha seus três POKéMON, por favor.
+FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLv50: Atenção! / Você não tem os três POKéMON exigidos para entrar. / Eles também não podem segurar itens iguais. / OVOS{STR_VAR_1}. / Quando terminar os preparativos, volte, por favor.
+FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen: Atenção! / Você não tem os três POKéMON exigidos para entrar. / Para participar, traga três POKéMON de espécies diferentes. / Eles também não podem segurar itens iguais. / OVOS{STR_VAR_1}. / Quando terminar os preparativos, volte, por favor.
+FallarborTown_BattleTentLobby_Text_GuideYouToBattleTent: Agora levarei você à TENDA DE BATALHA.
+FallarborTown_BattleTentLobby_Text_DidntSaveBeforeQuitting: Atenção! / Você não salvou o jogo antes de desligar, salvou? / É lamentável, mas isso causou sua desclassificação do desafio. / É claro que você pode começar um novo desafio.
+FallarborTown_BattleTentLobby_Text_BeatThreeTrainers: Que esplêndido! Você venceu três TREINADORES seguidos!
+FallarborTown_BattleTentLobby_Text_WaitWhileSaveGame: Espere enquanto salvo o jogo.
+FallarborTown_BattleTentLobby_Text_PresentYouWithPrize: Em comemoração às suas 3 vitórias seguidas, oferecemos este prêmio.
+FallarborTown_BattleTentLobby_Text_ReceivedPrize: {PLAYER} recebeu o prêmio {STR_VAR_1}.
+FallarborTown_BattleTentLobby_Text_BagFullReturnForPrize: Oh? Sua BOLSA parece estar cheia. / Abra espaço e volte para buscar seu prêmio.
+FallarborTown_BattleTentLobby_Text_ThankYouWaitWhileSaving: Muito obrigado por participar! / Espere enquanto salvo o jogo.
+FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge2: Aguardamos seu desafio em outra ocasião!
+FallarborTown_BattleTentLobby_Text_LookingForwardToArrival: Esperávamos ansiosamente sua chegada. / Antes de levar você à TENDA DE BATALHA, preciso salvar o jogo. Espere, por favor.
+VerdanturfTown_BattleTentLobby_Text_WelcomeToBattleTent: Boas-vindas à TENDA DE BATALHA DE VERDANTURF! / Aqui se testa a confiança do TREINADOR nos seus POKéMON.
+VerdanturfTown_BattleTentLobby_Text_TakeChallenge: Deseja encarar o desafio da TENDA DE BATALHA DE VERDANTURF?
+VerdanturfTown_BattleTentLobby_Text_ExplainVerdanturfTent: Na TENDA DE BATALHA DE VERDANTURF, há uma regra essencial, que deve ser obedecida. / Os TREINADORES só podem trocar de POKéMON. / Fora isso, é proibido dar ordens aos POKéMON. / Os POKéMON agem conforme sua natureza e batalham sozinhos. / Você deve confiar nos seus POKéMON e zelar por eles. / Se tiver a honra de vencer três TREINADORES seguidos, receberá um prêmio. / Se quiser interromper o desafio, salve o jogo. / Se não salvar antes de interromper, haverá desclassificação.
+VerdanturfTown_BattleTentLobby_Text_ReturnFortified: Quando fortalecer seu coração e seus POKéMON, volte.
+VerdanturfTown_BattleTentLobby_Text_WhichLevelMode: Há dois níveis de dificuldade, Nível 50 e Nível Livre. Qual desafio você escolhe?
+VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLv50: Ai, ai… / Você não tem os três POKéMON exigidos para o desafio. / Para entrar, traga três POKéMON de espécies diferentes. / Eles também não podem segurar itens iguais. / OVOS{STR_VAR_1}. / Volte quando terminar os preparativos.
+VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen: Ai, ai… / Você não tem os três POKéMON exigidos para o desafio. / Para entrar, traga três POKéMON de espécies diferentes. / Eles também não podem segurar itens iguais. / OVOS{STR_VAR_1}. / Volte quando terminar os preparativos.
+VerdanturfTown_BattleTentLobby_Text_SelectThreeMons: Bom. Agora, escolha seus três POKéMON.
+VerdanturfTown_BattleTentLobby_Text_SaveBeforeChallenge: Preciso salvar antes de levar você à TENDA DE BATALHA. Tudo bem?
+VerdanturfTown_BattleTentLobby_Text_NowFollowMe: Bom. Agora, siga-me.
+VerdanturfTown_BattleTentLobby_Text_ResultsWillBeRecorded: É um privilégio ter visto os feitos dos seus POKéMON. / Os resultados serão registrados. Espere um instante, por favor.
+VerdanturfTown_BattleTentLobby_Text_AchievedThreeWinStreak: Conseguir 3 vitórias seguidas… / Os laços entre seu coração e seus POKéMON parecem firmes e verdadeiros.
+VerdanturfTown_BattleTentLobby_Text_FeatWillBeRecorded: Seu feito será registrado. Espere um instante, por favor.
+VerdanturfTown_BattleTentLobby_Text_PresentYouWithPrize: Pela façanha das suas 3 vitórias seguidas, oferecemos este prêmio.
+SlateportCity_BattleTentLobby_Text_WelcomeToBattleTent: Boas-vindas à TENDA DE BATALHA DE SLATEPORT! / Sou seu guia no Torneio de Trocas.
+SlateportCity_BattleTentLobby_Text_TakeChallenge: Gostaria de encarar o desafio de Trocas?
+SlateportCity_BattleTentLobby_Text_ExplainSlateportTent: Aqui, na TENDA DE BATALHA DE SLATEPORT, realizamos o Torneio de Trocas com POKéMON alugados. / Primeiro, você recebe três POKéMON emprestados só para este evento. / Com os POKéMON alugados, você trava uma BATALHA SIMPLES. / Se vencer, pode trocar um dos seus POKéMON alugados. / Repita o ciclo de batalha e troca. Com três vitórias seguidas, você ganha um belo prêmio. / Se quiser interromper o desafio, salve o jogo. / Se não salvar antes de interromper, haverá desclassificação.
+SlateportCity_BattleTentLobby_Text_LookForwardToNextVisit: Aguardamos sua próxima visita.
+SlateportCity_BattleTentLobby_Text_WhichLevelMode: Que nível deseja desafiar? Nível 50 ou Nível 100?
+SlateportCity_BattleTentLobby_Text_SaveBeforeChallenge: Antes de começar o desafio, preciso salvar os dados. Tudo bem?
+SlateportCity_BattleTentLobby_Text_HoldMonsForSafekeeping: Certo, vou guardar seus POKéMON em segurança enquanto você compete.
+SlateportCity_BattleTentLobby_Text_StepThisWay: Venha por aqui, por favor.
+SlateportCity_BattleTentLobby_Text_ReturnRentalMonsSaveResults: Obrigada por participar! / Vou devolver seus POKéMON em troca dos alugados. / Também preciso salvar seus resultados. Espere, por favor.
+SlateportCity_BattleTentLobby_Text_ReturnMonsExchangeRentals: Vou devolver seus POKéMON em troca dos alugados.
+SlateportCity_BattleTentLobby_Text_WonThreeMatchesReturnMons: Parabéns! Você venceu três partidas seguidas! / Vou devolver seus POKéMON em troca dos alugados. / Também preciso salvar seus resultados. Espere, por favor.
+SlateportCity_BattleTentLobby_Text_AwardYouThisPrize: Em reconhecimento às suas 3 vitórias seguidas, oferecemos este prêmio.
+SlateportCity_BattleTentLobby_Text_NoRoomInBagMakeRoom: Oh? Parece que não há espaço para isto. / Abra espaço na BOLSA e me avise.
+SlateportCity_BattleTentLobby_Text_BeenWaitingForYou: Esperávamos você! / Antes de retomar o desafio, preciso salvar o jogo.
+SlateportCity_BattleTentLobby_Text_DidntSaveBeforeQuitting: Lamento dizer, mas você não salvou antes de parar de jogar da última vez. / Por isso, houve desclassificação do desafio.
+SlateportCity_BattleTentLobby_Text_ReturnPersonalMons: Vamos devolver seus próprios POKéMON.
+SlateportCity_BattleTentLobby_Text_ReceivedPrize: {PLAYER} recebeu o prêmio {STR_VAR_1}.
+SlateportCity_BattleTentLobby_Text_RulesAreListed: As regras do Torneio de Trocas estão listadas.
+SlateportCity_BattleTentLobby_Text_ReadWhichHeading: Qual tópico quer ler?
+SlateportCity_BattleTentLobby_Text_ExplainBasicRules: No Torneio de Trocas, só se usam três POKéMON. / Seja alugando ou trocando, sua equipe não pode ter dois POKéMON iguais.
+SlateportCity_BattleTentLobby_Text_ExplainSwapPartnerRules: Só se pode trocar POKéMON com o TREINADOR que você acabou de derrotar. / E só pelos POKéMON que ele usou.
+SlateportCity_BattleTentLobby_Text_ExplainSwapNumberRules: Depois de cada vitória, você pode trocar por um dos POKéMON do oponente derrotado. / Não será possível trocar com o terceiro TREINADOR do evento.
+SlateportCity_BattleTentLobby_Text_ExplainSwapNotes: Há dois pontos importantes na troca de POKéMON. / Primeiro, na troca, não dá para ver os atributos do POKéMON que você vai receber. / Segundo, os POKéMON da equipe ficam na ordem em que foram alugados. / Essa ordem não muda, nem com as trocas.
+SlateportCity_BattleTentLobby_Text_ExplainMonRules: Os POKéMON da TENDA DE BATALHA DE SLATEPORT são todos alugados. / Todos eles são mantidos no Nível 30.
+VerdanturfTown_BattleTentLobby_Text_RulesAreListed2: As regras da TENDA DE BATALHA DE VERDANTURF estão listadas.
+VerdanturfTown_BattleTentLobby_Text_ReadWhichHeading: Qual tópico quer ler?
+VerdanturfTown_BattleTentLobby_Text_ExplainBasicRules: Aqui, na TENDA DE BATALHA DE VERDANTURF, os POKéMON devem pensar e batalhar sozinhos. / Diferente dos selvagens, os POKéMON que vivem com pessoas agem conforme sua natureza.
+VerdanturfTown_BattleTentLobby_Text_ExplainNatureRules: Conforme a natureza, um POKéMON pode preferir atacar sempre. / Outro pode preferir se proteger de qualquer dano. / Outro ainda pode gostar de irritar ou confundir os oponentes. / Conforme a natureza, cada POKéMON tem golpes favoritos, que usa bem. / Também pode não gostar de certos golpes, que tem dificuldade em usar.
+VerdanturfTown_BattleTentLobby_Text_ExplainMoveRules: Há golpes de ataque, que causam dano direto no oponente. / Há golpes de defesa, usados para se preparar contra ataques, recuperar PS etc. / E há golpes mais esquisitos, que enfraquecem o oponente com problemas como veneno e paralisia. / Os POKéMON pensam em usar golpes destas três categorias.
+VerdanturfTown_BattleTentLobby_Text_ExplainUnderpoweredRules: Sem ordens do TREINADOR, um POKéMON pode não conseguir usar bem certos golpes. / Um POKéMON não é bom com golpes de que não gosta. / Se só souber golpes que não combinam com sua natureza, muitas vezes não mostrará seu potencial.
+VerdanturfTown_BattleTentLobby_Text_ExplainWhenInDangerRules: Conforme a natureza, um POKéMON em apuros pode começar a usar golpes que não combinam com ela. / Se um POKéMON agir de modo estranho no aperto, observe com atenção.
+BattleTentLobby_Text_ExplainLevelRules: Nesta TENDA DE BATALHA, o nível dos oponentes se ajusta ao nível dos seus POKéMON. / Porém, nenhum TREINADOR terá POKéMON abaixo do Nível 30.
+VerdanturfTown_BattleTentLobby_Text_RulesAreListed: As regras da TENDA DE BATALHA DE VERDANTURF estão listadas.

@@ -38,22 +38,23 @@ BattleFrontier_PokemonCenter_1F_EventScript_Skitty::
 	end
 
 BattleFrontier_PokemonCenter_1F_Text_NeverSeenPokemon:
-	.string "There was someone here using a \n"
-	.string "POKéMON I've never seen before.\p"
-	.string "I never learned about it at\n"
-	.string "TRAINER'S SCHOOL at least.\p"
-	.string "I wonder where you can catch POKéMON\n"
-	.string "like that.$"
+	.string "Tinha alguém aqui usando um POKéMON\n"
+	.string "que eu nunca vi.\p"
+	.string "Pelo menos, na ESCOLA DE TREINADORES\n"
+	.string "não me ensinaram sobre ele.\p"
+	.string "Onde será que se captura um POKéMON\n"
+	.string "assim?$"
 
 BattleFrontier_PokemonCenter_1F_Text_NextStopBattleArena:
-	.string "Okay! Next stop, the BATTLE ARENA!\n"
-	.string "I'd better get the right POKéMON from\l"
-	.string "the PC Storage System.$"
+	.string "Certo! Próxima parada, ARENA DE\n"
+	.string "BATALHA! É melhor eu pegar os POKéMON\l"
+	.string "certos no Sistema de Armazenamento do\l"
+	.string "PC.$"
 
 BattleFrontier_PokemonCenter_1F_Text_GoingThroughEveryChallenge:
-	.string "Giggle… I'm going to go through every\n"
-	.string "challenge with just this baby!$"
+	.string "Hihi… Vou passar por todos os desafios\n"
+	.string "só com este bebê!$"
 
 BattleFrontier_PokemonCenter_1F_Text_Skitty:
-	.string "SKITTY: Mya myaaah!$"
+	.string "SKITTY: Mia miaaah!$"
 

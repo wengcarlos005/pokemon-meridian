@@ -151,108 +151,109 @@ BattleFrontier_Lounge1_EventScript_Boy2::
 	end
 
 BattleFrontier_Lounge1_Text_PokemonBreederIntro:
-	.string "For 70 years I have raised POKéMON!\n"
-	.string "I am the man they revere as\l"
-	.string "the legendary top POKéMON BREEDER!\p"
-	.string "If you ever become as seasoned as me,\n"
-	.string "you'll see the abilities of POKéMON\l"
-	.string "at a glance.\p"
-	.string "You're a TRAINER. Doesn't it interest\n"
-	.string "you to know your own POKéMON's\l"
-	.string "abilities?\p"
-	.string "Here!\n"
-	.string "Let's have a look at your POKéMON!$"
+	.string "Há 70 anos crio POKéMON! Sou o homem\n"
+	.string "reverenciado como o lendário maior\l"
+	.string "CRIADOR DE POKéMON!\p"
+	.string "Se um dia tiver a minha experiência,\n"
+	.string "você verá as habilidades de um POKéMON\l"
+	.string "num relance.\p"
+	.string "Você é TREINADOR. Não lhe interessa\n"
+	.string "saber as habilidades dos seus POKéMON?\p"
+	.string "Vamos! Deixe-me dar uma olhada no seu\n"
+	.string "POKéMON!$"
 
 BattleFrontier_Lounge1_Text_AverageAbility:
 	.string "…Hmm…\p"
-	.string "This one, overall, I would describe\n"
-	.string "as being of average ability.$"
+	.string "Este aqui, no geral, eu diria que tem\n"
+	.string "habilidade mediana.$"
 
 BattleFrontier_Lounge1_Text_BetterThanAverageAbility:
 	.string "…Hmm…\p"
-	.string "This one, overall, I would describe as\n"
-	.string "having better-than-average ability.$"
+	.string "Este aqui, no geral, eu diria que tem\n"
+	.string "habilidade acima da média.$"
 
 BattleFrontier_Lounge1_Text_ImpressiveAbility:
 	.string "…Hmm…\p"
-	.string "This one, overall, I would say is\n"
-	.string "quite impressive in ability!$"
+	.string "Este aqui, no geral, eu diria que tem\n"
+	.string "habilidade bem impressionante!$"
 
 BattleFrontier_Lounge1_Text_OutstandingAbility:
 	.string "…Hmm…\p"
-	.string "This one, overall, I would say is\n"
-	.string "wonderfully outstanding in ability!$"
+	.string "Este aqui, no geral, eu diria que tem\n"
+	.string "habilidade maravilhosamente\l"
+	.string "excepcional!$"
 
 BattleFrontier_Lounge1_Text_BestAspectHP:
-	.string "Incidentally, the best aspect of it,\n"
-	.string "I would say, is its HP…$"
+	.string "Aliás, o melhor aspecto dele, eu diria, é\n"
+	.string "o PS…$"
 
 BattleFrontier_Lounge1_Text_BestAspectAtk:
-	.string "Incidentally, the best aspect of it,\n"
-	.string "I would say, is its ATTACK…$"
+	.string "Aliás, o melhor aspecto dele, eu diria, é\n"
+	.string "o ATAQUE…$"
 
 BattleFrontier_Lounge1_Text_BestAspectDef:
-	.string "Incidentally, the best aspect of it,\n"
-	.string "I would say, is its DEFENSE…$"
+	.string "Aliás, o melhor aspecto dele, eu diria, é\n"
+	.string "a DEFESA…$"
 
 BattleFrontier_Lounge1_Text_BestAspectSpAtk:
-	.string "Incidentally, the best aspect of it,\n"
-	.string "I would say, is its SPECIAL ATTACK…$"
+	.string "Aliás, o melhor aspecto dele, eu diria, é\n"
+	.string "o ATAQUE ESPECIAL…$"
 
 BattleFrontier_Lounge1_Text_BestAspectSpDef:
-	.string "Incidentally, the best aspect of it,\n"
-	.string "I would say, is its SPECIAL DEFENSE…$"
+	.string "Aliás, o melhor aspecto dele, eu diria, é\n"
+	.string "a DEFESA ESPECIAL…$"
 
 BattleFrontier_Lounge1_Text_BestAspectSpeed:
-	.string "Incidentally, the best aspect of it,\n"
-	.string "I would say, is its SPEED…$"
+	.string "Aliás, o melhor aspecto dele, eu diria, é\n"
+	.string "a VELOCIDADE…$"
 
 BattleFrontier_Lounge1_Text_StatRelativelyGood:
-	.string "That stat is relatively good.\n"
-	.string "…Hm… That's how I call it.$"
+	.string "Esse atributo é relativamente bom. …Hm…\n"
+	.string "É assim que eu vejo.$"
 
 BattleFrontier_Lounge1_Text_StatImpressive:
-	.string "That stat is quite impressive.\n"
-	.string "…Hm… That's how I call it.$"
+	.string "Esse atributo é bem impressionante.\n"
+	.string "…Hm… É assim que eu vejo.$"
 
 BattleFrontier_Lounge1_Text_StatOutstanding:
-	.string "That stat is outstanding!\n"
-	.string "…Hm… That's how I call it.$"
+	.string "Esse atributo é excepcional! …Hm… É\n"
+	.string "assim que eu vejo.$"
 
 BattleFrontier_Lounge1_Text_StatFlawless:
-	.string "It's flawless! A thing of perfection!\n"
-	.string "…Hm… That's how I call it.$"
+	.string "É impecável! A própria perfeição! …Hm… É\n"
+	.string "assim que eu vejo.$"
 
 BattleFrontier_Lounge1_Text_NoTimeForMyAdvice:
-	.string "What?\n"
-	.string "You have no time for my advice?\p"
-	.string "You should always be eager to learn\n"
-	.string "from the experiences of your elders!$"
+	.string "O quê? Não tem tempo para o meu\n"
+	.string "conselho?\p"
+	.string "Os jovens devem sempre querer aprender\n"
+	.string "com a experiência dos mais velhos!$"
 
 @ Unused
 BattleFrontier_Lounge1_Text_HaveBusinessNeedsTending:
-	.string "Yes, what is it now?\p"
-	.string "I have business that needs tending!\n"
-	.string "Save it for next time!$"
+	.string "Sim, o que foi agora?\p"
+	.string "Tenho assuntos a resolver! Deixe para a\n"
+	.string "próxima!$"
 
 BattleFrontier_Lounge1_Text_LetsLookAtYourPokemon:
-	.string "Ah, youngster! Do your POKéMON's\n"
-	.string "abilities intrigue you?\p"
-	.string "Here, here!\n"
-	.string "Let's have a look at your POKéMON!$"
+	.string "Ah, juventude! As habilidades dos seus\n"
+	.string "POKéMON lhe intrigam?\p"
+	.string "Vamos, vamos! Deixe-me dar uma olhada\n"
+	.string "no seu POKéMON!$"
 
 BattleFrontier_Lounge1_Text_EvenICantTell:
-	.string "An expert I am, but even I can't tell\n"
-	.string "anything about an unhatched POKéMON!\p"
-	.string "Show me a POKéMON!\n"
-	.string "A POKéMON is what I need to see!$"
+	.string "Sou mestre, mas nem eu posso dizer nada\n"
+	.string "sobre um POKéMON que não nasceu!\p"
+	.string "Mostre um POKéMON! É um POKéMON que\n"
+	.string "preciso ver!$"
 
 BattleFrontier_Lounge1_Text_SaidMyMonIsOutstanding:
-	.string "He said my POKéMON is outstanding!\n"
-	.string "I'm glad I raised it carefully!$"
+	.string "Ele disse que meu POKéMON é\n"
+	.string "excepcional! Que bom que o criei com\l"
+	.string "cuidado!$"
 
 BattleFrontier_Lounge1_Text_DidntDoAnythingSpecialRaisingIt:
-	.string "He said my POKéMON is outstanding!\n"
-	.string "But I didn't do anything special\l"
-	.string "raising it…$"
+	.string "Ele disse que meu POKéMON é\n"
+	.string "excepcional! Mas não fiz nada de\l"
+	.string "especial para criá-lo…$"
 

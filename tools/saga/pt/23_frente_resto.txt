@@ -1,0 +1,672 @@
+BattleFrontier_BattleArenaBattleRoom_Text_PlayerStepForward: JUIZ: {PLAYER}! Um passo à frente, por favor!
+BattleFrontier_BattleArenaBattleRoom_Text_OpponentStepForward: JUIZ: {STR_VAR_1}! Um passo à frente, por favor!
+BattleFrontier_BattleArenaBattleRoom_Text_SetKOTourneyBegin: JUIZ: Torneio de Nocautes! Começar!
+BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsPlayer: JUIZ: Vitória de {PLAYER}!
+BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsOpponent: JUIZ: Vitória de {STR_VAR_1}!
+BattleFrontier_BattleArenaBattleRoom_Text_MonsWillBeRestored: Seus POKéMON serão totalmente curados.
+BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor2ndOpponent: A seguir, sua segunda batalha! Pronto para continuar?
+BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor3rdOpponent: A seguir, sua terceira batalha! Pronto para continuar?
+BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor4thOpponent: A seguir, sua quarta batalha! Pronto para continuar?
+BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor5thOpponent: A seguir, sua quinta batalha! Pronto para continuar?
+BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor6thOpponent: A seguir, sua sexta batalha! Pronto para continuar?
+BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor7thOpponent: A seguir, sua sétima batalha! Pronto para continuar?
+BattleFrontier_BattleArenaBattleRoom_Text_SaveAndShutDown: Quer salvar o jogo e parar por agora?
+BattleFrontier_BattleArenaBattleRoom_Text_RetireFromChallenge: Quer desistir do Torneio de Nocautes?
+BattleFrontier_BattleArenaBattleRoom_Text_SavingPleaseWait: Estou salvando os dados do jogo. Espere, por favor.
+BattleFrontier_BattleArenaBattleRoom_Text_RecordLastBattle: Quer gravar sua última batalha no seu PASSE DA FRENTE?
+BattleFrontier_BattleArenaBattleRoom_Text_NowFaceTycoon: Atenção! / Sua habilidade é realmente assombrosa! / Agora gostaríamos que enfrentasse nossa líder, a MAGNATA DA ARENA!
+BattleFrontier_BattleArenaBattleRoom_Text_PreparedForTycoon: Uma batalha com a MAGNATA DA ARENA! Está tudo pronto?
+BattleFrontier_BattleArenaBattleRoom_Text_MakeWayForGreta: JUIZ: A MAGNATA DA ARENA! Abram caminho para GRETA!
+BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureChallenger: GRETA: Ei! Oi! / …Espere, é você quem me desafia?
+BattleFrontier_BattleArenaBattleRoom_Text_IsThatRight: É mesmo? Hmm… Hmhm…
+BattleFrontier_BattleArenaBattleRoom_Text_YouLookWeakTakeThingsEasy: Não sei como dizer isso, mas… Sem rodeios, você parece bem fraco. Tem certeza de que me aguenta? / Hmm… / Bem, tudo certo! Vamos começar com calma!
+BattleFrontier_BattleArenaBattleRoom_Text_IgniteMyPassionForBattle: Certo! Quero ver você acender minha paixão pela batalha!
+BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureToughAfterAll: GRETA: Ai, espere um segundo! Você é forte, sim! / Gostei de você! Mostre seu PASSE DA FRENTE.
+BattleFrontier_BattleArenaBattleRoom_Text_ReceivedGutsSymbol: O Símbolo da Garra foi gravado no PASSE DA FRENTE!
+BattleFrontier_BattleArenaBattleRoom_Text_GoingToBeFunNextTime: Hmm… / Vai ser divertido da próxima vez! Mal posso esperar!
+BattleFrontier_BattleArenaBattleRoom_Text_GretaLookingForwardToSeeingAgain: GRETA: Ei! Oi! Finalmente você venceu até chegar a mim! / Eu já estava preocupada de tanto esperar! Queria muito ver você de novo!
+BattleFrontier_BattleArenaBattleRoom_Text_SoAreYouReady: … … … Então, está tudo pronto?
+BattleFrontier_BattleArenaBattleRoom_Text_WontAllowHalfheartedEffort: Não admito meio esforço! Prepare-se para uma surra!
+BattleFrontier_BattleArenaBattleRoom_Text_LetsGetThisStarted: Vamos, JUIZ! Vamos começar logo!
+BattleFrontier_BattleArenaBattleRoom_Text_GretaBlownAway: GRETA: Gaaah! Fui arrasada! Mostre seu PASSE DA FRENTE!
+BattleFrontier_BattleArenaBattleRoom_Text_GutsSymbolTookGoldenShine: O Símbolo da Garra ganhou um brilho dourado!
+BattleFrontier_BattleArenaBattleRoom_Text_IfWeBattleAgainWontLose: Aargh! Que raiva! / Se a gente batalhar de novo, eu não vou perder! Não se esqueça disso! Tchauzinho!
+BattleFrontier_BattleArenaCorridor_Text_PleaseStepIn: Suas batalhas serão na sala ao lado. Entre, por favor!
+BattleFrontier_BattleDomeBattleRoom_Text_PlayerHasEnteredDome: {PLAYER} entrou no DOMO DE BATALHA!
+BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTrainer: Partida: {STR_VAR_1}! / {PLAYER} contra {STR_VAR_2}! / Que a batalha comece!
+BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsWinner: A vitória é de {PLAYER}! Parabéns!
+BattleFrontier_BattleDomeBattleRoom_Text_TrainerIsWinner: A vitória é de {STR_VAR_2}! Parabéns!
+BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLv50Champ: O título do Torneio de Batalha de Nível 50 é de {PLAYER}! / Parabéns!
+BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp: O título do Torneio de Batalha de Nível Livre é de {PLAYER}! / Parabéns!
+BattleFrontier_BattleDomeBattleRoom_Text_RefereeDecisionPleaseWait: Que final inacreditável! Temos um nocaute duplo! / Neste caso, as regras do Torneio de Batalha pedem a decisão dos JUÍZES. / Espere enquanto eles analisam a partida.
+BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTrainer: Os JUÍZES chegaram a uma decisão! / A vitória é… Oh, minha nossa! A vitória é de {STR_VAR_1}! Parabéns!
+BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerPlayer: Os JUÍZES chegaram a uma decisão! / A vitória é… Oh, minha nossa! A vitória é de {PLAYER}! Parabéns!
+BattleFrontier_BattleDomeBattleRoom_Text_BrightNewHope: A nova e brilhante esperança! / 
+BattleFrontier_BattleDomeBattleRoom_Text_RisingStar: A estrela em ascensão! / 
+BattleFrontier_BattleDomeBattleRoom_Text_WillTheyRaceToChampionship: Será que vai disparar rumo ao título? / 
+BattleFrontier_BattleDomeBattleRoom_Text_CanAchieveChampionFirstTry: Será possível conquistar o título logo na primeira vez? / 
+BattleFrontier_BattleDomeBattleRoom_Text_CanLossBeAvenged: Será que a última derrota vai ser vingada? / 
+BattleFrontier_BattleDomeBattleRoom_Text_OnFireForChampionship: Está pegando fogo na primeira tentativa de título! / 
+BattleFrontier_BattleDomeBattleRoom_Text_WinHereAdvancesToFinal: Uma vitória aqui vale a vaga na final! / 
+BattleFrontier_BattleDomeBattleRoom_Text_WillLongHeldDreamComeTrue: O velho sonho do título finalmente vai se realizar? / 
+BattleFrontier_BattleDomeBattleRoom_Text_TheInvincibleChampion: A força invencível do torneio! / 
+BattleFrontier_BattleDomeBattleRoom_Text_CanAnyoneHopeToBeatTrainer: Será que alguém pode vencer? / 
+BattleFrontier_BattleDomeBattleRoom_Text_DoBattlesExistSolelyForTrainer: Será que as batalhas só existem para esta estrela? / 
+BattleFrontier_BattleDomeBattleRoom_Text_CurrentChampAimingToRetainTitle: Quem tem o título quer defendê-lo! / 
+BattleFrontier_BattleDomeBattleRoom_Text_FormerChampHasReturned: Voltou quem já teve o título! / 
+BattleFrontier_BattleDomeBattleRoom_Text_FormerToughnessReturned: A antiga força está de volta! / 
+BattleFrontier_BattleDomeBattleRoom_Text_WillDoExpectedAdvanceToFinals: Será que vai chegar à final, como se espera? / 
+BattleFrontier_BattleDomeBattleRoom_Text_WillFormerChampRegainGlory: Será que vai recuperar a glória perdida? / 
+BattleFrontier_BattleDomeBattleRoom_Text_FeelGlowOfTrueMaster: Sinta o brilho de um verdadeiro mestre!
+BattleFrontier_BattleDomeBattleRoom_Text_MakeWayForDomeAceTucker: E agora… Quem está no caminho do recorde de {PLAYER}… / Sim! O único! O COMISSÁRIO DO DOMO DE BATALHA! Nosso ÁS DO DOMO! Abram caminho para TUCKER!
+BattleFrontier_BattleDomeBattleRoom_Text_SpectatorTuckerChant: Plateia: TUCKER! TUCKER! TUCKER! TUCKER! TUCKER!
+BattleFrontier_BattleDomeBattleRoom_Text_TuckerSilverIntro: TUCKER: Ahahah! / Está ouvindo? Esta multidão! Estão todos loucos para ver nossa partida! / Ahahah! / Aposto que você está tremendo de tensão por batalhar comigo! / Mas não se preocupe com nada! / Sou a estrela n.o 1 do DOMO DE BATALHA! Eu, TUCKER, o ÁS DO DOMO, vou banhar você no meu brilho!
+BattleFrontier_BattleDomeBattleRoom_Text_LetsSeeYourStrategy: Sua estratégia! Quero ver!
+BattleFrontier_BattleDomeBattleRoom_Text_IncredibleVictorIsPlayer: Inacreditável! Incrível! A vitória é de {PLAYER}!
+BattleFrontier_BattleDomeBattleRoom_Text_WinnerIsTucker: A vitória é de TUCKER! O ÁS DO DOMO prevaleceu! / Parabéns, TUCKER!
+BattleFrontier_BattleDomeBattleRoom_Text_SeeYourFrontierPass: TUCKER: Regras são regras! Deixe-me ver seu PASSE DA FRENTE.
+BattleFrontier_BattleDomeBattleRoom_Text_ReceivedTacticsSymbol: O Símbolo da Tática foi gravado no PASSE DA FRENTE!
+BattleFrontier_BattleDomeBattleRoom_Text_WontUnderestimateYouNextTime: … … … … … … / Subestimei demais você. Não vou cometer o mesmo erro da próxima vez…
+BattleFrontier_BattleDomeBattleRoom_Text_CanWinStreakBeStretched: Será que a série de vitórias vai aumentar? Confiança não falta!
+BattleFrontier_BattleDomeBattleRoom_Text_LegendHasReturnedDomeAceTucker: Senhoras e senhores! Meninos, meninas e POKéMON! / Enfim! Enfim, a lenda voltou! / Sim, o nome dessa lenda! Nosso ÁS DO DOMO! Ninguém menos que TUCKER!
+BattleFrontier_BattleDomeBattleRoom_Text_TuckerGoldIntro: TUCKER: Ah… O rugido da multidão… O calor de fornalha da emoção… Que lugar maravilhoso… / Para a multidão, sou o ÁS DO DOMO… Represento suas esperanças e sonhos… Jamais posso sumir da vista deles… / Preciso arder! Com mais brilho e mais esplendor! Preciso iluminar todos aqui reunidos!
+BattleFrontier_BattleDomeBattleRoom_Text_UnleashAllPowerIPossess: Vou liberar todo o poder que tenho! Aqui e agora!
+BattleFrontier_BattleDomeBattleRoom_Text_NeverLostWhenPowerUnleashed: TUCKER: Você é genuinamente fantástico! / Nunca antes! Eu jamais tinha perdido quando precisei liberar meu poder. / Sim, fantástico mesmo! Seu PASSE DA FRENTE, por favor?
+BattleFrontier_BattleDomeBattleRoom_Text_TacticsSymbolTookGoldenShine: O Símbolo da Tática ganhou um brilho dourado!
+BattleFrontier_BattleDomeBattleRoom_Text_LookForwardToNextEncounter: Você tem força, mas, acima de tudo, tem um charme único! / Vejo em você potencial para ser uma superestrela como eu. / Vou esperar ansioso pelo nosso próximo encontro!
+BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLv50Champ2: O título do Torneio de Batalha de Nível 50 é de {PLAYER}! / Parabéns!
+BattleFrontier_BattleDomeBattleRoom_Text_PlayerIsLvOpenChamp2: O título do Torneio de Batalha de Nível Livre é de {PLAYER}! / Parabéns!
+BattleFrontier_BattleDomeBattleRoom_Text_PlayerVersusTucker: A partida final! / {PLAYER} contra o ÁS DO DOMO, TUCKER! / Que a batalha comece!
+BattleFrontier_BattleDomeBattleRoom_Text_RefereesDecidedWinnerTucker: Os JUÍZES chegaram a uma decisão! / A vitória é… Oh, minha nossa! A vitória é do nosso ÁS DO DOMO! É TUCKER! / Parabéns! E obrigado! Uma salva de palmas para o ÁS DO DOMO, TUCKER!
+BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForRound1: A seguir, sua partida da 1.a rodada. Podemos ir?
+BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForRound2: A seguir, sua partida da 2.a rodada. Podemos ir?
+BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForSemifinals: A seguir, sua partida da semifinal. Podemos ir?
+BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForFinals: A seguir, sua partida final. Podemos ir?
+BattleFrontier_BattleDomePreBattleRoom_Text_ChooseTwoMons: Escolha os dois POKéMON que vão aparecer na batalha.
+BattleFrontier_BattleDomePreBattleRoom_Text_RightThisWay: Por aqui, por favor.
+BattleFrontier_BattleDomePreBattleRoom_Text_RestoreMonsToFullHealth: Obrigada por competir! / Vou curar totalmente seus POKéMON.
+BattleFrontier_BattleDomePreBattleRoom_Text_Round1Complete: Todas as partidas da 1.a rodada terminaram. / Estas são as equipes que avançaram!
+BattleFrontier_BattleDomePreBattleRoom_Text_Round2Complete: Todas as partidas da 2.a rodada terminaram. / Estas são as equipes que avançaram!
+BattleFrontier_BattleDomePreBattleRoom_Text_SemifinalsComplete: Todas as partidas da semifinal terminaram. / Estas são as equipes que avançaram!
+BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForRound2: Parabéns por passar da 1.a rodada. / A 2.a rodada é a seguir. Podemos ir?
+BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForSemifinals: Parabéns por avançar à semifinal. / As quatro melhores equipes se enfrentam agora. Podemos ir?
+BattleFrontier_BattleDomePreBattleRoom_Text_CongratsReadyForFinals: Parabéns por avançar à final. / Falta uma vitória para o título. Podemos ir?
+BattleFrontier_BattleDomePreBattleRoom_Text_PlayersNextOpponentIsTrainer: Este é o próximo oponente de {PLAYER}.
+BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInRound1: O torneio está na 1.a rodada.
+BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInRound2: O torneio está na 2.a rodada.
+BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInSemifinals: O torneio está na semifinal.
+BattleFrontier_BattleDomePreBattleRoom_Text_TourneyInFinals: O torneio está na final.
+BattleFrontier_BattleDomePreBattleRoom_Text_SaveAndQuitGame: Quer salvar e sair do jogo?
+BattleFrontier_BattleDomePreBattleRoom_Text_RetireYourChallenge: Quer desistir do Torneio de Batalha?
+BattleFrontier_BattleDomePreBattleRoom_Text_SavingDataPleaseWait: Estou salvando seus dados. Espere, por favor.
+BattleFrontier_BattleDomePreBattleRoom_Text_RecordLastMatch: Quer que eu grave sua última partida no seu PASSE DA FRENTE?
+BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerSilver: Parabéns por avançar à final. / Na final, você vai desafiar o ÁS DO DOMO, TUCKER. / Podemos ir?
+BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerGold: Parabéns por avançar à final. / Na final, você vai desafiar o ÁS DO DOMO, TUCKER. / Podemos ir?
+BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerSilverShort: A seguir, sua batalha final contra TUCKER. Podemos ir?
+BattleFrontier_BattleDomePreBattleRoom_Text_ReadyForTuckerGoldShort: A seguir, sua batalha final contra TUCKER. Podemos ir?
+BattleFrontier_BattleFactoryBattleRoom_Text_GetAMoveOn: Ei, ei! Mexa-se!
+BattleFrontier_BattleFactoryBattleRoom_Text_NolandImFactoryHead: Ei, meu nome é NOLAND! Sou eu quem manda por aqui, por isso sou o CHEFE DA FÁBRICA! / Dei uma olhada nos seus dados de Trocas. / Você parece ter a ideia certa, mas ainda tem a cabeça quadrada! / Escute bem, tá? Conhecimento não é só ler livros ou trabalhar numa mesa. / Só fazer isso… É como não ter conhecimento nenhum! / É preciso viver as coisas com o coração e com o corpo, entende? / Vou enfrentar você nas mesmas condições. / Também vou usar POKéMON alugados!
+BattleFrontier_BattleFactoryBattleRoom_Text_ShakeOutKnowledgeBringItOn: Sacuda até a última gota do seu conhecimento e pode vir!
+BattleFrontier_BattleFactoryBattleRoom_Text_NolandLetsSeeFrontierPass: NOLAND: Que esperteza! Mostre seu PASSE DA FRENTE.
+BattleFrontier_BattleFactoryBattleRoom_Text_ReceivedKnowledgeSymbol: O Símbolo do Saber foi gravado no PASSE DA FRENTE!
+BattleFrontier_BattleFactoryBattleRoom_Text_NextTimeNoHoldsBarred: Heh… Você tem uma cabeça e tanto… / Da próxima vez, vou com tudo. Sem me segurar, entende? / Continue estudando!
+BattleFrontier_BattleFactoryBattleRoom_Text_HarderLookThanLastTime: NOLAND: Ei, ei! Como vai? Continua estudando? / …Oh? / Seu olhar está mais firme do que da última vez. / Isto vai ser divertido! Estou ficando animado, hein!
+BattleFrontier_BattleFactoryBattleRoom_Text_AllRightBringItOn: Isso! Pode vir!
+BattleFrontier_BattleFactoryBattleRoom_Text_OutOfMyLeagueLetsSeePass: NOLAND: Mas o quê… Você está ficando demais para mim! / Puxa! Mostre esse PASSE DA FRENTE!
+BattleFrontier_BattleFactoryBattleRoom_Text_KnowledgeSymbolTookGoldenShine: O Símbolo do Saber ganhou um brilho dourado!
+BattleFrontier_BattleFactoryBattleRoom_Text_LastTimeILoseToYou: Pff, puxa vida! / Esta foi, sem dúvida, a última vez que perdi para você! / Temos que repetir isso, hein?
+BattleFrontier_BattleFactoryPreBattleRoom_Text_HoldMonsChooseFromSelection: Primeiro, vamos guardar seus POKéMON em segurança. / Depois, você escolhe entre os POKéMON que temos aqui.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_LetUsRestoreMons: Obrigada por competir! Vamos curar seus POKéMON!
+BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor2ndOpponent: A 2.a partida é a seguir! Podemos ir?
+BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor3rdOpponent: A 3.a partida é a seguir! Podemos ir?
+BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor4thOpponent: A 4.a partida é a seguir! Podemos ir?
+BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor5thOpponent: A 5.a partida é a seguir! Podemos ir?
+BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor6thOpponent: A 6.a partida é a seguir! Podemos ir?
+BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor7thOpponent: Enfim, a 7.a partida é a seguir! Podemos ir?
+BattleFrontier_BattleFactoryPreBattleRoom_Text_SaveAndQuitGame: Quer salvar e sair do jogo?
+BattleFrontier_BattleFactoryPreBattleRoom_Text_RetireFromChallenge: Quer desistir do desafio de Trocas?
+BattleFrontier_BattleFactoryPreBattleRoom_Text_InvestigatedUpcomingOpponent: Fiz uma pequena investigação sobre seu próximo oponente.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInNormalType: Pelo visto, é um TREINADOR hábil com o tipo NORMAL.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFireType: Pelo visto, é um TREINADOR hábil com o tipo FOGO.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInWaterType: Pelo visto, é um TREINADOR hábil com o tipo ÁGUA.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInElectricType: Pelo visto, é um TREINADOR hábil com o tipo ELÉTRICO.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGrassType: Pelo visto, é um TREINADOR hábil com o tipo PLANTA.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInIceType: Pelo visto, é um TREINADOR hábil com o tipo GELO.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFightingType: Pelo visto, é um TREINADOR hábil com o tipo LUTA.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPoisonType: Pelo visto, é um TREINADOR hábil com o tipo VENENO.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGroundType: Pelo visto, é um TREINADOR hábil com o tipo TERRA.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFlyingType: Pelo visto, é um TREINADOR hábil com o tipo VOADOR.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPsychicType: Pelo visto, é um TREINADOR hábil com o tipo PSÍQUICO.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInBugType: Pelo visto, é um TREINADOR hábil com o tipo INSETO.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInRockType: Pelo visto, é um TREINADOR hábil com o tipo PEDRA.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGhostType: Pelo visto, é um TREINADOR hábil com o tipo FANTASMA.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDragonType: Pelo visto, é um TREINADOR hábil com o tipo DRAGÃO.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDarkType: Pelo visto, é um TREINADOR hábil com o tipo SOMBRIO.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFairyType: Pelo visto, é um TREINADOR hábil com o tipo FADA.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInSteelType: Pelo visto, é um TREINADOR hábil com o tipo AÇO.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerHasNoClearFavorite: Pelo visto, é um TREINADOR sem preferência por nenhum tipo.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleSlowAndSteady: O estilo favorito parece ser lento e constante.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleEndurance: O estilo favorito parece ser o da resistência.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleHighRisk: O estilo favorito parece ser alto risco, alto ganho.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleDependsOnFlow: O estilo favorito parece depender do rumo da batalha.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleTotalPreparation: O estilo favorito parece ser o do preparo total.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleWeakenFoe: O estilo favorito parece ser enfraquecer o oponente logo no começo.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleFlexible: O estilo favorito parece ser se adaptar à situação.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleImpossibleToPredict: O estilo favorito parece ser impossível de prever.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleUnrestrained: O estilo favorito parece ser livre e sem amarras.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_LikeToSwapMon: Antes de começar a batalha, quer trocar um POKéMON?
+BattleFrontier_BattleFactoryPreBattleRoom_Text_YourSwapIsComplete: Obrigada! Sua troca de POKéMON está feita.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_RightThisWay: Por aqui, por favor!
+BattleFrontier_BattleFactoryPreBattleRoom_Text_SavingDataPleaseWait: Estou salvando seus dados. Espere, por favor.
+BattleFrontier_BattleFactoryPreBattleRoom_Text_RecordLatestBattle: Quer gravar sua última batalha no seu PASSE DA FRENTE?
+BattleFrontier_BattleFactoryPreBattleRoom_Text_WaitFewMoments: Com licença! Com licença, por favor! Pode esperar um momentinho?
+BattleFrontier_BattleFactoryPreBattleRoom_Text_UnderstoodSirWillDo: …Aham? O quê?! …Uau! Entendido, senhor! É para já!
+BattleFrontier_BattleFactoryPreBattleRoom_Text_MessageFromHeadComeRightNow: Oh, puxa… Desculpe a demora! / Tenho um recado do chefe daqui, o CHEFE DA FÁBRICA. / Ele disse: “Vamos batalhar! Venha para cá agora mesmo!”
+BattleFrontier_BattleFactoryPreBattleRoom_Text_PreparedToFaceHead: O CHEFE DA FÁBRICA quer ver você. Vai mesmo enfrentá-lo?
+BattleFrontier_BattleFactoryPreBattleRoom_Text_CantTellAnythingAboutHead: Sinto muito, mas não posso dizer nada sobre o CHEFE DA FÁBRICA.
+BattleFrontier_BattlePalaceBattleRoom_Text_LetMeRestoreYourMons: Excelente… Deixe-me curar seus POKéMON.
+BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor2ndOpponent: O 2.o oponente é o próximo. Está tudo pronto?
+BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor3rdOpponent: O 3.o oponente é o próximo. Está tudo pronto?
+BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor4thOpponent: O 4.o oponente é o próximo. Está tudo pronto?
+BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor5thOpponent: O 5.o oponente é o próximo. Está tudo pronto?
+BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor6thOpponent: O 6.o oponente é o próximo. Está tudo pronto?
+BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor7thOpponent: O 7.o oponente é o próximo. Está tudo pronto?
+BattleFrontier_BattlePalaceBattleRoom_Text_SaveAndQuitGame: Quer salvar e sair do jogo?
+BattleFrontier_BattlePalaceBattleRoom_Text_WishToQuitChallenge: Deseja abandonar o desafio?
+BattleFrontier_BattlePalaceBattleRoom_Text_SavingData: Salvando os dados. Tenha paciência…
+BattleFrontier_BattlePalaceBattleRoom_Text_RecordLastMatch: Deseja gravar sua última partida no seu PASSE DA FRENTE?
+BattleFrontier_BattlePalaceBattleRoom_Text_ChallengingPalaceMaven: E agora… / Por vencer sem falhar, você ganhou o privilégio de desafiar nosso mestre, o SÁBIO DO PALÁCIO…
+BattleFrontier_BattlePalaceBattleRoom_Text_ReadyForPalaceMaven: Vou chamar o SÁBIO DO PALÁCIO. Está tudo pronto?
+BattleFrontier_BattlePalaceBattleRoom_Text_AnnounceArrivalOfSpenser: Que grandes fanfarras anunciem a chegada do SÁBIO DO PALÁCIO, SPENSER!
+BattleFrontier_BattlePalaceBattleRoom_Text_SpenserFirstIntro: SPENSER: Meu corpo está sempre com os POKéMON! / Meu coração sempre bate junto com o dos POKéMON! / Jovem que treina POKéMON! Você acredita nos seus? / Consegue acreditar neles até o fim? / Se seus laços de confiança forem frágeis, jamais vencerá meus companheiros!
+BattleFrontier_BattlePalaceBattleRoom_Text_ProveYourBondWithMons: O laço que você tem com seus POKéMON! Prove-o para mim aqui!
+BattleFrontier_BattlePalaceBattleRoom_Text_SpenserPostSilverBattle: SPENSER: Gwahahah! / Hah, você nem ligou para a minha encenação! Desculpe pela brincadeira! / Ei! Tragam aquela coisa!
+BattleFrontier_BattlePalaceBattleRoom_Text_LetsSeeFrontierPass: Ai, ai, se ao menos o senhor mantivesse essa pose de grande autoridade… / Vamos! Mostre seu PASSE DA FRENTE!
+BattleFrontier_BattlePalaceBattleRoom_Text_ReceivedSpiritsSymbol: O Símbolo do Espírito foi gravado no PASSE DA FRENTE!
+BattleFrontier_BattlePalaceBattleRoom_Text_SpenserAwaitNextTime: SPENSER: Os olhos dos seus POKéMON são realmente límpidos e sem sombra. / Vou esperar com ansiedade a próxima vez que nos virmos.
+BattleFrontier_BattlePalaceBattleRoom_Text_SpenserThisTimeWontHoldBack: SPENSER: Gwahahah! Você batalhou até chegar aqui de novo? / Deve ter criado um laço formidável com seus POKéMON. / Que assim seja! / Desta vez, não vou encenar nem me segurar. Desta vez, sem brincadeira. / Pronto? Prepare-se para perder!
+BattleFrontier_BattlePalaceBattleRoom_Text_Kaaah: … … …Kaaah!
+BattleFrontier_BattlePalaceBattleRoom_Text_SpenserYourTeamIsAdmirable: SPENSER: Puxa, que demonstração! Mesmo com tudo, meus companheiros não conseguiram superar você. / Seu espírito de equipe é realmente admirável! / Ei! Tragam aquela coisa, sim?
+BattleFrontier_BattlePalaceBattleRoom_Text_HurryWithFrontierPass: Ai, ai, se ao menos o senhor mantivesse um pouco de decoro… / Gaaah, vamos! Rápido com esse PASSE DA FRENTE!
+BattleFrontier_BattlePalaceBattleRoom_Text_SpiritsSymbolTookGoldenShine: O Símbolo do Espírito ganhou um brilho dourado!
+BattleFrontier_BattlePalaceBattleRoom_Text_SpenserComeSeeMeAgain: SPENSER: Gwahahah! / Venha me ver sempre! Meus companheiros e eu estaremos esperando!
+BattleFrontier_BattlePalaceCorridor_Text_PeopleAndMonAreSame: Pessoas e POKéMON são todos iguais… / A natureza de cada um os faz bons em certas coisas e ruins em outras.
+BattleFrontier_BattlePalaceCorridor_Text_LetMonDoWhatItLikes: Em vez de forçar um POKéMON a fazer o que não gosta, deixe que ele faça o que gosta e sabe fazer bem. / Ponha-se no lugar do POKéMON e pense de que golpes ele gostaria.
+BattleFrontier_BattlePalaceCorridor_Text_MonDifferentWhenCornered: A natureza de um POKéMON é algo notável… / Alguns POKéMON agem de modo totalmente diferente quando estão encurralados.
+BattleFrontier_BattlePalaceCorridor_Text_BeginningToUnderstandNature: Está começando a entender como a natureza de um POKéMON o faz agir?
+BattleFrontier_BattlePalaceCorridor_Text_HeartfeltBondBetweenYouAndMons: Ah… Vejo um laço forte e sincero entre você e seus POKéMON…
+BattleFrontier_BattlePikeCorridor_Text_YourChallengeHasBegun: Sua Batalha das Escolhas começou…
+BattleFrontier_BattlePikeRoomFinal_Text_CongratsThisWayPlease: Parabéns… Agora, por aqui, por favor…
+BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreToFullHealth: Boas-vindas… Sua sorte merece elogios… / Seus POKéMON serão totalmente curados…
+BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge: Aproveite o resto da sua Batalha das Escolhas…
+BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreOneMon: Ah, que sorte a sua. Estou até de bom humor agora. / Vou curar totalmente um dos seus POKéMON.
+BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell: Desejo-lhe a melhor das sortes. Adeus.
+BattleFrontier_BattlePikeRoomNormal_Text_CareForBattleWillRestoreMons: Com licença… / Aceita uma batalha? Curo seus POKéMON se você vencer.
+BattleFrontier_BattlePikeRoomNormal_Text_NowShallWe: Muito bem… Então, vamos?
+BattleFrontier_BattlePikeRoomNormal_Text_HowUnsportingOfYou: Entendo… Que falta de espírito esportivo…
+BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreMonsAsPromised: Magnífico… / Como prometi, vou curar totalmente seus POKéMON.
+BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell2: Desejo-lhe a melhor das sortes. Adeus.
+BattleFrontier_BattlePikeRoomNormal_Text_WatchOut: Oh, minha nossa! / Cuidado!
+BattleFrontier_BattlePikeRoomNormal_Text_KirliaStop: Ei, ei! KIRLIA, pare com isso!
+BattleFrontier_BattlePikeRoomNormal_Text_DusclopsStop: Ei, ei! DUSCLOPS, pare com isso!
+BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedToxic: KIRLIA usou TOXIC!
+BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedHypnosis: KIRLIA usou HYPNOSIS!
+BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedThunderWave: KIRLIA usou THUNDER WAVE!
+BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedWillOWisp: KIRLIA usou WILL-O-WISP!
+BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedWillOWisp: DUSCLOPS usou WILL-O-WISP!
+BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedIceBeam: DUSCLOPS usou ICE BEAM!
+BattleFrontier_BattlePikeRoomNormal_Text_ThatsEnough: Olhe aqui! Já chega!
+BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForKirlia: Preciso me desculpar… / Meu KIRLIA tem natureza TIMID…
+BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForDusclops: Preciso me desculpar… / Meu DUSCLOPS tem natureza TIMID…
+BattleFrontier_BattlePikeRoomNormal_Text_AttacksWhenStartled: Ele ataca sem aviso quando alguém o assusta… / Você e seus POKéMON estão bem?
+BattleFrontier_BattlePikeRoomNormal_Text_ApologizeHopeMonsAreFine: Peço desculpas pelo que aconteceu… Espero que seus POKéMON estejam bem.
+BattleFrontier_BattlePikeRoomNormal_Text_Silence: … … … … … … … … … … … …
+BattleFrontier_BattlePikeRoomNormal_Text_BattleSomewhatToughTrainer: Boas-vindas… / Aqui, você vai enfrentar um TREINADOR um tanto forte…
+BattleFrontier_BattlePikeRoomNormal_Text_RestoreToFullHealth: Que maravilha… / Em honra à sua vitória, seus POKéMON serão totalmente curados…
+BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge2: Aproveite o resto da sua Batalha das Escolhas…
+BattleFrontier_BattlePikeRoomNormal_Text_ImThePikeQueen: Eu sou LUCY… Aqui, a lei sou eu… Pois sou a RAINHA DA LANÇA… / Você já sabe: para avançar, precisa me derrotar… / …Não sou de conversa fiada. Depressa. Venha…
+BattleFrontier_BattlePikeRoomNormal_Text_HopeYouDidntUseUpLuck: Sua sorte… Espero que não tenha gastado toda até aqui…
+BattleFrontier_BattlePikeRoomNormal_Text_LucyShowMeFrontierPass: LUCY: … … … … … … Mostre seu PASSE DA FRENTE…
+BattleFrontier_BattlePikeRoomNormal_Text_ReceivedLuckSymbol: O Símbolo da Sorte foi gravado no PASSE DA FRENTE!
+BattleFrontier_BattlePikeRoomNormal_Text_AllThereIsDisappear: …É só isso… Suma daqui…
+BattleFrontier_BattlePikeRoomNormal_Text_LucyYouAgain: LUCY: …Você de novo… / … … … … … … / …Pisei em flores e enfrentei tempestades para chegar onde estou… / Não tenho a menor vontade de continuar perdendo para o mesmo oponente… / … … … … … … Certo… Eu vou…
+BattleFrontier_BattlePikeRoomNormal_Text_NowComeOn: Agora! Venha!
+BattleFrontier_BattlePikeRoomNormal_Text_LucyFrontierPass: LUCY: … … … … … … / …PASSE DA FRENTE…
+BattleFrontier_BattlePikeRoomNormal_Text_LuckSymbolTookGoldenShine: O Símbolo da Sorte ganhou um brilho dourado!
+BattleFrontier_BattlePikeRoomNormal_Text_IWontForget: …De você, não vou me esquecer… …Nunca…
+BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomNoHeal: Boas-vindas… / Hihi… Parece que a sorte lhe falta… / Se não tivesse escolhido esta sala, seus POKéMON poderiam ter sido curados…
+BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealOne: Boas-vindas… / Já que escolheu esta sala, vou curar totalmente um POKéMON…
+BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealTwo: Boas-vindas… / Já que escolheu esta sala, vou curar totalmente dois POKéMON…
+BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons: Boas-vindas… / Hihi… Agradeça à sua boa estrela… / Já que escolheu esta sala, todos os seus POKéMON serão curados…
+BattleFrontier_BattlePikeRoomNormal_Text_ShallFetchOurMaster: Vou buscar nossa mestra…
+BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreTwoMons: Ah, que sorte a sua! Estou de bom humor agora. / Vou curar totalmente dois dos seus POKéMON!
+BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom1: Você está na 1.a sala…
+BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom3: Você está na 3.a sala…
+BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom5: Você está na 5.a sala…
+BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom7: Você está na 7.a sala…
+BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom9: Você está na 9.a sala…
+BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom11: Você está na 11.a sala…
+BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom13: Você está na 13.a sala…
+BattleFrontier_BattlePikeThreePathRoom_Text_ContinueWithChallenge: Vai continuar o desafio?
+BattleFrontier_BattlePikeThreePathRoom_Text_SaveChallengeAndQuit: Quer salvar o desafio e sair do jogo por agora?
+BattleFrontier_BattlePikeThreePathRoom_Text_RetireFromChallenge: Deseja desistir da Batalha das Escolhas?
+BattleFrontier_BattlePikeThreePathRoom_Text_AwaitingReturnSaveBeforeResume: Aguardávamos seu retorno… / Antes de retomar a Batalha das Escolhas, vou salvar o jogo…
+BattleFrontier_BattlePikeThreePathRoom_Text_PleaseEnjoyChallenge: Aproveite sua Batalha das Escolhas…
+BattleFrontier_BattlePikeThreePathRoom_Text_SavingYourData: Estou salvando seus dados… Só um instante…
+BattleFrontier_BattlePike_Text_PathBlockedNoTurningBack: O caminho está bloqueado! E não há como voltar…
+BattleFrontier_BattlePikeThreePathRoom_Text_FindingItDifficultToChoose: Peço perdão, mas… / Está com dificuldade para escolher seu caminho?
+BattleFrontier_BattlePikeThreePathRoom_Text_ApologizeForImpertinence: Entendo… Desculpe minha impertinência…
+BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutRightPath: Ah, deixe-me ver… Há algo no caminho da direita…
+BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutCenterPath: Ah, deixe-me ver… Há algo no caminho do centro…
+BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutLeftPath: Ah, deixe-me ver… Há algo no caminho da esquerda…
+BattleFrontier_BattlePikeThreePathRoom_Text_AromaOfPokemon: Parece haver um aroma inconfundível de POKéMON no ar…
+BattleFrontier_BattlePikeThreePathRoom_Text_PresenceOfPeople: Será… um TREINADOR? Sinto a presença de pessoas…
+BattleFrontier_BattlePikeThreePathRoom_Text_HeardWhispering: Acho que ouvi algo… Talvez fossem sussurros…
+BattleFrontier_BattlePikeThreePathRoom_Text_WaveOfNostaliga: Por algum motivo estranho, senti uma onda de nostalgia vinda dali…
+BattleFrontier_BattlePikeThreePathRoom_Text_TerrifyingEvent: Lamento dizer… / Um acontecimento terrível, sim, horrível, está para cair sobre você… / Tome o máximo de cuidado e prepare-se para o pior…
+BattleFrontier_BattlePikeThreePathRoom_Text_DreadfulPresence: De todos os caminhos, sinto uma presença pavorosa…
+BattleFrontier_BattlePyramidTop_Text_ReachedSummitUpYouGo: Que alegria ver você aqui! Você chegou ao cume da PIRÂMIDE DE BATALHA! / Acima daqui fica o mirante da PIRÂMIDE. / É um lugar aberto só a quem conquistou a PIRÂMIDE. / Agora, por favor! Pode subir!
+BattleFrontier_BattlePyramidTop_Text_PlayerConqueredPyramid: A PIRÂMIDE tem quem a conquiste! Que se conheça o nome {PLAYER}!
+BattleFrontier_BattlePyramidTop_Text_ChiefBeatYouHere: Que alegria ver você aqui! / Infelizmente, você chegou em segundo por uma fração de tempo! / Nosso chefe já conquistou a PIRÂMIDE antes de você. / Porém, jovem que explora… Você é um TREINADOR! / Imponha seu poder e tome do nosso chefe a glória do topo! / Agora, por favor! Quando quiser, dê mais um passo de coragem!
+BattleFrontier_BattlePyramidTop_Text_ExplorationsAreGrandestAdventure: Jovem que busca aventuras… / Não concorda que explorar é a maior das aventuras? / Sua própria esperteza! / Sua própria força! / Seus próprios POKéMON! / E, acima de tudo, só a sua coragem para guiar você por mundos desconhecidos…
+BattleFrontier_BattlePyramidTop_Text_ImPyramidKingBrandon: Aah, sim, esta vida é mesmo grandiosa! Grandiosa! Hein? / Sou BRANDON! / Sou o REI DA PIRÂMIDE, ou seja, sou eu quem manda aqui. / A maioria me chama de chefe! / Se veio até aqui, é porque tem muita confiança em si, não é? / Hahahah! Isto vai ser empolgante!
+BattleFrontier_BattlePyramidTop_Text_BringCourageToOurBattle: Muito bem! Traga sua coragem para a nossa batalha!
+BattleFrontier_BattlePyramidTop_Text_BrandonFrontierPassPlease: BRANDON: Hahahah! Foi grandioso! Grandioso, sim! / Muito bem! Você ganhou meu reconhecimento! Seu PASSE DA FRENTE, por favor!
+BattleFrontier_BattlePyramidTop_Text_ReceivedBraveSymbol: O Símbolo da Bravura foi gravado no PASSE DA FRENTE!
+BattleFrontier_BattlePyramidTop_Text_LookForwardToNextMeeting: Jovem que explora! Aguardo nosso próximo encontro!
+BattleFrontier_BattlePyramidTop_Text_BrandonYouveReturned: BRANDON: …Enfim você voltou, jovem que explora… / Seu amor pela aventura parece vir do fundo do coração… / Sim… Você é exatamente como eu era na juventude… / … … …Ah… / A paixão! / O perigo! / O desespero! / Aqueles dias de aventuras que desafiavam a morte e celebravam a vida voltaram…
+BattleFrontier_BattlePyramidTop_Text_MyCourageIsOffMeter: Muito bem! / Sinto que minha coragem está fora da escala!
+BattleFrontier_BattlePyramidTop_Text_EverythingYouHave: Tudo o que você tem! Estou pronto para tudo!
+BattleFrontier_BattlePyramidTop_Text_BrandonRemarkableHaveThis: BRANDON: Hahahah! Notável! Sim, grandioso mesmo! / Jovem que explora! / Você me superou por completo! Tome! Quero que fique com isto!
+BattleFrontier_BattlePyramidTop_Text_BraveSymbolTookGoldenShine: O Símbolo da Bravura ganhou um brilho dourado!
+BattleFrontier_BattlePyramidTop_Text_FarewellForNow: Ah, sim! Isso só mostra que ainda tenho muito a aprender! / Que nossos caminhos se cruzem de novo! Até lá, jovem que explora!
+BattleFrontier_BattlePyramidTop_Text_StepForwardWhenReady: Agora, quando quiser, tenha coragem e dê um passo à frente.
+BattleFrontier_BattleTowerBattleRoom_Text_RestoreMonsToFullHealth: Vamos curar totalmente seus POKéMON.
+BattleFrontier_BattleTowerBattleRoom_Text_ReadyForOpponent: Você vai enfrentar o oponente n.o {STR_VAR_1}. Podemos ir?
+BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor2ndOpponent: Você vai enfrentar o oponente n.o 2. Podemos ir?
+BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor3rdOpponent: Você vai enfrentar o oponente n.o 3. Podemos ir?
+BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor4thOpponent: Você vai enfrentar o oponente n.o 4. Podemos ir?
+BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor5thOpponent: Você vai enfrentar o oponente n.o 5. Podemos ir?
+BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor6thOpponent: Você vai enfrentar o oponente n.o 6. Podemos ir?
+BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor7thOpponent: Você vai enfrentar o oponente n.o 7. Podemos ir?
+BattleFrontier_BattleTowerBattleRoom_Text_RecordYourBattle: Gravar sua batalha no seu PASSE DA FRENTE?
+BattleFrontier_BattleTowerLobby_Text_BattleRecordedOnPass: A batalha de {PLAYER} foi gravada no PASSE DA FRENTE.
+BattleFrontier_BattleTowerBattleRoom_Text_SaveAndQuitGame: Quer salvar e sair do jogo?
+BattleFrontier_BattleTowerBattleRoom_Text_SavingPleaseWait: Salvando os dados da batalha. Espere, por favor.
+BattleFrontier_BattleTowerBattleRoom_Text_CancelYourChallenge: Quer cancelar o desafio da SALA DE BATALHA?
+BattleFrontier_BattleTowerBattleRoom_Text_RecordCouldntBeSaved: Houve algum erro. Não foi possível salvar seu registro.
+BattleFrontier_BattleTowerBattleRoom_Text_SalonMaidenOnHerWay: Com licença, mas… / Nossa líder, a DAMA DO SALÃO, está vindo para cá na esperança de batalhar com você. / Ela deve chegar a qualquer momento.
+BattleFrontier_BattleTowerBattleRoom_Text_ReadyForSalonMaiden: Você vai enfrentar a DAMA DO SALÃO. Está tudo pronto?
+BattleFrontier_BattleTowerBattleRoom_Text_GreetingsImAnabel: Saudações… Meu nome é ANABEL. / Sou a DAMA DO SALÃO e estou à frente da TORRE DE BATALHA… / Ouvi vários rumores sobre você… / Com toda a franqueza, o que ouvi não me pareceu nada atraente… / O motivo de eu vir ver você… Bem, só há um motivo…
+BattleFrontier_BattleTowerBattleRoom_Text_LetMeSeeYourTalent: Deixe-me ver todo o seu talento…
+BattleFrontier_BattleTowerBattleRoom_Text_AnabelTalentShallBeRecognized: ANABEL: Fufufu, muito bem… / Seu PASSE DA FRENTE, por favor… Seu talento será reconhecido.
+BattleFrontier_BattleTowerBattleRoom_Text_ReceivedAbilitySymbol: O Símbolo do Talento foi gravado no PASSE DA FRENTE!
+BattleFrontier_BattleTowerBattleRoom_Text_UntilNextTime: … … … … … … / Você confia no seu talento para batalhas, não é? / Continue batalhando e continue vencendo. / Estarei esperando por você. Até a próxima vez…
+BattleFrontier_BattleTowerBattleRoom_Text_AnabelYouCameBack: ANABEL: Você voltou mesmo para me ver… / … … … … … … / Venceu partidas seguidas para me encontrar… Não vou precisar me segurar com você… / Faz tempo demais… / Tempo demais que não batalho sem pensar em nada…
+BattleFrontier_BattleTowerBattleRoom_Text_LetsBeginShallWe: Vamos começar?
+BattleFrontier_BattleTowerBattleRoom_Text_AnabelCongratsYourPassPlease: ANABEL: Fufu, parabéns… Seu PASSE DA FRENTE, por favor…
+BattleFrontier_BattleTowerBattleRoom_Text_AbilitySymbolTookGoldenShine: O Símbolo do Talento ganhou um brilho dourado!
+BattleFrontier_BattleTowerBattleRoom_Text_WishICouldBattleYouAgain: Foi divertido… / Nunca tive uma batalha POKéMON tão agradável… / Queria poder batalhar com você de novo…
+BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenDoubles: Com licença! / Você não tem quatro POKéMON que possam participar. / É preciso ter quatro POKéMON diferentes. / Eles também devem segurar itens diferentes. / OVOS{STR_VAR_1}.
+BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Multis: Com licença! / Você não tem dois POKéMON que possam participar. / É preciso ter dois POKéMON diferentes de Nível 50 ou menos. / Eles também devem segurar itens diferentes. / OVOS{STR_VAR_1}.
+BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenMultis: Com licença! / Você não tem dois POKéMON que possam participar. / É preciso ter dois POKéMON diferentes. / Eles também devem segurar itens diferentes. / OVOS{STR_VAR_1}.
+BattleFrontier_BattleTowerLobby_Text_PleaseSelectFourMons: Agora escolha os quatro POKéMON que vão participar.
+BattleFrontier_BattleTowerLobby_Text_PleaseSelectTwoMons: Agora escolha os dois POKéMON que vão participar.
+BattleFrontier_BattleTowerLobby_Text_PleaseSelectTwoMons2: Agora escolha os dois POKéMON que vão participar.
+BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor2ndOpponentSet: A 2.a dupla de oponentes é a próxima. Podemos ir?
+BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor3rdOpponentSet: A 3.a dupla de oponentes é a próxima. Podemos ir?
+BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor4thOpponentSet: A 4.a dupla de oponentes é a próxima. Podemos ir?
+BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor5thOpponentSet: A 5.a dupla de oponentes é a próxima. Podemos ir?
+BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor6thOpponentSet: A 6.a dupla de oponentes é a próxima. Podemos ir?
+BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor7thOpponentSet: A 7.a dupla de oponentes é a próxima. Podemos ir?
+BattleFrontier_BattleTowerMultiBattleRoom_Text_2ndOpponentSetNext: A 2.a dupla de oponentes é a próxima. Dê o seu melhor!
+BattleFrontier_BattleTowerMultiBattleRoom_Text_3rdOpponentSetNext: A 3.a dupla de oponentes é a próxima. Dê o seu melhor!
+BattleFrontier_BattleTowerMultiBattleRoom_Text_4thOpponentSetNext: A 4.a dupla de oponentes é a próxima. Dê o seu melhor!
+BattleFrontier_BattleTowerMultiBattleRoom_Text_5thOpponentSetNext: A 5.a dupla de oponentes é a próxima. Dê o seu melhor!
+BattleFrontier_BattleTowerMultiBattleRoom_Text_6thOpponentSetNext: A 6.a dupla de oponentes é a próxima. Dê o seu melhor!
+BattleFrontier_BattleTowerMultiBattleRoom_Text_7thOpponentSetNext: A 7.a dupla de oponentes é a próxima. Dê o seu melhor!
+BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize: Olá, este é o CANTO DE TROCA DE PONTOS. / Trocamos os Pontos de Batalha que você juntou por lindos prêmios. / Escolha um prêmio desta lista, por favor.
+BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize: Escolha um prêmio desta lista, por favor.
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmPurchase: Você escolheu {STR_VAR_1}. Está certo?
+BattleFrontier_ExchangeServiceCorner_Text_HereIsYourPrize: Aqui está seu prêmio!
+BattleFrontier_ExchangeServiceCorner_Text_DontHaveEnoughPoints: Sinto muito… Você não tem Pontos de Batalha suficientes…
+BattleFrontier_ExchangeServiceCorner_Text_PCIsFull: Sinto muito… Seu PC parece estar cheio…
+BattleFrontier_ExchangeServiceCorner_Text_DontHaveSpaceToHoldIt: Sinto muito… Você não tem espaço para levar…
+BattleFrontier_ExchangeServiceCorner_Text_ThankYouVisitWithPoints: Muito obrigada. / Volte quando tiver juntado mais Pontos de Batalha.
+BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls: Oh, que lindos! Eu queria tanto! Almofadas fofas! Bonecos de pelúcia grandes! Bonecos de pelúcia pequenos! Eu queria todos!
+BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant: Deixe com a mamãe! / Se é algo que você quer, passo por qualquer coisa para conseguir, meu amor!
+BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher: Se eu conseguir os itens daqui, meus POKéMON vão ficar mais fortes. / Pode apostar que vão! Sem dúvida nenhuma!
+BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll: Hah? O que está olhando? / Não gosto que encarem meu boneco de pelúcia assim. / Se quer um, vá buscar o seu! Não é mesmo, SMOOCHUM?
+BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord: Você sabia? / Se aumentar seu recorde em qualquer instalação de BATALHA, passam a dar cada vez mais Pontos de Batalha.
+BattleFrontier_ExchangeServiceCorner_Text_KissPosterDesc: Um grande pôster com a figura do SMOOCHUM.
+BattleFrontier_ExchangeServiceCorner_Text_KissCushionDesc: Uma almofada do SMOOCHUM, para tapete ou mesa.
+BattleFrontier_ExchangeServiceCorner_Text_SmoochumDollDesc: Um BONECO do SMOOCHUM, para tapete ou mesa.
+BattleFrontier_ExchangeServiceCorner_Text_TogepiDollDesc: Um BONECO do TOGEPI, para tapete ou mesa.
+BattleFrontier_ExchangeServiceCorner_Text_MeowthDollDesc: Um BONECO do MEOWTH, para tapete ou mesa.
+BattleFrontier_ExchangeServiceCorner_Text_ClefairyDollDesc: Um BONECO do CLEFAIRY, para tapete ou mesa.
+BattleFrontier_ExchangeServiceCorner_Text_DittoDollDesc: Um BONECO do DITTO, para tapete ou mesa.
+BattleFrontier_ExchangeServiceCorner_Text_CyndaquilDollDesc: Um BONECO do CYNDAQUIL, para tapete ou mesa.
+BattleFrontier_ExchangeServiceCorner_Text_ChikoritaDollDesc: Um BONECO do CHIKORITA, para tapete ou mesa.
+BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc: Um BONECO do TOTODILE, para tapete ou mesa.
+BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc: Um BONECO grande, para tapete ou mesa.
+BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc: Aumenta o ATAQUE de um POKéMON.
+BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc: Aumenta o ATQ. ESP. de um POKéMON.
+BattleFrontier_ExchangeServiceCorner_Text_IronDesc: Aumenta a DEFESA de um POKéMON.
+BattleFrontier_ExchangeServiceCorner_Text_ZincDesc: Aumenta a DEF. ESP. de um POKéMON.
+BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc: Aumenta a VELOCIDADE de um POKéMON.
+BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc: Aumenta o PS de um POKéMON.
+BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc: Segurado, recupera PS aos poucos na batalha.
+BattleFrontier_ExchangeServiceCorner_Text_WhiteHerbDesc: Segurado, restaura um atributo reduzido.
+BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc: Segurado, às vezes permite atacar primeiro.
+BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc: Segurado, livra o POKéMON da paixão.
+BattleFrontier_ExchangeServiceCorner_Text_BrightpowderDesc: Segurado, emite um brilho que reduz a precisão.
+BattleFrontier_ExchangeServiceCorner_Text_ChoiceBandDesc: Aumenta a força de um golpe, mas só permite esse.
+BattleFrontier_ExchangeServiceCorner_Text_KingsRockDesc: Segurado, pode fazer o alvo hesitar ao ser atingido.
+BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc: Segurado, às vezes evita que o POKéMON desmaie.
+BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc: Segurado, aumenta a taxa de golpes críticos.
+BattleFrontier_Lounge1_Text_PokemonBreederIntro: Há 70 anos crio POKéMON! Sou o homem reverenciado como o lendário maior CRIADOR DE POKéMON! / Se um dia tiver a minha experiência, você verá as habilidades de um POKéMON num relance. / Você é TREINADOR. Não lhe interessa saber as habilidades dos seus POKéMON? / Vamos! Deixe-me dar uma olhada no seu POKéMON!
+BattleFrontier_Lounge1_Text_AverageAbility: …Hmm… / Este aqui, no geral, eu diria que tem habilidade mediana.
+BattleFrontier_Lounge1_Text_BetterThanAverageAbility: …Hmm… / Este aqui, no geral, eu diria que tem habilidade acima da média.
+BattleFrontier_Lounge1_Text_ImpressiveAbility: …Hmm… / Este aqui, no geral, eu diria que tem habilidade bem impressionante!
+BattleFrontier_Lounge1_Text_OutstandingAbility: …Hmm… / Este aqui, no geral, eu diria que tem habilidade maravilhosamente excepcional!
+BattleFrontier_Lounge1_Text_BestAspectHP: Aliás, o melhor aspecto dele, eu diria, é o PS…
+BattleFrontier_Lounge1_Text_BestAspectAtk: Aliás, o melhor aspecto dele, eu diria, é o ATAQUE…
+BattleFrontier_Lounge1_Text_BestAspectDef: Aliás, o melhor aspecto dele, eu diria, é a DEFESA…
+BattleFrontier_Lounge1_Text_BestAspectSpAtk: Aliás, o melhor aspecto dele, eu diria, é o ATAQUE ESPECIAL…
+BattleFrontier_Lounge1_Text_BestAspectSpDef: Aliás, o melhor aspecto dele, eu diria, é a DEFESA ESPECIAL…
+BattleFrontier_Lounge1_Text_BestAspectSpeed: Aliás, o melhor aspecto dele, eu diria, é a VELOCIDADE…
+BattleFrontier_Lounge1_Text_StatRelativelyGood: Esse atributo é relativamente bom. …Hm… É assim que eu vejo.
+BattleFrontier_Lounge1_Text_StatImpressive: Esse atributo é bem impressionante. …Hm… É assim que eu vejo.
+BattleFrontier_Lounge1_Text_StatOutstanding: Esse atributo é excepcional! …Hm… É assim que eu vejo.
+BattleFrontier_Lounge1_Text_StatFlawless: É impecável! A própria perfeição! …Hm… É assim que eu vejo.
+BattleFrontier_Lounge1_Text_NoTimeForMyAdvice: O quê? Não tem tempo para o meu conselho? / Os jovens devem sempre querer aprender com a experiência dos mais velhos!
+BattleFrontier_Lounge1_Text_HaveBusinessNeedsTending: Sim, o que foi agora? / Tenho assuntos a resolver! Deixe para a próxima!
+BattleFrontier_Lounge1_Text_LetsLookAtYourPokemon: Ah, juventude! As habilidades dos seus POKéMON lhe intrigam? / Vamos, vamos! Deixe-me dar uma olhada no seu POKéMON!
+BattleFrontier_Lounge1_Text_EvenICantTell: Sou mestre, mas nem eu posso dizer nada sobre um POKéMON que não nasceu! / Mostre um POKéMON! É um POKéMON que preciso ver!
+BattleFrontier_Lounge1_Text_SaidMyMonIsOutstanding: Ele disse que meu POKéMON é excepcional! Que bom que o criei com cuidado!
+BattleFrontier_Lounge1_Text_DidntDoAnythingSpecialRaisingIt: Ele disse que meu POKéMON é excepcional! Mas não fiz nada de especial para criá-lo…
+BattleFrontier_Lounge2_Text_FrontierManiacIntro: Olá! Em matéria de notícias da FRENTE DE BATALHA, sou o n.o 1. / Pode me considerar o MANÍACO DA FRENTE. / Só para confirmar: você é TREINADOR, não é? / Terei prazer em contar as notícias mais quentes que juntei sobre a FRENTE DE BATALHA.
+BattleFrontier_Lounge2_Text_SwingByForTheLatestWord: Olá! Passou para me interrogar sobre as últimas? Oh, tudo bem!
+BattleFrontier_Lounge2_Text_MyInformationsBeenUsefulRight: E então? E então? E então? / Com certeza minhas informações foram muito úteis, né?
+BattleFrontier_Lounge2_Text_FacilityIsHottest: Vejamos… / Parece que o lugar mais quente do momento é: {STR_VAR_1}.
+BattleFrontier_Lounge2_Text_BattleTowerIsHottest: Vejamos… / Na TORRE DE BATALHA, o mais quente do momento é: {STR_VAR_1}.
+BattleFrontier_Lounge2_Text_SalonMaidenIsThere: Aposto que você não sabia! / Um dos melhores TREINADORES, que o SCOTT chama de CÉREBROS DA FRENTE, está lá. / Quem comanda o lugar é uma TREINADORA misteriosa chamada DAMA DO SALÃO.
+BattleFrontier_Lounge2_Text_SalonMaidenSilverMons: Já enfrentou a DAMA DO SALÃO? / Quando avalia o oponente, parece que ela usa estes POKéMON: / Um POKéMON PSI do tipo PSÍQUICO, um POKéMON VULCÃO do tipo FOGO e um POKéMON DORMINHOCO do tipo NORMAL.
+BattleFrontier_Lounge2_Text_SalonMaidenGoldMons: Já enfrentou a DAMA DO SALÃO quando ela está séria? / Quando batalha com tudo, parece que ela usa estes POKéMON: / Um POKéMON ÉON DRAGÃO e PSÍQUICO, um POKéMON TROVÃO do tipo ELÉTRICO e um POKéMON DORMINHOCO do tipo NORMAL.
+BattleFrontier_Lounge2_Text_DomeAceIsThere: Aposto que você não sabia! / Um dos melhores TREINADORES, que o SCOTT chama de CÉREBROS DA FRENTE, está lá. / Quem comanda o lugar é um TREINADOR extravagante chamado ÁS DO DOMO.
+BattleFrontier_Lounge2_Text_DomeAceSilverMons: Já enfrentou o ÁS DO DOMO? / Quando não leva o oponente a sério, ele usa estes três POKéMON: / Um POKéMON DRAGÃO dos tipos DRAGÃO e VOADOR, um POKéMON PEIXE-LAMA de ÁGUA e TERRA e um POKéMON CHAMA de FOGO e VOADOR.
+BattleFrontier_Lounge2_Text_DomeAceGoldMons: Já enfrentou o ÁS DO DOMO quando ele está sério? / Quando mostra sua estratégia, ele usa estes três POKéMON: / Um POKéMON ÉON de DRAGÃO e VOADOR, um POKéMON PEIXE-LAMA de ÁGUA e TERRA e um POKéMON PERNA DE FERRO de AÇO e PSÍQUICO.
+BattleFrontier_Lounge2_Text_FactoryHeadIsThere: Aposto que você não sabia! / Um dos melhores TREINADORES, que o SCOTT chama de CÉREBROS DA FRENTE, está lá. / Quem comanda o lugar é um TREINADOR excêntrico chamado CHEFE DA FÁBRICA.
+BattleFrontier_Lounge2_Text_FactoryHeadSilverMons: Já enfrentou o CHEFE DA FÁBRICA? / Deixe-me ver… Quando vai batalhar, ele só pega três POKéMON alugados. / Batalha quase nas mesmas condições que você.
+BattleFrontier_Lounge2_Text_FactoryHeadGoldMons: Já enfrentou o CHEFE DA FÁBRICA quando ele está sério? / Mesmo quando vai com tudo, ele pega três POKéMON alugados. / Batalha praticamente nas mesmas condições que você.
+BattleFrontier_Lounge2_Text_PikeQueenIsThere: Aposto que você não sabia! / Um dos melhores TREINADORES, que o SCOTT chama de CÉREBROS DA FRENTE, está lá. / Quem comanda o lugar é uma TREINADORA assustadora chamada RAINHA DA LANÇA.
+BattleFrontier_Lounge2_Text_PikeQueenSilverMons: Já enfrentou a RAINHA DA LANÇA? / Quando está de bom humor, dizem que ela usa estes três POKéMON: / Um POKéMON COBRA-PRESA do tipo VENENO, um POKéMON BOLOR de INSETO e PEDRA e um POKéMON TERNURA do tipo ÁGUA.
+BattleFrontier_Lounge2_Text_PikeQueenGoldMons: Já enfrentou a RAINHA DA LANÇA quando ela está séria? / Quando está bem irritada, dizem que ela usa estes três POKéMON: / Um POKéMON COBRA-PRESA do tipo VENENO, um POKéMON COBRA DE FERRO de AÇO e TERRA e um POKéMON ATROZ de ÁGUA e VOADOR.
+BattleFrontier_Lounge2_Text_ArenaTycoonIsThere: Aposto que você não sabia! / Um dos melhores TREINADORES, que o SCOTT chama de CÉREBROS DA FRENTE, está lá. / Quem comanda o lugar é uma TREINADORA fofa chamada MAGNATA DA ARENA.
+BattleFrontier_Lounge2_Text_ArenaTycoonSilverMons: Já enfrentou a MAGNATA DA ARENA? / Quando mede a força do oponente, dizem que ela usa estes POKéMON: / Um POKéMON UM CHIFRE de INSETO e LUTA, um POKéMON LUAR do tipo SOMBRIO e um POKéMON CASCA de INSETO e FANTASMA.
+BattleFrontier_Lounge2_Text_ArenaTycoonGoldMons: Já enfrentou a MAGNATA DA ARENA quando ela está séria? / Quando batalha para valer, dizem que ela usa estes POKéMON: / Um POKéMON LUAR do tipo SOMBRIO, um POKéMON SOMBRA de FANTASMA e VENENO e um POKéMON COGUMELO de PLANTA e LUTA.
+BattleFrontier_Lounge2_Text_PalaceMavenIsThere: Aposto que você não sabia! / Um dos melhores TREINADORES, que o SCOTT chama de CÉREBROS DA FRENTE, está lá. / Quem comanda o lugar é um TREINADOR sinistro chamado SÁBIO DO PALÁCIO.
+BattleFrontier_Lounge2_Text_PalaceMavenSilverMons: Já enfrentou o SÁBIO DO PALÁCIO? / Quando testa o espírito do oponente, dizem que ele usa estes POKéMON: / Um POKéMON MORCEGO de VENENO e VOADOR, um POKéMON PREGUIÇOSO do tipo NORMAL e um POKéMON TRANSPORTE de ÁGUA e GELO.
+BattleFrontier_Lounge2_Text_PalaceMavenGoldMons: Já enfrentou o SÁBIO DO PALÁCIO quando ele está sério? / Quando põe toda a força na batalha, dizem que ele usa estes POKéMON: / Um POKéMON LENDÁRIO do tipo FOGO, um POKéMON PREGUIÇOSO do tipo NORMAL e um POKéMON AURORA do tipo ÁGUA.
+BattleFrontier_Lounge2_Text_PyramidKingIsThere: Aposto que você não sabia! / Um dos melhores TREINADORES, que o SCOTT chama de CÉREBROS DA FRENTE, está lá. / Quem comanda o lugar é um TREINADOR ardente chamado REI DA PIRÂMIDE.
+BattleFrontier_Lounge2_Text_PyramidKingSilverMons: Já enfrentou o REI DA PIRÂMIDE? / Quando testa o poder do oponente, parece que ele usa estes POKéMON: / Um POKéMON PICO ROCHOSO do tipo PEDRA, um POKéMON ICEBERG do tipo GELO e um POKéMON FERRO do tipo AÇO.
+BattleFrontier_Lounge2_Text_PyramidKingGoldMons: Já enfrentou o REI DA PIRÂMIDE quando ele está sério? / Quando está fervendo de poder, parece que ele usa estes POKéMON: / Um POKéMON CONGELANTE de GELO e VOADOR, um POKéMON ELÉTRICO de ELÉTRICO e VOADOR e um POKéMON CHAMA de FOGO e VOADOR.
+BattleFrontier_Lounge2_Text_DoubleBattleAdvice1: Claro, há vários lugares com BATALHAS EM DUPLA. / Mas as SALAS DE BATALHA EM DUPLA da TORRE DE BATALHA são, tipo, o básico! / É lá que se aprende como são as BATALHAS EM DUPLA aqui na FRENTE DE BATALHA.
+BattleFrontier_Lounge2_Text_DoubleBattleAdvice2: Tome cuidado nas batalhas daqui. / Ouvi dizer que há TREINADORES com estratégias criadas só para BATALHAS EM DUPLA.
+BattleFrontier_Lounge2_Text_DoubleBattleAdvice3: Quando tiver confiança nas BATALHAS EM DUPLA daqui, pense em desafiar os outros lugares que também as oferecem.
+BattleFrontier_Lounge2_Text_MultiBattleAdvice: Todo tipo de TREINADOR se reúne no SALÃO DE BATALHA. / Imagine só: você pode encontrar amigos ou seguidores! Olhe com atenção!
+BattleFrontier_Lounge2_Text_LinkMultiBattleAdvice: Se estiver com um amigo, vá à SALA DE BATALHA MULTI CONECTADA. / Jogando com um amigo forte, pode esperar oponentes fortes!
+BattleFrontier_Lounge2_Text_NewsGatheringPower: Que poder incrível para juntar notícias! Meu mentor é único!
+BattleFrontier_Lounge2_Text_AmazingPowersOfObservation: Que poder incrível de observação! Meu mentor é único!
+BattleFrontier_Lounge2_Text_AmazingPowerOfPersuasion: Que poder incrível de persuasão! Meu mentor é único!
+BattleFrontier_Lounge2_Text_ThisPlaceIsScaringMe: …Que lugar é este? Está me dando medo…
+BattleFrontier_Lounge3_Text_CantYouSeeWereBusyHere: …O que você quer? / Não vê que estamos meio ocupados? Seu assunto não pode esperar?
+BattleFrontier_Lounge3_Text_YouLookToughExplainGambling: …Hã? Você tem cara de TREINADOR forte. / Heheh… Escute, tenho uma proposta. / Temos um grupinho aqui, e fazemos um joguinho com o que acontece na FRENTE DE BATALHA. / As regras são bem simples. / Primeiro, escolhemos uma instalação da FRENTE DE BATALHA. / Depois, cada um escolhe um TREINADOR que vai fazer aquele desafio e aposta seus Pontos de Batalha. / Quem apostou no TREINADOR com o melhor resultado leva todos os Pontos de Batalha. / Simples, né? Então, enfim…
+BattleFrontier_Lounge3_Text_ChallengeBattleTowerSingle: O que procuro é um TREINADOR que vá desafiar as SALAS DE BATALHA SIMPLES da TORRE DE BATALHA. / Mas, até agora, não vi ninguém com jeito de vencedor.
+BattleFrontier_Lounge3_Text_ChallengeBattleTowerDouble: O que procuro é um TREINADOR que vá desafiar as SALAS DE BATALHA EM DUPLA da TORRE DE BATALHA. / Mas, até agora, não vi ninguém com jeito de vencedor.
+BattleFrontier_Lounge3_Text_ChallengeBattleTowerMulti: O que procuro é um TREINADOR que vá desafiar as SALAS DE BATALHA MULTI da TORRE DE BATALHA. / Mas, até agora, não vi ninguém com jeito de vencedor.
+BattleFrontier_Lounge3_Text_ChallengeBattleDomeSingle: O que procuro é um TREINADOR que vá entrar no Torneio de BATALHAS SIMPLES do DOMO DE BATALHA. / Mas, até agora, não vi ninguém com jeito de vencedor.
+BattleFrontier_Lounge3_Text_ChallengeBattleDomeDouble: O que procuro é um TREINADOR que vá entrar no Torneio de BATALHAS EM DUPLA do DOMO DE BATALHA. / Mas, até agora, não vi ninguém com jeito de vencedor.
+BattleFrontier_Lounge3_Text_ChallengeBattleFactorySingle: O que procuro é um TREINADOR que vá entrar no Torneio de Trocas Simples da FÁBRICA DE BATALHA. / Mas, até agora, não vi ninguém com jeito de vencedor.
+BattleFrontier_Lounge3_Text_ChallengeBattleFactoryDouble: O que procuro é um TREINADOR que vá entrar no Torneio de Trocas em Dupla da FÁBRICA DE BATALHA. / Mas, até agora, não vi ninguém com jeito de vencedor.
+BattleFrontier_Lounge3_Text_ChallengeBattlePalaceSingle: O que procuro é um TREINADOR que vá desafiar os SALÕES DE BATALHA SIMPLES do PALÁCIO DE BATALHA. / Mas, até agora, não vi ninguém com jeito de vencedor.
+BattleFrontier_Lounge3_Text_ChallengeBattlePalaceDouble: O que procuro é um TREINADOR que vá desafiar os SALÕES DE BATALHA EM DUPLA do PALÁCIO DE BATALHA. / Mas, até agora, não vi ninguém com jeito de vencedor.
+BattleFrontier_Lounge3_Text_ChallengeBattleArena: O que procuro é um TREINADOR que vá entrar no Torneio de Nocautes da ARENA DE BATALHA. / Mas, até agora, não vi ninguém com jeito de vencedor.
+BattleFrontier_Lounge3_Text_ChallengeBattlePike: O que procuro é um TREINADOR que vá entrar na Batalha das Escolhas da LANÇA DE BATALHA. / Mas, até agora, não vi ninguém com jeito de vencedor.
+BattleFrontier_Lounge3_Text_ChallengeBattlePyramid: O que procuro é um TREINADOR que vá entrar na Expedição de Batalha da PIRÂMIDE DE BATALHA. / Mas, até agora, não vi ninguém com jeito de vencedor.
+BattleFrontier_Lounge3_Text_HowAboutEnteringEventForMe: Garanto que você também sai ganhando. Então, que tal? Que tal entrar nesse evento por mim?
+BattleFrontier_Lounge3_Text_SpotMeSomeBattlePoints: Isso, perfeito. Então, hã… Que tal me adiantar uns Pontos de Batalha? / Confie em mim, depois mostro minha gratidão.
+BattleFrontier_Lounge3_Text_HowMuchCanYouSpot: Ótimo, ótimo! Então, quanto pode me adiantar?
+BattleFrontier_Lounge3_Text_YouDontHaveEnoughPoints: Oh, não, não, não! Você não tem Pontos de Batalha suficientes! / Eu gostaria que não fizesse gracinha e perdesse o tempo de todo mundo!
+BattleFrontier_Lounge3_Text_ThanksOffYouGo: Heheh! Muito obrigado! Então, pode ir!
+BattleFrontier_Lounge3_Text_GetToBattleTowerSingle: Vá já para as SALAS DE BATALHA SIMPLES da TORRE DE BATALHA! / É vencer ou vencer! Não desperdice a chance! Nosso futuro depende de você!
+BattleFrontier_Lounge3_Text_GetToBattleTowerDouble: Vá já para as SALAS DE BATALHA EM DUPLA da TORRE DE BATALHA! / É vencer ou vencer! Não desperdice a chance! Nosso futuro depende de você!
+BattleFrontier_Lounge3_Text_GetToBattleTowerMulti: Vá já para as SALAS DE BATALHA MULTI da TORRE DE BATALHA! / É vencer ou vencer! Não desperdice a chance! Nosso futuro depende de você!
+BattleFrontier_Lounge3_Text_GetToBattleDomeSingle: Vá já para o Torneio de BATALHAS SIMPLES do DOMO DE BATALHA! / É vencer ou vencer! Não desperdice a chance! Nosso futuro depende de você!
+BattleFrontier_Lounge3_Text_GetToBattleDomeDouble: Vá já para o Torneio de BATALHAS EM DUPLA do DOMO DE BATALHA! / É vencer ou vencer! Não desperdice a chance! Nosso futuro depende de você!
+BattleFrontier_Lounge3_Text_GetToBattleFactorySingle: Vá já para o Torneio de Trocas Simples da FÁBRICA DE BATALHA! / É vencer ou vencer! Não desperdice a chance! Nosso futuro depende de você!
+BattleFrontier_Lounge3_Text_GetToBattleFactoryDouble: Vá já para o Torneio de Trocas em Dupla da FÁBRICA DE BATALHA! / É vencer ou vencer! Não desperdice a chance! Nosso futuro depende de você!
+BattleFrontier_Lounge3_Text_GetToBattlePalaceSingle: Vá já para os SALÕES DE BATALHA SIMPLES do PALÁCIO DE BATALHA! / É vencer ou vencer! Não desperdice a chance! Nosso futuro depende de você!
+BattleFrontier_Lounge3_Text_GetToBattlePalaceDouble: Vá já para os SALÕES DE BATALHA EM DUPLA do PALÁCIO DE BATALHA! / É vencer ou vencer! Não desperdice a chance! Nosso futuro depende de você!
+BattleFrontier_Lounge3_Text_GetToBattleArena: Vá já para o Torneio de Nocautes da ARENA DE BATALHA! / É vencer ou vencer! Não desperdice a chance! Nosso futuro depende de você!
+BattleFrontier_Lounge3_Text_GetToBattlePike: Vá já para a Batalha das Escolhas da LANÇA DE BATALHA! / É vencer ou vencer! Não desperdice a chance! Nosso futuro depende de você!
+BattleFrontier_Lounge3_Text_GetToBattlePyramid: Vá já para a Expedição de Batalha da PIRÂMIDE DE BATALHA! / É vencer ou vencer! Não desperdice a chance! Nosso futuro depende de você!
+BattleFrontier_Lounge3_Text_NiceTryCantReturnPoints: Oh, é você… Bela tentativa… / Odeio dizer isso, mas não posso devolver seus Pontos de Batalha… / Que isso sirva de motivação para nos esforçarmos mais da próxima vez!
+BattleFrontier_Lounge3_Text_HelloChampHeresYourPoints: Oh, sim! Olá, meu grande talento! / Eu sabia que você podia! Sabia que ia conseguir! Nós dois ganhamos bonito! / Vou devolver seus Pontos de Batalha e, claro, um extra da minha parte!
+BattleFrontier_Lounge3_Text_ObtainedBattlePoints: {PLAYER} obteve {STR_VAR_1} Pontos de Batalha.
+BattleFrontier_Lounge3_Text_ThinkOfMeForAnotherChallenge: Se topar outro desafio, lembre-se de mim!
+BattleFrontier_Lounge3_Text_NotInterested: Não tem interesse?! Não devia ter tanto medo de arriscar!
+BattleFrontier_Lounge3_Text_Oh: Oh…
+BattleFrontier_Lounge3_Text_BackedWrongTrainer: Apostei no TREINADOR errado de novo! / Talvez eu devesse batalhar normalmente, como todo mundo…
+BattleFrontier_Lounge3_Text_TrainerGoodButRattled: Aquele TREINADOR… / Ele é bom, mas se abala fácil demais para sobreviver ao DOMO DE BATALHA…
+BattleFrontier_Lounge3_Text_KnowWinnerWhenISeeOne: Hihi! Eu reconheço quem vence quando vejo!
+BattleFrontier_Lounge3_Text_ShouldBeTakingChallenges: Esses TREINADORES… O que estão fazendo? Deviam estar encarando desafios.
+BattleFrontier_Lounge4_Text_WonderIfInterviewsAiring: Será que hoje vão passar entrevistas com TREINADORES fortes?
+BattleFrontier_Lounge4_Text_IfIOpenedRestaurantHere: Se eu abrisse um restaurante aqui, daria dinheiro, com certeza.
+BattleFrontier_Lounge4_Text_NeedBreatherAfterBattles: Ufa… / Preciso tomar fôlego depois de batalhas intensas… / Mas, mesmo agora, nunca paro de tramar estratégias e combinações.
+BattleFrontier_Lounge5_Text_NatureGirlGreeting: Ehehe! Eu sei o que os POKéMON pensam! / Por favor! Posso ver seu POKéMON?
+BattleFrontier_Lounge5_Text_NatureGirlNoneShown: Buu! Mão de vaca!
+BattleFrontier_Lounge5_Text_NatureGirlAttackHighAttackLow: Hmhm… / Este diz que gosta de batalhar! Ele batalha até com um montão de dodóis!
+BattleFrontier_Lounge5_Text_NatureGirlAttackHighDefenseLow: Hmhm… / Este diz que gosta de batalhar! Mas, com muitos dodóis, vai se preocupar consigo mesmo!
+BattleFrontier_Lounge5_Text_NatureGirlAttackHighSupportLow: Hmhm… / Este diz que gosta de batalhar! Mas, com muitos dodóis, vai virar um espertinho!
+BattleFrontier_Lounge5_Text_NatureGirlDefenseHighAttackLow: Hmhm… / Este diz que cuida de si! Mas, com muitos dodóis, vai revidar!
+BattleFrontier_Lounge5_Text_NatureGirlDefenseHighDefenseLow: Hmhm… / Este diz que cuida de si! Diz que se preocupa consigo com dodóis ou sem dodóis!
+BattleFrontier_Lounge5_Text_NatureGirlDefenseHighSupportLow: Hmhm… / Este diz que cuida de si! Mas, com muitos dodóis, vai virar um espertinho!
+BattleFrontier_Lounge5_Text_NatureGirlSupportHighAttackLow: Hmhm… / Este diz que gosta de ser espertinho! Mas, com muitos dodóis, vai revidar!
+BattleFrontier_Lounge5_Text_NatureGirlSupportHighDefenseLow: Hmhm… / Este diz que gosta de ser espertinho! Mas, com muitos dodóis, vai se preocupar consigo mesmo!
+BattleFrontier_Lounge5_Text_NatureGirlSupportHighSupportLow: Hmhm… / Este diz que gosta de ser espertinho! Diz que é espertinho até com um montão de dodóis!
+BattleFrontier_Lounge5_Text_NatureGirlEgg: Que bobagem! O OVO está dormindo! Não dá para conversar com ele!
+BattleFrontier_Lounge5_Text_LadyClaimsSheUnderstandsPokemon: Que encanto! Aquela mocinha diz que entende os POKéMON!
+BattleFrontier_Lounge5_Text_GirlSayingSomethingProfound: Tenho a sensação de que a menininha está dizendo algo profundo.
+BattleFrontier_Lounge5_Text_GirlPlaysAtRedHouseALot: Eu sei uma coisa! / Aquela menininha brinca muito na casa vermelha!
+BattleFrontier_Lounge6_Text_WouldYouLikeToTrade: Meu POKéMON é um {STR_VAR_2}. Conhece? É bem fofo e muito bonzinho. / Este pequenino eu trocaria com orgulho! / Gostaria de me dar um {STR_VAR_1} em troca do meu {STR_VAR_2}?
+BattleFrontier_Lounge6_Text_PromiseIllBeGoodToIt: Oh, que gracinha! Obrigada! Prometo cuidar bem dele! / Oh! Espero que você também cuide bem do meu {STR_VAR_2}!
+BattleFrontier_Lounge6_Text_DontTradeForAnythingButMon: Oh, desculpe! Não pretendo trocar por nada que não seja um {STR_VAR_1}.
+BattleFrontier_Lounge6_Text_WellThatsFineToo: Oh, não quer? Bem, também não faz mal. Venha nos visitar de novo.
+BattleFrontier_Lounge6_Text_SkittySoMuchCuterThanImagined: Hihi! Um SKITTY é bem mais fofo do que eu imaginava. Que alegria!
+BattleFrontier_Lounge7_Text_LeftTutorIntro: Buhahaha! / Olhando agora não parece, mas eu já fui uma TREINADORA e tanto. / Tinha fama de ser a BELDADE mais forte de todas, pode crer! / … … … … … … / O que foi agora? Não acredita em mim. / Não sou como aquela fanfarrona ali. Eu tenho talento de verdade! / Vou provar. Posso ensinar aos seus POKéMON golpes especiais e fofos. / Mas minhas aulas não são de graça. Que tal pagar os golpes com uns Pontinhos de Batalha?
+BattleFrontier_Lounge7_Text_LeftTutorWelcomeBack: Buhahaha! / Voltou para aprender golpes especiais e fofos?
+BattleFrontier_Lounge7_Text_TeachWhichMove: Certo, certo, olhe aqui! Que golpe devo ensinar?
+BattleFrontier_Lounge7_Text_MoveWillBeXBattlePoints: O golpe {STR_VAR_1}, é? São {STR_VAR_2} Pontos de Batalha, tá?
+BattleFrontier_Lounge7_Text_TeachMoveToWhichMon: Certo, certo, agora escolha o POKéMON que vai aprender o golpe.
+BattleFrontier_Lounge7_Text_HaventGotEnoughPoints: Mas o quê… Você não tem Pontos de Batalha suficientes!
+BattleFrontier_Lounge7_Text_IllTakeBattlePoints: Viu como sou talentosa? Vou pegar seus Pontos de Batalha, obrigada!
+BattleFrontier_Lounge7_Text_YouDontWantTo: Como é? Não quer… / Se quiser ver meu talento, venha quando quiser!
+BattleFrontier_Lounge7_Text_RightTutorIntro: Ihihihi! / Sei que é difícil acreditar agora, mas já fui uma TREINADORA fantástica. / Tinha fama de ser a NADADORA mais invencível de todas, pode crer! / … … … … … … / Qual o problema? Não acredita em mim. / Não sou como aquela palhaça ali. Eu tenho experiência de verdade! / Posso provar. Posso ensinar aos seus POKéMON golpes fortes e bonitos. / Mas minhas aulas não são de graça. Que tal pagar os golpes com uns Pontinhos de Batalha?
+BattleFrontier_Lounge7_Text_RightTutorWelcomeBack: Ihihihi! / Veio aprender golpes fortes e bonitos?
+BattleFrontier_Lounge7_Text_ThinkLadiesDontGetAlong: Do jeito que essas senhoras falam mal uma da outra, você deve achar que elas não se dão bem. / Mas, se fosse verdade, não ficariam aqui juntas, ficariam?
+BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful: Quando eu era só um GAROTO, essas senhoras eram fortes e lindas. / Eram ídolos entre nós, TREINADORES. / Até hoje, a idade não diminuiu as habilidades delas. / Na verdade, os golpes dos POKéMON delas ficaram ainda mais refinados. / Mas… Por algum motivo, não consigo deixar de sentir isto… / Como o tempo é cruel…
+BattleFrontier_Lounge7_Text_SoftboiledDesc[96]: Recupera até metade do PS máximo.
+BattleFrontier_Lounge7_Text_SeismicTossDesc[96]: Causa dano igual ao nível do usuário.
+BattleFrontier_Lounge7_Text_DreamEaterDesc[96]: Rouba PS de um alvo que dorme.
+BattleFrontier_Lounge7_Text_MegaPunchDesc[96]: Um soco de força incrível.
+BattleFrontier_Lounge7_Text_MegaKickDesc[96]: Um chute de força extrema.
+BattleFrontier_Lounge7_Text_BodySlamDesc[96]: Joga o corpo; pode paralisar.
+BattleFrontier_Lounge7_Text_RockSlideDesc[96]: Atira pedras; pode fazer hesitar.
+BattleFrontier_Lounge7_Text_CounterDesc[96]: Devolve golpe físico com o dobro da força.
+BattleFrontier_Lounge7_Text_ThunderWaveDesc[96]: Choque fraco que paralisa o alvo.
+BattleFrontier_Lounge7_Text_SwordsDanceDesc[96]: Dança que aumenta muito o ATAQUE.
+BattleFrontier_Lounge7_Text_DefenseCurlDesc[96]: Encolhe-se e aumenta a DEFESA.
+BattleFrontier_Lounge7_Text_SnoreDesc[96]: Ronco que só funciona dormindo.
+BattleFrontier_Lounge7_Text_MudSlapDesc[96]: Joga lama e reduz a precisão.
+BattleFrontier_Lounge7_Text_SwiftDesc[96]: Estrelas que nunca erram.
+BattleFrontier_Lounge7_Text_IcyWindDesc[96]: Vento gelado que reduz a VEL.
+BattleFrontier_Lounge7_Text_EndureDesc[96]: Aguenta um ataque e fica com 1 PS.
+BattleFrontier_Lounge7_Text_PsychUpDesc[96]: Copia os efeitos do alvo.
+BattleFrontier_Lounge7_Text_IcePunchDesc[96]: Soco de gelo; pode congelar.
+BattleFrontier_Lounge7_Text_ThunderPunchDesc[96]: Soco elétrico; pode paralisar.
+BattleFrontier_Lounge7_Text_FirePunchDesc[96]: Soco de fogo; pode queimar.
+BattleFrontier_Lounge8_Text_WhatATrainerNeeds: Do que um TREINADOR precisa… / Saber… Estratégia… Sorte… Garra… Espírito… Bravura… E talento… / Bem, tenho tudo isso! Ninguém vai me parar em nenhum prédio! / Hã? POKéMON? O que é isso?
+BattleFrontier_Lounge8_Text_KnowAboutFrontierBrains: Conhece os CÉREBROS DA FRENTE? / É como o SCOTT chama os sete TREINADORES especiais que comandam as sete instalações da FRENTE DE BATALHA.
+BattleFrontier_Lounge8_Text_ToldMeIHaveTalentForBattling: Na TORRE DE BATALHA, uma moça mais velha me disse que tenho muito talento para batalhas! / Eu gosto mais de CONCURSOS POKéMON! / Mas sou péssima em CONCURSOS! / Acho que ter talento e gostar de uma coisa não são o mesmo.
+BattleFrontier_Mart_Text_ChaperonGrandson: Viemos aqui acompanhar nosso neto. / Mas, já que estamos aqui, achamos que devíamos levar umas lembrancinhas.
+BattleFrontier_Mart_Text_ProteinMakeNiceGift: Querido, o que acha disto? Não seria um belo presente? / É…PRO…TE…IN? Parece delicioso, não parece?
+BattleFrontier_Mart_Text_FacilitiesDontAllowItems: Muitas instalações da FRENTE DE BATALHA não deixam usar itens nas batalhas. / Essa regra deixa tudo ainda mais difícil!
+BattleFrontier_OutsideEast_Text_BattleTowerSign: Esta é a TORRE DE BATALHA! Mantenha as vitórias e seja o TREINADOR mais forte!
+BattleFrontier_OutsideEast_Text_BattlePalaceSign: Este é o PALÁCIO DE BATALHA! Fique de olho nas batalhas POKéMON!
+BattleFrontier_OutsideEast_Text_BattleArenaSign: Esta é a ARENA DE BATALHA! Que se reúnam as equipes mais fortes!
+BattleFrontier_OutsideEast_Text_BattlePyramidSign: Esta é a PIRÂMIDE DE BATALHA! Avance na Expedição de Batalha!
+BattleFrontier_OutsideEast_Text_RankingHallSign: HALL DE CLASSIFICAÇÃO DA FRENTE Mire em novos recordes!
+BattleFrontier_OutsideEast_Text_ExchangeCornerSign: CANTO DE TROCA DE PONTOS Troque seus Pontos de Batalha!
+BattleFrontier_OutsideEast_Text_BattleTowerFeelsSpecial: Uau! É enorme! / A TORRE DE BATALHA parece especial. É diferente das outras.
+BattleFrontier_OutsideEast_Text_ConquerLeagueAndFrontier: Minha grande ambição é conquistar a FRENTE DE BATALHA e a LIGA POKéMON. / E, se meu sonho se realizar… / Eu… Eu vou perguntar à MIMI, minha vizinha, se ela quer ser minha amiga!
+BattleFrontier_OutsideEast_Text_PyramidTooHarsh: A PIRÂMIDE DE BATALHA é dura demais! Não consigo chegar ao topo! / Já que não tenho mais opções, talvez eu possa escalar por fora…
+BattleFrontier_OutsideEast_Text_ThriveInDarkness: Eu floresço na escuridão… Sim… O que é digno de mim? Só a PIRÂMIDE DE BATALHA… / O que me diz de vagar na escuridão e no mais completo desespero?
+BattleFrontier_OutsideEast_Text_PutTogetherUltimateTeam: Passei uma semana sem dormir, mas montei a equipe suprema! / Não me vejo perdendo, é sério. Vamos invadir a ARENA DE BATALHA!
+BattleFrontier_OutsideEast_Text_DidScottBringYouHere: O SCOTT também trouxe você para cá? Qual é a daquele cara? / Parece que ele sabe mesmo achar TREINADORES de talento, mas… / Nunca o vi batalhar em pessoa.
+BattleFrontier_OutsideEast_Text_BelieveInYouBuddy: ZIGG! Acredito em você, amiguinho! / Se vencer, faço para o meu ZIGG todas as guloseimas que ele quiser!
+BattleFrontier_OutsideEast_Text_ZigzagoonLooksVacant: O ZIGZAGOON está com o olhar perdido…
+BattleFrontier_OutsideEast_Text_PeopleCallMeBusybody: Me chamam de intrometida, mas não consigo evitar. / Seu boné está torto! Oh, não, lixo no chão! Opa, está quase na hora do jantar! / Não sei se aguento só assistir no PALÁCIO DE BATALHA…
+BattleFrontier_OutsideEast_Text_OnceBeatGymLeader: Agora não pareço grande coisa, mas já venci um LÍDER DE GINÁSIO. / Quem sabe eu não tente a glória de novo.
+BattleFrontier_OutsideEast_Text_FastOnBikeAndBattles: Sou rápido na BICICLETA, e isso vale também para o meu jeito de batalhar. / Venço partidas num piscar de olhos!
+BattleFrontier_OutsideEast_Text_BetterThanDaddyAtPokemon: Sou melhor que meu papai com os POKéMON.
+BattleFrontier_OutsideEast_Text_GoRackUpSomeWinsForDaddy: Vai lá, meu docinho! Vá conseguir umas vitórias para o papai! / Você é igualzinha à sua mãe, então vai dominar!
+BattleFrontier_OutsideEast_Text_HeardPrettyGirlAtBattleArena: Não foi fácil chegar aqui, mas ouvi falar de uma moça lindíssima na ARENA DE BATALHA. / Sabe o que encontrei no lugar dela? / Uma multidão de lutadores suados, fedidos e primitivos!
+BattleFrontier_OutsideEast_Text_SometimesImportantOldManInThere: Às vezes vejo um senhor com cara de muito importante entrar ali. / Ele tem uns POKéMON incríveis. Mas parece muito bonzinho.
+BattleFrontier_OutsideEast_Text_LegendOfBattlePyramid: Conhece a lenda da PIRÂMIDE DE BATALHA? / Quando vier um TREINADOR confiante em busca do cume dourado, surgirá um homem entre os homens. / Não conhece essa lenda? Claro que não! Acabei de inventar! / O que ela quer dizer? Isso, meu amigo, não sei dizer!
+BattleFrontier_OutsideEast_Text_GotWipedOut: Puxa! Puxa vida! Eu nunca tinha perdido antes! / Mas fui arrasado sem dó nem piedade! / E ainda me dizem que não tenho talento?! Puxa!
+BattleFrontier_OutsideEast_Text_ToughTrainerInBattleTower: Este rapaz topou com um TREINADOR terrivelmente forte no desafio da TORRE DE BATALHA. / Agora, olhe para ele… / Tome cuidado se um dia resolver ir à TORRE DE BATALHA.
+BattleFrontier_OutsideEast_Text_EnoughBattlePointsForDoll: Sim! Finalmente tenho Pontos de Batalha suficientes! / Acho que vou trocar por mais um BONECO gigante de pelúcia!
+BattleFrontier_OutsideEast_Text_LikeToHaveNameRecordedHere: Oh, é, certo! Então este é o HALL DE CLASSIFICAÇÃO! / Eu queria entrar para a história como supercampeão e ter meu nome gravado aqui para sempre.
+BattleFrontier_OutsideEast_Text_CanDoAnythingWithYou: Com você ao meu lado, posso fazer qualquer coisa.
+BattleFrontier_OutsideEast_Text_PowerOfOurLoveWillOvercome: Ooh, querido, você é tão maravilhoso! / Ooh, não aguento mais esperar! / Vamos a uma SALA DE BATALHA MULTI neste instante! / Se nos juntarmos no SALÃO DE BATALHA, a força do nosso amor vencerá todos. / Ora, diante de nós, querido, tudo vai cair como dominó!
+BattleFrontier_OutsideEast_Text_FrontierNotExclusivelyForToughTrainers: A FRENTE DE BATALHA não é só para TREINADORES fortes. / Parece que muita gente com habilidades especiais foi convidada. / Aquele homem, SCOTT… / Ele pode ter construído este lugar com um objetivo maior…
+BattleFrontier_OutsideEast_Text_OddTreeHereSeemsToWiggle: Com licença, juventude. Você enxerga bem? / Há uma árvore estranha adiante, e, para os meus olhos cansados, ela parece se mexer.
+BattleFrontier_OutsideEast_Text_OnceAnOddTreePastHere: Com licença, juventude. Você tem boa memória? / Tenho a sensação de que havia uma árvore estranha adiante.
+BattleFrontier_OutsideEast_Text_StickyMonWithLongTail: Eu… Eu vi! / Tinha um POKéMON meio grudento, de cauda comprida, ali na frente! / Estava escondido debaixo de uma pedra e não parava de me encarar!
+BattleFrontier_OutsideWest_Text_BattleDomeSign: Este é o DOMO DE BATALHA! Seu caminho para virar superestrela invencível!
+BattleFrontier_OutsideWest_Text_BattleFactorySign: Esta é a FÁBRICA DE BATALHA! Procure os POKéMON mais fortes!
+BattleFrontier_OutsideWest_Text_BattlePikeSign: Esta é a LANÇA DE BATALHA! Escolha um de três caminhos!
+BattleFrontier_OutsideWest_Text_ThisIsBattleTower: Esta é a TORRE DE BATALHA. / Os TREINADORES trazem seus melhores POKéMON para partidas eliminatórias.
+BattleFrontier_OutsideWest_Text_BestOutOfAllMyFriends: Sou o melhor de todos os meus amigos. Mas aqui… Não sirvo para nada!
+BattleFrontier_OutsideWest_Text_CantFindBattleTower: Quero ir à TORRE DE BATALHA, mas não a encontro nem com o mapa da FRENTE DE BATALHA. / Este lugar é grande demais!
+BattleFrontier_OutsideWest_Text_GotSeasickOnWayHere: Eu queria encarar um desafio assim que chegasse. / Mas, no caminho, fiquei enjoado… Urrrrp…
+BattleFrontier_OutsideWest_Text_OnlyToughTrainersBroughtHere: Não é qualquer um que pode vir aqui, sabia? / Só são trazidos os TREINADORES reconhecidos como fortes. / Por isso muitos TREINADORES nem sabem que a FRENTE DE BATALHA existe.
+BattleFrontier_OutsideWest_Text_SureWeCanChallengeWithNoMons: Ei, mano… / Tem certeza de que podemos fazer desafios mesmo sem ter POKéMON?
+BattleFrontier_OutsideWest_Text_BigGuySaidIllLendYouMons: Hã… Com certeza vai dar tudo certo. / Eu acho… / Mas lembra daquele cara grande e assustador? Ele disse: “Eu empresto POKéMON para vocês!”
+BattleFrontier_OutsideWest_Text_WhosRaisingThoseRentalMons: Aquela é a FÁBRICA DE BATALHA. Lá você aluga POKéMON fortes. / Mas fico pensando. Quem cria esses POKéMON alugados?
+BattleFrontier_OutsideWest_Text_ScaredOfPikeBecauseSeviper: Tenho medo de entrar na LANÇA DE BATALHA por causa do SEVIPER… / M-mas vim até aqui, então vou tentar conquistar tudo! …Brrr…
+BattleFrontier_OutsideWest_Text_LetsPlayRockPaperScissors: Vamos jogar pedra, papel e tesoura! Um, dois, três! / … … … … … …
+BattleFrontier_OutsideWest_Text_WonIllTakePikeChallenge: Oba! Ganhei! Vou encarar o desafio da LANÇA DE BATALHA!
+BattleFrontier_OutsideWest_Text_LostIllPutOffPikeChallenge: Oh, não… Perdi. / Acho que não estou com muita sorte hoje. Vou deixar a LANÇA DE BATALHA para amanhã.
+BattleFrontier_OutsideWest_Text_ChooseFishingOverBattling: Acho que sou a única pessoa aqui que, por alguma razão, prefere pescar a batalhar. / Hã? Não dá para pescar nada aqui? Que decepção…
+BattleFrontier_OutsideWest_Text_KeepBattlingUntilIGetSymbol: Hoje vou batalhar sem parar, haja o que houver, até ganhar um Símbolo.
+BattleFrontier_OutsideWest_Text_YoureOffToChallengeDome: Oh? Vai desafiar o DOMO DE BATALHA? / Desejo-lhe a melhor das sortes. Vamos os dois vencer até nos encontrarmos num desafio.
+BattleFrontier_OutsideWest_Text_DomeIsHereGrandpa: Vovô, aqui! O DOMO DE BATALHA é aqui! Acabe com eles, vovô!
+BattleFrontier_OutsideWest_Text_WontLetGentlemenBeatMe: Ah, então este aqui é o DOMO DE BATALHA? Não vou deixar CAVALHEIRO nenhum me vencer! / Mas onde fica a entrada?
+BattleFrontier_OutsideWest_Text_NothingHereNotLongAgo: Não faz muito tempo, aqui não havia nada. / Mas agora, olhe só este lugar! Incrível! Vou trazer minha mãe para ver isto.
+BattleFrontier_OutsideWest_Text_FinallyArrivedAtFrontier: Finalmente cheguei à FRENTE DE BATALHA! / Com certeza vou chamar a atenção pela beleza e pela habilidade!
+BattleFrontier_OutsideWest_Text_SquareFilledWithToughPeople: Nhac, nhac… / Parece que esta praça está cheia de gente forte. / Nhac, nhac…
+BattleFrontier_OutsideWest_Text_MetOlderGirlAtPike: Crec, nhac… / Faz um tempo, conheci uma moça mais velha na LANÇA DE BATALHA. / Ela tinha uns olhos de dar medo, de quem está muito zangada. / Crec, nhac… / Ficou furiosa: “Quer parar de comer?!” E aí acabou comigo. / Foi de arrepiar os cabelos, pode crer. / Crec, nhac…
+BattleFrontier_OutsideWest_Text_LastTimeOurEyesMet: Hã? Escute só o que está dizendo! Isso não é nada! / Pois, da última vez que torci por ele, nossos olhos se cruzaram e voaram faíscas!
+BattleFrontier_OutsideWest_Text_DomeAceLookedBecauseOfMyCheering: O quêêêêê?! Pff! / Isso só aconteceu porque você estava sentada do meu lado! / O ÁS DO DOMO só olhou para nós porque minha torcida era barulhenta!
+BattleFrontier_OutsideWest_Text_DomeAceIsMine: Oh, silêncio! Chega dessa gritaria! / Fãs de ocasião deviam ficar torcendo por algum LÍDER DE GINÁSIO! / O ÁS DO DOMO é meu! É o meu único ídolo!
+BattleFrontier_OutsideWest_Text_FansOverThereUsedToBeTrainers: Aquelas pessoas discutindo ali… / É difícil acreditar, mas já foram TREINADORAS, e das boas. / Eram incrivelmente fortes, e famosas também. / Mas foram arrasadas por um certo TREINADOR num torneio. / Levaram uma surra tão grande que se apaixonaram por ele. / Agora são só fãs dele. Vão todo dia ao DOMO DE BATALHA torcer pelo ídolo.
+BattleFrontier_OutsideWest_Text_MonWithLongTailInFrontier: Dizem que alguém viu um POKéMON de cauda estranhamente comprida em algum canto da FRENTE DE BATALHA. / Deve ser uma gracinha. Tenho certeza… / Oh, os desafios podem esperar. Preciso achar essa criatura adorável!
+BattleFrontier_PokemonCenter_1F_Text_NeverSeenPokemon: Tinha alguém aqui usando um POKéMON que eu nunca vi. / Pelo menos, na ESCOLA DE TREINADORES não me ensinaram sobre ele. / Onde será que se captura um POKéMON assim?
+BattleFrontier_PokemonCenter_1F_Text_NextStopBattleArena: Certo! Próxima parada, ARENA DE BATALHA! É melhor eu pegar os POKéMON certos no Sistema de Armazenamento do PC.
+BattleFrontier_PokemonCenter_1F_Text_GoingThroughEveryChallenge: Hihi… Vou passar por todos os desafios só com este bebê!
+BattleFrontier_PokemonCenter_1F_Text_Skitty: SKITTY: Mia miaaah!
+BattleFrontier_RankingHall_Text_ExplainRankingHall: Este é o HALL DE CLASSIFICAÇÃO. / É aqui que reconhecemos os TREINADORES imortais que deixaram grandes recordes nos eventos da FRENTE DE BATALHA.
+BattleFrontier_RankingHall_Text_DomePikeFactoryRecords: Recordes do DOMO, da LANÇA e da FÁBRICA DE BATALHA
+BattleFrontier_RankingHall_Text_PalaceArenaPyramidRecords: Recordes do PALÁCIO, da ARENA e da PIRÂMIDE DE BATALHA
+BattleFrontier_RankingHall_Text_IsYourNameOnThisList: Oi, seu nome está nesta lista?
+BattleFrontier_RankingHall_Text_WowThatsSuper: Uau, que ótimo! Também vou ter que me esforçar mais!
+BattleFrontier_RankingHall_Text_WorkHarderIfYouSawFriendsName: Oh, é mesmo? / Se visse o nome de um amigo aqui, aposto que você se esforçaria mais!
+BattleFrontier_RankingHall_Text_MyNamesNotUpThere: Hmm… Meu nome não está aí… / Bem, é natural, já que ainda não encarei nenhum desafio.
+BattleFrontier_ReceptionGate_Text_FirstTimeHereThisWay: É sua primeira vez aqui? Venha por aqui, por favor!
+BattleFrontier_ReceptionGate_Text_WelcomeToBattleFrontier: A linha de frente das batalhas POKéMON! Boas-vindas à FRENTE DE BATALHA!
+BattleFrontier_ReceptionGate_Text_IssueFrontierPass: A quem vem pela primeira vez, entregamos o PASSE DA FRENTE. / Ele serve em todas as instalações da FRENTE DE BATALHA. / Aqui está!
+BattleFrontier_ReceptionGate_Text_ObtainedFrontierPass: {PLAYER} obteve o PASSE DA FRENTE.
+BattleFrontier_ReceptionGate_Text_PlacedTrainerCardInFrontierPass: {PLAYER} pôs o CARTÃO DE TREINADOR no PASSE DA FRENTE.
+BattleFrontier_ReceptionGate_Text_EnjoyBattleFrontier: Esperamos que aproveite tudo o que a FRENTE DE BATALHA oferece!
+BattleFrontier_ReceptionGate_Text_IfItIsntPlayerYouCame: ???: Ora, se não é {PLAYER}! Você veio!
+BattleFrontier_ReceptionGate_Text_OhMrScottGoodDay: GUIA: Oh! SR. SCOTT! Bom dia, senhor!
+BattleFrontier_ReceptionGate_Text_ScottGreatToSeeYouHere: SCOTT: Que bom ver você aqui, de verdade! / Espero que explore tudo com calma. / Claro, espero também que viva a pura essência das batalhas. / Meus aposentos também ficam aqui, então apareça quando tiver tempo.
+BattleFrontier_ReceptionGate_Text_YourGuideToFacilities: Sou seu guia das várias instalações da FRENTE DE BATALHA.
+BattleFrontier_ReceptionGate_Text_LearnAboutWhich2: Sobre qual gostaria de saber?
+BattleFrontier_ReceptionGate_Text_BattleTowerInfo: É a torre gigantesca considerada o símbolo da FRENTE DE BATALHA. / Na torre, há quatro tipos de SALAS DE BATALHA: SIMPLES, EM DUPLA, MULTI e MULTI CONECTADA.
+BattleFrontier_ReceptionGate_Text_BattleDomeInfo: O DOMO DE BATALHA é o prédio grande em forma de um ovo enorme. / Nele acontecem os Torneios de Batalha. / Os torneios têm duas modalidades: BATALHAS SIMPLES e EM DUPLA.
+BattleFrontier_ReceptionGate_Text_BattlePalaceInfo: O PALÁCIO DE BATALHA é o prédio vermelho à direita da FRENTE DE BATALHA. / Há dois tipos de SALÕES DE BATALHA: para BATALHAS SIMPLES e EM DUPLA.
+BattleFrontier_ReceptionGate_Text_BattleArenaInfo: A ARENA DE BATALHA é o prédio que parece um dojô, no centro-direita da FRENTE DE BATALHA. / Nela acontece o Torneio de Nocautes.
+BattleFrontier_ReceptionGate_Text_BattleFactoryInfo: A FÁBRICA DE BATALHA é o prédio grande mais perto de nós. / Nela acontece o Torneio de Trocas. / Ele tem duas modalidades: BATALHAS SIMPLES e EM DUPLA.
+BattleFrontier_ReceptionGate_Text_BattlePikeInfo: A LANÇA DE BATALHA é o prédio em forma de POKéMON, no centro-esquerda da FRENTE DE BATALHA. / Nela acontece a Batalha das Escolhas.
+BattleFrontier_ReceptionGate_Text_BattlePyramidInfo: A PIRÂMIDE DE BATALHA é a pirâmide enorme. / Nela acontece a Expedição de Batalha.
+BattleFrontier_ReceptionGate_Text_RankingHallInfo: O HALL DE CLASSIFICAÇÃO fica perto da TORRE DE BATALHA. / Lá você vê os recordes mais fantásticos deixados pelos TREINADORES que encararam os muitos desafios da FRENTE DE BATALHA.
+BattleFrontier_ReceptionGate_Text_ExchangeCornerInfo: O CANTO DE TROCA DE PONTOS fica perto da TORRE DE BATALHA. / Lá, os Pontos de Batalha que você ganhou podem ser trocados por prêmios fabulosos.
+BattleFrontier_ReceptionGate_Text_YourGuideToRules: Sou seu guia das regras básicas, comuns a todos os desafios das instalações da FRENTE DE BATALHA.
+BattleFrontier_ReceptionGate_Text_LearnAboutWhat: Sobre o que gostaria de saber?
+BattleFrontier_ReceptionGate_Text_LevelModeInfo: Todos os desafios da FRENTE DE BATALHA têm duas modalidades: Nível 50 e Nível Livre.
+BattleFrontier_ReceptionGate_Text_Level50Info: A modalidade Nível 50 é para POKéMON até o Nível 50. / Mas lembre-se: nenhum TREINADOR terá POKéMON abaixo do Nível 50. / Esta é a modalidade de entrada nas batalhas da FRENTE DE BATALHA. / Para começar, sugerimos que a desafie.
+BattleFrontier_ReceptionGate_Text_OpenLevelInfo: A modalidade Nível Livre não limita o nível dos POKéMON. / O nível dos oponentes se ajusta ao nível dos seus POKéMON. / Porém, nenhum TREINADOR terá POKéMON abaixo do Nível 60.
+BattleFrontier_ReceptionGate_Text_MonEntryInfo: Quase toda espécie de POKéMON pode participar dos desafios. / Mas OVOS e certas espécies de POKéMON não são permitidos. / O número de POKéMON exigido depende da instalação. / Em todas elas, porém, não se pode levar dois ou mais POKéMON da mesma espécie.
+BattleFrontier_ReceptionGate_Text_HoldItemsInfo: Ao entrar num desafio da FRENTE DE BATALHA, os POKéMON não podem segurar itens iguais. / Confira se todos os POKéMON do desafio seguram itens diferentes.
+BattleFrontier_ReceptionGate_Text_YourGuideToFrontierPass: Sou seu guia do PASSE DA FRENTE.
+BattleFrontier_ReceptionGate_Text_LearnAboutWhich1: Sobre qual gostaria de saber?
+BattleFrontier_ReceptionGate_Text_SymbolsInfo: Há sete instalações na FRENTE DE BATALHA. / Quem tem seu talento reconhecido pode receber o símbolo de cada uma. / Para ganhar um símbolo, pode ser preciso vencer vários TREINADORES seguidos, ou vencer eventos muitas vezes. / Com certeza, não é fácil ganhar símbolos. Desejo-lhe a melhor das sortes!
+BattleFrontier_ReceptionGate_Text_RecordedBattleInfo: É possível gravar uma batalha no seu PASSE DA FRENTE. / Pode ser uma batalha com um ou mais amigos. / Ou uma batalha da FRENTE DE BATALHA, exceto as da LANÇA e da PIRÂMIDE DE BATALHA. / Você escolhe se quer gravar no fim da batalha.
+BattleFrontier_ReceptionGate_Text_BattlePointsInfo: Os Pontos de Batalha são prêmios para quem batalha muito bem na FRENTE DE BATALHA. / Você pode trocá-los por prêmios no CANTO DE TROCA DE PONTOS.
+BattleFrontier_ScottsHouse_Text_WelcomeToBattleFrontier: SCOTT: Ora, olá e boas-vindas! Heheh… Desculpe o aperto. / Enfim, {PLAYER}, dou-lhe as boas-vindas formais à FRENTE DE BATALHA. / Este é meu sonho realizado. Levou anos e anos, mas enfim dei forma ao meu sonho.
+BattleFrontier_ScottsHouse_Text_HowMuchEffortItTookToMakeReal: Pensando bem, foi uma jornada terrivelmente longa… / Saí de casa sozinho em busca de TREINADORES fortes. / Ninguém imagina quanto esforço e quanto tempo isso custou.
+BattleFrontier_ScottsHouse_Text_HaveThisAsMementoOfOurPathsCrossing: Mas tudo isso é passado. Não adianta ficar pensando! / Só quero que você batalhe aqui até o coração dizer chega. / {PLAYER}, quero que fique com isto, em lembrança de todas as vezes que nossos caminhos se cruzaram.
+BattleFrontier_ScottsHouse_Text_ObtainedXBattlePoints: {PLAYER} obteve {STR_VAR_1} Ponto(s) de Batalha.
+BattleFrontier_ScottsHouse_Text_ExplainBattlePoints: SCOTT: Você pode ver seus Pontos de Batalha no PASSE DA FRENTE. / Quanto mais sucesso tiver aqui na FRENTE DE BATALHA, mais Pontos de Batalha vai juntar. / Use-os como achar melhor, como trocando por itens.
+BattleFrontier_ScottsHouse_Text_ExpectingGreatThings: Espero grandes coisas de você!
+BattleFrontier_ScottsHouse_Text_WhyIGoSeekingTrainers: SCOTT: Cada TREINADOR é único. Cada um leva sua própria vida. / Mas, numa batalha, não importa quem são. / São todos iguais! / Amo a pureza da batalha, onde todos são iguais. / Por isso vou a todo canto atrás de TREINADORES que levam a batalha a sério e os convido para cá.
+BattleFrontier_ScottsHouse_Text_HaveYouMetFrontierBrain: SCOTT: Já conheceu algum dos CÉREBROS DA FRENTE? / Melhor ainda, já ganhou algum símbolo deles? / Escolhi a dedo os CÉREBROS DA FRENTE como os TREINADORES mais fortes que existem. / Mas com certeza sua força vai espantar até eles!
+BattleFrontier_ScottsHouse_Text_MayFindWildMonsInFrontier: SCOTT: Você não treina só para batalhar, né? / Acho que lembro que você também trabalhava numa POKéDEX. / Pois adivinhe só? / Você pode topar com POKéMON selvagens em algum canto da FRENTE DE BATALHA… Fufufu!
+BattleFrontier_ScottsHouse_Text_YouveCollectedAllSilverSymbols: SCOTT: Está gostando da FRENTE DE BATALHA? / …Espere um segundo… Oh! / Seu PASSE DA FRENTE! Você juntou todos os símbolos de prata! / Isso é mais que impressionante! Você tem força, como eu suspeitava! / Normalmente eu não faria algo assim, mas é uma ocasião especial! / Quero que fique com isto. Com certeza vai saber usar bem.
+BattleFrontier_ScottsHouse_Text_YouveCollectedAllGoldSymbols: SCOTT: Espero que esteja gostando de tudo na FRENTE DE BATALHA. / …Espere um segundo… Oh, não acredito nos meus olhos! / Seu PASSE DA FRENTE! Você juntou todos os símbolos de ouro! / Isso é mais que estupendo! Você é incrível, como eu suspeitava! / … … … … … … / {PLAYER}, você tem que aceitar isto! / Acho que você vai saber dar valor ao meu presente!
+BattleFrontier_ScottsHouse_Text_SoGladIBroughtYouHere: Devo dizer que tenho o dom de reconhecer um bom TREINADOR quando vejo um. / Que bom que tive a visão de trazer você para cá!
+BattleFrontier_ScottsHouse_Text_BerryPocketStuffed: Seu bolso FRUTAS parece estar cheio.
+BattleFrontier_ScottsHouse_Text_Beat50TrainersInARow: SCOTT: Oh, soube de você! De como dominou a TORRE DE BATALHA! Venceu mais de 50 TREINADORES seguidos? / Fantástico! Quero que fique com isto!
+BattleFrontier_ScottsHouse_Text_Beat100TrainersInARow: SCOTT: Oh, puxa! Soube de você! De como arrasou a TORRE DE BATALHA! Venceu mais de 100 TREINADORES seguidos? / É absurdamente espetacular! Você tem que ficar com isto!
+BattleFrontier_ScottsHouse_Text_ExpectingToHearEvenGreaterThings: Agora espero ouvir coisas ainda maiores sobre você!
+BattleFrontier_ScottsHouse_Text_ComeBackForThisLater: Opa, bem, se já tem coisas demais, volte depois para buscar isto.
+TrainerHill_Entrance_Text_StillGettingReady: Esta é a COLINA DOS TREINADORES, onde você pode ter batalhas em dupla com muitos TREINADORES. / Infelizmente, ainda estamos preparando tudo. Volte mais tarde!
+TrainerHill_Entrance_Text_WelcomeToTrainerHill: Boas-vindas! / Esta é a COLINA DOS TREINADORES, onde você pode ter batalhas em dupla com muitos TREINADORES!
+TrainerHill_Entrance_Text_SaveGameBeforeEnter: É sua primeira visita aqui? / Antes de entrar, salve o jogo, por favor.
+TrainerHill_Entrance_Text_TrainersUpToFloorX: Vejamos… Os TREINADORES que estão aqui agora… / Vão até o andar n.o {STR_VAR_1}.
+TrainerHill_Entrance_Text_TrainersInEveryRoom: Vejamos… Os TREINADORES que estão aqui agora… / Parece que há TREINADORES em todas as salas.
+TrainerHill_Entrance_Text_LikeToChallengeTrainers: Gostaria de desafiar os TREINADORES que esperam?
+TrainerHill_Entrance_Text_TimeProgessGetSetGo: Vou marcar seu tempo. Boa sorte! / Em seus lugares… / Preparar… / Já!
+TrainerHill_Entrance_Text_PleaseVisitUsAgain: Venha nos visitar de novo!
+TrainerHill_Entrance_Text_TooBadTremendousEffort: Que pena. / Acho que você se esforçou demais nas batalhas. / Volte e tente de novo!
+TrainerHill_Entrance_Text_HopeYouGiveItYourBest: Espero que dê o seu melhor.
+TrainerHill_Entrance_Text_MovedReceptionHereForSwitch: Quando os TREINADORES trocam de lugar, é um corre-corre. / Para evitar o tumulto, passamos o balcão da recepção para cá. / Desculpe o incômodo.
+TrainerHill_Entrance_Text_ThankYouForPlaying: Obrigada por jogar!
+TrainerHill_Entrance_Text_ExplainTrainerHill: Aqui, na COLINA DOS TREINADORES, realizamos um evento chamado Contra o Tempo. / É uma corrida que mede quanto você demora do balcão até nosso dono, no terraço. / Os melhores tempos ficam no Quadro de Tempos. Compita com seus amigos. / Nas batalhas do caminho, você não ganha Pontos de Exp. nem dinheiro.
+TrainerHill_Entrance_Text_NeedAtLeastTwoPokemon: Oh, desculpe, mas parece que você só tem um POKéMON. / São precisos pelo menos dois POKéMON para entrar neste evento.
+TrainerHill_Roof_Text_YouFinallyCameBravo: Hm! Hm! / Finalmente você veio! Sim, você chegou! / Espere! Não diga! Sei por que veio até aqui sem companhia! / Você queria me ver, o dono da COLINA DOS TREINADORES, porque… / Quer formar dupla comigo! Uhu! / …Hã? Não é isso? / Enfim, assisti à sua subida. Batalhas maravilhosas! Bravo, bravo!
+TrainerHill_Roof_Text_HaveTheMostMarvelousGift: Para alguém maravilhoso como você, tenho o mais maravilhoso presente!
+TrainerHill_Roof_Text_FullUpBeBackLaterForThis: Oh, não, está cheio de coisas! Volte depois para buscar isto!
+TrainerHill_Roof_Text_GotHereMarvelouslyQuickly: Oh, espere aí! Será que você chegou aqui maravilhosamente rápido? / Que esplêndido! Não precisava correr tanto para me ver! / Que alegria! Vou mandar atualizar o Quadro de Tempos da recepção!
+TrainerHill_Roof_Text_YouWerentVeryQuick: Mas, oh… Você não chegou muito rápido.
+TrainerHill_Roof_Text_ArriveZippierNextTime: Talvez me agrade mais se chegar voando da próxima vez. / Aí terei prazer em formar dupla com você! / Até nos vermos de novo, amigo!
+TrainerHill_Roof_Text_BuiltTrainerHillToFindPartner: Mandei construir a COLINA DOS TREINADORES por um motivo, e só um! / Achar o parceiro mais adequado para formar dupla comigo!
+TrainerHill_Entrance_Text_ChallengeTime: {STR_VAR_1} min {STR_VAR_2}.{STR_VAR_3} s
+TrainerHill_Entrance_Text_WhatSortOfTrainersAreAhead: Quem sabe que combinações de TREINADORES e POKéMON há adiante? / Só sei que vou derrubar quem ficar no meu caminho!
+TrainerHill_Entrance_Text_CantWaitToTestTheWaters: Ouvi dizer que TREINADORES fortes de todo canto vêm a esta COLINA. / Mal posso esperar para sentir o clima! / Vou derrubar quem ficar no meu caminho!
+TrainerHill_Entrance_Text_FriendsTryingToReachTimeBoardTop: Está vendo o Quadro de Tempos ali? / Meus amigos e eu disputamos quem chega ao topo em menos tempo.
+TrainerHill_Entrance_Text_DoYouKnowWhenTheyOpen: Sabe quando vão abrir este lugar? / Estou esperando aqui para ser o primeiro a desafiar!
+TrainerHill_Elevator_Text_ReturnToReception: Quer voltar ao balcão da recepção?

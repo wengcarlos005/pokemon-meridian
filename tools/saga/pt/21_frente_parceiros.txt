@@ -1,0 +1,344 @@
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner: Por favor, encontre um parceiro entre os TREINADORES aqui reunidos.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_QuitLookingForPartner: {PLAYER}, você ainda não encontrou um parceiro para a dupla. / Quer desistir da procura e voltar ao balcão da recepção?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner2: Então, por favor, encontre um parceiro entre os TREINADORES aqui reunidos.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ThankYouForChoosingPartner: Obrigada por escolher um parceiro. / Agora vou levar vocês à SALA DE BATALHA MULTI.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Intro: Sou aprendiz n.o {STR_VAR_2} de {STR_VAR_1}! Pode me chamar de {STR_VAR_3}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Mon1: Seguindo o conselho de {STR_VAR_1}, trouxe um {STR_VAR_3} com {STR_VAR_2} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Mon2Ask: um {STR_VAR_2} com {STR_VAR_1}. / Por favor, me deixe formar dupla com você.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Accept: Obrigado! Vou já fazer a inscrição.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice1Reject: Eu queria muito formar dupla com você, {PLAYER}…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Intro: Sou aprendiz n.o {STR_VAR_2} de {STR_VAR_1}. Meu nome é {STR_VAR_3}.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Mon1: {STR_VAR_1} me aconselhou, e escolhi um {STR_VAR_3} com {STR_VAR_2} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Mon2Ask: um {STR_VAR_2} com {STR_VAR_1}. / Por favor, vamos formar uma dupla!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Accept: Muito obrigado! Termino a inscrição rapidinho!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_UnusedApprentice2Reject: {PLAYER}, eu tinha esperança de fazer dupla com você…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Intro: Hã, meu nome é {STR_VAR_3}, e sou aprendiz n.o {STR_VAR_2} de {STR_VAR_1}. / Snif… / Desculpe! Esta tensão está me fazendo chorar…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Mon1: {STR_VAR_3} me aconselhou, então tenho um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Mon2Ask: um {STR_VAR_2} com {STR_VAR_1}. / Snif… Por favor, por favor, faça dupla comigo!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Accept: Oh, sério? Aceita? Demais! Incrível! Auuuuu! / Oh… Desculpe… Estou chorando de alegria… / Vou já me inscrever. Por favor, não vá embora!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Reject: Oh, m-mas… Snif… Buáááááá!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Intro: Oi, você aí! Sou {STR_VAR_3}! Sou aprendiz n.o {STR_VAR_2} de {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Mon1: {STR_VAR_3} recomendou minha turma. Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Mon2Ask: um {STR_VAR_2} com {STR_VAR_1}, é o que tenho! Legal, né? / Então vamos! Vamos formar uma dupla!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Accept: Oba! Que ótimo! Vou me inscrever, tá?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice2Reject: Ahh, por quê? Eu queria fazer dupla com você, {PLAYER}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Intro: Sou {STR_VAR_3}, aprendiz n.o {STR_VAR_2} do nome famoso que é {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Mon1: Pedi conselhos a {STR_VAR_3}. Um {STR_VAR_2} que usa {STR_VAR_1}
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Mon2Ask: e um {STR_VAR_2} com {STR_VAR_1}, essa é minha dupla. / Por favor, quer formar dupla comigo?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Accept: Obrigado! Vou já fazer a inscrição!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice3Reject: {PLAYER}, eu tinha esperança de formar dupla com você…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Intro: Hã… Fico muito feliz por você parar para falar comigo. / Sou {STR_VAR_3}. Sou aprendiz n.o {STR_VAR_2} de {STR_VAR_1}…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Mon1: {STR_VAR_3} me deu conselhos. Agradeço demais por isso. / Tenho uma equipe com um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Mon2Ask: um {STR_VAR_2} com {STR_VAR_1}. Sei que estou pedindo muito… / Acho que você não vai querer, mas posso ser seu parceiro?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Accept: Sério? Não acredito! Não acredito que vai me deixar ir junto! Eu… Não vou decepcionar você! / Hã… Se é isso mesmo, vou me inscrever neste instante!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice4Reject: Oh… Eu já achava que não estava à altura…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Intro: Oi, sou {STR_VAR_3}. Sou aprendiz n.o {STR_VAR_2} de {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Mon1: {STR_VAR_3} me disse que seria bom montar esta equipe: um {STR_VAR_2} que usa {STR_VAR_1}
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Mon2Ask: e um {STR_VAR_2} que sabe usar {STR_VAR_1}. / Nada mau, né? Quer que eu forme dupla com você?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Accept: Certo, que bom! Espero que não estrague tudo para mim! Vou fazer minha inscrição agora.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice5Reject: Hã? Por que me recusou? Você não sabe julgar as pessoas!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Intro: Sou {STR_VAR_3}, TRIATLETA. Vivo na correria todo dia: corrida, treino e rap. / Também sou aprendiz n.o {STR_VAR_2} de {STR_VAR_1}.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Mon1: Isto é o que {STR_VAR_3} recomendou. Um {STR_VAR_2} que usa {STR_VAR_1}
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Mon2Ask: e um {STR_VAR_2} que usa {STR_VAR_1}. / Me esforcei muito para criá-los, mesmo na correria. / Vamos formar uma dupla e tentar!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Accept: Obrigado, assim é que se fala! Aguente firme enquanto me inscrevo, tá?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice6Reject: Abri espaço na minha agenda cheia para estar aqui! Dê um desconto!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Intro: Oi! Como vai? / Sou {STR_VAR_3}, aprendiz n.o {STR_VAR_2} de {STR_VAR_1}. Prazer em conhecer você!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Mon1: Escute, escute! Você precisa saber dos POKéMON que {STR_VAR_3} recomendou. Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Mon2Ask: um {STR_VAR_2} com {STR_VAR_1}. Claro que os criei muito bem! / Então, quer formar dupla? Com certeza será uma ótima combinação!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Accept: Oba, acho que vai ser divertido! Vou me inscrever!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice7Reject: Oh, que maldade! Eu venho com recomendação, sabia?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Intro: Permita que me apresente. Sou {STR_VAR_3}. / Sirvo como aprendiz n.o {STR_VAR_2} de {STR_VAR_1}.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Mon1: Busquei o sábio conselho de {STR_VAR_3} e criei minha equipe com um {STR_VAR_2} com {STR_VAR_1}
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Mon2Ask: e um {STR_VAR_2} com {STR_VAR_1}. / Por favor, aceite formar dupla comigo!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Accept: Oh… Que alegria! Prometo dar o melhor de mim! / Claro que farei a inscrição! Por favor, espere!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice8Reject: Eu tinha esperança de ir com você, {PLAYER}…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Intro: Iih! Você falou comigo! Eu… Que felicidade! / Sou {STR_VAR_3}! Sou aprendiz n.o {STR_VAR_2} de {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Mon1: Com o conselho de {STR_VAR_3}, treinei um {STR_VAR_2} que usa {STR_VAR_1}
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Mon2Ask: e um {STR_VAR_2} que usa {STR_VAR_1}. / Por favor, pode realizar meu desejo? Quero ser seu parceiro de dupla!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Accept: Iih! Eu… Que tontura boa! Muito obrigado! Vou já fazer nossa inscrição!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice9Reject: Uaaah! Não sente nem um pouco de pena? Mas isso é ainda mais legal…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Intro: Iahu! Sou aprendiz n.o {STR_VAR_2} de {STR_VAR_1}! / Meu nome é {STR_VAR_3}, olá, olá!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Mon1: {STR_VAR_3}, que me ensina, recomendou um {STR_VAR_2} mestre em {STR_VAR_1}
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Mon2Ask: e um {STR_VAR_2} mestre em {STR_VAR_1}. / Coisa boa, hein? Vai fazer dupla comigo, não vai?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Accept: Certo, excelente! Faço a inscrição rapidinho!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice10Reject: Gaaaah! Você é puro cálculo, {PLAYER}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Intro: Ei! Temos um problemão! Hoje é o último dia da TORRE DE BATALHA! / … … … … … … É brincadeira! / As pessoas me chamam de {STR_VAR_3}, e eu também! Sou aprendiz n.o 1.000 de {STR_VAR_1}! Na verdade, sou n.o {STR_VAR_2}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Mon1: {STR_VAR_3} me deu uns conselhos. {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Mon2Ask: {STR_VAR_2} com {STR_VAR_1}. Tenho dez de cada! Na verdade, só um de cada! / Que tal? Quer tentar batalhas em dupla comigo?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Accept: Iupi! Vou lhe dar um POKéMON para agradecer! / Brincadeira! Mas a inscrição eu vou fazer de verdade, tá?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice11Reject: Oh, que frieza! Vou ter que destruir a TORRE DE BATALHA por isso! / Claro que não vou!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Intro: Ei, você aí, a batida vou mandar! POKéMON sei comandar! / Sou {STR_VAR_3}, MARINHEIRO do rap, e não de lamentar! / Sou aprendiz n.o {STR_VAR_2} de {STR_VAR_1}. Não vá me dispensar!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Mon1: Com o conselho de {STR_VAR_3} fui montar uma equipe de orgulhar! Um {STR_VAR_2} que usa {STR_VAR_1}
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Mon2Ask: e um {STR_VAR_2} que usa {STR_VAR_1}! / Nosso encontro é para comemorar, com uma vitória em dupla para celebrar!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Accept: Ei, ei, que estilo o seu! A inscrição quem faz sou eu!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice12Reject: Oh, ei, {PLAYER}, que friagem! Falo mesmo, com coragem!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Intro: Iupi-iahu! Oh, não corra, não! Era só diversão! / Olá! Sou {STR_VAR_3}! Sou aprendiz n.o {STR_VAR_2} de {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Mon1: {STR_VAR_3} me disse o que fazer. Um {STR_VAR_2} que usa {STR_VAR_1}
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Mon2Ask: e um {STR_VAR_2} que usa {STR_VAR_1} fui escolher. / Então, o que vai dizer? Alegre o meu viver! / Por favor, é um pedido! Me leve, não me deixe aqui perdido!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Accept: Iahá! A sorte é minha amiga! É felicidade que não se explica! / Antes de entrar na batalha, faço a inscrição sem falha!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice13Reject: Vai me recusar assim? {PLAYER}, que tristeza para mim!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Intro: Cof! / Oh, desculpe, é resfriado. Mas meus POKéMON estão bem. / Meu nome é {STR_VAR_3}, aprendiz n.o {STR_VAR_2} de {STR_VAR_1}. Cof!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Mon1: Levei a sério o conselho de {STR_VAR_3} e montei minha equipe com um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Mon2Ask: um {STR_VAR_2} com {STR_VAR_1}. / Treinei com eles todo dia, até no vento e na chuva. / Acho que por isso peguei este resfriado. / Esse é o meu jeito. Quer ser meu parceiro?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Accept: Obrigado, agradeço muito! Cof, cof! Espere um pouco enquanto me inscrevo.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice14Reject: Oh, não vai? {PLAYER}, acho que faríamos uma boa dupla.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Intro: Oh, olá! Que nervoso. / Sou {STR_VAR_3}. Sou aprendiz n.o {STR_VAR_2} de {STR_VAR_1}.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Mon1: {STR_VAR_3} disse que esta equipe seria boa: um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Mon2Ask: um {STR_VAR_2} com {STR_VAR_1}. / Tenho até vergonha de pedir, mas posso ir com você?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Accept: Oh, puxa, obrigado! Que timidez, mas vou dar o melhor de mim! / Vou lá fazer a inscrição.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice15Reject: Oh, por favor, não diga não! Já estou com vergonha demais…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Intro: Sou {STR_VAR_3}, e isso não é mentira. Sou aprendiz n.o {STR_VAR_2} de {STR_VAR_1}.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Mon1: {STR_VAR_3} recomendou minha equipe. / Como o conselho parecia sincero, resolvi trazer meu {STR_VAR_2} que usa {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Mon2Ask: meu {STR_VAR_2} que usa {STR_VAR_1}. / Se possível, gostaria que me aceitasse como parceiro de dupla.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Accept: Vai mesmo me aceitar? Seria terrível demais se não fosse verdade. / Mas, se concordou, está bem. Vou fazer nossa inscrição.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice16Reject: Hm? Ora, por que recusaria? Essa é sua ideia de piada?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassIntro: Sou {STR_VAR_1}, uma MOCINHA!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassMon1: O que tenho é um {STR_VAR_2} que usa {STR_VAR_1} e um
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassMon2Ask: {STR_VAR_2} que usa {STR_VAR_1}. São esses que estão comigo. / Quer ser meu parceiro?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassAccept: Obrigada! Vou fazer a inscrição!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_LassReject: Não quer ser meu parceiro? Vai se arrepender depois!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterIntro: Olá! / Sou o GAROTO {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterMon1: Quer saber o que eu tenho? Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Vai fazer dupla comigo, não vai?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterAccept: Oba! Vou me inscrever, tá?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_YoungsterReject: Ahh! Se fizesse dupla com meus POKéMON, ninguém nos pararia!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerIntro: Iahu! Sou o MONTANHISTA {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerMon1: Sabe o que tenho comigo? Meu {STR_VAR_2} que usa {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerMon2Ask: meu {STR_VAR_2} que usa {STR_VAR_1}! / Parece bom, hein? Quer formar uma dupla?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerAccept: Iahu! Vou fazer a inscrição, então.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_HikerReject: Eu gostaria de ter você ao meu lado na batalha.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyIntro: Olá! Sou {STR_VAR_1}, uma BELDADE!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyMon1: Sabe o que andei criando? Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / O que acha? Quer montar uma dupla comigo?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyAccept: Maravilha! Vou fazer a inscrição agora!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BeautyReject: Que decepção! / Nós dois juntos… Teríamos sido os melhores!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanIntro: E aí! / Sabe quem eu sou? Sou {STR_VAR_1}, o PESCADOR!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanMon1: Tenho comigo uma equipe com um {STR_VAR_2} que usa {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanMon2Ask: um {STR_VAR_2} que usa {STR_VAR_1}. / Então, que tal? Vai batalhar ao meu lado?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanAccept: Bom, bom! Deixe comigo! / Vou fazer nossa inscrição agora.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_FishermanReject: E a gente combinava tão bem…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyIntro: Muito prazer em conhecer você. Sou {STR_VAR_1}, uma DAMA.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyMon1: Acompanha-me uma equipe com um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyMon2Ask: um {STR_VAR_2} com {STR_VAR_1}. / Espero ter sua aprovação, pois desejo sua companhia como parceiro.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyAccept: Agradeço de coração. Cuidarei da inscrição.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_LadyReject: Tenho certeza de que vai se arrepender de não me ter ao seu lado.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFIntro: Sou TRIATLETA, {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFMon1: O que eu tenho… Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! Essa é minha dupla! / Por favor? Quer formar dupla comigo?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFAccept: Puxa, obrigado! Vou me inscrever no balcão.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteFReject: Nós dois juntos teríamos sido fortes, com certeza!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherIntro: Oi! Sou o CAÇADOR DE INSETOS {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherMon1: Olhe só o que eu tenho! Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Então, escute! Quer formar uma dupla?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherAccept: Beleza! / Vou fazer a tal inscrição no balcão.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugCatcherReject: Ahh, meus POKéMON são demais. Espero que não se arrependa!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMIntro: Bom dia! Sou {STR_VAR_1}, ESTUDANTE!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMMon1: Estou criando um {STR_VAR_2} que usa {STR_VAR_1}
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMMon2Ask: e um {STR_VAR_2} que usa {STR_VAR_1}. / Nada mau, não acha? Gostaria de formar uma dupla?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMAccept: Muito obrigado! Vou terminar a inscrição.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidMReject: Que pena… / Eu esperava aprender com você como parceiro…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyIntro: E aí! Vou dizer quem eu sou! Sou o MENINO RICO {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyMon1: Adivinhe o que eu tenho! Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Estou disposto a lhe oferecer a chance de fazer dupla comigo.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyAccept: Escolha esperta! / Termino a inscrição rapidinho!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RichBoyReject: Recusar logo a mim? Vai se arrepender dessa decisão, com certeza!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltIntro: Hiyah! Sou o FAIXA PRETA {STR_VAR_1}.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltMon1: Meus companheiros são um {STR_VAR_2} que usa {STR_VAR_1}
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltMon2Ask: e um {STR_VAR_2} que usa {STR_VAR_1}. / Por favor, realize meu desejo! Permita que eu seja seu parceiro!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltAccept: Hiyah! Vou me inscrever imediatamente!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BlackBeltReject: Entendo… Espero ter uma chance da próxima vez…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFIntro: Oi, você aí! Sou {STR_VAR_1} e vivo de BOIA!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFMon1: Vou dizer o que eu tenho. Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! Posso entrar na sua dupla, por favor?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFAccept: Obrigada! Vou nos inscrever agora!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberFReject: Se a gente formasse dupla, seria tão forte!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacIntro: Saudações… Sou a BRUXA {STR_VAR_1}…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacMon1: Trago comigo um {STR_VAR_2} que usa {STR_VAR_1} e também um
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacMon2Ask: {STR_VAR_2} que usa {STR_VAR_1}… / Eu lhe suplico… Junte-se a mim numa dupla…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacAccept: Eu agradeço… Farei nossa inscrição…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_HexManiacReject: Eu ansiava tanto por ir com você…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMIntro: Como vai? Sou {STR_VAR_1}, CRIADORA DE POKéMON!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMMon1: Estou criando dois muito bons! Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Que tal? Está a fim de fazer dupla comigo?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMAccept: Muita gentileza sua! / Vou cuidar da inscrição, então espere bem aqui!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederMReject: Eu queria tanto ser sua parceira…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFIntro: Ora, olá! Sou TRIATLETA, {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFMon1: Quer saber com quem eu corro? Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / E aí? Quer fazer dupla comigo?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFAccept: Boa! / Vou correndo e termino a inscrição!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteFReject: Você e eu, a gente seria o máximo. Que pena…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMIntro: Ei, você aí! Meu nome é {STR_VAR_1}! Sou TRIATLETA!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMMon1: Corro com minha equipe resistente: um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Nada mau, hein? A gente devia fazer dupla!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMAccept: Isso! Vou me inscrever num piscar de olhos!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RunningTriathleteMReject: Eu queria muito batalhar em dupla com você…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlIntro: Sou a LUTADORA {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlMon1: Andei fortalecendo um {STR_VAR_2} que usa {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlMon2Ask: um {STR_VAR_2} que usa {STR_VAR_1}! / Gosta dessa combinação? Que tal a gente se juntar?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlAccept: Ora, obrigada! / Vou fazer a inscrição já!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BattleGirlReject: Com você, achei que formaríamos a dupla suprema…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMIntro: Sou TRIATLETA, {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMMon1: Tenho corrido com um {STR_VAR_2} que sabe usar {STR_VAR_1}
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMMon2Ask: e um {STR_VAR_2} com {STR_VAR_1}! / A gente podia fazer dupla. Não seria ótimo?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMAccept: Obrigado! / Vou fazer nossa inscrição, e é agora!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CyclingTriathleteMReject: Ahh, que pena. Seríamos a dupla mais forte de todas!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMIntro: Eu? Sou {STR_VAR_1} e vivo de BOIA!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMMon1: O que tenho comigo? Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Ei? Vai fazer dupla comigo, né?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMAccept: Certo! / Vou me inscrever! Vamos arrasar juntos!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_TuberMReject: Meus POKéMON são fortes mesmo… Que pena que não quer fazer dupla.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristIntro: Iei-hei! Pode me chamar de GUITARRISTA {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristMon1: Olhe só minha banda! Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Iei-hei! Que loucura, hein? Temos que fazer um dueto em dupla!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristAccept: Iei-hei! É isso aí! Vou fazer a tal inscrição agora!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_GuitaristReject: Meus POKéMON são puro rock! Vai se arrepender, estou dizendo!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanIntro: Prazer em conhecer você. Sou {STR_VAR_1}, um CAVALHEIRO.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanMon1: Acompanham-me meu fiel {STR_VAR_2} que usa {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanMon2Ask: um {STR_VAR_2} que usa {STR_VAR_1}. / Posso convidar você para uma parceria em dupla?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanAccept: Ah, agradeço sua confiança. Farei logo a inscrição.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_GentlemanReject: É uma grande pena… / Aguardarei ansiosamente a próxima oportunidade…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMIntro: Olá, sou {STR_VAR_1}, e sou POKéFÃ.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMMon1: Tenho comigo agora um {STR_VAR_2} que sabe o golpe {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMMon2Ask: um {STR_VAR_2} com {STR_VAR_1}. / Gosta do que vê? Por que não faz dupla comigo?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMAccept: Obrigado! Eu cuido da inscrição!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanMReject: Meus POKéMON são de primeira… Pena que não saiba apreciar isso.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMIntro: Hm! Sou {STR_VAR_1}, e MESTRE é o que sou!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMMon1: Os POKéMON que fortaleci são um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / O que me diz de uma dupla comigo?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMAccept: Hm! Vou já fazer a inscrição! Vamos os dois dar o nosso melhor!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertMReject: Espero que sua escolha seja mesmo a correta…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFIntro: Olá, olá. Sou {STR_VAR_1}, e sou MESTRE.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFMon1: Criei meus POKéMON com todo o cuidado. Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFMon2Ask: um {STR_VAR_2} com {STR_VAR_1}, é o que tenho. / Não gostaria de formar dupla comigo?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFAccept: Bom, bom. Vou já cuidar da inscrição.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ExpertFReject: Talvez a gente forme uma equipe da próxima vez.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerIntro: Sou {STR_VAR_1}, DOMADOR DE DRAGÕES!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerMon1: A equipe que ando fortalecendo tem um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Que tal? Quer ser meu parceiro?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerAccept: Certo, vou dar o meu melhor! Vou me inscrever agora, tudo bem?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_DragonTamerReject: Não vai achar muitos parceiros mais fortes que eu!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperIntro: Sou {STR_VAR_1}, CRIADOR DE PÁSSAROS!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperMon1: Que POKéMON eu tenho? Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperMon2Ask: um {STR_VAR_2} com {STR_VAR_1}. / Não acha que faríamos uma dupla decente?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperAccept: Ótimo, obrigado! Eu cuido da inscrição!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BirdKeeperReject: Meus POKéMON e eu somos fortes. Que decepção.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyIntro: Sou o MENINO NINJA {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyMon1: Minha equipe POKéMON tem um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Vamos fazer dupla juntos!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyAccept: Oba! Deixe eu ir me inscrever!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_NinjaBoyReject: Vai se arrepender de não ter meus POKéMON fortes do seu lado!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyIntro: Olá! Sou {STR_VAR_1}, a MOÇA DA SOMBRINHA!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyMon1: Quem me acompanha agora é meu {STR_VAR_2} que usa {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyMon2Ask: um {STR_VAR_2} que usa {STR_VAR_1}. / Não são uma graça? Quer fazer dupla com a gente?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyAccept: Muito obrigada! / Vou me inscrever no balcão. Não vamos decepcionar um ao outro!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_ParasolLadyReject: Meus POKéMON são incrivelmente fortes. Que decepção…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacIntro: Olá. Sou {STR_VAR_1}, MANÍACO POR INSETOS!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacMon1: Encontrei meus POKéMON, sim. Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacMon2Ask: um {STR_VAR_2} com {STR_VAR_1}, foi o que encontrei. / Posso convidar você para formar uma dupla?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacAccept: Certo! Entendido! / Não demoro com a inscrição!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_BugManiacReject: Com os POKéMON que encontrei, não teríamos perdido…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorIntro: Ahoy, você aí! Sou o MARINHEIRO {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorMon1: Vou lhe mostrar meu orgulho! Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Claro que não vai me recusar. Vamos fazer dupla, certo?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorAccept: Não esperava menos! Vou me inscrever agora.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SailorReject: A gente teria atropelado os oponentes! Que pena!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorIntro: Oi, sou {STR_VAR_1}. Sou COLECIONADOR.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorMon1: As joias da minha coleção são meu {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Bacana, hein? A gente devia formar uma equipe.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorAccept: Oh, isso! / Bem, não vamos perder tempo. Vou inscrever nós dois.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CollectorReject: Puxa, que chato. Você não aprecia meus POKéMON.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMIntro: Olá, sou {STR_VAR_1}. Sou POKéMON RANGER.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMMon1: Quem me faz companhia é um {STR_VAR_2} que usa {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Não acha que faríamos uma dupla impressionante?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMAccept: Que ótimo! Vou cuidar da inscrição agora.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerMReject: Da próxima vez, escolha meus POKéMON, tá?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFIntro: Meu nome é {STR_VAR_1}. Sou POKéMON RANGER!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFMon1: Vou contar da minha equipe. Tenho um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Que tal formar dupla com a minha turminha?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFAccept: Vamos dar o nosso melhor! Faço a inscrição rapidinho!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnRangerFReject: Espero que escolha meus POKéMON da próxima vez.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyIntro: Prazer em conhecer você. Sou {STR_VAR_1}. Eu me considero uma MOÇA DOS AROMAS.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyMon1: Viajo com um {STR_VAR_2} que usa {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyMon2Ask: um {STR_VAR_2} que usa {STR_VAR_1}. / Espero que lhe agradem. Gostaria de fazer dupla comigo?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyAccept: Fico honrada por me aceitar. Vou me inscrever neste instante.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_AromaLadyReject: Seria maravilhoso se formássemos dupla da próxima vez.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacIntro: Quer saber quem eu sou? Sou {STR_VAR_1}, o MANÍACO POR RUÍNAS!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacMon1: Os POKéMON que tenho comigo são um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Intrigante, hein? Que tal você e eu sermos parceiros?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacAccept: É uma decisão sensata! Vou preencher a papelada da inscrição.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_RuinManiacReject: Hmm… Eu acho meus POKéMON fortes…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMIntro: Sou CRAQUE, {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMMon1: Os POKéMON que tenho agora são um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMMon2Ask: um {STR_VAR_2} com {STR_VAR_1}. Legal, hein? / Não acha que seria bem legal se a gente fizesse dupla?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMAccept: Legal! Faço a inscrição num piscar de olhos!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerMReject: Achei que faríamos a melhor equipe de todas.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFIntro: Sou CRAQUE, {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFMon1: A equipe que ando criando tem um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFMon2Ask: um {STR_VAR_2} com {STR_VAR_1}. / Parece bom? Que tal virarmos parceiros?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFAccept: Beleza pura! É melhor eu fazer a inscrição.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CoolTrainerFReject: Eu pensava que seríamos uma dupla forte…
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacIntro: E aí! Sou {STR_VAR_1}, o POKéMANÍACO!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacMon1: O que um cara como eu tem? Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacMon2Ask: um {STR_VAR_2} com {STR_VAR_1}, é isso! / Vamos lá! Vamos pisotear todo mundo em dupla!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacAccept: Boa! Vou inscrever nós dois!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacReject: Meus POKéMON são brutais! Não é culpa minha se você se arrepender!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerIntro: E aí, você! Sou {STR_VAR_1}, CUSPIDOR DE FOGO!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerMon1: Sabe o que meu treino preparou? Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / E então, o que me diz? Quer formar uma dupla?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerAccept: Isso! Vou cuidar da inscrição.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_KindlerReject: Prometa que fará dupla comigo da próxima vez que a gente se cruzar.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperIntro: Sou {STR_VAR_1}, um CAMPISTA!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperMon1: Estou criando um {STR_VAR_2} que usa {STR_VAR_1} e um
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperMon2Ask: {STR_VAR_2} que usa {STR_VAR_1}. / Acha que seria divertido fazer dupla? Aposto que sim!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperAccept: É! Lá vou eu me inscrever!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_CamperReject: Da próxima vez, tá? Quero estar na sua equipe.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerIntro: Olá! Sou {STR_VAR_1}, uma EXCURSIONISTA!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerMon1: Os POKéMON que levo comigo são um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerMon2Ask: um {STR_VAR_2} com {STR_VAR_1}. / Tem interesse em fazer dupla comigo?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerAccept: Ora, obrigada! Vou fazer a inscrição agora.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PicnickerReject: Seria bom se eu pudesse ir com você em outra ocasião.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMIntro: Sou {STR_VAR_1}, e tenho dons PSÍQUICOS!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMMon1: A dupla que ando criando é um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMMon2Ask: um {STR_VAR_2} com {STR_VAR_1}. / Gostaria de formar dupla comigo?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMAccept: Claro! Eu cuido da inscrição!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicMReject: Se nos encontrarmos de novo, aí sim quero fazer dupla com você.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFIntro: Sou {STR_VAR_1}. Tenho poderes PSÍQUICOS.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFMon1: Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFMon2Ask: um {STR_VAR_2} com {STR_VAR_1} são meus discípulos. / A ideia de formar uma parceria em dupla não lhe intriga?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFAccept: Obrigada. Vou cuidar da inscrição.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PsychicFReject: Espero que haja outra chance de forjar uma aliança.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFIntro: Sou {STR_VAR_1}, ESTUDANTE!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFMon1: Um {STR_VAR_2} que usa {STR_VAR_1}
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFMon2Ask: e um {STR_VAR_2} que usa {STR_VAR_1} são minha dupla de POKéMON. / Posso, por favor, fazer dupla com você?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFAccept: Ooh, obrigada! Vou já me inscrever no balcão!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SchoolKidFReject: Por favor? Posso ir com você da próxima vez?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFIntro: Oi! O nome é {STR_VAR_1}! Sou CRIADOR DE POKéMON!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFMon1: Os POKéMON que criei são um {STR_VAR_2} que usa {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFMon2Ask: um {STR_VAR_2} que usa {STR_VAR_1}. / Parece interessante? Que tal formar uma dupla, então?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFAccept: Tudo certo! Deixe a inscrição comigo!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PkmnBreederFReject: Tem que fazer dupla comigo da próxima vez, tá?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFIntro: Sou {STR_VAR_1} e tenho orgulho de dizer que sou POKéFÃ.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFMon1: Os POKéMON queridinhos que criei são um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFMon2Ask: um {STR_VAR_2} com {STR_VAR_1}. / Não são as coisas mais fofas? A gente devia formar uma equipe!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFAccept: Obrigada, meu bem! Já vou me inscrever!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokefanFReject: Meus queridinhos são os melhores, fique sabendo. Que irritante!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFIntro: Oi, sou {STR_VAR_1} e adoro NADAR.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFMon1: Um {STR_VAR_2} que usa {STR_VAR_1}
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFMon2Ask: e um {STR_VAR_2} que usa {STR_VAR_1} foram os que treinei. / Você e eu, vamos fazer uma dupla.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFAccept: Que legal! Vou inscrever nós dois.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerFReject: Se nos encontrarmos de novo, você me deve uma dupla!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMIntro: Como é que é? Sou {STR_VAR_1}, TRIATLETA.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMMon1: Tenho dois POKéMON decentes. Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Seria legal se a gente fizesse dupla, então, que tal?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMAccept: É isso aí! Espere enquanto me inscrevo, tá?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteMReject: Conto que me deixe ir com você da próxima vez, que tal?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFIntro: Sou TRIATLETA, {STR_VAR_1}!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFMon1: Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFMon2Ask: outro {STR_VAR_2} que sabe usar {STR_VAR_1}. Essa é minha dupla. / O que acha? Faríamos uma boa equipe, eu diria.
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFAccept: Gosto dessa resposta! Termino a inscrição rapidinho!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmingTriathleteFReject: Vai me dar outra chance de formar uma parceria, não vai?
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMIntro: Oi, você aí! Olá! Sou {STR_VAR_1} e adoro NADAR!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMMon1: Olhe só o que andei criando! Um {STR_VAR_2} com {STR_VAR_1} e
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMMon2Ask: um {STR_VAR_2} com {STR_VAR_1}! / Que beleza, hein? Seria uma beleza formar uma equipe, também!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMAccept: Muito agradecida! Vou resolver essa tal inscrição!
+BattleFrontier_BattleTowerMultiPartnerRoom_Text_SwimmerMReject: Se nos encontrarmos de novo, você tem que fazer dupla comigo. Vai fazer, né?
