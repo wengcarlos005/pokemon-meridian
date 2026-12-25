@@ -4,6 +4,8 @@
 // Which cartridge is being built: `make` or `make EPISODE=2`. docs/saga/EPISODIOS.md
 #ifndef SAGA_EPISODE
 #define SAGA_EPISODE                1
+// Shown in the main menu. Raise it with every ROM handed out.
+#define SAGA_VERSION                "v1.5"
 #endif
 #define SAGA_EPISODE_COUNT          4
 

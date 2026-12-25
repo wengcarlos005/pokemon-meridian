@@ -274,6 +274,7 @@ static const u8 gText_BatteryRunDry[] = _("A bateria interna acabou.\nVocê pode
 static const u8 gText_MainMenuNewGame[] = _("NOVO JOGO");
 static const u8 gText_MainMenuContinue[] = _("CONTINUAR");
 static const u8 gText_MainMenuOption[] = _("OPÇÕES");
+static const u8 sText_GameVersion[] = _(SAGA_VERSION);
 static const u8 gText_MainMenuMysteryGift[] = _("PRESENTE MISTERIOSO");
 static const u8 gText_MainMenuMysteryGift2[] = _("PRESENTE MISTERIOSO");
 static const u8 gText_MainMenuMysteryEvents[] = _("EVENTOS MISTERIOSOS");
@@ -807,6 +808,14 @@ static void Task_WaitForBatteryDryErrorWindow(u8 taskId)
     }
 }
 
+// Every build has the same name, so the menu tells them apart.
+static void PrintGameVersion(u32 windowId)
+{
+    s32 x = GetStringRightAlignXOffset(FONT_NORMAL, sText_GameVersion, GetWindowAttribute(windowId, WINDOW_WIDTH) * TILE_WIDTH);
+
+    AddTextPrinterParameterized3(windowId, FONT_NORMAL, x, 1, sTextColor_Headers, TEXT_SKIP_DRAW, sText_GameVersion);
+}
+
 static void Task_DisplayMainMenu(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;
@@ -858,6 +867,7 @@ static void Task_DisplayMainMenu(u8 taskId)
             FillWindowPixelBuffer(1, PIXEL_FILL(0xA));
             AddTextPrinterParameterized3(0, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuNewGame);
             AddTextPrinterParameterized3(1, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuOption);
+            PrintGameVersion(1);
             PutWindowTilemap(0);
             PutWindowTilemap(1);
             SagaMenu_TextureWindow(0, 0xA, 13);
@@ -874,6 +884,7 @@ static void Task_DisplayMainMenu(u8 taskId)
             AddTextPrinterParameterized3(2, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuContinue);
             AddTextPrinterParameterized3(3, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuNewGame);
             AddTextPrinterParameterized3(4, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuOption);
+            PrintGameVersion(4);
             MainMenu_FormatSavegameText();
             PutWindowTilemap(2);
             PutWindowTilemap(3);
@@ -897,6 +908,7 @@ static void Task_DisplayMainMenu(u8 taskId)
             AddTextPrinterParameterized3(3, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuNewGame);
             AddTextPrinterParameterized3(4, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuMysteryGift);
             AddTextPrinterParameterized3(5, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuOption);
+            PrintGameVersion(5);
             MainMenu_FormatSavegameText();
             PutWindowTilemap(2);
             PutWindowTilemap(3);
@@ -926,6 +938,7 @@ static void Task_DisplayMainMenu(u8 taskId)
             AddTextPrinterParameterized3(4, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuMysteryGift2);
             AddTextPrinterParameterized3(5, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuMysteryEvents);
             AddTextPrinterParameterized3(6, FONT_NORMAL, 0, 1, sTextColor_Headers, TEXT_SKIP_DRAW, gText_MainMenuOption);
+            PrintGameVersion(6);
             MainMenu_FormatSavegameText();
             PutWindowTilemap(2);
             PutWindowTilemap(3);
