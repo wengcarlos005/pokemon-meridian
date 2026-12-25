@@ -190,14 +190,15 @@ class Map:
         return seen
 
     def preview(self, path, scale=2):
-        ts = self.ts; prim = np.array(Image.open(os.path.join(ROOT, 'data/tilesets/primary/general_frlg/tiles.png'))).astype(int)
+        ts = self.ts; now = list(struct.iter_unpack('<8H', open(os.path.join(ROOT, 'data/tilesets/primary/general_frlg/metatiles.bin'), 'rb').read())); prim = np.array(Image.open(os.path.join(ROOT, 'data/tilesets/primary/general_frlg/tiles.png'))).astype(int)
         def pal(f): 
             v = open(os.path.join(ROOT, f)).read().split()[3:]; return np.array(list(map(int, v[:48]))).reshape(16, 3)
         P = {i: pal(f'data/tilesets/primary/general_frlg/palettes/{i:02}.pal') for i in range(7)}; P.update({i: np.zeros((16, 3), int) for i in range(7, 13)}); P.update({i: np.array(p) for i, p in ts.pal.items()})
         o = np.zeros((self.h*16, self.w*16, 3), 'uint8')
         for y in range(self.h):
             for x in range(self.w):
-                for k, e in enumerate(ts.entry(int(self.id[y, x]))[0]):
+                q = int(self.id[y, x]); q = ts.entry(q)[0]
+                for k, e in enumerate(q if any(q) or q is ts.meta[0] else now[int(self.id[y, x])]):
                     n = e & 1023; a = prim[n//16*8:n//16*8+8, n % 16*8:n % 16*8+8] if n < NT else ts.tiles[n-NT] if n-NT < len(ts.tiles) else np.zeros((8, 8), int)
                     if e & 1024: a = a[:, ::-1]
                     if e & 2048: a = a[::-1]

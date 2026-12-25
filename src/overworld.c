@@ -1,4 +1,5 @@
 #include "global.h"
+#include "saga_regions.h"
 #include "regions.h"
 #include "overworld.h"
 #include "battle_pyramid.h"
@@ -458,7 +459,6 @@ void Overworld_ResetBattleFlagsAndVars(void)
     FlagClear(WE_SMART_WILD_AI_FLAG);
     FlagClear(WE_FLAG_NO_CATCHING);
     FlagClear(WE_FLAG_NO_RUNNING);
-    FlagClear(B_FLAG_DYNAMAX_BATTLE);
     FlagClear(B_FLAG_SKY_BATTLE);
     FlagClear(B_FLAG_NO_WHITEOUT);
 }
@@ -671,7 +671,7 @@ struct MapHeader const *const GetDestinationWarpMapHeader(void)
 
 static void LoadCurrentMapData(void)
 {
-    sLastMapSectionId = gMapHeader.regionMapSectionId;
+    sLastMapSectionId = Saga_GetPlaceId();
     gMapHeader = *Overworld_GetMapHeaderByGroupAndId(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum);
     gSaveBlock1Ptr->mapLayoutId = gMapHeader.mapLayoutId;
     gMapHeader.mapLayout = GetMapLayout(gMapHeader.mapLayoutId);
@@ -913,6 +913,7 @@ void LoadMapFromCameraTransition(u8 mapGroup, u8 mapNum)
     LoadSecondaryTilesetPalette(gMapHeader.mapLayout, TRUE); // skip copying to Faded, gamma shift will take care of it
 
     ApplyWeatherColorMapToPals(GetNumPalsInPrimary(gMapHeader.mapLayout), NUM_PALS_TOTAL - GetNumPalsInPrimary(gMapHeader.mapLayout)); // palettes [6,12]
+    Saga_BlendPrimaryPalettes();
 
     InitSecondaryTilesetAnimation();
     UpdateLocationHistoryForRoamer();
@@ -923,13 +924,13 @@ void LoadMapFromCameraTransition(u8 mapGroup, u8 mapNum)
 
     if (OW_HIDE_REPEAT_MAP_POPUP)
     {
-        if (gMapHeader.regionMapSectionId != sLastMapSectionId)
+        if (Saga_GetPlaceId() != sLastMapSectionId)
             ShowMapNamePopup();
     }
     else
     {
         if (gMapHeader.regionMapSectionId != MAPSEC_BATTLE_FRONTIER
-         || gMapHeader.regionMapSectionId != sLastMapSectionId)
+         || Saga_GetPlaceId() != sLastMapSectionId)
             ShowMapNamePopup();
     }
     SetMinimumOWESpawnTimer();
@@ -1575,7 +1576,7 @@ bool8 IsMapTypeOutdoors(enum MapType mapType)
 
 bool8 Overworld_MapTypeAllowsTeleportAndFly(enum MapType mapType)
 {
-    if (GetCurrentRegion() == REGION_JOHTO) // has no region map to land from
+    if (!RegionHasTownMap(GetCurrentRegion())) // has no region map to land from
         return FALSE;
     if (mapType == MAP_TYPE_ROUTE
      || mapType == MAP_TYPE_TOWN

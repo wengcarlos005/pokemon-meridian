@@ -1164,3 +1164,9217 @@ Level: 50
 Dragonite @ Dragoninite
 Level: 51
 /* Johto end */
+
+/* Regions begin (tools/saga/art/regions.py) */
+=== TRAINER_ORANGE_CORAL_T1 ===
+Name: RAQUEL
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TOTODILE
+Level: 4
+
+SPECIES_ODDISH
+Level: 5
+
+=== TRAINER_ORANGE_CORAL_T2 ===
+Name: NOEL
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BUTTERFREE
+Level: 4
+
+SPECIES_PIDGEY
+Level: 5
+
+=== TRAINER_ORANGE_CORAL_T3 ===
+Name: SAULO
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PIDGEY
+Level: 4
+
+SPECIES_BUTTERFREE
+Level: 4
+
+SPECIES_PARAS
+Level: 5
+
+=== TRAINER_ORANGE_RIVAL_1 ===
+Name: TRACEY
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_VENONAT
+Level: 16
+
+SPECIES_MARILL
+Level: 16
+
+SPECIES_SCYTHER
+Level: 17
+
+=== TRAINER_ORANGE_TANGELO_T1 ===
+Name: TOMAS
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_VENONAT
+Level: 14
+
+SPECIES_KRABBY
+Level: 15
+
+=== TRAINER_ORANGE_TANGELO_T2 ===
+Name: CIRO
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PSYDUCK
+Level: 14
+
+SPECIES_SCYTHER
+Level: 15
+
+=== TRAINER_ORANGE_TANGELO_T3 ===
+Name: DEBORA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TANGELA
+Level: 14
+
+SPECIES_VENONAT
+Level: 15
+
+=== TRAINER_ORANGE_TANGELO_T4 ===
+Name: EVA
+Class: Crush Girl Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SCYTHER
+Level: 14
+
+SPECIES_KRABBY
+Level: 14
+
+SPECIES_VENONAT
+Level: 15
+
+=== TRAINER_ORANGE_MANDARIN_T1 ===
+Name: DIEGO
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_KINGLER
+Level: 24
+
+SPECIES_ELECTABUZZ
+Level: 24
+
+SPECIES_VILEPLUME
+Level: 25
+
+=== TRAINER_ORANGE_MANDARIN_T2 ===
+Name: CELIA
+Class: Tuber F
+Pic: Tuber F
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ELECTABUZZ
+Level: 24
+
+SPECIES_KINGLER
+Level: 24
+
+SPECIES_MAROWAK
+Level: 25
+
+=== TRAINER_ORANGE_MANDARIN_T3 ===
+Name: LIA
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MAGMORTAR
+Level: 24
+
+SPECIES_KINGLER
+Level: 24
+
+SPECIES_VILEPLUME
+Level: 25
+
+=== TRAINER_ORANGE_MANDARIN_T4 ===
+Name: NANDO
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MAROWAK
+Level: 23
+
+SPECIES_STARYU
+Level: 24
+
+SPECIES_ELECTABUZZ
+Level: 24
+
+SPECIES_KINGLER
+Level: 25
+
+=== TRAINER_ORANGE_SUNBURST_T1 ===
+Name: ELIAS
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ELECTIVIRE
+Level: 34
+
+SPECIES_GOLDUCK
+Level: 34
+
+SPECIES_CLOYSTER
+Level: 35
+
+=== TRAINER_ORANGE_SUNBURST_T2 ===
+Name: FLORA
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SEADRA
+Level: 34
+
+SPECIES_CLOYSTER
+Level: 34
+
+SPECIES_TAUROS
+Level: 35
+
+=== TRAINER_ORANGE_SUNBURST_T3 ===
+Name: DAVI
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CLOYSTER
+Level: 33
+
+SPECIES_LAPRAS
+Level: 34
+
+SPECIES_SEADRA
+Level: 34
+
+SPECIES_PINSIR
+Level: 35
+
+=== TRAINER_ORANGE_RIVAL_2 ===
+Name: TRACEY
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_AZUMARILL
+Level: 48
+
+SPECIES_VENOMOTH
+Level: 49
+
+SPECIES_ELECTABUZZ
+Level: 49
+
+SPECIES_SCIZOR @ ITEM_SCIZORITE
+Level: 50
+
+=== TRAINER_ORANGE_PINKAN_T1 ===
+Name: FATIMA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TAUROS
+Level: 44
+
+SPECIES_MAGMORTAR
+Level: 44
+
+SPECIES_SEADRA
+Level: 45
+
+=== TRAINER_ORANGE_PINKAN_T2 ===
+Name: ARTUR
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MAGMORTAR
+Level: 44
+
+SPECIES_TAUROS
+Level: 44
+
+SPECIES_PINSIR
+Level: 45
+
+=== TRAINER_ORANGE_PINKAN_T3 ===
+Name: KAUA
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GOLDUCK
+Level: 43
+
+SPECIES_SEADRA
+Level: 44
+
+SPECIES_LAPRAS
+Level: 44
+
+SPECIES_ELECTIVIRE
+Level: 45
+
+=== TRAINER_ORANGE_LEADER_CISSY ===
+Name: CISSY
+Class: Leader Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SEADRA
+Level: 9
+
+SPECIES_GYARADOS
+Level: 9
+
+SPECIES_BLASTOISE @ ITEM_BLASTOISINITE
+Level: 10
+
+=== TRAINER_ORANGE_MIKAN_GYM_T1 ===
+Name: RUI
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_POLIWHIRL
+Level: 6
+
+SPECIES_PSYDUCK
+Level: 7
+
+=== TRAINER_ORANGE_MIKAN_GYM_T2 ===
+Name: MAURO
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_POLIWHIRL
+Level: 6
+
+SPECIES_SEAKING
+Level: 7
+
+=== TRAINER_ORANGE_LEADER_DANNY ===
+Name: DANNY
+Class: Leader Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_GEODUDE_ALOLA
+Level: 19
+
+SPECIES_ELECTRODE
+Level: 20
+
+SPECIES_MACHAMP
+Level: 20
+
+SPECIES_NIDOQUEEN
+Level: 21
+
+=== TRAINER_ORANGE_NAVEL_GYM_T1 ===
+Name: ISIS
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ONIX
+Level: 17
+
+SPECIES_MACHOKE
+Level: 18
+
+=== TRAINER_ORANGE_NAVEL_GYM_T2 ===
+Name: RAUL
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GEODUDE
+Level: 17
+
+SPECIES_MACHOKE
+Level: 18
+
+=== TRAINER_ORANGE_LEADER_RUDY ===
+Name: RUDY
+Class: Leader Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_EXEGGUTOR_ALOLA
+Level: 29
+
+SPECIES_ELECTABUZZ
+Level: 30
+
+SPECIES_HITMONLEE
+Level: 30
+
+SPECIES_STARMIE @ ITEM_STARMINITE
+Level: 31
+
+=== TRAINER_ORANGE_TROVITA_GYM_T1 ===
+Name: GABI
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ELECTABUZZ
+Level: 27
+
+SPECIES_EXEGGUTOR
+Level: 28
+
+=== TRAINER_ORANGE_TROVITA_GYM_T2 ===
+Name: UGO
+Class: Rich Boy
+Pic: Rich Boy
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_STARMIE
+Level: 27
+
+SPECIES_JIGGLYPUFF
+Level: 28
+
+=== TRAINER_ORANGE_LEADER_LUANA ===
+Name: LUANA
+Class: Leader Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: Yes
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MAROWAK_ALOLA
+Level: 40
+
+SPECIES_HYPNO
+Level: 41
+
+SPECIES_ELECTABUZZ
+Level: 41
+
+SPECIES_ALAKAZAM @ ITEM_ALAKAZITE
+Level: 42
+
+=== TRAINER_ORANGE_KUMQUAT_GYM_T1 ===
+Name: ESTER
+Class: Hex Maniac
+Pic: Hex Maniac
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_HYPNO
+Level: 38
+
+SPECIES_MAROWAK
+Level: 39
+
+=== TRAINER_ORANGE_KUMQUAT_GYM_T2 ===
+Name: HUGO
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MAROWAK
+Level: 38
+
+SPECIES_MR_MIME
+Level: 39
+
+=== TRAINER_ORANGE_LEAGUE_DRAKE ===
+Name: DRAKE
+Class: Champion Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_DITTO
+Level: 55
+
+SPECIES_ONIX
+Level: 56
+
+SPECIES_GENGAR @ ITEM_GENGARITE
+Level: 56
+
+SPECIES_VENUSAUR
+Level: 57
+
+SPECIES_ELECTABUZZ
+Level: 57
+
+SPECIES_DRAGONITE @ ITEM_DRAGONINITE
+Level: 58
+
+=== TRAINER_SINNOH_ROTA202_T1 ===
+Name: LIA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_YAMPER
+Level: 5
+
+SPECIES_BIDOOF
+Level: 6
+
+=== TRAINER_SINNOH_ROTA202_T2 ===
+Name: KAUA
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BIDOOF
+Level: 5
+
+SPECIES_STARLY
+Level: 6
+
+=== TRAINER_SINNOH_ROTA202_T3 ===
+Name: GISELE
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BIDOOF
+Level: 5
+
+SPECIES_BUDEW
+Level: 5
+
+SPECIES_KRICKETOT
+Level: 6
+
+=== TRAINER_SINNOH_RIVAL_1 ===
+Name: BARRY
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_STARLY
+Level: 6
+
+SPECIES_BUIZEL
+Level: 6
+
+SPECIES_MONFERNO
+Level: 7
+
+=== TRAINER_SINNOH_ROTA203_T1 ===
+Name: ELIAS
+Class: Rich Boy
+Pic: Rich Boy
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BUDEW
+Level: 5
+
+SPECIES_KRICKETOT
+Level: 6
+
+=== TRAINER_SINNOH_ROTA203_T2 ===
+Name: NINA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_STARLY
+Level: 5
+
+SPECIES_BUDEW
+Level: 6
+
+=== TRAINER_SINNOH_ROTA203_T3 ===
+Name: PEDRO
+Class: Triathlete
+Pic: Running Triathlete M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BUDEW
+Level: 5
+
+SPECIES_KRICKETOT
+Level: 5
+
+SPECIES_LILLIPUP
+Level: 6
+
+=== TRAINER_SINNOH_ROTA204_T1 ===
+Name: HEITOR
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BUNNELBY
+Level: 11
+
+SPECIES_BUDEW
+Level: 12
+
+=== TRAINER_SINNOH_ROTA204_T2 ===
+Name: DANILO
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_YAMPER
+Level: 11
+
+SPECIES_SHINX
+Level: 12
+
+=== TRAINER_SINNOH_ROTA204_T3 ===
+Name: FATIMA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SHINX
+Level: 11
+
+SPECIES_LILLIPUP
+Level: 12
+
+=== TRAINER_SINNOH_ROTA204_T4 ===
+Name: MARINA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BUDEW
+Level: 11
+
+SPECIES_STARLY
+Level: 11
+
+SPECIES_KRICKETOT
+Level: 12
+
+=== TRAINER_SINNOH_ROTA208_T1 ===
+Name: IVAN
+Class: Black Belt Frlg
+Pic: Black Belt Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_STARAVIA
+Level: 16
+
+SPECIES_DOUBLADE
+Level: 17
+
+=== TRAINER_SINNOH_ROTA208_T2 ===
+Name: NILO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PACHIRISU
+Level: 16
+
+SPECIES_SHIELDON
+Level: 17
+
+=== TRAINER_SINNOH_ROTA208_T3 ===
+Name: DEBORA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BUIZEL
+Level: 16
+
+SPECIES_STARAVIA
+Level: 16
+
+SPECIES_PACHIRISU
+Level: 17
+
+=== TRAINER_SINNOH_ROTA209_T1 ===
+Name: DAVI
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SHIELDON
+Level: 22
+
+SPECIES_CRANIDOS
+Level: 22
+
+SPECIES_LYCANROC
+Level: 23
+
+=== TRAINER_SINNOH_ROTA209_T2 ===
+Name: OSCAR
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_KROKOROK
+Level: 22
+
+SPECIES_CRANIDOS
+Level: 22
+
+SPECIES_SHIELDON
+Level: 23
+
+=== TRAINER_SINNOH_ROTA209_T3 ===
+Name: ZOE
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SHIELDON
+Level: 21
+
+SPECIES_STARAVIA
+Level: 22
+
+SPECIES_CRANIDOS
+Level: 22
+
+SPECIES_PACHIRISU
+Level: 23
+
+=== TRAINER_SINNOH_ROTA214_T1 ===
+Name: SAULO
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GOODRA
+Level: 28
+
+SPECIES_STUNKY
+Level: 28
+
+SPECIES_DRIFLOON
+Level: 29
+
+=== TRAINER_SINNOH_ROTA214_T2 ===
+Name: CIRO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GOODRA
+Level: 28
+
+SPECIES_CROAGUNK
+Level: 28
+
+SPECIES_HIPPOPOTAS
+Level: 29
+
+=== TRAINER_SINNOH_ROTA214_T3 ===
+Name: LEANDRO
+Class: Expert
+Pic: Expert M
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_HIPPOPOTAS
+Level: 27
+
+SPECIES_GIBLE
+Level: 28
+
+SPECIES_DRIFLOON
+Level: 28
+
+SPECIES_TINKATON
+Level: 29
+
+=== TRAINER_SINNOH_RIVAL_2 ===
+Name: BARRY
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_STARAVIA
+Level: 30
+
+SPECIES_FLOATZEL
+Level: 31
+
+SPECIES_ROSELIA
+Level: 31
+
+SPECIES_INFERNAPE
+Level: 32
+
+=== TRAINER_SINNOH_ROTA212_T1 ===
+Name: TIAGO
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_HIPPOPOTAS
+Level: 28
+
+SPECIES_BRONZOR
+Level: 28
+
+SPECIES_DRIFLOON
+Level: 29
+
+=== TRAINER_SINNOH_ROTA212_T2 ===
+Name: CAIO
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GIBLE
+Level: 28
+
+SPECIES_BRONZOR
+Level: 28
+
+SPECIES_TINKATON
+Level: 29
+
+=== TRAINER_SINNOH_ROTA212_T3 ===
+Name: EVA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CROAGUNK
+Level: 27
+
+SPECIES_STUNKY
+Level: 28
+
+SPECIES_HIPPOPOTAS
+Level: 28
+
+SPECIES_GIBLE
+Level: 29
+
+=== TRAINER_SINNOH_ROTA218_T1 ===
+Name: ENZO
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_LUXRAY
+Level: 34
+
+SPECIES_LUCARIO
+Level: 34
+
+SPECIES_SNOVER
+Level: 35
+
+=== TRAINER_SINNOH_ROTA218_T2 ===
+Name: LARA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SKORUPI
+Level: 34
+
+SPECIES_STARAPTOR
+Level: 34
+
+SPECIES_SNOVER
+Level: 35
+
+=== TRAINER_SINNOH_ROTA218_T3 ===
+Name: LAURO
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_LUCARIO
+Level: 33
+
+SPECIES_GABITE
+Level: 34
+
+SPECIES_SKORUPI
+Level: 34
+
+SPECIES_LUXRAY
+Level: 35
+
+=== TRAINER_SINNOH_ROTA216_T1 ===
+Name: MALU
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_LUCARIO
+Level: 39
+
+SPECIES_LUXRAY
+Level: 39
+
+SPECIES_GABITE
+Level: 40
+
+=== TRAINER_SINNOH_ROTA216_T2 ===
+Name: CELIA
+Class: Triathlete
+Pic: Running Triathlete F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SKORUPI
+Level: 39
+
+SPECIES_GABITE
+Level: 39
+
+SPECIES_GOODRA
+Level: 40
+
+=== TRAINER_SINNOH_ROTA216_T3 ===
+Name: GUSTAVO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_STARAPTOR
+Level: 38
+
+SPECIES_LUXRAY
+Level: 39
+
+SPECIES_SNOVER
+Level: 39
+
+SPECIES_LUCARIO
+Level: 40
+
+=== TRAINER_SINNOH_ROTA222_T1 ===
+Name: LUCIO
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DRAPION
+Level: 45
+
+SPECIES_MAGMORTAR
+Level: 45
+
+SPECIES_WEAVILE
+Level: 46
+
+=== TRAINER_SINNOH_ROTA222_T2 ===
+Name: JULIA
+Class: Tuber F
+Pic: Tuber F
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WEAVILE
+Level: 45
+
+SPECIES_ABOMASNOW
+Level: 45
+
+SPECIES_ELECTIVIRE
+Level: 46
+
+=== TRAINER_SINNOH_ROTA222_T3 ===
+Name: ELISA
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WEAVILE
+Level: 44
+
+SPECIES_ELECTIVIRE
+Level: 45
+
+SPECIES_HIPPOWDON
+Level: 45
+
+SPECIES_DRAGAPULT
+Level: 46
+
+=== TRAINER_SINNOH_RIVAL_3 ===
+Name: BARRY
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_STARAPTOR
+Level: 55
+
+SPECIES_FLOATZEL
+Level: 55
+
+SPECIES_HERACROSS
+Level: 56
+
+SPECIES_SNORLAX
+Level: 56
+
+SPECIES_INFERNAPE
+Level: 57
+
+=== TRAINER_SINNOH_ROTA223_T1 ===
+Name: IURI
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ELECTIVIRE
+Level: 51
+
+SPECIES_DRAPION
+Level: 51
+
+SPECIES_HYDREIGON
+Level: 52
+
+=== TRAINER_SINNOH_ROTA223_T2 ===
+Name: YURI
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WEAVILE
+Level: 51
+
+SPECIES_TINKATON
+Level: 51
+
+SPECIES_ELECTIVIRE
+Level: 52
+
+=== TRAINER_SINNOH_ROTA223_T3 ===
+Name: PAULO
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WEAVILE
+Level: 50
+
+SPECIES_ELECTIVIRE
+Level: 51
+
+SPECIES_HIPPOWDON
+Level: 51
+
+SPECIES_ABOMASNOW
+Level: 52
+
+=== TRAINER_SINNOH_LEADER_ROARK ===
+Name: ROARK
+Class: Leader Frlg
+Pic: Engineer Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_GEODUDE
+Level: 9
+
+SPECIES_ONIX
+Level: 10
+
+SPECIES_SHIELDON
+Level: 10
+
+SPECIES_CRANIDOS @ ITEM_SITRUS_BERRY
+Level: 11
+
+=== TRAINER_SINNOH_OREBURGH_GYM_T1 ===
+Name: ARTUR
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ONIX
+Level: 7
+
+SPECIES_GEODUDE
+Level: 8
+
+=== TRAINER_SINNOH_OREBURGH_GYM_T2 ===
+Name: OTTO
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GEODUDE
+Level: 7
+
+SPECIES_SHIELDON
+Level: 8
+
+=== TRAINER_SINNOH_LEADER_GARDENIA ===
+Name: GARDENIA
+Class: Leader Frlg
+Pic: Aroma Lady
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_CHERRIM
+Level: 15
+
+SPECIES_TURTWIG
+Level: 16
+
+SPECIES_BRELOOM
+Level: 16
+
+SPECIES_ROSERADE @ ITEM_GRASSIUM_Z
+Level: 17
+
+=== TRAINER_SINNOH_ETERNA_GYM_T1 ===
+Name: IRIS
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TANGROWTH
+Level: 13
+
+SPECIES_CHERUBI
+Level: 14
+
+=== TRAINER_SINNOH_ETERNA_GYM_T2 ===
+Name: FERNANDA
+Class: Parasol Lady
+Pic: Parasol Lady
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CARNIVINE
+Level: 13
+
+SPECIES_CHERUBI
+Level: 14
+
+=== TRAINER_SINNOH_LEADER_FANTINA ===
+Name: FANTINA
+Class: Leader Frlg
+Pic: Channeler Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_DUSCLOPS
+Level: 21
+
+SPECIES_DRIFBLIM
+Level: 22
+
+SPECIES_FROSLASS
+Level: 22
+
+SPECIES_MISMAGIUS @ ITEM_SPELL_TAG
+Level: 23
+
+=== TRAINER_SINNOH_HEARTHOME_GYM_T1 ===
+Name: YASMIN
+Class: Parasol Lady
+Pic: Parasol Lady
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DRIFLOON
+Level: 19
+
+SPECIES_MISDREAVUS
+Level: 20
+
+=== TRAINER_SINNOH_HEARTHOME_GYM_T2 ===
+Name: VERA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DRIFLOON
+Level: 19
+
+SPECIES_DUSKULL
+Level: 20
+
+=== TRAINER_SINNOH_GRUNT_1 ===
+Name: GALÁCTICO
+Class: Team Aqua
+Pic: Scientist Frlg
+Gender: Male
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_STUNKY
+Level: 25
+
+SPECIES_GLAMEOW
+Level: 25
+
+SPECIES_BRONZOR
+Level: 26
+
+=== TRAINER_SINNOH_GRUNT_2 ===
+Name: MARS
+Class: Team Aqua
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Aqua
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GOLBAT
+Level: 25
+
+SPECIES_BRONZOR
+Level: 25
+
+SPECIES_PURUGLY
+Level: 26
+
+=== TRAINER_SINNOH_BOSS ===
+Name: CYRUS
+Class: Boss Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Aqua
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_HOUNDOOM
+Level: 27
+
+SPECIES_HONCHKROW
+Level: 27
+
+SPECIES_CROBAT
+Level: 28
+
+SPECIES_GYARADOS
+Level: 28
+
+SPECIES_WEAVILE
+Level: 29
+
+=== TRAINER_SINNOH_LEADER_MAYLENE ===
+Name: MAYLENE
+Class: Leader Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MEDICHAM
+Level: 28
+
+SPECIES_MACHOKE
+Level: 29
+
+SPECIES_INFERNAPE
+Level: 29
+
+SPECIES_LUCARIO @ ITEM_LUCARIONITE
+Level: 30
+
+=== TRAINER_SINNOH_VEILSTONE_GYM_T1 ===
+Name: JUCA
+Class: Black Belt Frlg
+Pic: Black Belt Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MEDITITE
+Level: 26
+
+SPECIES_CROAGUNK
+Level: 27
+
+=== TRAINER_SINNOH_VEILSTONE_GYM_T2 ===
+Name: SELMA
+Class: Crush Girl Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CROAGUNK
+Level: 26
+
+SPECIES_RIOLU
+Level: 27
+
+=== TRAINER_SINNOH_LEADER_CWAKE ===
+Name: C. WAKE
+Class: Leader Frlg
+Pic: Cue Ball Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_GYARADOS
+Level: 34
+
+SPECIES_QUAGSIRE
+Level: 35
+
+SPECIES_LUDICOLO
+Level: 35
+
+SPECIES_FLOATZEL @ ITEM_WATERIUM_Z
+Level: 36
+
+=== TRAINER_SINNOH_PASTORIA_GYM_T1 ===
+Name: OLGA
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FLOATZEL
+Level: 32
+
+SPECIES_WOOPER
+Level: 33
+
+=== TRAINER_SINNOH_PASTORIA_GYM_T2 ===
+Name: FABIO
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WOOPER
+Level: 32
+
+SPECIES_QUAGSIRE
+Level: 33
+
+=== TRAINER_SINNOH_LEADER_BYRON ===
+Name: BYRON
+Class: Leader Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_BRONZONG
+Level: 40
+
+SPECIES_MAGNEZONE
+Level: 41
+
+SPECIES_STEELIX @ ITEM_STEELIXITE
+Level: 41
+
+SPECIES_BASTIODON
+Level: 42
+
+=== TRAINER_SINNOH_CANALAVE_GYM_T1 ===
+Name: BRUNA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MAGNETON
+Level: 38
+
+SPECIES_BRONZOR
+Level: 39
+
+=== TRAINER_SINNOH_CANALAVE_GYM_T2 ===
+Name: EDU
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MAGNETON
+Level: 38
+
+SPECIES_SHIELDON
+Level: 39
+
+=== TRAINER_SINNOH_LEADER_CANDICE ===
+Name: CANDICE
+Class: Leader Frlg
+Pic: School Kid F
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: Yes
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SNEASEL
+Level: 46
+
+SPECIES_PILOSWINE
+Level: 47
+
+SPECIES_FROSLASS
+Level: 47
+
+SPECIES_ABOMASNOW @ ITEM_ABOMASITE
+Level: 48
+
+=== TRAINER_SINNOH_SNOWPOINT_GYM_T1 ===
+Name: MAURO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SNOVER
+Level: 44
+
+SPECIES_SNEASEL
+Level: 45
+
+=== TRAINER_SINNOH_SNOWPOINT_GYM_T2 ===
+Name: GABI
+Class: Triathlete
+Pic: Running Triathlete F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PILOSWINE
+Level: 44
+
+SPECIES_GLALIE
+Level: 45
+
+=== TRAINER_SINNOH_LEADER_VOLKNER ===
+Name: VOLKNER
+Class: Leader Frlg
+Pic: Guitarist
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_JOLTEON
+Level: 52
+
+SPECIES_RAICHU
+Level: 53
+
+SPECIES_LUXRAY
+Level: 53
+
+SPECIES_ELECTIVIRE @ ITEM_ELECTRIUM_Z
+Level: 54
+
+=== TRAINER_SINNOH_SUNYSHORE_GYM_T1 ===
+Name: JONAS
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_LUXIO
+Level: 50
+
+SPECIES_PACHIRISU
+Level: 51
+
+=== TRAINER_SINNOH_SUNYSHORE_GYM_T2 ===
+Name: BELA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PACHIRISU
+Level: 50
+
+SPECIES_ELECTABUZZ
+Level: 51
+
+=== TRAINER_SINNOH_LEAGUE_AARON ===
+Name: AARON
+Class: Elite Four Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_YANMEGA
+Level: 56
+
+SPECIES_VESPIQUEN
+Level: 56
+
+SPECIES_HERACROSS @ ITEM_HERACRONITE
+Level: 57
+
+SPECIES_SCIZOR
+Level: 57
+
+SPECIES_DRAPION @ ITEM_BLACK_SLUDGE
+Level: 58
+
+=== TRAINER_SINNOH_LEAGUE_BERTHA ===
+Name: BERTHA
+Class: Elite Four Frlg
+Pic: Expert F
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_WHISCASH
+Level: 57
+
+SPECIES_GLISCOR
+Level: 57
+
+SPECIES_GOLEM
+Level: 58
+
+SPECIES_RHYPERIOR
+Level: 58
+
+SPECIES_HIPPOWDON @ ITEM_GROUNDIUM_Z
+Level: 59
+
+=== TRAINER_SINNOH_LEAGUE_FLINT ===
+Name: FLINT
+Class: Elite Four Frlg
+Pic: Kindler
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_HOUNDOOM @ ITEM_HOUNDOOMINITE
+Level: 59
+
+SPECIES_FLAREON
+Level: 59
+
+SPECIES_RAPIDASH
+Level: 60
+
+SPECIES_INFERNAPE
+Level: 60
+
+SPECIES_MAGMORTAR @ ITEM_FIRIUM_Z
+Level: 61
+
+=== TRAINER_SINNOH_LEAGUE_LUCIAN ===
+Name: LUCIAN
+Class: Elite Four Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MR_MIME
+Level: 60
+
+SPECIES_BRONZONG
+Level: 60
+
+SPECIES_ALAKAZAM
+Level: 61
+
+SPECIES_ESPEON
+Level: 61
+
+SPECIES_GALLADE @ ITEM_GALLADITE
+Level: 62
+
+=== TRAINER_SINNOH_LEAGUE_CYNTHIA ===
+Name: CYNTHIA
+Class: Champion Frlg
+Pic: Pike Queen Lucy
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SPIRITOMB
+Level: 63
+
+SPECIES_ROSERADE
+Level: 64
+
+SPECIES_TOGEKISS
+Level: 64
+
+SPECIES_LUCARIO @ ITEM_LUCARIONITE
+Level: 65
+
+SPECIES_MILOTIC
+Level: 65
+
+SPECIES_GARCHOMP @ ITEM_GARCHOMPITE
+Level: 66
+
+=== TRAINER_UNOVA_ROTA1_T1 ===
+Name: SAULO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SHINX
+Level: 4
+
+SPECIES_ROGGENROLA
+Level: 5
+
+=== TRAINER_UNOVA_ROTA1_T2 ===
+Name: VIVI
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PURRLOIN
+Level: 4
+
+SPECIES_ROGGENROLA
+Level: 5
+
+=== TRAINER_UNOVA_ROTA1_T3 ===
+Name: IGOR
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WOOLOO
+Level: 4
+
+SPECIES_LILLIPUP
+Level: 4
+
+SPECIES_PURRLOIN
+Level: 5
+
+=== TRAINER_UNOVA_RIVAL_1 ===
+Name: N
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PURRLOIN
+Level: 11
+
+SPECIES_PIDOVE
+Level: 11
+
+SPECIES_SANDILE
+Level: 12
+
+=== TRAINER_UNOVA_ROTA3_T1 ===
+Name: OTTO
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PATRAT
+Level: 10
+
+SPECIES_LILLIPUP
+Level: 11
+
+=== TRAINER_UNOVA_ROTA3_T2 ===
+Name: ELIAS
+Class: Guitarist
+Pic: Guitarist
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SHINX
+Level: 10
+
+SPECIES_ROGGENROLA
+Level: 11
+
+=== TRAINER_UNOVA_ROTA3_T3 ===
+Name: RAUL
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PURRLOIN
+Level: 10
+
+SPECIES_PATRAT
+Level: 10
+
+SPECIES_LILLIPUP
+Level: 11
+
+=== TRAINER_UNOVA_PONTE_FLECHA_T1 ===
+Name: YURI
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TRANQUILL
+Level: 15
+
+SPECIES_WOOBAT
+Level: 16
+
+=== TRAINER_UNOVA_PONTE_FLECHA_T2 ===
+Name: DAVI
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CROBAT
+Level: 15
+
+SPECIES_BLITZLE
+Level: 16
+
+=== TRAINER_UNOVA_PONTE_FLECHA_T3 ===
+Name: GIL
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WOOBAT
+Level: 15
+
+SPECIES_TRANQUILL
+Level: 15
+
+SPECIES_BLITZLE
+Level: 16
+
+=== TRAINER_UNOVA_ROTA4_T1 ===
+Name: NILO
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SCRAGGY
+Level: 20
+
+SPECIES_TRUBBISH
+Level: 20
+
+SPECIES_YAMASK
+Level: 21
+
+=== TRAINER_UNOVA_ROTA4_T2 ===
+Name: UGO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_YAMASK
+Level: 20
+
+SPECIES_SCRAGGY
+Level: 20
+
+SPECIES_TRUBBISH
+Level: 21
+
+=== TRAINER_UNOVA_ROTA4_T3 ===
+Name: ARTUR
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SANDILE
+Level: 19
+
+SPECIES_DARUMAKA
+Level: 20
+
+SPECIES_SCRAGGY
+Level: 20
+
+SPECIES_TRUBBISH
+Level: 21
+
+=== TRAINER_UNOVA_ROTA5_T1 ===
+Name: WANDA
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DRILBUR
+Level: 25
+
+SPECIES_KLINK
+Level: 25
+
+SPECIES_ELGYEM
+Level: 26
+
+=== TRAINER_UNOVA_ROTA5_T2 ===
+Name: IVAN
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DRILBUR
+Level: 25
+
+SPECIES_ELGYEM
+Level: 25
+
+SPECIES_FERROSEED
+Level: 26
+
+=== TRAINER_UNOVA_ROTA5_T3 ===
+Name: BENTO
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DRILBUR
+Level: 24
+
+SPECIES_FOONGUS
+Level: 25
+
+SPECIES_ELGYEM
+Level: 25
+
+SPECIES_JOLTIK
+Level: 26
+
+=== TRAINER_UNOVA_RIVAL_2 ===
+Name: N
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_BOLDORE
+Level: 32
+
+SPECIES_JOLTIK
+Level: 33
+
+SPECIES_FERROSEED
+Level: 33
+
+SPECIES_KLINK
+Level: 34
+
+=== TRAINER_UNOVA_ROTA6_T1 ===
+Name: JOEL
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ELGYEM
+Level: 30
+
+SPECIES_TOGEKISS
+Level: 30
+
+SPECIES_FERROSEED
+Level: 31
+
+=== TRAINER_UNOVA_ROTA6_T2 ===
+Name: MARINA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_KLINK
+Level: 30
+
+SPECIES_ELGYEM
+Level: 30
+
+SPECIES_CORVIKNIGHT
+Level: 31
+
+=== TRAINER_UNOVA_ROTA6_T3 ===
+Name: HELENA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_KLINK
+Level: 29
+
+SPECIES_FOONGUS
+Level: 30
+
+SPECIES_DRILBUR
+Level: 30
+
+SPECIES_FERROSEED
+Level: 31
+
+=== TRAINER_UNOVA_ROTA7_T1 ===
+Name: PAULO
+Class: Black Belt Frlg
+Pic: Black Belt Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TOGEKISS
+Level: 35
+
+SPECIES_CRYOGONAL
+Level: 35
+
+SPECIES_BOUFFALANT
+Level: 36
+
+=== TRAINER_UNOVA_ROTA7_T2 ===
+Name: ENZO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CUBCHOO
+Level: 35
+
+SPECIES_MIENFOO
+Level: 35
+
+SPECIES_DEINO
+Level: 36
+
+=== TRAINER_UNOVA_ROTA7_T3 ===
+Name: BELA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CRYOGONAL
+Level: 34
+
+SPECIES_CUBCHOO
+Level: 35
+
+SPECIES_DEINO
+Level: 35
+
+SPECIES_BOUFFALANT
+Level: 36
+
+=== TRAINER_UNOVA_ROTA8_T1 ===
+Name: MURILO
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_HAXORUS
+Level: 40
+
+SPECIES_BRAVIARY
+Level: 40
+
+SPECIES_CHANDELURE
+Level: 41
+
+=== TRAINER_UNOVA_ROTA8_T2 ===
+Name: ELISA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BRAVIARY
+Level: 40
+
+SPECIES_AEGISLASH
+Level: 40
+
+SPECIES_HAXORUS
+Level: 41
+
+=== TRAINER_UNOVA_ROTA8_T3 ===
+Name: BIA
+Class: Crush Girl Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ZOROARK
+Level: 39
+
+SPECIES_TOGEKISS
+Level: 40
+
+SPECIES_CHANDELURE
+Level: 40
+
+SPECIES_HAXORUS
+Level: 41
+
+=== TRAINER_UNOVA_ROTA9_T1 ===
+Name: HUGO
+Class: School Kid
+Pic: School Kid M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BRAVIARY
+Level: 40
+
+SPECIES_ZOROARK
+Level: 40
+
+SPECIES_HAXORUS
+Level: 41
+
+=== TRAINER_UNOVA_ROTA9_T2 ===
+Name: PEDRO
+Class: Rich Boy
+Pic: Rich Boy
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BRAVIARY
+Level: 40
+
+SPECIES_TOGEKISS
+Level: 40
+
+SPECIES_ZOROARK
+Level: 41
+
+=== TRAINER_UNOVA_ROTA9_T3 ===
+Name: PAULA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CHANDELURE
+Level: 39
+
+SPECIES_BRAVIARY
+Level: 40
+
+SPECIES_EXCADRILL
+Level: 40
+
+SPECIES_HAXORUS
+Level: 41
+
+=== TRAINER_UNOVA_ROTA11_T1 ===
+Name: MARCOS
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_AEGISLASH
+Level: 40
+
+SPECIES_CHANDELURE
+Level: 40
+
+SPECIES_ZOROARK
+Level: 41
+
+=== TRAINER_UNOVA_ROTA11_T2 ===
+Name: IRIS
+Class: Tuber F
+Pic: Tuber F
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_EXCADRILL
+Level: 40
+
+SPECIES_AEGISLASH
+Level: 40
+
+SPECIES_BRAVIARY
+Level: 41
+
+=== TRAINER_UNOVA_ROTA11_T3 ===
+Name: ESTER
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CHANDELURE
+Level: 39
+
+SPECIES_CORVIKNIGHT
+Level: 40
+
+SPECIES_ZOROARK
+Level: 40
+
+SPECIES_EXCADRILL
+Level: 41
+
+=== TRAINER_UNOVA_RIVAL_3 ===
+Name: N
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_CARRACOSTA
+Level: 49
+
+SPECIES_ARCHEOPS
+Level: 49
+
+SPECIES_VANILLUXE
+Level: 50
+
+SPECIES_KLINKLANG
+Level: 50
+
+SPECIES_ZOROARK
+Level: 51
+
+=== TRAINER_UNOVA_ROTA10_T1 ===
+Name: DANILO
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_EXCADRILL
+Level: 45
+
+SPECIES_HAXORUS
+Level: 45
+
+SPECIES_GARCHOMP
+Level: 46
+
+=== TRAINER_UNOVA_ROTA10_T2 ===
+Name: ZECA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_EXCADRILL
+Level: 45
+
+SPECIES_CHANDELURE
+Level: 45
+
+SPECIES_CORVIKNIGHT
+Level: 46
+
+=== TRAINER_UNOVA_ROTA10_T3 ===
+Name: TOMAS
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_EXCADRILL
+Level: 44
+
+SPECIES_CORVIKNIGHT
+Level: 45
+
+SPECIES_CHANDELURE
+Level: 45
+
+SPECIES_HAXORUS
+Level: 46
+
+=== TRAINER_UNOVA_LEADER_CILAN ===
+Name: CILAN
+Class: Leader Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_LILLIPUP
+Level: 8
+
+SPECIES_PANPOUR
+Level: 9
+
+SPECIES_PANSEAR
+Level: 9
+
+SPECIES_PANSAGE @ ITEM_SITRUS_BERRY
+Level: 10
+
+=== TRAINER_UNOVA_STRIATON_GYM_T1 ===
+Name: FELIPE
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PANPOUR
+Level: 6
+
+SPECIES_PANSEAR
+Level: 7
+
+=== TRAINER_UNOVA_STRIATON_GYM_T2 ===
+Name: DEBORA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_LILLIPUP
+Level: 6
+
+SPECIES_PANSEAR
+Level: 7
+
+=== TRAINER_UNOVA_LEADER_LENORA ===
+Name: LENORA
+Class: Leader Frlg
+Pic: Pokefan F
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_HERDIER
+Level: 13
+
+SPECIES_AUDINO
+Level: 14
+
+SPECIES_STOUTLAND
+Level: 14
+
+SPECIES_WATCHOG @ ITEM_NORMALIUM_Z
+Level: 15
+
+=== TRAINER_UNOVA_NACRENE_GYM_T1 ===
+Name: EDU
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PATRAT
+Level: 11
+
+SPECIES_MINCCINO
+Level: 12
+
+=== TRAINER_UNOVA_NACRENE_GYM_T2 ===
+Name: BRUNA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_HERDIER
+Level: 11
+
+SPECIES_MINCCINO
+Level: 12
+
+=== TRAINER_UNOVA_GRUNT_1 ===
+Name: PLASMA
+Class: Team Magma
+Pic: Pokemon Ranger M
+Gender: Male
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PATRAT
+Level: 17
+
+SPECIES_SCRAGGY
+Level: 17
+
+SPECIES_TRUBBISH
+Level: 18
+
+=== TRAINER_UNOVA_GRUNT_2 ===
+Name: ZINZOLIN
+Class: Team Magma
+Pic: Expert M
+Gender: Male
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GOLBAT
+Level: 17
+
+SPECIES_CRYOGONAL
+Level: 17
+
+SPECIES_SCRAFTY
+Level: 18
+
+=== TRAINER_UNOVA_BOSS ===
+Name: GHETSIS
+Class: Boss Frlg
+Pic: Cue Ball Frlg
+Gender: Male
+Music: Magma
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_COFAGRIGUS
+Level: 18
+
+SPECIES_SEISMITOAD
+Level: 18
+
+SPECIES_BOUFFALANT
+Level: 19
+
+SPECIES_EELEKTROSS
+Level: 19
+
+SPECIES_HYDREIGON
+Level: 20
+
+=== TRAINER_UNOVA_LEADER_BURGH ===
+Name: BURGH
+Class: Leader Frlg
+Pic: Guitarist
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_DWEBBLE
+Level: 19
+
+SPECIES_WHIRLIPEDE
+Level: 20
+
+SPECIES_ESCAVALIER
+Level: 20
+
+SPECIES_LEAVANNY @ ITEM_BUGINIUM_Z
+Level: 21
+
+=== TRAINER_UNOVA_CASTELIA_GYM_T1 ===
+Name: SAMUEL
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SEWADDLE
+Level: 17
+
+SPECIES_WHIRLIPEDE
+Level: 18
+
+=== TRAINER_UNOVA_CASTELIA_GYM_T2 ===
+Name: LARA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_KARRABLAST
+Level: 17
+
+SPECIES_SEWADDLE
+Level: 18
+
+=== TRAINER_UNOVA_LEADER_ELESA ===
+Name: ELESA
+Class: Leader Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_EMOLGA
+Level: 24
+
+SPECIES_GALVANTULA
+Level: 25
+
+SPECIES_EELEKTROSS
+Level: 25
+
+SPECIES_ZEBSTRIKA @ ITEM_ELECTRIUM_Z
+Level: 26
+
+=== TRAINER_UNOVA_NIMBASA_GYM_T1 ===
+Name: IURI
+Class: Rich Boy
+Pic: Rich Boy
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_EELEKTRIK
+Level: 22
+
+SPECIES_EMOLGA
+Level: 23
+
+=== TRAINER_UNOVA_NIMBASA_GYM_T2 ===
+Name: JUCA
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_EMOLGA
+Level: 22
+
+SPECIES_EELEKTRIK
+Level: 23
+
+=== TRAINER_UNOVA_LEADER_CLAY ===
+Name: CLAY
+Class: Leader Frlg
+Pic: Pyramid King Brandon
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_KROKOROK
+Level: 30
+
+SPECIES_SEISMITOAD
+Level: 31
+
+SPECIES_GOLURK
+Level: 31
+
+SPECIES_EXCADRILL @ ITEM_GROUNDIUM_Z
+Level: 32
+
+=== TRAINER_UNOVA_DRIFTVEIL_GYM_T1 ===
+Name: YASMIN
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DRILBUR
+Level: 28
+
+SPECIES_KROKOROK
+Level: 29
+
+=== TRAINER_UNOVA_DRIFTVEIL_GYM_T2 ===
+Name: OSCAR
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GOLETT
+Level: 28
+
+SPECIES_PALPITOAD
+Level: 29
+
+=== TRAINER_UNOVA_LEADER_SKYLA ===
+Name: SKYLA
+Class: Leader Frlg
+Pic: Pokemon Ranger F
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SWOOBAT
+Level: 35
+
+SPECIES_SKARMORY
+Level: 35
+
+SPECIES_SIGILYPH
+Level: 36
+
+SPECIES_ARCHEOPS
+Level: 36
+
+SPECIES_SWANNA @ ITEM_FLYINIUM_Z
+Level: 37
+
+=== TRAINER_UNOVA_MISTRALTON_GYM_T1 ===
+Name: LEANDRO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DUCKLETT
+Level: 33
+
+SPECIES_SIGILYPH
+Level: 34
+
+=== TRAINER_UNOVA_MISTRALTON_GYM_T2 ===
+Name: NOEMI
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SWOOBAT
+Level: 33
+
+SPECIES_DUCKLETT
+Level: 34
+
+=== TRAINER_UNOVA_LEADER_BRYCEN ===
+Name: BRYCEN
+Class: Leader Frlg
+Pic: Ninja Boy
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_VANILLUXE
+Level: 41
+
+SPECIES_CRYOGONAL
+Level: 42
+
+SPECIES_MAMOSWINE
+Level: 42
+
+SPECIES_BEARTIC @ ITEM_ICIUM_Z
+Level: 43
+
+=== TRAINER_UNOVA_ICIRRUS_GYM_T1 ===
+Name: GABI
+Class: Triathlete
+Pic: Running Triathlete F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CRYOGONAL
+Level: 39
+
+SPECIES_CUBCHOO
+Level: 40
+
+=== TRAINER_UNOVA_ICIRRUS_GYM_T2 ===
+Name: KELLY
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CUBCHOO
+Level: 39
+
+SPECIES_CRYOGONAL
+Level: 40
+
+=== TRAINER_UNOVA_LEADER_DRAYDEN ===
+Name: DRAYDEN
+Class: Leader Frlg
+Pic: Expert M
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: Yes
+AI: Smart Trainer / Smart Switching
+
+SPECIES_DRUDDIGON
+Level: 46
+
+SPECIES_FLYGON
+Level: 46
+
+SPECIES_ZWEILOUS
+Level: 47
+
+SPECIES_HYDREIGON
+Level: 47
+
+SPECIES_HAXORUS @ ITEM_DRAGONIUM_Z
+Level: 48
+
+=== TRAINER_UNOVA_OPELUCID_GYM_T1 ===
+Name: SELMA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ZWEILOUS
+Level: 44
+
+SPECIES_DRUDDIGON
+Level: 45
+
+=== TRAINER_UNOVA_OPELUCID_GYM_T2 ===
+Name: NOEL
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DRUDDIGON
+Level: 44
+
+SPECIES_FRAXURE
+Level: 45
+
+=== TRAINER_UNOVA_LEAGUE_SHAUNTAL ===
+Name: SHAUNTAL
+Class: Elite Four Frlg
+Pic: Hex Maniac
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_COFAGRIGUS
+Level: 50
+
+SPECIES_JELLICENT
+Level: 50
+
+SPECIES_GOLURK
+Level: 51
+
+SPECIES_DRIFBLIM
+Level: 51
+
+SPECIES_CHANDELURE @ ITEM_GHOSTIUM_Z
+Level: 52
+
+=== TRAINER_UNOVA_LEAGUE_GRIMSLEY ===
+Name: GRIMSLEY
+Class: Elite Four Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SCRAFTY
+Level: 51
+
+SPECIES_LIEPARD
+Level: 51
+
+SPECIES_KROOKODILE
+Level: 52
+
+SPECIES_HOUNDOOM @ ITEM_HOUNDOOMINITE
+Level: 52
+
+SPECIES_BISHARP @ ITEM_DARKINIUM_Z
+Level: 53
+
+=== TRAINER_UNOVA_LEAGUE_CAITLIN ===
+Name: CAITLIN
+Class: Elite Four Frlg
+Pic: Lady Frlg
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MUSHARNA
+Level: 52
+
+SPECIES_GOTHITELLE
+Level: 52
+
+SPECIES_REUNICLUS
+Level: 53
+
+SPECIES_METAGROSS @ ITEM_METAGROSSITE
+Level: 53
+
+SPECIES_GARDEVOIR @ ITEM_GARDEVOIRITE
+Level: 54
+
+=== TRAINER_UNOVA_LEAGUE_MARSHAL ===
+Name: MARSHAL
+Class: Elite Four Frlg
+Pic: Black Belt Frlg
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_THROH
+Level: 53
+
+SPECIES_SAWK
+Level: 53
+
+SPECIES_BRELOOM
+Level: 54
+
+SPECIES_CONKELDURR
+Level: 54
+
+SPECIES_MIENSHAO @ ITEM_FIGHTINIUM_Z
+Level: 55
+
+=== TRAINER_UNOVA_LEAGUE_ALDER ===
+Name: ALDER
+Class: Champion Frlg
+Pic: Palace Maven Spenser
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_ACCELGOR
+Level: 56
+
+SPECIES_BOUFFALANT
+Level: 57
+
+SPECIES_ESCAVALIER
+Level: 57
+
+SPECIES_VANILLUXE
+Level: 58
+
+SPECIES_BRAVIARY
+Level: 58
+
+SPECIES_VOLCARONA @ ITEM_FIRIUM_Z
+Level: 59
+
+=== TRAINER_KALOS_ROTA3_T1 ===
+Name: DANILO
+Class: School Kid
+Pic: School Kid M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SCATTERBUG
+Level: 5
+
+SPECIES_FLETCHLING
+Level: 6
+
+=== TRAINER_KALOS_ROTA3_T2 ===
+Name: TOMAS
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BUNNELBY
+Level: 5
+
+SPECIES_PAWMI
+Level: 6
+
+=== TRAINER_KALOS_ROTA3_T3 ===
+Name: VERA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FLABEBE_RED
+Level: 5
+
+SPECIES_FLETCHLING
+Level: 5
+
+SPECIES_SCATTERBUG
+Level: 6
+
+=== TRAINER_KALOS_RIVAL_1 ===
+Name: SERENA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FLETCHLING
+Level: 12
+
+SPECIES_PANCHAM
+Level: 12
+
+SPECIES_BRAIXEN
+Level: 13
+
+=== TRAINER_KALOS_ROTA4_T1 ===
+Name: HUGO
+Class: Rich Boy
+Pic: Rich Boy
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BUNNELBY
+Level: 11
+
+SPECIES_FLETCHLING
+Level: 12
+
+=== TRAINER_KALOS_ROTA4_T2 ===
+Name: OLGA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FLABEBE_RED
+Level: 11
+
+SPECIES_LITLEO
+Level: 12
+
+=== TRAINER_KALOS_ROTA4_T3 ===
+Name: BRENO
+Class: Triathlete
+Pic: Running Triathlete M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SCATTERBUG
+Level: 11
+
+SPECIES_LITLEO
+Level: 11
+
+SPECIES_BUNNELBY
+Level: 12
+
+=== TRAINER_KALOS_ROTA5_T1 ===
+Name: JANAINA
+Class: Triathlete
+Pic: Running Triathlete F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FLABEBE_RED
+Level: 11
+
+SPECIES_BUNNELBY
+Level: 12
+
+=== TRAINER_KALOS_ROTA5_T2 ===
+Name: PEDRO
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_LITLEO
+Level: 11
+
+SPECIES_FLABEBE_RED
+Level: 12
+
+=== TRAINER_KALOS_ROTA5_T3 ===
+Name: WAGNER
+Class: Guitarist
+Pic: Guitarist
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BUNNELBY
+Level: 11
+
+SPECIES_LITLEO
+Level: 11
+
+SPECIES_SCATTERBUG
+Level: 12
+
+=== TRAINER_KALOS_ROTA11_T1 ===
+Name: IGOR
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SWIRLIX
+Level: 17
+
+SPECIES_SKIDDO
+Level: 18
+
+=== TRAINER_KALOS_ROTA11_T2 ===
+Name: GUSTAVO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PANCHAM
+Level: 17
+
+SPECIES_SWIRLIX
+Level: 18
+
+=== TRAINER_KALOS_ROTA11_T3 ===
+Name: SAULO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FLAAFFY
+Level: 17
+
+SPECIES_ESPURR
+Level: 17
+
+SPECIES_HONEDGE
+Level: 18
+
+=== TRAINER_KALOS_ROTA12_T1 ===
+Name: LIA
+Class: Tuber F
+Pic: Tuber F
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DEDENNE
+Level: 23
+
+SPECIES_BINACLE
+Level: 23
+
+SPECIES_FLETCHINDER
+Level: 24
+
+=== TRAINER_KALOS_ROTA12_T2 ===
+Name: SOFIA
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DEDENNE
+Level: 23
+
+SPECIES_CHANDELURE
+Level: 23
+
+SPECIES_FLETCHINDER
+Level: 24
+
+=== TRAINER_KALOS_ROTA12_T3 ===
+Name: OSCAR
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FURFROU
+Level: 23
+
+SPECIES_BINACLE
+Level: 23
+
+SPECIES_HELIOPTILE
+Level: 24
+
+=== TRAINER_KALOS_ROTA12_T4 ===
+Name: URSULA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DEDENNE
+Level: 22
+
+SPECIES_INKAY
+Level: 23
+
+SPECIES_BINACLE
+Level: 23
+
+SPECIES_HELIOPTILE
+Level: 24
+
+=== TRAINER_KALOS_ROTA13_T1 ===
+Name: SAMUEL
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PHANTUMP
+Level: 29
+
+SPECIES_CARBINK
+Level: 29
+
+SPECIES_PUMPKABOO
+Level: 30
+
+=== TRAINER_KALOS_ROTA13_T2 ===
+Name: LAURO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_HAWLUCHA
+Level: 29
+
+SPECIES_KLEFKI
+Level: 29
+
+SPECIES_METAGROSS
+Level: 30
+
+=== TRAINER_KALOS_ROTA13_T3 ===
+Name: DAVI
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CARBINK
+Level: 28
+
+SPECIES_PHANTUMP
+Level: 29
+
+SPECIES_HAWLUCHA
+Level: 29
+
+SPECIES_DRAGONITE
+Level: 30
+
+=== TRAINER_KALOS_RIVAL_2 ===
+Name: SERENA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_TALONFLAME
+Level: 37
+
+SPECIES_PANGORO
+Level: 38
+
+SPECIES_CLEFAIRY
+Level: 38
+
+SPECIES_SYLVEON
+Level: 39
+
+=== TRAINER_KALOS_ROTA14_T1 ===
+Name: BENTO
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PHANTUMP
+Level: 35
+
+SPECIES_PUMPKABOO
+Level: 35
+
+SPECIES_CARBINK
+Level: 36
+
+=== TRAINER_KALOS_ROTA14_T2 ===
+Name: KAUA
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PHANTUMP
+Level: 35
+
+SPECIES_HAWLUCHA
+Level: 35
+
+SPECIES_CARBINK
+Level: 36
+
+=== TRAINER_KALOS_ROTA14_T3 ===
+Name: ALINE
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PHANTUMP
+Level: 34
+
+SPECIES_PUMPKABOO
+Level: 35
+
+SPECIES_HAWLUCHA
+Level: 35
+
+SPECIES_CARBINK
+Level: 36
+
+=== TRAINER_KALOS_ROTA16_T1 ===
+Name: YURI
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BERGMITE
+Level: 40
+
+SPECIES_NOIBAT
+Level: 40
+
+SPECIES_GOOMY
+Level: 41
+
+=== TRAINER_KALOS_ROTA16_T2 ===
+Name: LEANDRO
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GOOMY
+Level: 40
+
+SPECIES_NOIBAT
+Level: 40
+
+SPECIES_DOUBLADE
+Level: 41
+
+=== TRAINER_KALOS_ROTA16_T3 ===
+Name: DUDA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BERGMITE
+Level: 40
+
+SPECIES_GOOMY
+Level: 40
+
+SPECIES_DRAGONITE
+Level: 41
+
+=== TRAINER_KALOS_ROTA16_T4 ===
+Name: YASMIN
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_NOIBAT
+Level: 39
+
+SPECIES_GOGOAT
+Level: 40
+
+SPECIES_GOOMY
+Level: 40
+
+SPECIES_DOUBLADE
+Level: 41
+
+=== TRAINER_KALOS_ROTA18_T1 ===
+Name: LARA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PANGORO
+Level: 46
+
+SPECIES_NOIVERN
+Level: 46
+
+SPECIES_AVALUGG
+Level: 47
+
+=== TRAINER_KALOS_ROTA18_T2 ===
+Name: JOEL
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TALONFLAME
+Level: 46
+
+SPECIES_KINGAMBIT
+Level: 46
+
+SPECIES_AVALUGG
+Level: 47
+
+=== TRAINER_KALOS_ROTA18_T3 ===
+Name: VASCO
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_NOIVERN
+Level: 45
+
+SPECIES_SLIGGOO
+Level: 46
+
+SPECIES_AVALUGG
+Level: 46
+
+SPECIES_DRAGONITE
+Level: 47
+
+=== TRAINER_KALOS_ROTA19_T1 ===
+Name: EDU
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_METAGROSS
+Level: 46
+
+SPECIES_PANGORO
+Level: 46
+
+SPECIES_SLIGGOO
+Level: 47
+
+=== TRAINER_KALOS_ROTA19_T2 ===
+Name: JULIA
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_AVALUGG
+Level: 46
+
+SPECIES_PANGORO
+Level: 46
+
+SPECIES_TALONFLAME
+Level: 47
+
+=== TRAINER_KALOS_ROTA19_T3 ===
+Name: RAUL
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_NOIVERN
+Level: 45
+
+SPECIES_AVALUGG
+Level: 46
+
+SPECIES_PANGORO
+Level: 46
+
+SPECIES_SLIGGOO
+Level: 47
+
+=== TRAINER_KALOS_RIVAL_3 ===
+Name: SERENA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_TALONFLAME
+Level: 56
+
+SPECIES_PANGORO
+Level: 56
+
+SPECIES_SYLVEON
+Level: 57
+
+SPECIES_ALTARIA
+Level: 57
+
+SPECIES_DELPHOX
+Level: 58
+
+=== TRAINER_KALOS_ROTA21_T1 ===
+Name: PAULO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TALONFLAME
+Level: 52
+
+SPECIES_AVALUGG
+Level: 52
+
+SPECIES_NOIVERN
+Level: 53
+
+=== TRAINER_KALOS_ROTA21_T2 ===
+Name: NILO
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_AVALUGG
+Level: 52
+
+SPECIES_NOIVERN
+Level: 52
+
+SPECIES_PANGORO
+Level: 53
+
+=== TRAINER_KALOS_ROTA21_T3 ===
+Name: DIEGO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TALONFLAME
+Level: 51
+
+SPECIES_NOIVERN
+Level: 52
+
+SPECIES_AVALUGG
+Level: 52
+
+SPECIES_CHANDELURE
+Level: 53
+
+=== TRAINER_KALOS_LEADER_VIOLA ===
+Name: VIOLA
+Class: Leader Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SURSKIT
+Level: 10
+
+SPECIES_SPEWPA
+Level: 11
+
+SPECIES_ARAQUANID
+Level: 11
+
+SPECIES_VIVILLON @ ITEM_BUGINIUM_Z
+Level: 12
+
+=== TRAINER_KALOS_SANTALUNE_GYM_T1 ===
+Name: PILAR
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SPEWPA
+Level: 8
+
+SPECIES_SCATTERBUG
+Level: 9
+
+=== TRAINER_KALOS_SANTALUNE_GYM_T2 ===
+Name: RUI
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DWEBBLE
+Level: 8
+
+SPECIES_SPEWPA
+Level: 9
+
+=== TRAINER_KALOS_GRUNT_1 ===
+Name: FLARE
+Class: Team Magma
+Pic: Pokemon Ranger M
+Gender: Male
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_LITLEO
+Level: 45
+
+SPECIES_GULPIN
+Level: 45
+
+SPECIES_INKAY
+Level: 46
+
+=== TRAINER_KALOS_GRUNT_2 ===
+Name: XEROSIC
+Class: Team Magma
+Pic: Scientist Frlg
+Gender: Male
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CROBAT
+Level: 45
+
+SPECIES_MALAMAR
+Level: 46
+
+=== TRAINER_KALOS_BOSS ===
+Name: LYSANDRE
+Class: Boss Frlg
+Pic: Pokemaniac
+Gender: Male
+Music: Magma
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MIENSHAO
+Level: 47
+
+SPECIES_HONCHKROW
+Level: 48
+
+SPECIES_PYROAR
+Level: 48
+
+SPECIES_GYARADOS @ ITEM_GYARADOSITE
+Level: 49
+
+=== TRAINER_KALOS_LEADER_CLEMONT ===
+Name: CLEMONT
+Class: Leader Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_EMOLGA
+Level: 41
+
+SPECIES_MAGNEZONE
+Level: 42
+
+SPECIES_DEDENNE
+Level: 42
+
+SPECIES_HELIOLISK @ ITEM_ELECTRIUM_Z
+Level: 43
+
+=== TRAINER_KALOS_LUMIOSE_GYM_T1 ===
+Name: ISIS
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MAGNETON
+Level: 39
+
+SPECIES_HELIOPTILE
+Level: 40
+
+=== TRAINER_KALOS_LUMIOSE_GYM_T2 ===
+Name: LUCIO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DEDENNE
+Level: 39
+
+SPECIES_EMOLGA
+Level: 40
+
+=== TRAINER_KALOS_LEADER_GRANT ===
+Name: GRANT
+Class: Leader Frlg
+Pic: Running Triathlete M
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_AMAURA
+Level: 16
+
+SPECIES_ONIX
+Level: 17
+
+SPECIES_BARBARACLE
+Level: 17
+
+SPECIES_TYRANTRUM @ ITEM_ROCKIUM_Z
+Level: 18
+
+=== TRAINER_KALOS_CYLLAGE_GYM_T1 ===
+Name: GABI
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TYRUNT
+Level: 14
+
+SPECIES_AMAURA
+Level: 15
+
+=== TRAINER_KALOS_CYLLAGE_GYM_T2 ===
+Name: JUCA
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TYRUNT
+Level: 14
+
+SPECIES_BINACLE
+Level: 15
+
+=== TRAINER_KALOS_LEADER_KORRINA ===
+Name: KORRINA
+Class: Leader Frlg
+Pic: Running Triathlete F
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MIENSHAO
+Level: 22
+
+SPECIES_MACHAMP
+Level: 23
+
+SPECIES_HAWLUCHA
+Level: 23
+
+SPECIES_LUCARIO @ ITEM_LUCARIONITE
+Level: 24
+
+=== TRAINER_KALOS_SHALOUR_GYM_T1 ===
+Name: ENZO
+Class: Black Belt Frlg
+Pic: Black Belt Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MIENFOO
+Level: 20
+
+SPECIES_MACHOKE
+Level: 21
+
+=== TRAINER_KALOS_SHALOUR_GYM_T2 ===
+Name: CARLA
+Class: Crush Girl Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MIENFOO
+Level: 20
+
+SPECIES_HAWLUCHA
+Level: 21
+
+=== TRAINER_KALOS_LEADER_RAMOS ===
+Name: RAMOS
+Class: Leader Frlg
+Pic: Expert M
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_JUMPLUFF
+Level: 28
+
+SPECIES_WEEPINBELL
+Level: 29
+
+SPECIES_TREVENANT
+Level: 29
+
+SPECIES_GOGOAT @ ITEM_GRASSIUM_Z
+Level: 30
+
+=== TRAINER_KALOS_COUMARINE_GYM_T1 ===
+Name: BRUNA
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CARNIVINE
+Level: 26
+
+SPECIES_SKIDDO
+Level: 27
+
+=== TRAINER_KALOS_COUMARINE_GYM_T2 ===
+Name: FLORA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WEEPINBELL
+Level: 26
+
+SPECIES_SKIDDO
+Level: 27
+
+=== TRAINER_KALOS_LEADER_VALERIE ===
+Name: VALERIE
+Class: Leader Frlg
+Pic: Lady Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MAWILE @ ITEM_MAWILITE
+Level: 35
+
+SPECIES_MR_MIME
+Level: 36
+
+SPECIES_GARDEVOIR
+Level: 36
+
+SPECIES_SYLVEON
+Level: 37
+
+=== TRAINER_KALOS_LAVERRE_GYM_T1 ===
+Name: ALICE
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SPRITZEE
+Level: 33
+
+SPECIES_DEDENNE
+Level: 34
+
+=== TRAINER_KALOS_LAVERRE_GYM_T2 ===
+Name: DEBORA
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_KIRLIA
+Level: 33
+
+SPECIES_SPRITZEE
+Level: 34
+
+=== TRAINER_KALOS_LEADER_OLYMPIA ===
+Name: OLYMPIA
+Class: Leader Frlg
+Pic: Psychic F Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: Yes
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SIGILYPH
+Level: 47
+
+SPECIES_SLOWKING
+Level: 48
+
+SPECIES_MEOWSTIC_M
+Level: 48
+
+SPECIES_GOTHITELLE @ ITEM_PSYCHIUM_Z
+Level: 49
+
+=== TRAINER_KALOS_ANISTAR_GYM_T1 ===
+Name: AMANDA
+Class: Hex Maniac
+Pic: Hex Maniac
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MEDITITE
+Level: 45
+
+SPECIES_SIGILYPH
+Level: 46
+
+=== TRAINER_KALOS_ANISTAR_GYM_T2 ===
+Name: TIAGO
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ESPURR
+Level: 45
+
+SPECIES_SLOWBRO
+Level: 46
+
+=== TRAINER_KALOS_LEADER_WULFRIC ===
+Name: WULFRIC
+Class: Leader Frlg
+Pic: Cue Ball Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_CRYOGONAL
+Level: 54
+
+SPECIES_ABOMASNOW @ ITEM_ABOMASITE
+Level: 55
+
+SPECIES_FROSMOTH
+Level: 55
+
+SPECIES_AVALUGG
+Level: 56
+
+=== TRAINER_KALOS_SNOWBELLE_GYM_T1 ===
+Name: PAULA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BERGMITE
+Level: 52
+
+SPECIES_SNOVER
+Level: 53
+
+=== TRAINER_KALOS_SNOWBELLE_GYM_T2 ===
+Name: MAURO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SNOVER
+Level: 52
+
+SPECIES_BERGMITE
+Level: 53
+
+=== TRAINER_KALOS_LEAGUE_MALVA ===
+Name: MALVA
+Class: Elite Four Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_PYROAR
+Level: 58
+
+SPECIES_TORKOAL
+Level: 59
+
+SPECIES_CHANDELURE
+Level: 59
+
+SPECIES_TALONFLAME @ ITEM_FIRIUM_Z
+Level: 60
+
+=== TRAINER_KALOS_LEAGUE_SIEBOLD ===
+Name: SIEBOLD
+Class: Elite Four Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_CLAWITZER
+Level: 59
+
+SPECIES_GYARADOS @ ITEM_GYARADOSITE
+Level: 60
+
+SPECIES_STARMIE
+Level: 60
+
+SPECIES_BARBARACLE
+Level: 61
+
+=== TRAINER_KALOS_LEAGUE_WIKSTROM ===
+Name: WIKSTROM
+Class: Elite Four Frlg
+Pic: Pyramid King Brandon
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_KLEFKI
+Level: 61
+
+SPECIES_PROBOPASS
+Level: 62
+
+SPECIES_SCIZOR @ ITEM_SCIZORITE
+Level: 62
+
+SPECIES_AEGISLASH
+Level: 63
+
+=== TRAINER_KALOS_LEAGUE_DRASNA ===
+Name: DRASNA
+Class: Elite Four Frlg
+Pic: Expert F
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_DRAGALGE
+Level: 62
+
+SPECIES_DRUDDIGON
+Level: 63
+
+SPECIES_ALTARIA @ ITEM_ALTARIANITE
+Level: 63
+
+SPECIES_NOIVERN
+Level: 64
+
+=== TRAINER_KALOS_LEAGUE_DIANTHA ===
+Name: DIANTHA
+Class: Champion Frlg
+Pic: Salon Maiden Anabel
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_HAWLUCHA
+Level: 65
+
+SPECIES_TYRANTRUM
+Level: 66
+
+SPECIES_AURORUS
+Level: 66
+
+SPECIES_GOURGEIST
+Level: 67
+
+SPECIES_GOODRA
+Level: 67
+
+SPECIES_GARDEVOIR @ ITEM_GARDEVOIRITE
+Level: 68
+
+=== TRAINER_ALOLA_ROTA1_T1 ===
+Name: BIA
+Class: Tuber F
+Pic: Tuber F
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_RATTATA_ALOLA
+Level: 5
+
+SPECIES_YUNGOOS
+Level: 6
+
+=== TRAINER_ALOLA_ROTA1_T2 ===
+Name: YARA
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CUTIEFLY
+Level: 5
+
+SPECIES_YUNGOOS
+Level: 6
+
+=== TRAINER_ALOLA_ROTA1_T3 ===
+Name: LAURO
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CUTIEFLY
+Level: 5
+
+SPECIES_PIKIPEK
+Level: 5
+
+SPECIES_GRUBBIN
+Level: 6
+
+=== TRAINER_ALOLA_RIVAL_1 ===
+Name: HAU
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PICHU
+Level: 11
+
+SPECIES_CRABRAWLER
+Level: 11
+
+SPECIES_DARTRIX
+Level: 12
+
+=== TRAINER_ALOLA_ROTA2_T1 ===
+Name: MARCOS
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PIKIPEK
+Level: 10
+
+SPECIES_RATTATA_ALOLA
+Level: 11
+
+=== TRAINER_ALOLA_ROTA2_T2 ===
+Name: PAULO
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PIKIPEK
+Level: 10
+
+SPECIES_GRUBBIN
+Level: 11
+
+=== TRAINER_ALOLA_ROTA2_T3 ===
+Name: SELMA
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_RATTATA_ALOLA
+Level: 10
+
+SPECIES_GRUBBIN
+Level: 10
+
+SPECIES_CUTIEFLY
+Level: 11
+
+=== TRAINER_ALOLA_ROTA5_T1 ===
+Name: SOFIA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ORICORIO_BAILE
+Level: 15
+
+SPECIES_CRABRAWLER
+Level: 16
+
+=== TRAINER_ALOLA_ROTA5_T2 ===
+Name: JUCA
+Class: School Kid
+Pic: School Kid M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ORICORIO_BAILE
+Level: 15
+
+SPECIES_MUDBRAY
+Level: 16
+
+=== TRAINER_ALOLA_ROTA5_T3 ===
+Name: VASCO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ROCKRUFF
+Level: 15
+
+SPECIES_MUDBRAY
+Level: 15
+
+SPECIES_BRELOOM
+Level: 16
+
+=== TRAINER_ALOLA_ROTA8_T1 ===
+Name: YURI
+Class: Black Belt Frlg
+Pic: Black Belt Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MORELULL
+Level: 20
+
+SPECIES_FOMANTIS
+Level: 20
+
+SPECIES_BOUNSWEET
+Level: 21
+
+=== TRAINER_ALOLA_ROTA8_T2 ===
+Name: TIAGO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FOMANTIS
+Level: 20
+
+SPECIES_WIMPOD
+Level: 20
+
+SPECIES_MORELULL
+Level: 21
+
+=== TRAINER_ALOLA_ROTA8_T3 ===
+Name: YASMIN
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WIMPOD
+Level: 19
+
+SPECIES_SALANDIT
+Level: 20
+
+SPECIES_BOUNSWEET
+Level: 20
+
+SPECIES_MORELULL
+Level: 21
+
+=== TRAINER_ALOLA_RIVAL_2 ===
+Name: HAU
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_RAICHU_ALOLA
+Level: 27
+
+SPECIES_CRABOMINABLE
+Level: 28
+
+SPECIES_VAPOREON
+Level: 28
+
+SPECIES_DECIDUEYE
+Level: 29
+
+=== TRAINER_ALOLA_ROTA10_T1 ===
+Name: OSCAR
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SALAMENCE
+Level: 25
+
+SPECIES_TOGEDEMARU
+Level: 25
+
+SPECIES_MINIOR_METEOR_RED
+Level: 26
+
+=== TRAINER_ALOLA_ROTA10_T2 ===
+Name: DORA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SANDYGAST
+Level: 25
+
+SPECIES_ELECTIVIRE
+Level: 25
+
+SPECIES_MINIOR_METEOR_RED
+Level: 26
+
+=== TRAINER_ALOLA_ROTA10_T3 ===
+Name: PAULA
+Class: Crush Girl Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MINIOR_METEOR_RED
+Level: 25
+
+SPECIES_KOMALA
+Level: 25
+
+SPECIES_MIMIKYU_DISGUISED
+Level: 26
+
+=== TRAINER_ALOLA_ROTA10_T4 ===
+Name: WAGNER
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MINIOR_METEOR_RED
+Level: 24
+
+SPECIES_MIMIKYU_DISGUISED
+Level: 25
+
+SPECIES_TOGEDEMARU
+Level: 25
+
+SPECIES_SANDYGAST
+Level: 26
+
+=== TRAINER_ALOLA_ROTA12_T1 ===
+Name: OTTO
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MINIOR_METEOR_RED
+Level: 30
+
+SPECIES_TOGEDEMARU
+Level: 30
+
+SPECIES_KOMALA
+Level: 31
+
+=== TRAINER_ALOLA_ROTA12_T2 ===
+Name: FATIMA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TOGEDEMARU
+Level: 30
+
+SPECIES_ELECTIVIRE
+Level: 30
+
+SPECIES_KOMALA
+Level: 31
+
+=== TRAINER_ALOLA_ROTA12_T3 ===
+Name: GUSTAVO
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MINIOR_METEOR_RED
+Level: 29
+
+SPECIES_ELECTIVIRE
+Level: 30
+
+SPECIES_KOMALA
+Level: 30
+
+SPECIES_MIMIKYU_DISGUISED
+Level: 31
+
+=== TRAINER_ALOLA_ROTA17_T1 ===
+Name: LUCIO
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_JANGMO_O
+Level: 36
+
+SPECIES_PASSIMIAN
+Level: 36
+
+SPECIES_BAXCALIBUR
+Level: 37
+
+=== TRAINER_ALOLA_ROTA17_T2 ===
+Name: ENZO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DRAMPA
+Level: 36
+
+SPECIES_TURTONATOR
+Level: 36
+
+SPECIES_JANGMO_O
+Level: 37
+
+=== TRAINER_ALOLA_ROTA17_T3 ===
+Name: ZECA
+Class: Expert
+Pic: Expert M
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DRAMPA
+Level: 35
+
+SPECIES_ORANGURU
+Level: 36
+
+SPECIES_PASSIMIAN
+Level: 36
+
+SPECIES_JANGMO_O
+Level: 37
+
+=== TRAINER_ALOLA_ROTA13_T1 ===
+Name: DUDA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PASSIMIAN
+Level: 36
+
+SPECIES_JANGMO_O
+Level: 36
+
+SPECIES_DRAMPA
+Level: 37
+
+=== TRAINER_ALOLA_ROTA13_T2 ===
+Name: JONAS
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BAXCALIBUR
+Level: 36
+
+SPECIES_ORANGURU
+Level: 36
+
+SPECIES_PASSIMIAN
+Level: 37
+
+=== TRAINER_ALOLA_ROTA13_T3 ===
+Name: IGOR
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ORANGURU
+Level: 35
+
+SPECIES_DRAMPA
+Level: 36
+
+SPECIES_TURTONATOR
+Level: 36
+
+SPECIES_PASSIMIAN
+Level: 37
+
+=== TRAINER_ALOLA_CANION_T1 ===
+Name: UGO
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GOLISOPOD
+Level: 41
+
+SPECIES_VIKAVOLT
+Level: 41
+
+SPECIES_LYCANROC_MIDDAY
+Level: 42
+
+=== TRAINER_ALOLA_CANION_T2 ===
+Name: VITOR
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_VIKAVOLT
+Level: 41
+
+SPECIES_GOLISOPOD
+Level: 41
+
+SPECIES_HAKAMO_O
+Level: 42
+
+=== TRAINER_ALOLA_CANION_T3 ===
+Name: SAMUEL
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TSAREENA
+Level: 40
+
+SPECIES_LYCANROC_MIDDAY
+Level: 41
+
+SPECIES_TYRANTRUM
+Level: 41
+
+SPECIES_GOLISOPOD
+Level: 42
+
+=== TRAINER_ALOLA_RIVAL_3 ===
+Name: HAU
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_RAICHU_ALOLA
+Level: 49
+
+SPECIES_CRABOMINABLE
+Level: 49
+
+SPECIES_VAPOREON
+Level: 50
+
+SPECIES_KOMALA
+Level: 50
+
+SPECIES_DECIDUEYE @ ITEM_DECIDIUM_Z
+Level: 51
+
+=== TRAINER_ALOLA_ROTA15_T1 ===
+Name: PEDRO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_HAKAMO_O
+Level: 46
+
+SPECIES_TYRANTRUM
+Level: 46
+
+SPECIES_GOLISOPOD
+Level: 47
+
+=== TRAINER_ALOLA_ROTA15_T2 ===
+Name: TERESA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_LYCANROC_MIDDAY
+Level: 46
+
+SPECIES_GOLISOPOD
+Level: 46
+
+SPECIES_ELECTIVIRE
+Level: 47
+
+=== TRAINER_ALOLA_ROTA15_T3 ===
+Name: HELENA
+Class: Triathlete
+Pic: Running Triathlete F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GOLISOPOD
+Level: 45
+
+SPECIES_LYCANROC_MIDDAY
+Level: 46
+
+SPECIES_VIKAVOLT
+Level: 46
+
+SPECIES_HAKAMO_O
+Level: 47
+
+=== TRAINER_ALOLA_LEADER_ILIMA ===
+Name: ILIMA
+Class: Leader Frlg
+Pic: Rich Boy
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SMEARGLE
+Level: 8
+
+SPECIES_YUNGOOS
+Level: 9
+
+SPECIES_KOMALA
+Level: 9
+
+SPECIES_GUMSHOOS @ ITEM_NORMALIUM_Z
+Level: 10
+
+=== TRAINER_ALOLA_HAUOLI_GYM_T1 ===
+Name: NINA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_YUNGOOS
+Level: 6
+
+SPECIES_KOMALA
+Level: 7
+
+=== TRAINER_ALOLA_HAUOLI_GYM_T2 ===
+Name: TOMAS
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SMEARGLE
+Level: 6
+
+SPECIES_YUNGOOS
+Level: 7
+
+=== TRAINER_ALOLA_LEADER_LANA ===
+Name: LANA
+Class: Leader Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_CHINCHOU
+Level: 14
+
+SPECIES_TOXAPEX
+Level: 15
+
+SPECIES_LANTURN
+Level: 15
+
+SPECIES_ARAQUANID @ ITEM_WATERIUM_Z
+Level: 16
+
+=== TRAINER_ALOLA_HEAHEA_GYM_T1 ===
+Name: GIL
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PSYDUCK
+Level: 12
+
+SPECIES_MAREANIE
+Level: 13
+
+=== TRAINER_ALOLA_HEAHEA_GYM_T2 ===
+Name: ARTUR
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WISHIWASHI_SCHOOL
+Level: 12
+
+SPECIES_PSYDUCK
+Level: 13
+
+=== TRAINER_ALOLA_LEADER_MALLOW ===
+Name: MALLOW
+Class: Leader Frlg
+Pic: School Kid F
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SHIINOTIC
+Level: 19
+
+SPECIES_TREVENANT
+Level: 20
+
+SPECIES_TSAREENA
+Level: 20
+
+SPECIES_LURANTIS @ ITEM_GRASSIUM_Z
+Level: 21
+
+=== TRAINER_ALOLA_PANIOLA_GYM_T1 ===
+Name: BRUNA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BOUNSWEET
+Level: 17
+
+SPECIES_FOMANTIS
+Level: 18
+
+=== TRAINER_ALOLA_PANIOLA_GYM_T2 ===
+Name: AMANDA
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MORELULL
+Level: 17
+
+SPECIES_BOUNSWEET
+Level: 18
+
+=== TRAINER_ALOLA_LEADER_OLIVIA ===
+Name: OLIVIA
+Class: Leader Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_ANORITH
+Level: 25
+
+SPECIES_LILEEP
+Level: 25
+
+SPECIES_MINIOR_METEOR_RED
+Level: 26
+
+SPECIES_CARBINK
+Level: 26
+
+SPECIES_LYCANROC_MIDNIGHT @ ITEM_ROCKIUM_Z
+Level: 27
+
+=== TRAINER_ALOLA_KONIKONI_GYM_T1 ===
+Name: BENTO
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_NOSEPASS
+Level: 23
+
+SPECIES_ROCKRUFF
+Level: 24
+
+=== TRAINER_ALOLA_KONIKONI_GYM_T2 ===
+Name: LIA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BOLDORE
+Level: 23
+
+SPECIES_NOSEPASS
+Level: 24
+
+=== TRAINER_ALOLA_LEADER_SOPHOCLES ===
+Name: SOPHOCLES
+Class: Leader Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_TOGEDEMARU
+Level: 30
+
+SPECIES_MAGNEZONE
+Level: 31
+
+SPECIES_GOLEM_ALOLA
+Level: 31
+
+SPECIES_VIKAVOLT @ ITEM_ELECTRIUM_Z
+Level: 32
+
+=== TRAINER_ALOLA_MALIE_GYM_T1 ===
+Name: CARLA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MAGNETON
+Level: 28
+
+SPECIES_GRUBBIN
+Level: 29
+
+=== TRAINER_ALOLA_MALIE_GYM_T2 ===
+Name: EDU
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TOGEDEMARU
+Level: 28
+
+SPECIES_GRUBBIN
+Level: 29
+
+=== TRAINER_ALOLA_LEADER_ACEROLA ===
+Name: ACEROLA
+Class: Leader Frlg
+Pic: Hex Maniac
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_DRIFBLIM
+Level: 36
+
+SPECIES_FROSLASS
+Level: 36
+
+SPECIES_PALOSSAND
+Level: 37
+
+SPECIES_DHELMISE
+Level: 37
+
+SPECIES_MIMIKYU_DISGUISED @ ITEM_MIMIKIUM_Z
+Level: 38
+
+=== TRAINER_ALOLA_TAPU_GYM_T1 ===
+Name: JANAINA
+Class: Parasol Lady
+Pic: Parasol Lady
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_HAUNTER
+Level: 34
+
+SPECIES_SHUPPET
+Level: 35
+
+=== TRAINER_ALOLA_TAPU_GYM_T2 ===
+Name: LARA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SANDYGAST
+Level: 34
+
+SPECIES_DRIFLOON
+Level: 35
+
+=== TRAINER_ALOLA_GRUNT_1 ===
+Name: SKULL
+Class: Team Rocket Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_RATICATE_ALOLA
+Level: 39
+
+SPECIES_SALANDIT
+Level: 39
+
+SPECIES_ZUBAT
+Level: 40
+
+=== TRAINER_ALOLA_GRUNT_2 ===
+Name: PLUMERIA
+Class: Team Rocket Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GOLBAT
+Level: 39
+
+SPECIES_SALAZZLE
+Level: 39
+
+SPECIES_GENGAR
+Level: 40
+
+=== TRAINER_ALOLA_BOSS ===
+Name: GUZMA
+Class: Boss Frlg
+Pic: Rocker Frlg
+Gender: Male
+Music: Suspicious
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MASQUERAIN
+Level: 41
+
+SPECIES_PINSIR @ ITEM_PINSIRITE
+Level: 41
+
+SPECIES_ARIADOS
+Level: 42
+
+SPECIES_SCIZOR
+Level: 42
+
+SPECIES_GOLISOPOD @ ITEM_BUGINIUM_Z
+Level: 43
+
+=== TRAINER_ALOLA_LEADER_HAPU ===
+Name: HAPU
+Class: Leader Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: Yes
+AI: Smart Trainer / Smart Switching
+
+SPECIES_GOLURK
+Level: 41
+
+SPECIES_GASTRODON_EAST
+Level: 41
+
+SPECIES_FLYGON
+Level: 42
+
+SPECIES_DUGTRIO_ALOLA
+Level: 42
+
+SPECIES_MUDSDALE @ ITEM_GROUNDIUM_Z
+Level: 43
+
+=== TRAINER_ALOLA_SEAFOLK_GYM_T1 ===
+Name: MAURO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SANDYGAST
+Level: 39
+
+SPECIES_MUDBRAY
+Level: 40
+
+=== TRAINER_ALOLA_SEAFOLK_GYM_T2 ===
+Name: DANILO
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GASTRODON_EAST
+Level: 39
+
+SPECIES_DUGTRIO_ALOLA
+Level: 40
+
+=== TRAINER_ALOLA_LEADER_NANU ===
+Name: NANU
+Class: Leader Frlg
+Pic: Palace Maven Spenser
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SABLEYE @ ITEM_SABLENITE
+Level: 47
+
+SPECIES_KROOKODILE
+Level: 47
+
+SPECIES_HONCHKROW
+Level: 48
+
+SPECIES_ABSOL
+Level: 48
+
+SPECIES_PERSIAN_ALOLA @ ITEM_DARKINIUM_Z
+Level: 49
+
+=== TRAINER_ALOLA_LANAKILA_GYM_T1 ===
+Name: OLGA
+Class: Hex Maniac
+Pic: Hex Maniac
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SABLEYE
+Level: 45
+
+SPECIES_MEOWTH_ALOLA
+Level: 46
+
+=== TRAINER_ALOLA_LANAKILA_GYM_T2 ===
+Name: RUI
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MEOWTH_ALOLA
+Level: 45
+
+SPECIES_KROKOROK
+Level: 46
+
+=== TRAINER_ALOLA_LEAGUE_MOLAYNE ===
+Name: MOLAYNE
+Class: Elite Four Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_KLEFKI
+Level: 51
+
+SPECIES_BRONZONG
+Level: 51
+
+SPECIES_METAGROSS @ ITEM_METAGROSSITE
+Level: 52
+
+SPECIES_BISHARP
+Level: 52
+
+SPECIES_DUGTRIO_ALOLA @ ITEM_STEELIUM_Z
+Level: 53
+
+=== TRAINER_ALOLA_LEAGUE_OLIVIA ===
+Name: OLIVIA
+Class: Elite Four Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_RELICANTH
+Level: 52
+
+SPECIES_CARBINK
+Level: 52
+
+SPECIES_GOLEM_ALOLA
+Level: 53
+
+SPECIES_PROBOPASS
+Level: 53
+
+SPECIES_LYCANROC_MIDNIGHT @ ITEM_ROCKIUM_Z
+Level: 54
+
+=== TRAINER_ALOLA_LEAGUE_ACEROLA ===
+Name: ACEROLA
+Class: Elite Four Frlg
+Pic: Hex Maniac
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_BANETTE @ ITEM_BANETTITE
+Level: 53
+
+SPECIES_DRIFBLIM
+Level: 53
+
+SPECIES_FROSLASS
+Level: 54
+
+SPECIES_DHELMISE
+Level: 54
+
+SPECIES_PALOSSAND @ ITEM_GHOSTIUM_Z
+Level: 55
+
+=== TRAINER_ALOLA_LEAGUE_KAHILI ===
+Name: KAHILI
+Class: Elite Four Frlg
+Pic: Running Triathlete F
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SKARMORY
+Level: 54
+
+SPECIES_CROBAT
+Level: 54
+
+SPECIES_ORICORIO_POM_POM
+Level: 55
+
+SPECIES_MANDIBUZZ
+Level: 55
+
+SPECIES_TOUCANNON @ ITEM_FLYINIUM_Z
+Level: 56
+
+=== TRAINER_ALOLA_LEAGUE_KUKUI ===
+Name: KUKUI
+Class: Champion Frlg
+Pic: Guitarist
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_LYCANROC_MIDDAY
+Level: 57
+
+SPECIES_NINETALES_ALOLA
+Level: 58
+
+SPECIES_BRAVIARY
+Level: 58
+
+SPECIES_MAGNEZONE
+Level: 59
+
+SPECIES_SNORLAX @ ITEM_SNORLIUM_Z
+Level: 59
+
+SPECIES_INCINEROAR @ ITEM_INCINIUM_Z
+Level: 60
+
+=== TRAINER_GALAR_ROTA1_T1 ===
+Name: DANILO
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ROOKIDEE
+Level: 5
+
+SPECIES_NICKIT
+Level: 6
+
+=== TRAINER_GALAR_ROTA1_T2 ===
+Name: DEBORA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ROOKIDEE
+Level: 5
+
+SPECIES_NICKIT
+Level: 6
+
+=== TRAINER_GALAR_ROTA1_T3 ===
+Name: NOEL
+Class: School Kid
+Pic: School Kid M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_NICKIT
+Level: 5
+
+SPECIES_LECHONK
+Level: 5
+
+SPECIES_BLIPBUG
+Level: 6
+
+=== TRAINER_GALAR_RIVAL_1 ===
+Name: HOP
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WOOLOO
+Level: 6
+
+SPECIES_ROOKIDEE
+Level: 6
+
+SPECIES_RABOOT
+Level: 7
+
+=== TRAINER_GALAR_ROTA3_T1 ===
+Name: IGOR
+Class: School Kid
+Pic: School Kid M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BLIPBUG
+Level: 5
+
+SPECIES_SKWOVET
+Level: 6
+
+=== TRAINER_GALAR_ROTA3_T2 ===
+Name: EDU
+Class: Rich Boy
+Pic: Rich Boy
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_LITTEN
+Level: 5
+
+SPECIES_WOOLOO
+Level: 6
+
+=== TRAINER_GALAR_ROTA3_T3 ===
+Name: JANAINA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BLIPBUG
+Level: 5
+
+SPECIES_SKWOVET
+Level: 5
+
+SPECIES_STARLY
+Level: 6
+
+=== TRAINER_GALAR_ROTA5_T1 ===
+Name: VITOR
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BLIPBUG
+Level: 11
+
+SPECIES_ROOKIDEE
+Level: 12
+
+=== TRAINER_GALAR_ROTA5_T2 ===
+Name: HEBE
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_LITTEN
+Level: 11
+
+SPECIES_SKWOVET
+Level: 12
+
+=== TRAINER_GALAR_ROTA5_T3 ===
+Name: JUCA
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ROOKIDEE
+Level: 11
+
+SPECIES_BLIPBUG
+Level: 11
+
+SPECIES_SKWOVET
+Level: 12
+
+=== TRAINER_GALAR_SELVAGEM_T1 ===
+Name: NOEMI
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CLOBBOPUS
+Level: 22
+
+SPECIES_TOXEL
+Level: 22
+
+SPECIES_WEAVILE
+Level: 23
+
+=== TRAINER_GALAR_SELVAGEM_T2 ===
+Name: KAUA
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_APPLIN
+Level: 22
+
+SPECIES_CLOBBOPUS
+Level: 22
+
+SPECIES_SIZZLIPEDE
+Level: 23
+
+=== TRAINER_GALAR_SELVAGEM_T3 ===
+Name: NILO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SILICOBRA
+Level: 21
+
+SPECIES_TOXEL
+Level: 22
+
+SPECIES_SIZZLIPEDE
+Level: 22
+
+SPECIES_WEAVILE
+Level: 23
+
+=== TRAINER_GALAR_ROTA6_T1 ===
+Name: SAULO
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CLOBBOPUS
+Level: 22
+
+SPECIES_SILICOBRA
+Level: 22
+
+SPECIES_APPLIN
+Level: 23
+
+=== TRAINER_GALAR_ROTA6_T2 ===
+Name: SOFIA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_KOMMO_O
+Level: 22
+
+SPECIES_APPLIN
+Level: 22
+
+SPECIES_SIZZLIPEDE
+Level: 23
+
+=== TRAINER_GALAR_ROTA6_T3 ===
+Name: JONAS
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SILICOBRA
+Level: 21
+
+SPECIES_APPLIN
+Level: 22
+
+SPECIES_TOXEL
+Level: 22
+
+SPECIES_SIZZLIPEDE
+Level: 23
+
+=== TRAINER_GALAR_RIVAL_2 ===
+Name: HOP
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_DUBWOOL
+Level: 29
+
+SPECIES_CORVISQUIRE
+Level: 30
+
+SPECIES_TREVENANT
+Level: 30
+
+SPECIES_CINDERACE
+Level: 31
+
+=== TRAINER_GALAR_BOSQUE_T1 ===
+Name: CLARA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SINISTEA_PHONY
+Level: 27
+
+SPECIES_IMPIDIMP
+Level: 27
+
+SPECIES_VOLCARONA
+Level: 28
+
+=== TRAINER_GALAR_BOSQUE_T2 ===
+Name: IURI
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SINISTEA_PHONY
+Level: 27
+
+SPECIES_PONYTA_GALAR
+Level: 27
+
+SPECIES_HATENNA
+Level: 28
+
+=== TRAINER_GALAR_BOSQUE_T3 ===
+Name: VASCO
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MILCERY
+Level: 26
+
+SPECIES_KOMMO_O
+Level: 27
+
+SPECIES_IMPIDIMP
+Level: 27
+
+SPECIES_HATENNA
+Level: 28
+
+=== TRAINER_GALAR_ROTA8_T1 ===
+Name: ALINE
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_VOLCARONA
+Level: 33
+
+SPECIES_MILCERY
+Level: 33
+
+SPECIES_SINISTEA_PHONY
+Level: 34
+
+=== TRAINER_GALAR_ROTA8_T2 ===
+Name: MURILO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MILCERY
+Level: 33
+
+SPECIES_HATENNA
+Level: 33
+
+SPECIES_VOLCARONA
+Level: 34
+
+=== TRAINER_GALAR_ROTA8_T3 ===
+Name: BRENO
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MILCERY
+Level: 32
+
+SPECIES_IMPIDIMP
+Level: 33
+
+SPECIES_SINISTEA_PHONY
+Level: 33
+
+SPECIES_HATENNA
+Level: 34
+
+=== TRAINER_GALAR_ROTA9_T1 ===
+Name: TOMAS
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SNOM
+Level: 39
+
+SPECIES_CUFANT
+Level: 39
+
+SPECIES_INDEEDEE_M
+Level: 40
+
+=== TRAINER_GALAR_ROTA9_T2 ===
+Name: GABI
+Class: Tuber F
+Pic: Tuber F
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SNOM
+Level: 39
+
+SPECIES_STONJOURNER
+Level: 39
+
+SPECIES_EISCUE_ICE
+Level: 40
+
+=== TRAINER_GALAR_ROTA9_T3 ===
+Name: YARA
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_EISCUE_ICE
+Level: 38
+
+SPECIES_INDEEDEE_M
+Level: 39
+
+SPECIES_CUFANT
+Level: 39
+
+SPECIES_MORPEKO_FULL_BELLY
+Level: 40
+
+=== TRAINER_GALAR_RIVAL_3 ===
+Name: HOP
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_DUBWOOL
+Level: 48
+
+SPECIES_CORVIKNIGHT
+Level: 48
+
+SPECIES_PINCURCHIN
+Level: 49
+
+SPECIES_SNORLAX
+Level: 49
+
+SPECIES_CINDERACE
+Level: 50
+Dynamax Level: 10
+Gigantamax: Yes
+
+=== TRAINER_GALAR_ROTA10_T1 ===
+Name: RAUL
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WEAVILE
+Level: 44
+
+SPECIES_COPPERAJAH
+Level: 44
+
+SPECIES_CORVIKNIGHT
+Level: 45
+
+=== TRAINER_GALAR_ROTA10_T2 ===
+Name: NINA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CORVIKNIGHT
+Level: 44
+
+SPECIES_DRAKLOAK
+Level: 44
+
+SPECIES_COPPERAJAH
+Level: 45
+
+=== TRAINER_GALAR_ROTA10_T3 ===
+Name: JULIA
+Class: Triathlete
+Pic: Running Triathlete F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DUBWOOL
+Level: 43
+
+SPECIES_THIEVUL
+Level: 44
+
+SPECIES_DRAKLOAK
+Level: 44
+
+SPECIES_COALOSSAL
+Level: 45
+
+=== TRAINER_GALAR_LEADER_KABU ===
+Name: KABU
+Class: Leader Frlg
+Pic: Running Triathlete M
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_NINETALES
+Level: 21
+
+SPECIES_ARCANINE
+Level: 22
+
+SPECIES_COALOSSAL
+Level: 22
+
+SPECIES_CENTISKORCH
+Level: 23
+Dynamax Level: 10
+Gigantamax: Yes
+
+=== TRAINER_GALAR_MOTOSTOKE_GYM_T1 ===
+Name: GUSTAVO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GROWLITHE
+Level: 19
+
+SPECIES_LITWICK
+Level: 20
+
+=== TRAINER_GALAR_MOTOSTOKE_GYM_T2 ===
+Name: LAURO
+Class: Kindler
+Pic: Kindler
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_VULPIX
+Level: 19
+
+SPECIES_GROWLITHE
+Level: 20
+
+=== TRAINER_GALAR_LEADER_MILO ===
+Name: MILO
+Class: Leader Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_GOSSIFLEUR
+Level: 9
+
+SPECIES_FLAPPLE
+Level: 10
+
+SPECIES_ROSERADE
+Level: 10
+
+SPECIES_ELDEGOSS
+Level: 11
+Dynamax Level: 10
+
+=== TRAINER_GALAR_TURFFIELD_GYM_T1 ===
+Name: TAIS
+Class: Parasol Lady
+Pic: Parasol Lady
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_APPLIN
+Level: 7
+
+SPECIES_CHERUBI
+Level: 8
+
+=== TRAINER_GALAR_TURFFIELD_GYM_T2 ===
+Name: BELA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_APPLIN
+Level: 7
+
+SPECIES_ROSELIA
+Level: 8
+
+=== TRAINER_GALAR_LEADER_NESSA ===
+Name: NESSA
+Class: Leader Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_GOLDEEN
+Level: 15
+
+SPECIES_BARRASKEWDA
+Level: 16
+
+SPECIES_PELIPPER
+Level: 16
+
+SPECIES_DREDNAW
+Level: 17
+Dynamax Level: 10
+Gigantamax: Yes
+
+=== TRAINER_GALAR_HULBURY_GYM_T1 ===
+Name: NANDO
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PINCURCHIN
+Level: 13
+
+SPECIES_GOLDEEN
+Level: 14
+
+=== TRAINER_GALAR_HULBURY_GYM_T2 ===
+Name: JOEL
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PINCURCHIN
+Level: 13
+
+SPECIES_CHEWTLE
+Level: 14
+
+=== TRAINER_GALAR_LEADER_RAIHAN ===
+Name: RAIHAN
+Class: Leader Frlg
+Pic: Dragon Tamer
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: Yes
+AI: Smart Trainer / Smart Switching
+
+SPECIES_TORKOAL
+Level: 50
+
+SPECIES_FLYGON
+Level: 51
+
+SPECIES_TURTONATOR
+Level: 51
+
+SPECIES_GOODRA
+Level: 52
+
+SPECIES_SANDACONDA
+Level: 52
+
+SPECIES_DURALUDON
+Level: 53
+Dynamax Level: 10
+Gigantamax: Yes
+
+=== TRAINER_GALAR_HAMMERLOCKE_GYM_T1 ===
+Name: LUCIO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SLIGGOO
+Level: 49
+
+SPECIES_FLYGON
+Level: 50
+
+=== TRAINER_GALAR_HAMMERLOCKE_GYM_T2 ===
+Name: PEDRO
+Class: Dragon Tamer
+Pic: Dragon Tamer
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DRAKLOAK
+Level: 49
+
+SPECIES_SLIGGOO
+Level: 50
+
+=== TRAINER_GALAR_LEADER_BEA ===
+Name: BEA
+Class: Leader Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_HITMONTOP
+Level: 27
+
+SPECIES_FALINKS
+Level: 27
+
+SPECIES_SIRFETCHD
+Level: 28
+
+SPECIES_GRAPPLOCT
+Level: 28
+
+SPECIES_MACHAMP
+Level: 29
+Dynamax Level: 10
+Gigantamax: Yes
+
+=== TRAINER_GALAR_STOW_GYM_T1 ===
+Name: OLGA
+Class: Crush Girl Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MACHOKE
+Level: 25
+
+SPECIES_CLOBBOPUS
+Level: 26
+
+=== TRAINER_GALAR_STOW_GYM_T2 ===
+Name: DAVI
+Class: Black Belt Frlg
+Pic: Black Belt Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CLOBBOPUS
+Level: 25
+
+SPECIES_HITMONTOP
+Level: 26
+
+=== TRAINER_GALAR_LEADER_OPAL ===
+Name: OPAL
+Class: Leader Frlg
+Pic: Expert F
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_WEEZING_GALAR
+Level: 33
+
+SPECIES_MAWILE
+Level: 33
+
+SPECIES_TOGEKISS
+Level: 34
+
+SPECIES_HATTERENE
+Level: 34
+
+SPECIES_ALCREMIE
+Level: 35
+Dynamax Level: 10
+Gigantamax: Yes
+
+=== TRAINER_GALAR_BALLONLEA_GYM_T1 ===
+Name: AMANDA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SWIRLIX
+Level: 31
+
+SPECIES_PONYTA_GALAR
+Level: 32
+
+=== TRAINER_GALAR_BALLONLEA_GYM_T2 ===
+Name: MALU
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PONYTA_GALAR
+Level: 31
+
+SPECIES_IMPIDIMP
+Level: 32
+
+=== TRAINER_GALAR_LEADER_GORDIE ===
+Name: GORDIE
+Class: Leader Frlg
+Pic: Pyramid King Brandon
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_BARBARACLE
+Level: 39
+
+SPECIES_SHUCKLE
+Level: 39
+
+SPECIES_STONJOURNER
+Level: 40
+
+SPECIES_TYRANITAR
+Level: 40
+
+SPECIES_COALOSSAL
+Level: 41
+Dynamax Level: 10
+Gigantamax: Yes
+
+=== TRAINER_GALAR_CIRCHESTER_GYM_T1 ===
+Name: LIA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SHUCKLE
+Level: 37
+
+SPECIES_ROLYCOLY
+Level: 38
+
+=== TRAINER_GALAR_CIRCHESTER_GYM_T2 ===
+Name: GIL
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BARBARACLE
+Level: 37
+
+SPECIES_ROLYCOLY
+Level: 38
+
+=== TRAINER_GALAR_GRUNT_1 ===
+Name: COSMOS
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CUFANT
+Level: 49
+
+SPECIES_BRONZONG
+Level: 49
+
+SPECIES_DURALUDON
+Level: 50
+
+=== TRAINER_GALAR_GRUNT_2 ===
+Name: OLEANA
+Class: Scientist Frlg
+Pic: Lady Frlg
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FROSLASS
+Level: 48
+
+SPECIES_TSAREENA
+Level: 49
+
+SPECIES_SALAZZLE
+Level: 49
+
+SPECIES_GARBODOR
+Level: 50
+Dynamax Level: 10
+Gigantamax: Yes
+
+=== TRAINER_GALAR_BOSS ===
+Name: ROSE
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Suspicious
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_ESCAVALIER
+Level: 50
+
+SPECIES_FERROTHORN
+Level: 50
+
+SPECIES_PERRSERKER
+Level: 51
+
+SPECIES_KLINKLANG
+Level: 51
+
+SPECIES_COPPERAJAH
+Level: 52
+Dynamax Level: 10
+Gigantamax: Yes
+
+=== TRAINER_GALAR_LEADER_PIERS ===
+Name: PIERS
+Class: Leader Frlg
+Pic: Rocker Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SCRAFTY
+Level: 45
+
+SPECIES_MALAMAR
+Level: 45
+
+SPECIES_SKUNTANK
+Level: 46
+
+SPECIES_THIEVUL
+Level: 46
+
+SPECIES_OBSTAGOON @ ITEM_DARKINIUM_Z
+Level: 47
+
+=== TRAINER_GALAR_SPIKEMUTH_GYM_T1 ===
+Name: CAIO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_NICKIT
+Level: 43
+
+SPECIES_SCRAFTY
+Level: 44
+
+=== TRAINER_GALAR_SPIKEMUTH_GYM_T2 ===
+Name: ARTUR
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_LINOONE_GALAR
+Level: 43
+
+SPECIES_SCRAFTY
+Level: 44
+
+=== TRAINER_GALAR_LEAGUE_MARNIE ===
+Name: MARNIE
+Class: Elite Four Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_LIEPARD
+Level: 55
+
+SPECIES_TOXICROAK
+Level: 55
+
+SPECIES_SCRAFTY
+Level: 56
+
+SPECIES_MORPEKO_FULL_BELLY
+Level: 56
+
+SPECIES_GRIMMSNARL
+Level: 57
+Dynamax Level: 10
+Gigantamax: Yes
+
+=== TRAINER_GALAR_LEAGUE_BEDE ===
+Name: BEDE
+Class: Elite Four Frlg
+Pic: Rich Boy
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MAWILE @ ITEM_MAWILITE
+Level: 56
+
+SPECIES_GARDEVOIR
+Level: 56
+
+SPECIES_SYLVEON
+Level: 57
+
+SPECIES_RAPIDASH_GALAR
+Level: 57
+
+SPECIES_HATTERENE
+Level: 58
+Dynamax Level: 10
+Gigantamax: Yes
+
+=== TRAINER_GALAR_LEAGUE_HOP ===
+Name: HOP
+Class: Elite Four Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_DUBWOOL
+Level: 58
+
+SPECIES_CORVIKNIGHT
+Level: 58
+
+SPECIES_PINCURCHIN
+Level: 59
+
+SPECIES_SNORLAX
+Level: 59
+Dynamax Level: 10
+Gigantamax: Yes
+
+SPECIES_CRAMORANT
+Level: 60
+
+=== TRAINER_GALAR_LEAGUE_LEON ===
+Name: LEON
+Class: Champion Frlg
+Pic: Dome Ace Tucker
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_AEGISLASH
+Level: 62
+
+SPECIES_DRAGAPULT
+Level: 63
+
+SPECIES_HAXORUS
+Level: 63
+
+SPECIES_RHYPERIOR
+Level: 64
+
+SPECIES_MR_RIME
+Level: 64
+
+SPECIES_CHARIZARD
+Level: 65
+Dynamax Level: 10
+Gigantamax: Yes
+
+=== TRAINER_PALDEA_SUL1_T1 ===
+Name: LUCIO
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TAROUNTULA
+Level: 5
+
+SPECIES_FIDOUGH
+Level: 6
+
+=== TRAINER_PALDEA_SUL1_T2 ===
+Name: LIA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_NYMBLE
+Level: 5
+
+SPECIES_MAREEP
+Level: 6
+
+=== TRAINER_PALDEA_SUL1_T3 ===
+Name: ARTUR
+Class: School Kid
+Pic: School Kid M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FIDOUGH
+Level: 5
+
+SPECIES_NYMBLE
+Level: 5
+
+SPECIES_PAWMI
+Level: 6
+
+=== TRAINER_PALDEA_RIVAL_1 ===
+Name: NEMONA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PAWMI
+Level: 5
+
+SPECIES_ROCKRUFF
+Level: 5
+
+SPECIES_FLORAGATO
+Level: 6
+
+=== TRAINER_PALDEA_SUL2_T1 ===
+Name: MURILO
+Class: Guitarist
+Pic: Guitarist
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TAROUNTULA
+Level: 5
+
+SPECIES_FIDOUGH
+Level: 6
+
+=== TRAINER_PALDEA_SUL2_T2 ===
+Name: MAURO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_NYMBLE
+Level: 5
+
+SPECIES_MAREEP
+Level: 6
+
+=== TRAINER_PALDEA_SUL2_T3 ===
+Name: JUCA
+Class: School Kid
+Pic: School Kid M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FIDOUGH
+Level: 5
+
+SPECIES_NYMBLE
+Level: 5
+
+SPECIES_LECHONK
+Level: 6
+
+=== TRAINER_PALDEA_SUL3_T1 ===
+Name: SAULO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FIDOUGH
+Level: 10
+
+SPECIES_FENNEKIN
+Level: 11
+
+=== TRAINER_PALDEA_SUL3_T2 ===
+Name: PILAR
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PAWMI
+Level: 10
+
+SPECIES_TAROUNTULA
+Level: 11
+
+=== TRAINER_PALDEA_SUL3_T3 ===
+Name: KAUA
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PATRAT
+Level: 10
+
+SPECIES_TAROUNTULA
+Level: 10
+
+SPECIES_LECHONK
+Level: 11
+
+=== TRAINER_PALDEA_LESTE1_T1 ===
+Name: LAURO
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WATTREL
+Level: 15
+
+SPECIES_MASCHIFF
+Level: 16
+
+=== TRAINER_PALDEA_LESTE1_T2 ===
+Name: FATIMA
+Class: Tuber F
+Pic: Tuber F
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_NOIVERN
+Level: 15
+
+SPECIES_WATTREL
+Level: 16
+
+=== TRAINER_PALDEA_LESTE1_T3 ===
+Name: DEBORA
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WATTREL
+Level: 15
+
+SPECIES_SMOLIV
+Level: 15
+
+SPECIES_MASCHIFF
+Level: 16
+
+=== TRAINER_PALDEA_OESTE1_T1 ===
+Name: ISIS
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_NACLI
+Level: 21
+
+SPECIES_TYRANITAR
+Level: 21
+
+SPECIES_CHARCADET
+Level: 22
+
+=== TRAINER_PALDEA_OESTE1_T2 ===
+Name: DAVI
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TYRANITAR
+Level: 21
+
+SPECIES_CHARCADET
+Level: 21
+
+SPECIES_BRAMBLIN
+Level: 22
+
+=== TRAINER_PALDEA_OESTE1_T3 ===
+Name: LEANDRO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_RELLOR
+Level: 20
+
+SPECIES_DRAGAPULT
+Level: 21
+
+SPECIES_BRAMBLIN
+Level: 21
+
+SPECIES_KLAWF
+Level: 22
+
+=== TRAINER_PALDEA_RIVAL_2 ===
+Name: NEMONA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_PAWMOT
+Level: 28
+
+SPECIES_LYCANROC_MIDDAY
+Level: 29
+
+SPECIES_GOOMY
+Level: 29
+
+SPECIES_MEOWSCARADA
+Level: 30
+
+=== TRAINER_PALDEA_OESTE2_T1 ===
+Name: IURI
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BOMBIRDIER
+Level: 26
+
+SPECIES_SALAMENCE
+Level: 26
+
+SPECIES_FLITTLE
+Level: 27
+
+=== TRAINER_PALDEA_OESTE2_T2 ===
+Name: CIRO
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WIGLETT
+Level: 26
+
+SPECIES_TADBULB
+Level: 26
+
+SPECIES_GREAVARD
+Level: 27
+
+=== TRAINER_PALDEA_OESTE2_T3 ===
+Name: FELIPE
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BOMBIRDIER
+Level: 25
+
+SPECIES_TADBULB
+Level: 26
+
+SPECIES_FLITTLE
+Level: 26
+
+SPECIES_GREAVARD
+Level: 27
+
+=== TRAINER_PALDEA_OESTE3_T1 ===
+Name: NILO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BOMBIRDIER
+Level: 26
+
+SPECIES_TINKATINK
+Level: 26
+
+SPECIES_SALAMENCE
+Level: 27
+
+=== TRAINER_PALDEA_OESTE3_T2 ===
+Name: IRIS
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BOMBIRDIER
+Level: 26
+
+SPECIES_GREAVARD
+Level: 26
+
+SPECIES_WIGLETT
+Level: 27
+
+=== TRAINER_PALDEA_OESTE3_T3 ===
+Name: BRENO
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GREAVARD
+Level: 25
+
+SPECIES_BOMBIRDIER
+Level: 26
+
+SPECIES_TINKATINK
+Level: 26
+
+SPECIES_WIGLETT
+Level: 27
+
+=== TRAINER_PALDEA_GLASEADO_T1 ===
+Name: DUDA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SALAMENCE
+Level: 31
+
+SPECIES_TINKATINK
+Level: 31
+
+SPECIES_GREAVARD
+Level: 32
+
+=== TRAINER_PALDEA_GLASEADO_T2 ===
+Name: HELENA
+Class: Triathlete
+Pic: Running Triathlete F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TINKATINK
+Level: 31
+
+SPECIES_WIGLETT
+Level: 31
+
+SPECIES_TADBULB
+Level: 32
+
+=== TRAINER_PALDEA_GLASEADO_T3 ===
+Name: DANILO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DRAGAPULT
+Level: 30
+
+SPECIES_GREAVARD
+Level: 31
+
+SPECIES_TADBULB
+Level: 31
+
+SPECIES_FLITTLE
+Level: 32
+
+=== TRAINER_PALDEA_SUL6_T1 ===
+Name: TAIS
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ORTHWORM
+Level: 37
+
+SPECIES_VAROOM
+Level: 37
+
+SPECIES_FRIGIBAX
+Level: 38
+
+=== TRAINER_PALDEA_SUL6_T2 ===
+Name: HEITOR
+Class: Black Belt Frlg
+Pic: Black Belt Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FRIGIBAX
+Level: 37
+
+SPECIES_GIMMIGHOUL_CHEST
+Level: 37
+
+SPECIES_VAROOM
+Level: 38
+
+=== TRAINER_PALDEA_SUL6_T3 ===
+Name: HUGO
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GIMMIGHOUL_CHEST
+Level: 37
+
+SPECIES_HAXORUS
+Level: 37
+
+SPECIES_VAROOM
+Level: 38
+
+=== TRAINER_PALDEA_SUL6_T4 ===
+Name: INGRID
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GLIMMET
+Level: 36
+
+SPECIES_ORTHWORM
+Level: 37
+
+SPECIES_FRIGIBAX
+Level: 37
+
+SPECIES_VAROOM
+Level: 38
+
+=== TRAINER_PALDEA_RIVAL_3 ===
+Name: NEMONA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_PAWMOT
+Level: 51
+
+SPECIES_LYCANROC_MIDDAY
+Level: 51
+
+SPECIES_GOODRA
+Level: 52
+
+SPECIES_DUDUNSPARCE_TWO_SEGMENT
+Level: 52
+
+SPECIES_MEOWSCARADA
+Level: 53
+Tera Type: Grass
+
+=== TRAINER_PALDEA_CRATERA_T1 ===
+Name: YURI
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ARCTIBAX
+Level: 47
+
+SPECIES_MABOSSTIFF
+Level: 47
+
+SPECIES_KILOWATTREL
+Level: 48
+
+=== TRAINER_PALDEA_CRATERA_T2 ===
+Name: ENZO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MABOSSTIFF
+Level: 47
+
+SPECIES_ARCTIBAX
+Level: 47
+
+SPECIES_KILOWATTREL
+Level: 48
+
+=== TRAINER_PALDEA_CRATERA_T3 ===
+Name: FABIO
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GARGANACL
+Level: 46
+
+SPECIES_ARCTIBAX
+Level: 47
+
+SPECIES_DRAGAPULT
+Level: 47
+
+SPECIES_KILOWATTREL
+Level: 48
+
+=== TRAINER_PALDEA_LEADER_GRUSHA ===
+Name: GRUSHA
+Class: Leader Frlg
+Pic: Running Triathlete M
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_FROSMOTH
+Level: 49
+
+SPECIES_BEARTIC
+Level: 49
+
+SPECIES_CETITAN
+Level: 50
+
+SPECIES_ARCTIBAX
+Level: 50
+
+SPECIES_ALTARIA
+Level: 51
+Tera Type: Ice
+
+=== TRAINER_PALDEA_MESAGOZA_GYM_T1 ===
+Name: VITOR
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_FRIGIBAX
+Level: 47
+
+SPECIES_CETODDLE
+Level: 48
+
+=== TRAINER_PALDEA_MESAGOZA_GYM_T2 ===
+Name: FLORA
+Class: Triathlete
+Pic: Running Triathlete F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SNOM
+Level: 47
+
+SPECIES_FRIGIBAX
+Level: 48
+
+=== TRAINER_PALDEA_LEADER_KATY ===
+Name: KATY
+Class: Leader Frlg
+Pic: Pokefan F
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_NYMBLE
+Level: 9
+
+SPECIES_TAROUNTULA
+Level: 10
+
+SPECIES_LOKIX
+Level: 10
+
+SPECIES_TEDDIURSA
+Level: 11
+Tera Type: Bug
+
+=== TRAINER_PALDEA_CORTONDO_GYM_T1 ===
+Name: NOEMI
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_NYMBLE
+Level: 7
+
+SPECIES_RELLOR
+Level: 8
+
+=== TRAINER_PALDEA_CORTONDO_GYM_T2 ===
+Name: GUSTAVO
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_RELLOR
+Level: 7
+
+SPECIES_NYMBLE
+Level: 8
+
+=== TRAINER_PALDEA_LEADER_BRASSIUS ===
+Name: BRASSIUS
+Class: Leader Frlg
+Pic: Painter Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_PETILIL
+Level: 14
+
+SPECIES_ARBOLIVA
+Level: 15
+
+SPECIES_SCOVILLAIN
+Level: 15
+
+SPECIES_SUDOWOODO
+Level: 16
+Tera Type: Grass
+
+=== TRAINER_PALDEA_ARTAZON_GYM_T1 ===
+Name: WANDA
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PETILIL
+Level: 12
+
+SPECIES_SMOLIV
+Level: 13
+
+=== TRAINER_PALDEA_ARTAZON_GYM_T2 ===
+Name: AMANDA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SMOLIV
+Level: 12
+
+SPECIES_PETILIL
+Level: 13
+
+=== TRAINER_PALDEA_LEADER_IONO ===
+Name: IONO
+Class: Leader Frlg
+Pic: School Kid F
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_KILOWATTREL
+Level: 20
+
+SPECIES_BELLIBOLT
+Level: 21
+
+SPECIES_LUXRAY
+Level: 21
+
+SPECIES_MISMAGIUS
+Level: 22
+Tera Type: Electric
+
+=== TRAINER_PALDEA_LEVINCIA_GYM_T1 ===
+Name: SAMUEL
+Class: Rich Boy
+Pic: Rich Boy
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TADBULB
+Level: 18
+
+SPECIES_WATTREL
+Level: 19
+
+=== TRAINER_PALDEA_LEVINCIA_GYM_T2 ===
+Name: IGOR
+Class: Gentleman Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WATTREL
+Level: 18
+
+SPECIES_TADBULB
+Level: 19
+
+=== TRAINER_PALDEA_LEADER_KOFU ===
+Name: KOFU
+Class: Leader Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_VELUZA
+Level: 26
+
+SPECIES_WUGTRIO
+Level: 27
+
+SPECIES_TATSUGIRI_CURLY
+Level: 27
+
+SPECIES_CRABOMINABLE
+Level: 28
+Tera Type: Water
+
+=== TRAINER_PALDEA_CASCARRAFA_GYM_T1 ===
+Name: PAULO
+Class: Sailor Frlg
+Pic: Sailor Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_VELUZA
+Level: 24
+
+SPECIES_WIGLETT
+Level: 25
+
+=== TRAINER_PALDEA_CASCARRAFA_GYM_T2 ===
+Name: DIEGO
+Class: Fisherman Frlg
+Pic: Fisherman Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WUGTRIO
+Level: 24
+
+SPECIES_VELUZA
+Level: 25
+
+=== TRAINER_PALDEA_GRUNT_1 ===
+Name: STAR
+Class: Biker Frlg
+Pic: School Kid M
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SHROODLE
+Level: 29
+
+SPECIES_VAROOM
+Level: 29
+
+SPECIES_HOUNDOUR
+Level: 30
+
+=== TRAINER_PALDEA_GRUNT_2 ===
+Name: GIACOMO
+Class: Biker Frlg
+Pic: Rocker Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MASCHIFF
+Level: 29
+
+SPECIES_PAWNIARD
+Level: 29
+
+SPECIES_REVAVROOM
+Level: 30
+
+=== TRAINER_PALDEA_BOSS ===
+Name: PENNY
+Class: Hex Maniac
+Pic: Channeler Frlg
+Gender: Female
+Music: Suspicious
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_UMBREON
+Level: 30
+
+SPECIES_VAPOREON
+Level: 31
+
+SPECIES_JOLTEON
+Level: 31
+
+SPECIES_FLAREON
+Level: 32
+
+SPECIES_LEAFEON
+Level: 32
+
+SPECIES_SYLVEON
+Level: 33
+
+=== TRAINER_PALDEA_LEADER_LARRY ===
+Name: LARRY
+Class: Leader Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_KOMALA
+Level: 31
+
+SPECIES_DUDUNSPARCE_TWO_SEGMENT
+Level: 32
+
+SPECIES_OINKOLOGNE_M
+Level: 32
+
+SPECIES_STARAPTOR
+Level: 33
+Tera Type: Normal
+
+=== TRAINER_PALDEA_MEDALI_GYM_T1 ===
+Name: LARA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TANDEMAUS
+Level: 29
+
+SPECIES_DUNSPARCE
+Level: 30
+
+=== TRAINER_PALDEA_MEDALI_GYM_T2 ===
+Name: PEDRO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_DUNSPARCE
+Level: 29
+
+SPECIES_LECHONK
+Level: 30
+
+=== TRAINER_PALDEA_LEADER_RYME ===
+Name: RYME
+Class: Leader Frlg
+Pic: Pike Queen Lucy
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: Yes
+AI: Smart Trainer / Smart Switching
+
+SPECIES_BANETTE @ ITEM_BANETTITE
+Level: 37
+
+SPECIES_MIMIKYU_DISGUISED
+Level: 38
+
+SPECIES_HOUNDSTONE
+Level: 38
+
+SPECIES_TOXTRICITY_LOW_KEY
+Level: 39
+Tera Type: Ghost
+
+=== TRAINER_PALDEA_MONTENEVERA_GYM_T1 ===
+Name: BRUNA
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BRAMBLIN
+Level: 35
+
+SPECIES_SHUPPET
+Level: 36
+
+=== TRAINER_PALDEA_MONTENEVERA_GYM_T2 ===
+Name: JONAS
+Class: Rich Boy
+Pic: Rich Boy
+Gender: Male
+Music: Rich
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GREAVARD
+Level: 35
+
+SPECIES_SHUPPET
+Level: 36
+
+=== TRAINER_PALDEA_LEADER_TULIP ===
+Name: TULIP
+Class: Leader Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_FARIGIRAF
+Level: 43
+
+SPECIES_GARDEVOIR
+Level: 44
+
+SPECIES_ESPATHRA
+Level: 44
+
+SPECIES_FLORGES
+Level: 45
+Tera Type: Psychic
+
+=== TRAINER_PALDEA_ALFORNADA_GYM_T1 ===
+Name: OTTO
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_RABSCA
+Level: 41
+
+SPECIES_KIRLIA
+Level: 42
+
+=== TRAINER_PALDEA_ALFORNADA_GYM_T2 ===
+Name: GISELE
+Class: Hex Maniac
+Pic: Hex Maniac
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_KIRLIA
+Level: 41
+
+SPECIES_RABSCA
+Level: 42
+
+=== TRAINER_PALDEA_LEAGUE_RIKA ===
+Name: RIKA
+Class: Elite Four Frlg
+Pic: Pokemon Ranger F
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_WHISCASH
+Level: 53
+
+SPECIES_CAMERUPT @ ITEM_CAMERUPTITE
+Level: 53
+
+SPECIES_DONPHAN
+Level: 54
+
+SPECIES_DUGTRIO
+Level: 54
+
+SPECIES_CLODSIRE
+Level: 55
+Tera Type: Ground
+
+=== TRAINER_PALDEA_LEAGUE_POPPY ===
+Name: POPPY
+Class: Elite Four Frlg
+Pic: School Kid F
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_COPPERAJAH
+Level: 54
+
+SPECIES_MAGNEZONE
+Level: 54
+
+SPECIES_BRONZONG
+Level: 55
+
+SPECIES_CORVIKNIGHT
+Level: 55
+
+SPECIES_TINKATON
+Level: 56
+Tera Type: Steel
+
+=== TRAINER_PALDEA_LEAGUE_LARRY ===
+Name: LARRY
+Class: Elite Four Frlg
+Pic: Gentleman Frlg
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_TROPIUS
+Level: 55
+
+SPECIES_ORICORIO_SENSU
+Level: 55
+
+SPECIES_ALTARIA @ ITEM_ALTARIANITE
+Level: 56
+
+SPECIES_STARAPTOR
+Level: 56
+
+SPECIES_FLAMIGO
+Level: 57
+Tera Type: Flying
+
+=== TRAINER_PALDEA_LEAGUE_HASSEL ===
+Name: HASSEL
+Class: Elite Four Frlg
+Pic: Expert M
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_NOIVERN
+Level: 56
+
+SPECIES_DRAGALGE
+Level: 56
+
+SPECIES_FLAPPLE
+Level: 57
+
+SPECIES_HAXORUS
+Level: 57
+
+SPECIES_BAXCALIBUR
+Level: 58
+Tera Type: Dragon
+
+=== TRAINER_PALDEA_LEAGUE_GEETA ===
+Name: GEETA
+Class: Champion Frlg
+Pic: Lady Frlg
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_ESPATHRA
+Level: 59
+
+SPECIES_AVALUGG
+Level: 60
+
+SPECIES_KINGAMBIT
+Level: 60
+
+SPECIES_VELUZA
+Level: 61
+
+SPECIES_GOGOAT
+Level: 61
+
+SPECIES_GLIMMORA
+Level: 62
+Tera Type: Rock
+
+=== TRAINER_HISUI_CAMPOS1_T1 ===
+Name: SOFIA
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SHINX
+Level: 5
+
+SPECIES_BUIZEL
+Level: 6
+
+=== TRAINER_HISUI_CAMPOS1_T2 ===
+Name: IVAN
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BIDOOF
+Level: 5
+
+SPECIES_BUIZEL
+Level: 6
+
+=== TRAINER_HISUI_CAMPOS1_T3 ===
+Name: YASMIN
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_LILLIPUP
+Level: 5
+
+SPECIES_BUIZEL
+Level: 6
+
+=== TRAINER_HISUI_CAMPOS1_T4 ===
+Name: NANDO
+Class: School Kid
+Pic: School Kid M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SHINX
+Level: 5
+
+SPECIES_LILLIPUP
+Level: 5
+
+SPECIES_BUIZEL
+Level: 6
+
+=== TRAINER_HISUI_RIVAL_1 ===
+Name: AKARI
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PIKACHU
+Level: 11
+
+SPECIES_STARLY
+Level: 11
+
+SPECIES_DEWOTT
+Level: 12
+
+=== TRAINER_HISUI_CAMPOS2_T1 ===
+Name: JONAS
+Class: Youngster Frlg
+Pic: Youngster Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TAILLOW
+Level: 10
+
+SPECIES_BIDOOF
+Level: 11
+
+=== TRAINER_HISUI_CAMPOS2_T2 ===
+Name: OTTO
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BUIZEL
+Level: 10
+
+SPECIES_WURMPLE
+Level: 11
+
+=== TRAINER_HISUI_CAMPOS2_T3 ===
+Name: VIVI
+Class: Lass Frlg
+Pic: Lass Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BUIZEL
+Level: 10
+
+SPECIES_BIDOOF
+Level: 10
+
+SPECIES_WURMPLE
+Level: 11
+
+=== TRAINER_HISUI_CHARCO1_T1 ===
+Name: NILO
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GEODUDE
+Level: 15
+
+SPECIES_STANTLER
+Level: 16
+
+=== TRAINER_HISUI_CHARCO1_T2 ===
+Name: MALU
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BRELOOM
+Level: 15
+
+SPECIES_PONYTA
+Level: 16
+
+=== TRAINER_HISUI_CHARCO1_T3 ===
+Name: SELMA
+Class: Crush Girl Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BRELOOM
+Level: 15
+
+SPECIES_PARAS
+Level: 16
+
+=== TRAINER_HISUI_CHARCO1_T4 ===
+Name: CIRO
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PONYTA
+Level: 15
+
+SPECIES_STANTLER
+Level: 15
+
+SPECIES_GEODUDE
+Level: 16
+
+=== TRAINER_HISUI_CHARCO2_T1 ===
+Name: FABIO
+Class: Bug Catcher Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_QWILFISH_HISUI
+Level: 21
+
+SPECIES_SNEASEL_HISUI
+Level: 21
+
+SPECIES_GROWLITHE_HISUI
+Level: 22
+
+=== TRAINER_HISUI_CHARCO2_T2 ===
+Name: DAVI
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_QWILFISH_HISUI
+Level: 21
+
+SPECIES_GROWLITHE_HISUI
+Level: 21
+
+SPECIES_SNEASEL_HISUI
+Level: 22
+
+=== TRAINER_HISUI_CHARCO2_T3 ===
+Name: VASCO
+Class: Expert
+Pic: Expert M
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SNEASEL_HISUI
+Level: 21
+
+SPECIES_QWILFISH_HISUI
+Level: 21
+
+SPECIES_DRAGAPULT
+Level: 22
+
+=== TRAINER_HISUI_CHARCO2_T4 ===
+Name: SAULO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ZORUA_HISUI
+Level: 20
+
+SPECIES_GROWLITHE_HISUI
+Level: 21
+
+SPECIES_QWILFISH_HISUI
+Level: 21
+
+SPECIES_VOLTORB_HISUI
+Level: 22
+
+=== TRAINER_HISUI_RIVAL_2 ===
+Name: AKARI
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_RAICHU
+Level: 28
+
+SPECIES_STARAPTOR
+Level: 29
+
+SPECIES_CLEFAIRY
+Level: 29
+
+SPECIES_SAMUROTT_HISUI
+Level: 30
+
+=== TRAINER_HISUI_CORONET1_T1 ===
+Name: JUCA
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GLIGAR
+Level: 26
+
+SPECIES_PETILIL
+Level: 26
+
+SPECIES_URSARING
+Level: 27
+
+=== TRAINER_HISUI_CORONET1_T2 ===
+Name: ENZO
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_PETILIL
+Level: 26
+
+SPECIES_URSARING
+Level: 26
+
+SPECIES_TANGELA
+Level: 27
+
+=== TRAINER_HISUI_CORONET1_T3 ===
+Name: YARA
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_TANGELA
+Level: 25
+
+SPECIES_URSARING
+Level: 26
+
+SPECIES_PETILIL
+Level: 26
+
+SPECIES_SCYTHER
+Level: 27
+
+=== TRAINER_HISUI_COSTA1_T1 ===
+Name: JANAINA
+Class: Tuber F
+Pic: Tuber F
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SCYTHER
+Level: 31
+
+SPECIES_URSARING
+Level: 31
+
+SPECIES_GLIGAR
+Level: 32
+
+=== TRAINER_HISUI_COSTA1_T2 ===
+Name: PILAR
+Class: Swimmer F Frlg
+Pic: Swimmer F Frlg
+Gender: Female
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GLIGAR
+Level: 31
+
+SPECIES_TANGELA
+Level: 31
+
+SPECIES_DRAGAPULT
+Level: 32
+
+=== TRAINER_HISUI_COSTA1_T3 ===
+Name: YURI
+Class: Swimmer M Frlg
+Pic: Swimmer M Frlg
+Gender: Male
+Music: Swimmer
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GLIGAR
+Level: 30
+
+SPECIES_URSARING
+Level: 31
+
+SPECIES_PETILIL
+Level: 31
+
+SPECIES_TANGELA
+Level: 32
+
+=== TRAINER_HISUI_GELO1_T1 ===
+Name: ISIS
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SLIGGOO_HISUI
+Level: 37
+
+SPECIES_HIPPOPOTAS
+Level: 37
+
+SPECIES_BERGMITE
+Level: 38
+
+=== TRAINER_HISUI_GELO1_T2 ===
+Name: AMANDA
+Class: Triathlete
+Pic: Running Triathlete F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SLIGGOO_HISUI
+Level: 37
+
+SPECIES_HIPPOPOTAS
+Level: 37
+
+SPECIES_RUFFLET
+Level: 38
+
+=== TRAINER_HISUI_GELO1_T3 ===
+Name: HEITOR
+Class: Hiker Frlg
+Pic: Hiker Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ROTOM
+Level: 36
+
+SPECIES_BERGMITE
+Level: 37
+
+SPECIES_HIPPOPOTAS
+Level: 37
+
+SPECIES_SLIGGOO_HISUI
+Level: 38
+
+=== TRAINER_HISUI_RIVAL_3 ===
+Name: AKARI
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Female
+Items: Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_RAICHU
+Level: 51
+
+SPECIES_STARAPTOR
+Level: 51
+
+SPECIES_CLEFABLE
+Level: 52
+
+SPECIES_LUCARIO
+Level: 52
+
+SPECIES_SAMUROTT_HISUI
+Level: 53
+
+=== TRAINER_HISUI_CORONET2_T1 ===
+Name: IGOR
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ZOROARK_HISUI
+Level: 47
+
+SPECIES_KLEAVOR
+Level: 47
+
+SPECIES_WYRDEER
+Level: 48
+
+=== TRAINER_HISUI_CORONET2_T2 ===
+Name: GUSTAVO
+Class: Super Nerd Frlg
+Pic: Super Nerd Frlg
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WYRDEER
+Level: 47
+
+SPECIES_ZOROARK_HISUI
+Level: 47
+
+SPECIES_ELECTRODE_HISUI
+Level: 48
+
+=== TRAINER_HISUI_CORONET2_T3 ===
+Name: KAUA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_KLEAVOR
+Level: 46
+
+SPECIES_ELECTRODE_HISUI
+Level: 47
+
+SPECIES_ZOROARK_HISUI
+Level: 47
+
+SPECIES_WYRDEER
+Level: 48
+
+=== TRAINER_HISUI_LEADER_KAMADO ===
+Name: KAMADO
+Class: Leader Frlg
+Pic: Pyramid King Brandon
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: Yes
+AI: Smart Trainer / Smart Switching
+
+SPECIES_CLEFABLE
+Level: 49
+
+SPECIES_GOLEM
+Level: 49
+
+SPECIES_SNORLAX
+Level: 50
+
+SPECIES_HERACROSS @ ITEM_HERACRONITE
+Level: 50
+
+SPECIES_BRAVIARY_HISUI
+Level: 51
+
+=== TRAINER_HISUI_JUBILEU_GYM_T1 ===
+Name: WAGNER
+Class: Black Belt Frlg
+Pic: Black Belt Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GOLEM
+Level: 47
+
+SPECIES_BRAVIARY
+Level: 48
+
+=== TRAINER_HISUI_JUBILEU_GYM_T2 ===
+Name: ELISA
+Class: Crush Girl Frlg
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_CLEFABLE
+Level: 47
+
+SPECIES_BRAVIARY
+Level: 48
+
+=== TRAINER_HISUI_LEADER_MAI ===
+Name: MAI
+Class: Leader Frlg
+Pic: Pokemon Ranger F
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_STARAVIA
+Level: 9
+
+SPECIES_MUNCHLAX
+Level: 10
+
+SPECIES_STANTLER
+Level: 10
+
+SPECIES_WYRDEER
+Level: 11
+
+=== TRAINER_HISUI_CORACAO_GYM_T1 ===
+Name: HUGO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BIDOOF
+Level: 7
+
+SPECIES_STANTLER
+Level: 8
+
+=== TRAINER_HISUI_CORACAO_GYM_T2 ===
+Name: HEBE
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MUNCHLAX
+Level: 7
+
+SPECIES_BIDOOF
+Level: 8
+
+=== TRAINER_HISUI_LEADER_LIAN ===
+Name: LIAN
+Class: Leader Frlg
+Pic: Bug Catcher Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_PARASECT
+Level: 14
+
+SPECIES_GOLEM
+Level: 15
+
+SPECIES_GOODRA_HISUI
+Level: 15
+
+SPECIES_KLEAVOR
+Level: 16
+
+=== TRAINER_HISUI_GRANDE_GYM_T1 ===
+Name: LUCIO
+Class: Camper Frlg
+Pic: Camper Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_GEODUDE
+Level: 12
+
+SPECIES_PARAS
+Level: 13
+
+=== TRAINER_HISUI_GRANDE_GYM_T2 ===
+Name: TAIS
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_WURMPLE
+Level: 12
+
+SPECIES_GEODUDE
+Level: 13
+
+=== TRAINER_HISUI_LEADER_AREZU ===
+Name: AREZU
+Class: Leader Frlg
+Pic: Aroma Lady
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_TANGROWTH
+Level: 20
+
+SPECIES_ROSERADE
+Level: 21
+
+SPECIES_LEAFEON
+Level: 21
+
+SPECIES_LILLIGANT_HISUI
+Level: 22
+
+=== TRAINER_HISUI_SOLACEON_GYM_T1 ===
+Name: CELIA
+Class: Beauty Frlg
+Pic: Beauty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ROSELIA
+Level: 18
+
+SPECIES_TANGELA
+Level: 19
+
+=== TRAINER_HISUI_SOLACEON_GYM_T2 ===
+Name: ALICE
+Class: Picnicker Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_ROSELIA
+Level: 18
+
+SPECIES_PETILIL
+Level: 19
+
+=== TRAINER_HISUI_LEADER_CALABA ===
+Name: CALABA
+Class: Leader Frlg
+Pic: Expert F
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_HIPPOWDON
+Level: 26
+
+SPECIES_GLISCOR
+Level: 27
+
+SPECIES_SKUNTANK
+Level: 27
+
+SPECIES_URSALUNA
+Level: 28
+
+=== TRAINER_HISUI_LAGO_GYM_T1 ===
+Name: PAULA
+Class: Cooltrainer Frlg
+Pic: Cooltrainer F Frlg
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SKUNTANK
+Level: 24
+
+SPECIES_GLIGAR
+Level: 25
+
+=== TRAINER_HISUI_LAGO_GYM_T2 ===
+Name: ELIAS
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SKUNTANK
+Level: 24
+
+SPECIES_HIPPOPOTAS
+Level: 25
+
+=== TRAINER_HISUI_GRUNT_1 ===
+Name: CHARM
+Class: Expert
+Pic: Crush Girl Frlg
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_RHYDON
+Level: 35
+
+SPECIES_GENGAR
+Level: 36
+
+=== TRAINER_HISUI_GRUNT_2 ===
+Name: ZISU
+Class: Expert
+Pic: Black Belt Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MACHAMP
+Level: 35
+
+SPECIES_SNEASLER
+Level: 36
+
+=== TRAINER_HISUI_BOSS ===
+Name: KAMADO
+Class: Expert
+Pic: Pyramid King Brandon
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: Yes
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SNORLAX
+Level: 37
+
+SPECIES_CLEFABLE
+Level: 37
+
+SPECIES_GOLEM
+Level: 38
+
+SPECIES_HERACROSS
+Level: 38
+
+SPECIES_BRAVIARY
+Level: 39
+
+=== TRAINER_HISUI_LEADER_MELLI ===
+Name: MELLI
+Class: Leader Frlg
+Pic: Rich Boy
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SKUNTANK
+Level: 31
+
+SPECIES_ROTOM
+Level: 32
+
+SPECIES_MAGNEZONE
+Level: 32
+
+SPECIES_ELECTRODE_HISUI
+Level: 33
+
+=== TRAINER_HISUI_CELESTICA_GYM_T1 ===
+Name: EDU
+Class: Psychic Frlg
+Pic: Psychic M Frlg
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MAGNETON
+Level: 29
+
+SPECIES_VOLTORB_HISUI
+Level: 30
+
+=== TRAINER_HISUI_CELESTICA_GYM_T2 ===
+Name: CARLA
+Class: Hex Maniac
+Pic: Hex Maniac
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SKUNTANK
+Level: 29
+
+SPECIES_MAGNETON
+Level: 30
+
+=== TRAINER_HISUI_LEADER_PALINA ===
+Name: PALINA
+Class: Leader Frlg
+Pic: Picnicker Frlg
+Gender: Female
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_RAPIDASH
+Level: 37
+
+SPECIES_MAGMORTAR
+Level: 38
+
+SPECIES_TYPHLOSION_HISUI
+Level: 38
+
+SPECIES_ARCANINE_HISUI
+Level: 39
+
+=== TRAINER_HISUI_GINKGO_GYM_T1 ===
+Name: DANILO
+Class: Biker Frlg
+Pic: Biker Frlg
+Gender: Male
+Music: Dangerous
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MAGMAR
+Level: 35
+
+SPECIES_GROWLITHE_HISUI
+Level: 36
+
+=== TRAINER_HISUI_GINKGO_GYM_T2 ===
+Name: ZECA
+Class: Kindler
+Pic: Kindler
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_MAGMAR
+Level: 35
+
+SPECIES_GROWLITHE_HISUI
+Level: 36
+
+=== TRAINER_HISUI_LEADER_GAERIC ===
+Name: GAERIC
+Class: Leader Frlg
+Pic: Cue Ball Frlg
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_GLALIE @ ITEM_GLALITITE
+Level: 43
+
+SPECIES_FROSLASS
+Level: 43
+
+SPECIES_MAMOSWINE
+Level: 44
+
+SPECIES_SNEASLER
+Level: 44
+
+SPECIES_AVALUGG_HISUI
+Level: 45
+
+=== TRAINER_HISUI_NEVE_GYM_T1 ===
+Name: TIAGO
+Class: Cooltrainer Frlg
+Pic: Cooltrainer M Frlg
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SWINUB
+Level: 41
+
+SPECIES_BERGMITE
+Level: 42
+
+=== TRAINER_HISUI_NEVE_GYM_T2 ===
+Name: DORA
+Class: Triathlete
+Pic: Running Triathlete F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_SWINUB
+Level: 41
+
+SPECIES_SNEASEL_HISUI
+Level: 42
+
+=== TRAINER_HISUI_LEAGUE_ADAMAN ===
+Name: ADAMAN
+Class: Elite Four Frlg
+Pic: Dome Ace Tucker
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_VAPOREON
+Level: 53
+
+SPECIES_JOLTEON
+Level: 53
+
+SPECIES_UMBREON
+Level: 54
+
+SPECIES_FLAREON
+Level: 54
+
+SPECIES_LEAFEON
+Level: 55
+
+=== TRAINER_HISUI_LEAGUE_IRIDA ===
+Name: IRIDA
+Class: Elite Four Frlg
+Pic: Salon Maiden Anabel
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_FLAREON
+Level: 54
+
+SPECIES_ESPEON
+Level: 54
+
+SPECIES_GLISCOR
+Level: 55
+
+SPECIES_UMBREON
+Level: 55
+
+SPECIES_GLACEON
+Level: 56
+
+=== TRAINER_HISUI_LEAGUE_BENI ===
+Name: BENI
+Class: Elite Four Frlg
+Pic: Ninja Boy
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MISMAGIUS
+Level: 55
+
+SPECIES_SNEASLER
+Level: 56
+
+SPECIES_GALLADE @ ITEM_GALLADITE
+Level: 56
+
+SPECIES_GARDEVOIR @ ITEM_GARDEVOIRITE
+Level: 57
+
+=== TRAINER_HISUI_LEAGUE_COGITA ===
+Name: COGITA
+Class: Elite Four Frlg
+Pic: Expert F
+Gender: Female
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_MR_MIME
+Level: 56
+
+SPECIES_CHIMECHO
+Level: 56
+
+SPECIES_DRIFBLIM
+Level: 57
+
+SPECIES_DUSKNOIR
+Level: 57
+
+SPECIES_TOGEKISS
+Level: 58
+
+=== TRAINER_HISUI_LEAGUE_VOLO ===
+Name: VOLO
+Class: Champion Frlg
+Pic: Palace Maven Spenser
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Smart Switching
+
+SPECIES_SPIRITOMB
+Level: 59
+
+SPECIES_ROSERADE
+Level: 60
+
+SPECIES_ARCANINE_HISUI
+Level: 60
+
+SPECIES_LUCARIO @ ITEM_LUCARIONITE
+Level: 61
+
+SPECIES_TOGEKISS
+Level: 61
+
+SPECIES_GARCHOMP @ ITEM_GARCHOMPITE
+Level: 62
+/* Regions end */

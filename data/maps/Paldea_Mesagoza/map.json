@@ -1,0 +1,195 @@
+{
+  "id": "MAP_PALDEA_MESAGOZA",
+  "name": "Paldea_Mesagoza",
+  "layout": "LAYOUT_PALDEA_MESAGOZA",
+  "music": "MUS_RG_CELADON",
+  "region": "REGION_PALDEA",
+  "region_map_section": "MAPSEC_SAGA_PALDEA",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_TOWN",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_PALDEA_SUL1",
+      "offset": 6,
+      "direction": "down"
+    },
+    {
+      "map": "MAP_PALDEA_SUL2",
+      "offset": -15,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_PALDEA_SUL3",
+      "offset": -9,
+      "direction": "right"
+    },
+    {
+      "map": "MAP_PALDEA_CRATERA",
+      "offset": 20,
+      "direction": "up"
+    }
+  ],
+  "object_events": [
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
+      "x": 60,
+      "y": 19,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paldea_Mesagoza_EventScript_GateE",
+      "flag": "FLAG_PALDEA_GATE_SUL3"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
+      "x": 60,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paldea_Mesagoza_EventScript_GateE",
+      "flag": "FLAG_PALDEA_GATE_SUL3"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
+      "x": 32,
+      "y": 1,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paldea_Mesagoza_EventScript_GateN",
+      "flag": "FLAG_PALDEA_GATE_CRATERA"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
+      "x": 33,
+      "y": 1,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paldea_Mesagoza_EventScript_GateN",
+      "flag": "FLAG_PALDEA_GATE_CRATERA"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_GIRL_3",
+      "x": 19,
+      "y": 21,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paldea_Mesagoza_EventScript_Npc1",
+      "flag": "0"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
+      "x": 46,
+      "y": 9,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paldea_Mesagoza_EventScript_Npc2",
+      "flag": "0"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(FIDOUGH)",
+      "x": 27,
+      "y": 24,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Paldea_Mesagoza_EventScript_Pet1",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 23,
+      "y": 35,
+      "elevation": 0,
+      "dest_map": "MAP_PALDEA_MESAGOZA_ACADEMIA",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 44,
+      "y": 32,
+      "elevation": 0,
+      "dest_map": "MAP_PALDEA_MESAGOZA_CASA",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 33,
+      "y": 32,
+      "elevation": 0,
+      "dest_map": "MAP_PALDEA_MESAGOZA_GYM",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 14,
+      "y": 32,
+      "elevation": 0,
+      "dest_map": "MAP_PALDEA_MESAGOZA_CENTER",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 49,
+      "y": 26,
+      "elevation": 0,
+      "dest_map": "MAP_PALDEA_MESAGOZA_MART",
+      "dest_warp_id": "1"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 57,
+      "y": 18,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Paldea_Mesagoza_EventScript_Sign1"
+    },
+    {
+      "type": "sign",
+      "x": 47,
+      "y": 21,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Paldea_Mesagoza_EventScript_Sign2"
+    }
+  ]
+}

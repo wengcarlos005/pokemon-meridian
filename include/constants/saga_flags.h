@@ -72,4 +72,17 @@
 #define FLAG_SAGA_GOT_DYNAMAX_BAND          (SAGA_STORY_FLAGS_START + 0x55) // also allows Dynamax for every trainer
 #define FLAG_SAGA_GOT_TERA_ORB              (SAGA_STORY_FLAGS_START + 0x56)
 #define FLAG_SAGA_TERA_ORB_CHARGED          (SAGA_STORY_FLAGS_START + 0x57)
+#define FLAG_SAGA_DOUBLE_MODE               (SAGA_STORY_FLAGS_START + 0x58) // every trainer who can fights two against two
+#define FLAG_SAGA_GOT_ORBS                  (SAGA_STORY_FLAGS_START + 0x59) // Mt. Pyre gave the Red and Blue Orbs
+#define FLAG_SAGA_DEN_BATTLE                (SAGA_STORY_FLAGS_START + 0x5A) // set only during the battle: the wild Pokemon Dynamaxes
+// Regions after Johto: a bank of 256 flags each, kept in SaveBlock3 (regionFlags). See tools/saga/art/regions.py
+#define SAGA_REGION_FLAGS_START             0x2000
+#define SAGA_REGION_BANK_FLAGS              0x100
+#define SAGA_REGION_BANKS                   8      // Sinnoh, Unova, Kalos, Alola, Galar, Paldea, Orange, Hisui
+#define SAGA_REGION_FLAGS_END               (SAGA_REGION_FLAGS_START + SAGA_REGION_BANKS * SAGA_REGION_BANK_FLAGS)
+#define SAGA_REGION_FLAG(bank, n)           (SAGA_REGION_FLAGS_START + (bank) * SAGA_REGION_BANK_FLAGS + (n))
+#define SAGA_REGION_FLAG_TRAINERS           0x00   // one per trainer of the region
+#define SAGA_REGION_FLAG_BADGE01            0x80   // what FLAG_BADGE01_GET..08 mean there
+#define SAGA_REGION_FLAG_CHAMPION           0x88   // what FLAG_SYS_GAME_CLEAR means there
+#include "constants/saga_region_flags.h"
 #define SAGA_FLAGS_COUNT                    0x100 // keep a multiple of 8

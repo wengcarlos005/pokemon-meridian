@@ -34,12 +34,13 @@ Saga_EventScript_Compass::
 	callnative Saga_CountInfluences
 	message Saga_Text_CompassMenu
 	waitmessage
-	dynmultichoice 0, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, Saga_Text_OptListen, Saga_Text_OptPowers, Saga_Text_OptArchive, Saga_Text_OptChallenge, Saga_Text_OptExit
+	dynmultichoice 0, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, Saga_Text_OptListen, Saga_Text_OptPowers, Saga_Text_OptArchive, Saga_Text_OptChallenge, Saga_Text_OptBattles, Saga_Text_OptExit
 	switch VAR_RESULT
 	case 0, Saga_EventScript_Listen
 	case 1, Saga_EventScript_Powers
 	case 2, Saga_EventScript_Archive
 	case 3, Saga_EventScript_Challenge
+	case 4, Saga_EventScript_BattleStyle
 	goto Saga_EventScript_Close
 
 Saga_EventScript_Challenge::
@@ -116,6 +117,7 @@ Saga_EventScript_Archive::
 	dynmultipush Saga_Text_Alola, REGION_ALOLA
 	dynmultipush Saga_Text_Galar, REGION_GALAR
 	dynmultipush Saga_Text_Paldea, REGION_PALDEA
+	dynmultipush Saga_Text_Hisui, REGION_HISUI
 	dynmultistack 0, 0, FALSE, 5, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, Saga_EventScript_Close
 	copyvar VAR_0x8006, VAR_RESULT
@@ -409,6 +411,9 @@ Saga_Text_Galar:
 	.string "GALAR$"
 Saga_Text_Paldea:
 	.string "PALDEA$"
+
+Saga_Text_Hisui::
+	.string "HISUI$"
 Saga_Text_EntryUnknown:
 	.string "A página está em branco. Só uma lenda\n"
 	.string "pode escrever nela.$"

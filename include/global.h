@@ -310,6 +310,7 @@ struct SaveBlock3
 #endif // !OW_DISABLE_POKEFEEDERS
 #endif // OW_ALLOW_SAFARI_SAVING
     struct SagaEpisodeSave episode;
+    u8 regionFlags[SAGA_REGION_BANKS][SAGA_REGION_BANK_FLAGS / 8]; // added after episode 1 came out: zero in older saves
 }; /* max size 1624 bytes */
 
 extern struct SaveBlock3 *gSaveBlock3Ptr;

@@ -59,6 +59,37 @@ BUILDINGS = {
  'tower':     (3, 9, ('ROUTE10', 15, 72, 21, 77), ('LAVENDER_TOWN', 15, 3, 21, 6)),
  'museum':    (5, 6, ('PEWTER_CITY', 12, 0, 22, 7)),
  'lighthouse':(None, None, ('SLATEPORT_CITY', 32, 51, 33, 54)),
+ # used by the regions after Johto
+ 'devon':     (4, 8, ('RUSTBORO_CITY', 7, 7, 16, 15)),
+ 'gym_e':     (3, 4, ('RUSTBORO_CITY', 24, 15, 29, 19)),
+ 'grey':      (2, 4, ('RUSTBORO_CITY', 31, 15, 35, 19)),
+ 'beige':     (3, 4, ('RUSTBORO_CITY', 24, 30, 30, 34)),
+ 'hall':      (4, 5, ('RUSTBORO_CITY', 9, 25, 17, 30)),
+ 'flats':     (2, 8, ('RUSTBORO_CITY', 3, 43, 9, 51)),
+ 'contest':   (2, 4, ('SLATEPORT_CITY', 8, 8, 12, 12)),
+ 'harbor':    (3, 5, ('SLATEPORT_CITY', 25, 7, 31, 12)),
+ 'violet':    (1, 3, ('SLATEPORT_CITY', 4, 16, 7, 19)),
+ 'fanclub':   (2, 4, ('SLATEPORT_CITY', 2, 22, 6, 26)),
+ 'casino':    (3, 4, ('MAUVILLE_CITY', 5, 10, 11, 14)),
+ 'pink':      (1, 3, ('MAUVILLE_CITY', 18, 11, 21, 14)),
+ 'dept':      (4, 6, ('LILYCOVE_CITY', 23, 0, 31, 6)),
+ 'arena':     (3, 6, ('LILYCOVE_CITY', 20, 18, 26, 24)),
+ 'blue':      (1, 3, ('LILYCOVE_CITY', 35, 3, 38, 6)),
+ 'inn':       (1, 4, ('LILYCOVE_CITY', 36, 20, 41, 24)),
+ 'beach':     (1, 3, ('DEWFORD_TOWN', 7, 5, 10, 8)),
+ 'red':       (1, 3, ('LAVARIDGE_TOWN', 11, 12, 14, 15)),
+ 'green':     (1, 3, ('VERDANTURF_TOWN', 0, 11, 3, 14)),
+ 'yellow':    (1, 3, ('FALLARBOR_TOWN', 0, 3, 3, 6)),
+ 'hatch':     (1, 3, ('MOSSDEEP_CITY', 27, 6, 30, 9)),
+ 'space':     (4, 7, ('MOSSDEEP_CITY', 60, 8, 68, 15)),
+ 'league':    (5, 5, ('EVER_GRANDE_CITY', 13, 0, 23, 6)),
+ 'plateau':   (5, 6, ('INDIGO_PLATEAU_EXTERIOR', 6, 0, 16, 6)),
+ 'network':   (3, 5, ('ONE_ISLAND', 11, 0, 17, 5)),
+ 'brown':     (1, 3, ('OLDALE_TOWN', 4, 4, 7, 7)),
+ 'saffron':   (1, 4, ('SAFFRON_CITY', 21, 10, 24, 14)),
+ 'dojo':      (3, 4, ('SAFFRON_CITY', 37, 8, 42, 12)),
+ 'mansion':   (3, 3, ('CINNABAR_ISLAND', 5, 0, 11, 3)),
+ 'dome':      (3, 3, ('CINNABAR_ISLAND', 5, 6, 11, 9)),
 }
 def size(kind):
     r = BUILDINGS[kind][2:]; return r[0][3]-r[0][1]+1, sum(b-t+1 for _, _, t, _, b in r)
@@ -88,8 +119,9 @@ def pooled(kind):
     for l, x0, y0, x1, y1 in parts:
         s = source(l)
         for n in np.unique(s.id[y0:y1+1, x0:x1+1]):
-            for k, (t, p, f, _) in enumerate(s.art(int(n))[0]):
-                if t.any() and _ not in ground(l) and not (s.frlg and p < 7) and (s.frlg or k > 3): use.setdefault((s.secondary, p), (s.palette(p), set()))[1].update(np.unique(t[t > 0]).tolist())
+            art = s.art(int(n))[0]; low = kind != 'lighthouse'
+            for k, (t, p, f, _) in enumerate(art):
+                if t.any() and _ not in ground(l) and not (s.frlg and p < 7) and (low or k > 3): use.setdefault((s.secondary, p), (s.palette(p), set()))[1].update(np.unique(t[t > 0]).tolist())
     pools = []
     for key, (pal, idx) in sorted(use.items(), key=lambda v: -len(v[1][1])):
         if key in keep: continue
@@ -102,11 +134,11 @@ def pooled(kind):
         for key in keys: out[key] = new, np.array([0]+[new.index(c, 1) if i in use[key][1] else 0 for i, c in enumerate(use[key][0]) if i])
     return out
 
-def borrow(ts, src, n, scenery, pools):
+def borrow(ts, src, n, scenery, pools, bare=False):
     """The same metatile in tileset `ts` standing on grass, copying the pixels and colours it needs."""
     parts, attr = src.art(n); out = []; grass = ts.entry(1)[0]; cut = [t.any() and num in scenery for t, _, _, num in parts]
     if n in (2, 3) or not any(t.any() and not c for (t, *_), c in zip(parts, cut)): return 1
-    if not src.frlg: cut[:4] = [True]*4
+    if bare: cut[:4] = [True]*4
     if not any(cut) and src.frlg and n < NP: return n
     for k, (t, p, flip, number) in enumerate(parts):
         if cut[k]: out.append(grass[k] if k < 4 else 0); continue
@@ -123,7 +155,7 @@ def building(ts, kind):
     for layout, l, t, r, b in parts:
         s = source(layout)
         for y in range(t, b+1):
-            ids.append([borrow(ts, s, int(n), ground(layout), pooled(kind)) for n in s.id[y, l:r+1]]); col.append(s.col[y, l:r+1]); el.append(s.el[y, l:r+1])
+            ids.append([borrow(ts, s, int(n), ground(layout), pooled(kind), kind == 'lighthouse') for n in s.id[y, l:r+1]]); col.append(s.col[y, l:r+1]); el.append(s.el[y, l:r+1])
     ids, col, el = np.array(ids), np.array(col), np.array(el); door = None; col[ids == 1], el[ids == 1] = 0, 3
     if dx is not None:
         layout, l, t, r, b = parts[-1]; s = source(layout); door = s, int(s.id[b-(len(ids)-1-dy), l+dx]); col[dy, dx] = 0

@@ -437,6 +437,646 @@
       "y": 12,
       "respawn_map": "MAP_JOHTO_SILVER_PATH_CENTER",
       "respawn_npc": "LOCALID_JOHTO_SILVER_PATH_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ORANGE_VALENCIA",
+      "map": "MAP_ORANGE_VALENCIA",
+      "x": 20,
+      "y": 8,
+      "respawn_map": "MAP_ORANGE_VALENCIA_CENTER",
+      "respawn_npc": "LOCALID_ORANGE_VALENCIA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ORANGE_MIKAN",
+      "map": "MAP_ORANGE_MIKAN",
+      "x": 28,
+      "y": 18,
+      "respawn_map": "MAP_ORANGE_MIKAN_CENTER",
+      "respawn_npc": "LOCALID_ORANGE_MIKAN_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ORANGE_NAVEL",
+      "map": "MAP_ORANGE_NAVEL",
+      "x": 26,
+      "y": 22,
+      "respawn_map": "MAP_ORANGE_NAVEL_CENTER",
+      "respawn_npc": "LOCALID_ORANGE_NAVEL_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ORANGE_TROVITA",
+      "map": "MAP_ORANGE_TROVITA",
+      "x": 24,
+      "y": 6,
+      "respawn_map": "MAP_ORANGE_TROVITA_CENTER",
+      "respawn_npc": "LOCALID_ORANGE_TROVITA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ORANGE_KUMQUAT",
+      "map": "MAP_ORANGE_KUMQUAT",
+      "x": 34,
+      "y": 29,
+      "respawn_map": "MAP_ORANGE_KUMQUAT_CENTER",
+      "respawn_npc": "LOCALID_ORANGE_KUMQUAT_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ORANGE_POMELO",
+      "map": "MAP_ORANGE_POMELO",
+      "x": 9,
+      "y": 12,
+      "respawn_map": "MAP_ORANGE_POMELO_CENTER",
+      "respawn_npc": "LOCALID_ORANGE_POMELO_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SINNOH_SANDGEM",
+      "map": "MAP_SINNOH_SANDGEM",
+      "x": 28,
+      "y": 18,
+      "respawn_map": "MAP_SINNOH_SANDGEM_CENTER",
+      "respawn_npc": "LOCALID_SINNOH_SANDGEM_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SINNOH_JUBILIFE",
+      "map": "MAP_SINNOH_JUBILIFE",
+      "x": 16,
+      "y": 22,
+      "respawn_map": "MAP_SINNOH_JUBILIFE_CENTER",
+      "respawn_npc": "LOCALID_SINNOH_JUBILIFE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SINNOH_OREBURGH",
+      "map": "MAP_SINNOH_OREBURGH",
+      "x": 14,
+      "y": 17,
+      "respawn_map": "MAP_SINNOH_OREBURGH_CENTER",
+      "respawn_npc": "LOCALID_SINNOH_OREBURGH_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SINNOH_ETERNA",
+      "map": "MAP_SINNOH_ETERNA",
+      "x": 18,
+      "y": 17,
+      "respawn_map": "MAP_SINNOH_ETERNA_CENTER",
+      "respawn_npc": "LOCALID_SINNOH_ETERNA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SINNOH_HEARTHOME",
+      "map": "MAP_SINNOH_HEARTHOME",
+      "x": 20,
+      "y": 33,
+      "respawn_map": "MAP_SINNOH_HEARTHOME_CENTER",
+      "respawn_npc": "LOCALID_SINNOH_HEARTHOME_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SINNOH_VEILSTONE",
+      "map": "MAP_SINNOH_VEILSTONE",
+      "x": 32,
+      "y": 17,
+      "respawn_map": "MAP_SINNOH_VEILSTONE_CENTER",
+      "respawn_npc": "LOCALID_SINNOH_VEILSTONE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SINNOH_PASTORIA",
+      "map": "MAP_SINNOH_PASTORIA",
+      "x": 11,
+      "y": 31,
+      "respawn_map": "MAP_SINNOH_PASTORIA_CENTER",
+      "respawn_npc": "LOCALID_SINNOH_PASTORIA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SINNOH_CANALAVE",
+      "map": "MAP_SINNOH_CANALAVE",
+      "x": 20,
+      "y": 8,
+      "respawn_map": "MAP_SINNOH_CANALAVE_CENTER",
+      "respawn_npc": "LOCALID_SINNOH_CANALAVE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SINNOH_SNOWPOINT",
+      "map": "MAP_SINNOH_SNOWPOINT",
+      "x": 29,
+      "y": 6,
+      "respawn_map": "MAP_SINNOH_SNOWPOINT_CENTER",
+      "respawn_npc": "LOCALID_SINNOH_SNOWPOINT_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SINNOH_SUNYSHORE",
+      "map": "MAP_SINNOH_SUNYSHORE",
+      "x": 12,
+      "y": 15,
+      "respawn_map": "MAP_SINNOH_SUNYSHORE_CENTER",
+      "respawn_npc": "LOCALID_SINNOH_SUNYSHORE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SINNOH_LIGA",
+      "map": "MAP_SINNOH_LIGA",
+      "x": 33,
+      "y": 17,
+      "respawn_map": "MAP_SINNOH_LIGA_CENTER",
+      "respawn_npc": "LOCALID_SINNOH_LIGA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_UNOVA_NUVEMA",
+      "map": "MAP_UNOVA_NUVEMA",
+      "x": 19,
+      "y": 18,
+      "respawn_map": "MAP_UNOVA_NUVEMA_CENTER",
+      "respawn_npc": "LOCALID_UNOVA_NUVEMA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_UNOVA_STRIATON",
+      "map": "MAP_UNOVA_STRIATON",
+      "x": 11,
+      "y": 12,
+      "respawn_map": "MAP_UNOVA_STRIATON_CENTER",
+      "respawn_npc": "LOCALID_UNOVA_STRIATON_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_UNOVA_NACRENE",
+      "map": "MAP_UNOVA_NACRENE",
+      "x": 33,
+      "y": 17,
+      "respawn_map": "MAP_UNOVA_NACRENE_CENTER",
+      "respawn_npc": "LOCALID_UNOVA_NACRENE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_UNOVA_CASTELIA",
+      "map": "MAP_UNOVA_CASTELIA",
+      "x": 14,
+      "y": 27,
+      "respawn_map": "MAP_UNOVA_CASTELIA_CENTER",
+      "respawn_npc": "LOCALID_UNOVA_CASTELIA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_UNOVA_NIMBASA",
+      "map": "MAP_UNOVA_NIMBASA",
+      "x": 14,
+      "y": 22,
+      "respawn_map": "MAP_UNOVA_NIMBASA_CENTER",
+      "respawn_npc": "LOCALID_UNOVA_NIMBASA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_UNOVA_DRIFTVEIL",
+      "map": "MAP_UNOVA_DRIFTVEIL",
+      "x": 10,
+      "y": 33,
+      "respawn_map": "MAP_UNOVA_DRIFTVEIL_CENTER",
+      "respawn_npc": "LOCALID_UNOVA_DRIFTVEIL_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_UNOVA_MISTRALTON",
+      "map": "MAP_UNOVA_MISTRALTON",
+      "x": 13,
+      "y": 29,
+      "respawn_map": "MAP_UNOVA_MISTRALTON_CENTER",
+      "respawn_npc": "LOCALID_UNOVA_MISTRALTON_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_UNOVA_ICIRRUS",
+      "map": "MAP_UNOVA_ICIRRUS",
+      "x": 15,
+      "y": 17,
+      "respawn_map": "MAP_UNOVA_ICIRRUS_CENTER",
+      "respawn_npc": "LOCALID_UNOVA_ICIRRUS_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_UNOVA_OPELUCID",
+      "map": "MAP_UNOVA_OPELUCID",
+      "x": 18,
+      "y": 33,
+      "respawn_map": "MAP_UNOVA_OPELUCID_CENTER",
+      "respawn_npc": "LOCALID_UNOVA_OPELUCID_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_UNOVA_UNDELLA",
+      "map": "MAP_UNOVA_UNDELLA",
+      "x": 20,
+      "y": 5,
+      "respawn_map": "MAP_UNOVA_UNDELLA_CENTER",
+      "respawn_npc": "LOCALID_UNOVA_UNDELLA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_UNOVA_LIGA",
+      "map": "MAP_UNOVA_LIGA",
+      "x": 33,
+      "y": 17,
+      "respawn_map": "MAP_UNOVA_LIGA_CENTER",
+      "respawn_npc": "LOCALID_UNOVA_LIGA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KALOS_AQUACORDE",
+      "map": "MAP_KALOS_AQUACORDE",
+      "x": 19,
+      "y": 18,
+      "respawn_map": "MAP_KALOS_AQUACORDE_CENTER",
+      "respawn_npc": "LOCALID_KALOS_AQUACORDE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KALOS_SANTALUNE",
+      "map": "MAP_KALOS_SANTALUNE",
+      "x": 25,
+      "y": 33,
+      "respawn_map": "MAP_KALOS_SANTALUNE_CENTER",
+      "respawn_npc": "LOCALID_KALOS_SANTALUNE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KALOS_LUMIOSE",
+      "map": "MAP_KALOS_LUMIOSE",
+      "x": 49,
+      "y": 27,
+      "respawn_map": "MAP_KALOS_LUMIOSE_CENTER",
+      "respawn_npc": "LOCALID_KALOS_LUMIOSE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KALOS_CYLLAGE",
+      "map": "MAP_KALOS_CYLLAGE",
+      "x": 28,
+      "y": 18,
+      "respawn_map": "MAP_KALOS_CYLLAGE_CENTER",
+      "respawn_npc": "LOCALID_KALOS_CYLLAGE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KALOS_SHALOUR",
+      "map": "MAP_KALOS_SHALOUR",
+      "x": 4,
+      "y": 5,
+      "respawn_map": "MAP_KALOS_SHALOUR_CENTER",
+      "respawn_npc": "LOCALID_KALOS_SHALOUR_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KALOS_COUMARINE",
+      "map": "MAP_KALOS_COUMARINE",
+      "x": 34,
+      "y": 29,
+      "respawn_map": "MAP_KALOS_COUMARINE_CENTER",
+      "respawn_npc": "LOCALID_KALOS_COUMARINE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KALOS_LAVERRE",
+      "map": "MAP_KALOS_LAVERRE",
+      "x": 13,
+      "y": 14,
+      "respawn_map": "MAP_KALOS_LAVERRE_CENTER",
+      "respawn_npc": "LOCALID_KALOS_LAVERRE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KALOS_ANISTAR",
+      "map": "MAP_KALOS_ANISTAR",
+      "x": 33,
+      "y": 22,
+      "respawn_map": "MAP_KALOS_ANISTAR_CENTER",
+      "respawn_npc": "LOCALID_KALOS_ANISTAR_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KALOS_COURIWAY",
+      "map": "MAP_KALOS_COURIWAY",
+      "x": 31,
+      "y": 17,
+      "respawn_map": "MAP_KALOS_COURIWAY_CENTER",
+      "respawn_npc": "LOCALID_KALOS_COURIWAY_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KALOS_SNOWBELLE",
+      "map": "MAP_KALOS_SNOWBELLE",
+      "x": 11,
+      "y": 31,
+      "respawn_map": "MAP_KALOS_SNOWBELLE_CENTER",
+      "respawn_npc": "LOCALID_KALOS_SNOWBELLE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_KALOS_LIGA",
+      "map": "MAP_KALOS_LIGA",
+      "x": 4,
+      "y": 7,
+      "respawn_map": "MAP_KALOS_LIGA_CENTER",
+      "respawn_npc": "LOCALID_KALOS_LIGA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ALOLA_IKI",
+      "map": "MAP_ALOLA_IKI",
+      "x": 28,
+      "y": 18,
+      "respawn_map": "MAP_ALOLA_IKI_CENTER",
+      "respawn_npc": "LOCALID_ALOLA_IKI_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ALOLA_HAUOLI",
+      "map": "MAP_ALOLA_HAUOLI",
+      "x": 15,
+      "y": 7,
+      "respawn_map": "MAP_ALOLA_HAUOLI_CENTER",
+      "respawn_npc": "LOCALID_ALOLA_HAUOLI_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ALOLA_HEAHEA",
+      "map": "MAP_ALOLA_HEAHEA",
+      "x": 26,
+      "y": 22,
+      "respawn_map": "MAP_ALOLA_HEAHEA_CENTER",
+      "respawn_npc": "LOCALID_ALOLA_HEAHEA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ALOLA_PANIOLA",
+      "map": "MAP_ALOLA_PANIOLA",
+      "x": 37,
+      "y": 33,
+      "respawn_map": "MAP_ALOLA_PANIOLA_CENTER",
+      "respawn_npc": "LOCALID_ALOLA_PANIOLA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ALOLA_KONIKONI",
+      "map": "MAP_ALOLA_KONIKONI",
+      "x": 3,
+      "y": 5,
+      "respawn_map": "MAP_ALOLA_KONIKONI_CENTER",
+      "respawn_npc": "LOCALID_ALOLA_KONIKONI_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ALOLA_MALIE",
+      "map": "MAP_ALOLA_MALIE",
+      "x": 26,
+      "y": 22,
+      "respawn_map": "MAP_ALOLA_MALIE_CENTER",
+      "respawn_npc": "LOCALID_ALOLA_MALIE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ALOLA_TAPU",
+      "map": "MAP_ALOLA_TAPU",
+      "x": 10,
+      "y": 30,
+      "respawn_map": "MAP_ALOLA_TAPU_CENTER",
+      "respawn_npc": "LOCALID_ALOLA_TAPU_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ALOLA_PO",
+      "map": "MAP_ALOLA_PO",
+      "x": 34,
+      "y": 29,
+      "respawn_map": "MAP_ALOLA_PO_CENTER",
+      "respawn_npc": "LOCALID_ALOLA_PO_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ALOLA_SEAFOLK",
+      "map": "MAP_ALOLA_SEAFOLK",
+      "x": 46,
+      "y": 33,
+      "respawn_map": "MAP_ALOLA_SEAFOLK_CENTER",
+      "respawn_npc": "LOCALID_ALOLA_SEAFOLK_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ALOLA_LANAKILA",
+      "map": "MAP_ALOLA_LANAKILA",
+      "x": 37,
+      "y": 31,
+      "respawn_map": "MAP_ALOLA_LANAKILA_CENTER",
+      "respawn_npc": "LOCALID_ALOLA_LANAKILA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ALOLA_LIGA",
+      "map": "MAP_ALOLA_LIGA",
+      "x": 4,
+      "y": 7,
+      "respawn_map": "MAP_ALOLA_LIGA_CENTER",
+      "respawn_npc": "LOCALID_ALOLA_LIGA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_GALAR_POSTWICK",
+      "map": "MAP_GALAR_POSTWICK",
+      "x": 19,
+      "y": 18,
+      "respawn_map": "MAP_GALAR_POSTWICK_CENTER",
+      "respawn_npc": "LOCALID_GALAR_POSTWICK_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_GALAR_MOTOSTOKE",
+      "map": "MAP_GALAR_MOTOSTOKE",
+      "x": 20,
+      "y": 33,
+      "respawn_map": "MAP_GALAR_MOTOSTOKE_CENTER",
+      "respawn_npc": "LOCALID_GALAR_MOTOSTOKE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_GALAR_TURFFIELD",
+      "map": "MAP_GALAR_TURFFIELD",
+      "x": 10,
+      "y": 33,
+      "respawn_map": "MAP_GALAR_TURFFIELD_CENTER",
+      "respawn_npc": "LOCALID_GALAR_TURFFIELD_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_GALAR_HULBURY",
+      "map": "MAP_GALAR_HULBURY",
+      "x": 20,
+      "y": 5,
+      "respawn_map": "MAP_GALAR_HULBURY_CENTER",
+      "respawn_npc": "LOCALID_GALAR_HULBURY_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_GALAR_HAMMERLOCKE",
+      "map": "MAP_GALAR_HAMMERLOCKE",
+      "x": 14,
+      "y": 33,
+      "respawn_map": "MAP_GALAR_HAMMERLOCKE_CENTER",
+      "respawn_npc": "LOCALID_GALAR_HAMMERLOCKE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_GALAR_STOW",
+      "map": "MAP_GALAR_STOW",
+      "x": 10,
+      "y": 31,
+      "respawn_map": "MAP_GALAR_STOW_CENTER",
+      "respawn_npc": "LOCALID_GALAR_STOW_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_GALAR_BALLONLEA",
+      "map": "MAP_GALAR_BALLONLEA",
+      "x": 13,
+      "y": 29,
+      "respawn_map": "MAP_GALAR_BALLONLEA_CENTER",
+      "respawn_npc": "LOCALID_GALAR_BALLONLEA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_GALAR_CIRCHESTER",
+      "map": "MAP_GALAR_CIRCHESTER",
+      "x": 24,
+      "y": 34,
+      "respawn_map": "MAP_GALAR_CIRCHESTER_CENTER",
+      "respawn_npc": "LOCALID_GALAR_CIRCHESTER_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_GALAR_SPIKEMUTH",
+      "map": "MAP_GALAR_SPIKEMUTH",
+      "x": 20,
+      "y": 13,
+      "respawn_map": "MAP_GALAR_SPIKEMUTH_CENTER",
+      "respawn_npc": "LOCALID_GALAR_SPIKEMUTH_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_GALAR_WYNDON",
+      "map": "MAP_GALAR_WYNDON",
+      "x": 17,
+      "y": 7,
+      "respawn_map": "MAP_GALAR_WYNDON_CENTER",
+      "respawn_npc": "LOCALID_GALAR_WYNDON_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PALDEA_POCO",
+      "map": "MAP_PALDEA_POCO",
+      "x": 28,
+      "y": 18,
+      "respawn_map": "MAP_PALDEA_POCO_CENTER",
+      "respawn_npc": "LOCALID_PALDEA_POCO_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PALDEA_MESAGOZA",
+      "map": "MAP_PALDEA_MESAGOZA",
+      "x": 14,
+      "y": 33,
+      "respawn_map": "MAP_PALDEA_MESAGOZA_CENTER",
+      "respawn_npc": "LOCALID_PALDEA_MESAGOZA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PALDEA_CORTONDO",
+      "map": "MAP_PALDEA_CORTONDO",
+      "x": 17,
+      "y": 33,
+      "respawn_map": "MAP_PALDEA_CORTONDO_CENTER",
+      "respawn_npc": "LOCALID_PALDEA_CORTONDO_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PALDEA_ARTAZON",
+      "map": "MAP_PALDEA_ARTAZON",
+      "x": 16,
+      "y": 22,
+      "respawn_map": "MAP_PALDEA_ARTAZON_CENTER",
+      "respawn_npc": "LOCALID_PALDEA_ARTAZON_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PALDEA_LEVINCIA",
+      "map": "MAP_PALDEA_LEVINCIA",
+      "x": 19,
+      "y": 18,
+      "respawn_map": "MAP_PALDEA_LEVINCIA_CENTER",
+      "respawn_npc": "LOCALID_PALDEA_LEVINCIA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PALDEA_CASCARRAFA",
+      "map": "MAP_PALDEA_CASCARRAFA",
+      "x": 33,
+      "y": 22,
+      "respawn_map": "MAP_PALDEA_CASCARRAFA_CENTER",
+      "respawn_npc": "LOCALID_PALDEA_CASCARRAFA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PALDEA_PORTO",
+      "map": "MAP_PALDEA_PORTO",
+      "x": 3,
+      "y": 5,
+      "respawn_map": "MAP_PALDEA_PORTO_CENTER",
+      "respawn_npc": "LOCALID_PALDEA_PORTO_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PALDEA_MEDALI",
+      "map": "MAP_PALDEA_MEDALI",
+      "x": 12,
+      "y": 25,
+      "respawn_map": "MAP_PALDEA_MEDALI_CENTER",
+      "respawn_npc": "LOCALID_PALDEA_MEDALI_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PALDEA_MONTENEVERA",
+      "map": "MAP_PALDEA_MONTENEVERA",
+      "x": 6,
+      "y": 6,
+      "respawn_map": "MAP_PALDEA_MONTENEVERA_CENTER",
+      "respawn_npc": "LOCALID_PALDEA_MONTENEVERA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PALDEA_ALFORNADA",
+      "map": "MAP_PALDEA_ALFORNADA",
+      "x": 13,
+      "y": 12,
+      "respawn_map": "MAP_PALDEA_ALFORNADA_CENTER",
+      "respawn_npc": "LOCALID_PALDEA_ALFORNADA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PALDEA_LIGA",
+      "map": "MAP_PALDEA_LIGA",
+      "x": 17,
+      "y": 5,
+      "respawn_map": "MAP_PALDEA_LIGA_CENTER",
+      "respawn_npc": "LOCALID_PALDEA_LIGA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HISUI_JUBILEU",
+      "map": "MAP_HISUI_JUBILEU",
+      "x": 20,
+      "y": 24,
+      "respawn_map": "MAP_HISUI_JUBILEU_CENTER",
+      "respawn_npc": "LOCALID_HISUI_JUBILEU_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HISUI_CORACAO",
+      "map": "MAP_HISUI_CORACAO",
+      "x": 17,
+      "y": 20,
+      "respawn_map": "MAP_HISUI_CORACAO_CENTER",
+      "respawn_npc": "LOCALID_HISUI_CORACAO_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HISUI_GRANDE",
+      "map": "MAP_HISUI_GRANDE",
+      "x": 9,
+      "y": 28,
+      "respawn_map": "MAP_HISUI_GRANDE_CENTER",
+      "respawn_npc": "LOCALID_HISUI_GRANDE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HISUI_SOLACEON",
+      "map": "MAP_HISUI_SOLACEON",
+      "x": 17,
+      "y": 33,
+      "respawn_map": "MAP_HISUI_SOLACEON_CENTER",
+      "respawn_npc": "LOCALID_HISUI_SOLACEON_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HISUI_LAGO",
+      "map": "MAP_HISUI_LAGO",
+      "x": 10,
+      "y": 18,
+      "respawn_map": "MAP_HISUI_LAGO_CENTER",
+      "respawn_npc": "LOCALID_HISUI_LAGO_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HISUI_CELESTICA",
+      "map": "MAP_HISUI_CELESTICA",
+      "x": 11,
+      "y": 31,
+      "respawn_map": "MAP_HISUI_CELESTICA_CENTER",
+      "respawn_npc": "LOCALID_HISUI_CELESTICA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HISUI_GINKGO",
+      "map": "MAP_HISUI_GINKGO",
+      "x": 15,
+      "y": 7,
+      "respawn_map": "MAP_HISUI_GINKGO_CENTER",
+      "respawn_npc": "LOCALID_HISUI_GINKGO_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HISUI_NEVE",
+      "map": "MAP_HISUI_NEVE",
+      "x": 31,
+      "y": 17,
+      "respawn_map": "MAP_HISUI_NEVE_CENTER",
+      "respawn_npc": "LOCALID_HISUI_NEVE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HISUI_TEMPLO",
+      "map": "MAP_HISUI_TEMPLO",
+      "x": 31,
+      "y": 17,
+      "respawn_map": "MAP_HISUI_TEMPLO_CENTER",
+      "respawn_npc": "LOCALID_HISUI_TEMPLO_NURSE"
     }
   ]
 }

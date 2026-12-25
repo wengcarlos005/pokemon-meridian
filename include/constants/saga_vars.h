@@ -12,4 +12,11 @@
 #define VAR_SAGA_CATCH_REWARDS              (SAGA_VARS_START + 0x05)
 #define VAR_SAGA_BATTLE_REWARDS             (SAGA_VARS_START + 0x06)
 
+// Whose starters Oak put on the table: 0 Kanto, 1 Johto, 2 Hoenn. See src/saga_starters.c
+#define VAR_SAGA_STARTER_SET                (SAGA_VARS_START + 0x07)
+
+// Dens of Galar, see src/saga_dens.c
+#define VAR_SAGA_DEN_DAY                    (SAGA_VARS_START + 0x08) // the day the dens were last filled, plus one
+#define VAR_SAGA_DENS_DONE                  (SAGA_VARS_START + 0x09) // one bit per den
+
 #define SAGA_VARS_COUNT                     0x20

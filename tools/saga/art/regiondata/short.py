@@ -1,0 +1,21 @@
+"""Short forms for the data of a region."""
+LOOK = {k: tuple(v.split('|')) for k, v in dict(
+ ace_m='COOLTRAINER_M|Cooltrainer M Frlg|Male', ace_f='COOLTRAINER_F|Cooltrainer F Frlg|Female', hiker='HIKER_FRLG|Hiker Frlg|Male', aroma='WOMAN_5|Aroma Lady|Female', hex='HEX_MANIAC|Hex Maniac|Female', belt='BLACK_BELT_FRLG|Black Belt Frlg|Male',
+ crush='CRUSH_GIRL|Crush Girl Frlg|Female', sailor='SAILOR_FRLG|Sailor Frlg|Male', worker='WORKER_M|Engineer Frlg|Male', lass='LASS_FRLG|Lass Frlg|Female', beauty='BEAUTY_FRLG|Beauty Frlg|Female', gent='GENTLEMAN_FRLG|Gentleman Frlg|Male', rocker='ROCKER|Rocker Frlg|Male',
+ painter='WOMAN_2_FRLG|Painter Frlg|Female', sci='SCIENTIST_1|Scientist Frlg|Male', old_m='EXPERT_M|Expert M|Male', old_f='EXPERT_F|Expert F|Female', rich='RICH_BOY|Rich Boy|Male', lady='WOMAN_1_FRLG|Lady Frlg|Female', psy_m='PSYCHIC_M|Psychic M Frlg|Male', psy_f='WOMAN_3_FRLG|Psychic F Frlg|Female',
+ dragon='MAN_4|Dragon Tamer|Male', bird='MAN_2|Bird Keeper|Male', range_f='WOMAN_4|Pokemon Ranger F|Female', range_m='MAN_1|Pokemon Ranger M|Male', ninja='NINJA_BOY|Ninja Boy|Male', run_f='RUNNING_TRIATHLETE_F|Running Triathlete F|Female', run_m='RUNNING_TRIATHLETE_M|Running Triathlete M|Male',
+ kindler='MAN_3|Kindler|Male', guitar='MAN_5|Guitarist|Male', fisher='FISHER|Fisherman Frlg|Male', swim_f='SWIMMER_F_LAND|Swimmer F Frlg|Female', swim_m='SWIMMER_M_LAND|Swimmer M Frlg|Male', channel='CHANNELER|Channeler Frlg|Female', kid='SCHOOL_KID_M|School Kid M|Male', girl='GIRL_3|School Kid F|Female',
+ maniac='MANIAC|Pokemaniac|Male', nerd='POKE_MANIAC_FRLG|Super Nerd Frlg|Male', young='YOUNGSTER_FRLG|Youngster Frlg|Male', picnic='PICNICKER_FRLG|Picnicker Frlg|Female', camper='CAMPER_FRLG|Camper Frlg|Male', bug='BUG_CATCHER_FRLG|Bug Catcher Frlg|Male', biker='BIKER|Biker Frlg|Male',
+ greta='GRETA|Arena Tycoon Greta|Female', lucy='LUCY|Pike Queen Lucy|Female', anabel='ANABEL|Salon Maiden Anabel|Female', spenser='SPENSER|Palace Maven Spenser|Male', tucker='TUCKER|Dome Ace Tucker|Male', noland='NOLAND|Factory Head Noland|Male', brandon='BRANDON|Pyramid King Brandon|Male',
+ parasol='WOMAN_5|Parasol Lady|Female', fan_f='POKEFAN_F|Pokefan F|Female', fan_m='POKEFAN_M|Pokefan M|Male', cueball='BALDING_MAN|Cue Ball Frlg|Male', tamer='MAN_4|Tamer Frlg|Male').items()}
+def town(name, n, rows, sign, npc=(), pet=(), home=(), **k): return dict(t='town', name=name, n=n, rows=rows, sign=sign, npc=list(npc), pet=list(pet), home=list(home), **k)
+def route(name, n, biome, wild, items, sign, **k): return dict(t='route', name=name, n=n, biome=biome, wild=wild, items=items.split(), sign=[sign], **k)
+def who(look): g, p, s = LOOK[look]; return dict(gfx=g, pic=p, sex=s)
+def lead(town, badge, prize, plan, name, look, crew, pals, team, intro, lose, after, **k): return dict(town=town, badge=badge, prize=prize, plan=plan, name=name, crew=crew, pals=pals, team=team, intro=f'{name}: {intro}', lose=f'{name}: {lose}', after=f'{name}: {after}', **who(look), **k)
+def elite(plan, name, look, team, intro, lose, after): return dict(plan=plan, name=name, team=team, intro=f'{name}: {intro}', lose=f'{name}: {lose}', after=f'{name}: {after}', **who(look))
+def grunt(name, look, team, intro, lose, after): return dict(name=name, team=team, intro=intro, lose=lose, after=after, **who(look))
+def boss(name, look, team, prize, intro, lose, after, cls='Boss Frlg'): return dict(name=name, team=team, prize=prize, cls=cls, intro=f'{name}: {intro}', lose=f'{name}: {lose}', after=f'{name}: {after}', **who(look))
+def rival(name, look, *at):
+    g = who(look); return dict(name=name, cls=g['pic'].replace(' M Frlg', ' Frlg').replace(' F Frlg', ' Frlg').replace('Pokemon Ranger M', 'Pkmn Ranger').replace('Pokemon Ranger F', 'Pkmn Ranger').replace('School Kid F', 'School Kid').replace('School Kid M', 'School Kid').replace('Running Triathlete F', 'Triathlete').replace('Running Triathlete M', 'Triathlete'), music=g['sex'], at=[(p, dict(team=t, intro=f'{name}: {i}', lose=f'{name}: {l}', after=f'{name}: {a}', gift=q)) for p, t, i, l, a, q in at], **g)
+def mon(m, text, after, **k): return dict(mon=m, text=text, after=after, **k)
+def item(i, text, after, **k): return dict(item=i, text=text, after=after, **k)

@@ -875,7 +875,7 @@
 #define SAGA_TRAINERS_START                 (HOENN_TRAINERS_START + MAX_TRAINERS_COUNT_EMERALD)
 #include "constants/saga_opponents.h"
 #define TRAINERS_COUNT                      (SAGA_TRAINERS_START + SAGA_TRAINERS_COUNT)
-#define MAX_TRAINERS_COUNT                  (SAGA_TRAINERS_START + MAX_SAGA_TRAINERS_COUNT)
+#define MAX_TRAINERS_COUNT                  (SAGA_TRAINERS_START + SAGA_TRAINERS_COUNT)
 #elif IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG
 #define MAX_TRAINERS_COUNT                  MAX_TRAINERS_COUNT_FRLG

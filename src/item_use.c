@@ -1572,7 +1572,7 @@ static void ItemUseOnFieldCB_TownMap(u8 taskId)
 
 void ItemUseOutOfBattle_TownMap(u8 taskId)
 {
-    if (GetCurrentRegion() == REGION_JOHTO)
+    if (!RegionHasTownMap(GetCurrentRegion()))
     {
         DisplayDadsAdviceCannotUseItemMessage(taskId, gTasks[taskId].tUsingRegisteredKeyItem);
         return;

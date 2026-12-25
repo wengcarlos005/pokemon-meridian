@@ -1,4 +1,5 @@
 #include "global.h"
+#include "saga_regions.h"
 #include "battle_pyramid.h"
 #include "bg.h"
 #include "event_data.h"
@@ -564,6 +565,8 @@ u8 *GetPopUpMapName(u8 *dest, const struct MapHeader *mapHeader)
 {
     if (IsCeladonDeptStore(mapHeader))
         StringCopy(dest, COMPOUND_STRING("CELADON DEPT."));
+    else if (Saga_GetPlaceName(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum) != NULL)
+        StringCopy(dest, Saga_GetPlaceName(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum));
     else
         GetMapName(dest, mapHeader->regionMapSectionId, 0);
     if (mapHeader->floorNumber == 0)

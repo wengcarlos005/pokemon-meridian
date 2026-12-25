@@ -22,7 +22,7 @@
 // Save layout shared by every episode; checked in src/saga_episode.c.
 #define SAGA_SIZE_SAVEBLOCK1        14408
 #define SAGA_SIZE_SAVEBLOCK2        3780
-#define SAGA_SIZE_SAVEBLOCK3        104
+#define SAGA_SIZE_SAVEBLOCK3        360
 #define SAGA_SIZE_STORAGE           34160
 #define SAGA_PINNED_FLAGS_START     0x1260
 #define SAGA_PINNED_VARS_START      0x4200

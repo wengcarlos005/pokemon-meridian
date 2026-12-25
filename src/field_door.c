@@ -352,6 +352,7 @@ static const u8 sDoorAnimPalettes_TrainerTowerRoofElevator[] = {11, 11, 2, 2, 2,
 #if IS_SAGA
 #define SAGA_DOOR_TILES
 #include "data/saga_doors.h"
+#include "data/saga_doors_regions.h"
 #undef SAGA_DOOR_TILES
 #endif
 
@@ -359,6 +360,7 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
 {
 #if IS_SAGA
 #include "data/saga_doors.h"
+#include "data/saga_doors_regions.h"
 #endif
 #if HAS_HOENN_DATA
     {
@@ -1238,7 +1240,7 @@ static const struct DoorGraphics *GetDoorGraphics(const struct DoorGraphics *gfx
 {
     while (gfx->tiles != NULL)
     {
-        if (gfx->metatileNum == metatileNum && (gfx->tileset == gMapHeader.mapLayout->primaryTileset || gfx->tileset == gMapHeader.mapLayout->secondaryTileset))
+        if (gfx->metatileNum == metatileNum && (gfx->tileset->tiles == gMapHeader.mapLayout->primaryTileset->tiles || gfx->tileset == gMapHeader.mapLayout->secondaryTileset))
             return gfx;
         gfx++;
     }

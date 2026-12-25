@@ -15,6 +15,7 @@ enum Region
     REGION_GALAR,
     REGION_HISUI,
     REGION_PALDEA,
+    REGION_ORANGE, // the Orange Archipelago, between Kanto and Johto
     REGIONS_COUNT,
 };
 

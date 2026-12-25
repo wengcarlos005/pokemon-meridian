@@ -65,22 +65,17 @@ SSMeridian_EventScript_Captain::
 #endif
 	message SSMeridian_Text_WhereTo
 	waitmessage
-	dynmultichoice 0, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, SSMeridian_Text_Kanto, SSMeridian_Text_Hoenn, SSMeridian_Text_Johto, SSMeridian_Text_Beyond, Saga_Text_OptExit
+	dynmultipush SSMeridian_Text_Kanto, REGION_KANTO
+	dynmultipush SSMeridian_Text_Hoenn, REGION_HOENN
+	dynmultipush SSMeridian_Text_Johto, REGION_JOHTO
+	call Captain_EventScript_OfferAll
+	dynmultipush Saga_Text_OptExit, REGION_NONE
+	dynmultistack 0, 0, FALSE, 6, FALSE, 0, DYN_MULTICHOICE_CB_NONE
 	switch VAR_RESULT
-	case 2, SSMeridian_EventScript_ToJohto
-	case 3, SSMeridian_EventScript_Beyond
-	case 0, SSMeridian_EventScript_ToKanto
-	case 1, SSMeridian_EventScript_ToHoenn
-	goto SSMeridian_EventScript_Release
-
-SSMeridian_EventScript_Beyond::
-	callnative Saga_IsEpisodeFinished
-	goto_if_eq VAR_RESULT, FALSE, SSMeridian_EventScript_BeyondLocked
-	msgbox SSMeridian_Text_Beyond1, MSGBOX_DEFAULT
-	goto SSMeridian_EventScript_Release
-SSMeridian_EventScript_BeyondLocked::
-	msgbox SSMeridian_Text_BeyondLocked, MSGBOX_DEFAULT
-	goto SSMeridian_EventScript_Release
+	case REGION_KANTO, SSMeridian_EventScript_ToKanto
+	case REGION_HOENN, SSMeridian_EventScript_ToHoenn
+	case REGION_JOHTO, SSMeridian_EventScript_ToJohto
+	goto Captain_EventScript_Go
 
 SSMeridian_EventScript_ToKanto::
 	call SSMeridian_EventScript_Sail
@@ -335,20 +330,6 @@ SSMeridian_Text_JohtoFirstTime:
 	.string "carta assim que soube.\p"
 	.string "O PROF. ELM espera em NEW BARK. Ele diz\n"
 	.string "que os rádios estão cantando…$"
-SSMeridian_Text_Beyond:
-	.string "ALÉM DO MAPA$"
-SSMeridian_Text_BeyondLocked:
-	.string "CAPITÃO: Depois de JOHTO só há papel em\n"
-	.string "branco.\p"
-	.string "LINDEN não traça mais uma linha até\n"
-	.string "você ser CAMPEÃO das duas regiões.$"
-SSMeridian_Text_Beyond1:
-	.string "CAPITÃO: CAMPEÃO de três regiões! O\n"
-	.string "novo mapa leva a SINNOH.\p"
-	.string "É uma viagem só de ida. Termine o que\n"
-	.string "quiser aqui e depois salve o jogo.\p"
-	.string "O EPISÓDIO 2 vai reconhecer o seu save,\n"
-	.string "e toda a sua equipe vai junto!$"
 SSMeridian_Text_NoPortYet:
 	.string "CAPITÃO: O porto de SINNOH ainda não\n"
 	.string "está no mapa. Dê um tempo a LINDEN.$"

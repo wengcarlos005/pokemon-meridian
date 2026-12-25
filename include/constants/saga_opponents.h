@@ -69,8 +69,14 @@
 #define TRAINER_JOHTO_KAREN                         (SAGA_TRAINERS_START + 64)
 #define TRAINER_JOHTO_LANCE_JOHTO                   (SAGA_TRAINERS_START + 65)
 // Johto end
-#define SAGA_TRAINERS_COUNT                 66
+#define SAGA_OLD_TRAINERS_COUNT             66
 
 #ifndef MAX_SAGA_TRAINERS_COUNT
 #define MAX_SAGA_TRAINERS_COUNT             0x80 // mirrors constants/saga_flags.h
 #endif
+
+// Regions after Johto: 128 ids each, in the order of their flag banks.
+#define SAGA_REGION_TRAINERS_START          (SAGA_TRAINERS_START + MAX_SAGA_TRAINERS_COUNT)
+#define SAGA_REGION_BANK_TRAINERS           0x80
+#include "constants/saga_region_opponents.h"
+#define SAGA_TRAINERS_COUNT                 (MAX_SAGA_TRAINERS_COUNT + 8 * SAGA_REGION_BANK_TRAINERS)

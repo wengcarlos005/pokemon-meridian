@@ -34,6 +34,8 @@
 #include "random.h"
 #include "safari_zone.h"
 #include "saga_progression.h"
+#include "saga_starters.h"
+#include "saga_trainer_style.h"
 #include "script.h"
 #include "script_pokemon_util.h"
 #include "secret_base.h"
@@ -1505,7 +1507,7 @@ void BattleSetup_StartTrainerBattle(void)
 
         SetHillTrainerFlag();
     }
-    else if (GetTrainerBattleType(TRAINER_BATTLE_PARAM.opponentA) == TRAINER_BATTLE_TYPE_DOUBLES)
+    else if (Saga_IsDoubleTrainerBattle(TRAINER_BATTLE_PARAM.opponentA))
     {
         gBattleTypeFlags |= BATTLE_TYPE_DOUBLE;
     }
@@ -1694,7 +1696,7 @@ static void CB2_EndSafariBattle(void)
 void BattleSetup_StartRematchBattle(void)
 {
     gBattleTypeFlags = BATTLE_TYPE_TRAINER;
-    if (GetTrainerBattleType(TRAINER_BATTLE_PARAM.opponentA) == TRAINER_BATTLE_TYPE_DOUBLES)
+    if (Saga_IsDoubleTrainerBattle(TRAINER_BATTLE_PARAM.opponentA))
         gBattleTypeFlags |= BATTLE_TYPE_DOUBLE;
 
     gMain.savedCallback = CB2_EndRematchBattle;
@@ -2268,9 +2270,13 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
     for (i = 0; i < monsCount; i++)
     {
         u32 monIndex = monIndices[i];
-        GenerateMonFromTrainerMon(&party[i], &trainer->party[monIndex], trainerGen);
+        struct TrainerMon swapped;
+        GenerateMonFromTrainerMon(&party[i], Saga_SwapRivalStarter(sScaledTrainerId, &trainer->party[monIndex], &swapped), trainerGen);
     }
     Free(trainerGen);
+#if !TESTING
+    Saga_DressTrainerParty(sScaledTrainerId, party, monsCount);
+#endif
 }
 
 static void CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)

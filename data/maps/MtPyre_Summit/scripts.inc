@@ -174,6 +174,7 @@ MtPyre_Summit_EventScript_OldLadyLegendariesAwake::
 
 MtPyre_Summit_EventScript_OldLadyAfterOrbsReturned::
 	msgbox MtPyre_Summit_Text_SuperAncientPokemonTaughtUs, MSGBOX_DEFAULT
+	call Saga_EventScript_PyreOrbs
 	release
 	end
 

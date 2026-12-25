@@ -407,3 +407,44 @@ Saga_Test_Walk\name:
 	sagawalk Blackthorn, MAP_JOHTO_ROUTE45, 14, 11
 	sagawalk Olivine, MAP_JOHTO_ROUTE38, 11, 10
 	sagawalk Cherrygrove, MAP_JOHTO_ROUTE29, 11, 13
+
+@ ---- primal reversion, dens, doubles, starters
+Saga_Test_Primal::
+	givemon SPECIES_GROUDON, 100, ITEM_RED_ORB
+	additem ITEM_MASTER_BALL, 5
+	setflag FLAG_SYS_POKEMON_GET
+	setwildbattle SPECIES_KYOGRE, 60, ITEM_BLUE_ORB
+	dowildbattle
+	release
+	end
+
+Saga_Test_Den::
+	additem ITEM_DYNAMAX_BAND
+	setflag FLAG_SAGA_GOT_DYNAMAX_BAND
+	givemon SPECIES_CHARIZARD, 90
+	additem ITEM_MASTER_BALL, 5
+	setflag FLAG_SYS_POKEMON_GET
+	goto Saga_EventScript_Den1
+
+Saga_Test_Doubles::
+	givemon SPECIES_LUGIA, 200
+	givemon SPECIES_HO_OH, 200
+	setflag FLAG_SYS_POKEMON_GET
+	setflag FLAG_SAGA_DOUBLE_MODE
+	trainerbattle_no_intro TRAINER_LEADER_BROCK, Saga_Text_Resting
+	release
+	end
+
+Saga_Test_RivalHoenn::
+	givemon SPECIES_LUGIA, 1000
+	setflag FLAG_SYS_POKEMON_GET
+	setvar VAR_SAGA_STARTER_SET, 2
+	trainerbattle_no_intro TRAINER_CHAMPION_FIRST_SQUIRTLE, Saga_Text_Resting
+	release
+	end
+
+Saga_Test_OaksLab::
+	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 1
+	warp MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB_FRLG, 6, 12
+	waitstate
+	end

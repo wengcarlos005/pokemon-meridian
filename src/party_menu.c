@@ -64,6 +64,7 @@
 #include "sprite.h"
 #include "start_menu.h"
 #include "string_util.h"
+#include "saga_regions.h"
 #include "strings.h"
 #include "task.h"
 #include "text.h"
@@ -4141,6 +4142,8 @@ static void CursorCb_FieldMove(u8 taskId)
         case FIELD_MOVE_TELEPORT:
             mapHeader = Overworld_GetMapHeaderByGroupAndId(gSaveBlock1Ptr->lastHealLocation.mapGroup, gSaveBlock1Ptr->lastHealLocation.mapNum);
             GetMapNameGeneric(gStringVar1, mapHeader->regionMapSectionId);
+            if (Saga_GetPlaceName(gSaveBlock1Ptr->lastHealLocation.mapGroup, gSaveBlock1Ptr->lastHealLocation.mapNum) != NULL)
+                StringCopy(gStringVar1, Saga_GetPlaceName(gSaveBlock1Ptr->lastHealLocation.mapGroup, gSaveBlock1Ptr->lastHealLocation.mapNum));
             StringExpandPlaceholders(gStringVar4, gText_ReturnToHealingSpot);
             DisplayFieldMoveExitAreaMessage(taskId);
             sPartyMenuInternal->data[0] = fieldMove;
@@ -4148,6 +4151,8 @@ static void CursorCb_FieldMove(u8 taskId)
         case FIELD_MOVE_DIG:
             mapHeader = Overworld_GetMapHeaderByGroupAndId(gSaveBlock1Ptr->escapeWarp.mapGroup, gSaveBlock1Ptr->escapeWarp.mapNum);
             GetMapNameGeneric(gStringVar1, mapHeader->regionMapSectionId);
+            if (Saga_GetPlaceName(gSaveBlock1Ptr->escapeWarp.mapGroup, gSaveBlock1Ptr->escapeWarp.mapNum) != NULL)
+                StringCopy(gStringVar1, Saga_GetPlaceName(gSaveBlock1Ptr->escapeWarp.mapGroup, gSaveBlock1Ptr->escapeWarp.mapNum));
             StringExpandPlaceholders(gStringVar4, gText_EscapeFromHere);
             DisplayFieldMoveExitAreaMessage(taskId);
             sPartyMenuInternal->data[0] = fieldMove;

@@ -570,7 +570,7 @@ def emit():
     body, n = numbered('include/constants/saga_flags.h', ['FLAG_SAGA_JOHTO_STARTED', 'FLAG_SAGA_JOHTO_GOT_STARTER']+flags, lambda i, n: f'#define {n:<43} (SAGA_STORY_FLAGS_START + 0x{0x31+i:02X})\n'); assert 0x31+n <= 0x53, n
     section('include/constants/saga_flags.h', '// Johto begin', '// Johto end', body, '#define SAGA_FLAGS_COUNT')
     names = [c for c, _ in trainers]; body, n = numbered('include/constants/saga_opponents.h', names, lambda i, n: f'#define {n:<43} (SAGA_TRAINERS_START + {5+i})\n')
-    section('include/constants/saga_opponents.h', '// Johto begin', '// Johto end', body, '#define SAGA_TRAINERS_COUNT'); t = read('include/constants/saga_opponents.h'); write('include/constants/saga_opponents.h', re.sub(r'(#define SAGA_TRAINERS_COUNT\s+)\d+', rf'\g<1>{5+n}', t)); assert 5+n <= 128
+    section('include/constants/saga_opponents.h', '// Johto begin', '// Johto end', body, '#define SAGA_OLD_TRAINERS_COUNT'); t = read('include/constants/saga_opponents.h'); write('include/constants/saga_opponents.h', re.sub(r'(#define SAGA_OLD_TRAINERS_COUNT\s+)\d+', rf'\g<1>{5+n}', t)); assert 5+n <= 128
     section('src/data/trainers_saga.party', '/* Johto begin (tools/saga/art/johto.py) */', '/* Johto end */', '\n'.join(b for _, b in trainers))
     pals, rows = {}, ''  # the originals' door animations, with their colours at this set's palette numbers
     for t in town_sets:

@@ -31,6 +31,8 @@ static const struct SagaRegionProfile sRegionProfiles[REGIONS_COUNT] =
     [REGION_ALOLA]  = { 600,  700, 60 },
     [REGION_GALAR]  = { 700,  850, 65 },
     [REGION_PALDEA] = { 850, 1050, 62 },
+    [REGION_HISUI]  = { 1050, 1200, 62 }, // the same Sinnoh, long ago: the end of the journey
+    [REGION_ORANGE] = {  85,  135, 58 }, // a detour for the Champion of Kanto
 };
 
 // Position inside the band (in %) for a level of the original data, normalised so that

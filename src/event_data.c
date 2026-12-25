@@ -1,5 +1,6 @@
 #include "global.h"
 #include "event_data.h"
+#include "saga_regions.h"
 #include "pokedex.h"
 #include "regions.h"
 
@@ -228,6 +229,13 @@ static u32 ResolveRegionFlag(enum Region region, u32 id)
         if (id == FLAG_SYS_GAME_CLEAR)
             return FLAG_SAGA_JOHTO_CHAMPION;
     }
+    else if (Saga_GetRegionBank(region) >= 0)
+    {
+        if (id >= FLAG_BADGE01_GET && id <= FLAG_BADGE08_GET)
+            return SAGA_REGION_FLAG(Saga_GetRegionBank(region), SAGA_REGION_FLAG_BADGE01 + (id - FLAG_BADGE01_GET));
+        if (id == FLAG_SYS_GAME_CLEAR)
+            return SAGA_REGION_FLAG(Saga_GetRegionBank(region), SAGA_REGION_FLAG_CHAMPION);
+    }
 #endif
     return id;
 }
@@ -235,6 +243,11 @@ static u32 ResolveRegionFlag(enum Region region, u32 id)
 u32 GetTrainerFlagFromId(u32 trainerId)
 {
 #if IS_SAGA
+    if (trainerId >= SAGA_REGION_TRAINERS_START)
+    {
+        trainerId -= SAGA_REGION_TRAINERS_START;
+        return SAGA_REGION_FLAG(trainerId / SAGA_REGION_BANK_TRAINERS, trainerId % SAGA_REGION_BANK_TRAINERS);
+    }
     if (trainerId >= SAGA_TRAINERS_START)
         return SAGA_TRAINER_FLAGS_START + (trainerId - SAGA_TRAINERS_START);
     if (trainerId >= HOENN_TRAINERS_START)
@@ -247,6 +260,10 @@ u8 *GetFlagPointer(u16 id)
 {
     if (id == 0)
         return NULL;
+#if IS_SAGA
+    else if (id >= SAGA_REGION_FLAGS_START && id < SAGA_REGION_FLAGS_END)
+        return &gSaveBlock3Ptr->regionFlags[(id - SAGA_REGION_FLAGS_START) / SAGA_REGION_BANK_FLAGS][(id % SAGA_REGION_BANK_FLAGS) / 8];
+#endif
     else if (id < SPECIAL_FLAGS_START)
         return &gSaveBlock1Ptr->flags[id / 8];
 #if TESTING

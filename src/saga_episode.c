@@ -30,12 +30,10 @@
 
 #define NO_REGION REGION_NONE
 
-static const u8 sEpisodeRegions[SAGA_EPISODE_COUNT][3] =
+static const u8 sEpisodeRegions[SAGA_EPISODE_COUNT][10] =
 {
-    {REGION_KANTO,  REGION_HOENN,  REGION_JOHTO},
-    {REGION_SINNOH, REGION_UNOVA,  NO_REGION},
-    {REGION_KALOS,  REGION_ALOLA,  NO_REGION},
-    {REGION_GALAR,  REGION_PALDEA, NO_REGION},
+    // The ten regions fit in one cartridge. The other places are kept for what may come after them.
+    {REGION_KANTO, REGION_HOENN, REGION_JOHTO, REGION_SINNOH, REGION_UNOVA, REGION_KALOS, REGION_ALOLA, REGION_GALAR, REGION_PALDEA, REGION_HISUI},
 };
 
 STATIC_ASSERT(REGIONS_COUNT <= 12, SagaEpisodeBadgeSlots);
@@ -84,6 +82,8 @@ bool32 SagaEpisode_IsFinished(u32 episode)
 {
     u32 i;
 
+    if (sEpisodeRegions[episode - 1][0] == NO_REGION)
+        return FALSE;
     for (i = 0; i < ARRAY_COUNT(sEpisodeRegions[0]); i++)
     {
         enum Region region = sEpisodeRegions[episode - 1][i];
@@ -221,6 +221,11 @@ void Saga_IsEpisodeFinished(void)
 void Saga_IsChampionOf(void)
 {
     gSpecialVar_Result = FlagGetInRegion(gSpecialVar_0x8004, FLAG_SYS_GAME_CLEAR);
+}
+
+void Saga_CountBadgesHere(void)
+{
+    gSpecialVar_Result = CountBadgesInRegion(GetCurrentRegion());
 }
 
 void Saga_CountJohtoBadges(void)

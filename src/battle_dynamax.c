@@ -75,7 +75,8 @@ bool32 CanDynamax(enum BattlerId battler)
     enum Species species = GetBattlerVisualSpecies(battler);
     enum HoldEffect holdEffect = GetBattlerHoldEffectIgnoreNegation(battler);
 
-    if (!HasAnyBattleFlags(BATTLE_TYPE_TRAINER) && !IsOnPlayerSide(battler))
+    // Only the Pokemon of a den (src/saga_dens.c) Dynamaxes in the wild.
+    if (!HasAnyBattleFlags(BATTLE_TYPE_TRAINER) && !IsOnPlayerSide(battler) && !FlagGet(FLAG_SAGA_DEN_BATTLE))
         return FALSE;
 
     // Check if Player has a Dynamax Band.
