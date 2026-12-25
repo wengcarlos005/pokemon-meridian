@@ -1,0 +1,876 @@
+# Itens
+ITEM_NONE: ?????
+ITEM_STRANGE_BALL: Uma Ball que cruzou o espaço e o tempo.
+ITEM_POKE_BALL: Serve para capturar Pokémon selvagens.
+ITEM_GREAT_BALL: Boa Ball: captura mais que a Poké Ball.
+ITEM_ULTRA_BALL: Ótima Ball: captura mais que a Great Ball.
+ITEM_MASTER_BALL: A melhor Ball: captura sem falhar.
+ITEM_PREMIER_BALL: Ball rara feita para celebrar algum evento.
+ITEM_HEAL_BALL: Ball que cura o Pokémon capturado.
+ITEM_NET_BALL: Funciona bem com Pokémon de Água e Inseto.
+ITEM_NEST_BALL: Funciona melhor com Pokémon mais fracos.
+ITEM_DIVE_BALL: Funciona melhor com Pokémon na água.
+ITEM_DUSK_BALL: Funciona melhor à noite ou no escuro.
+ITEM_TIMER_BALL: Fica melhor em batalhas demoradas.
+ITEM_QUICK_BALL: Funciona melhor no começo da batalha.
+ITEM_REPEAT_BALL: Melhor com espécies já capturadas.
+ITEM_LUXURY_BALL: Ball confortável: faz amizade depressa.
+ITEM_LEVEL_BALL: Funciona melhor com nível mais baixo.
+ITEM_LURE_BALL: Melhor com Pokémon fisgados na vara.
+ITEM_MOON_BALL: Melhor com quem evolui com Moon Stone.
+ITEM_FRIEND_BALL: O Pokémon capturado fica mais amigo.
+ITEM_LOVE_BALL: Funciona melhor com o gênero oposto.
+ITEM_FAST_BALL: Funciona melhor com Pokémon rápidos.
+ITEM_HEAVY_BALL: Funciona melhor com Pokémon pesados.
+ITEM_DREAM_BALL: Funciona melhor com Pokémon dormindo.
+ITEM_SAFARI_BALL: Ball especial usada só na Safari Zone.
+ITEM_SPORT_BALL: Usada no Concurso de Captura de Insetos.
+ITEM_PARK_BALL: Poké Ball especial do Pal Park.
+ITEM_BEAST_BALL: Ball feita para capturar Ultra Beasts.
+ITEM_CHERISH_BALL: Ball rara de uma ocasião especial.
+ITEM_POTION: Recupera 20 de HP de um Pokémon.
+ITEM_SUPER_POTION: Recupera 60 de HP de um Pokémon.
+ITEM_HYPER_POTION: Recupera 120 de HP de um Pokémon.
+ITEM_MAX_POTION: Recupera todo o HP de um Pokémon.
+ITEM_FULL_RESTORE: Recupera todo o HP e cura a condição.
+ITEM_REVIVE: Reanima um Pokémon com metade do HP.
+ITEM_MAX_REVIVE: Reanima um Pokémon com todo o HP.
+ITEM_FRESH_WATER: Água mineral que recupera 30 de HP.
+ITEM_SODA_POP: Refrigerante que recupera 50 de HP.
+ITEM_LEMONADE: Bebida bem doce que recupera 70 de HP.
+ITEM_MOOMOO_MILK: Leite nutritivo que recupera 100 de HP.
+ITEM_ENERGY_POWDER: Pó amargo que recupera 60 de HP.
+ITEM_ENERGY_ROOT: Raiz amarga que recupera 120 de HP.
+ITEM_HEAL_POWDER: Pó amargo que cura todas as condições.
+ITEM_REVIVAL_HERB: Erva muito amarga que reanima um Pokémon.
+ITEM_ANTIDOTE: Cura um Pokémon envenenado.
+ITEM_PARALYZE_HEAL: Cura um Pokémon paralisado.
+ITEM_BURN_HEAL: Cura a queimadura de um Pokémon.
+ITEM_ICE_HEAL: Descongela um Pokémon.
+ITEM_AWAKENING: Acorda um Pokémon que dorme.
+ITEM_FULL_HEAL: Cura todas as condições de um Pokémon.
+ITEM_ETHER: Recupera 10 PP do golpe escolhido.
+ITEM_MAX_ETHER: Recupera todo o PP do golpe escolhido.
+ITEM_ELIXIR: Recupera 10 PP de todos os golpes.
+ITEM_MAX_ELIXIR: Recupera todo o PP de todos os golpes.
+ITEM_BERRY_JUICE: Suco 100% puro que recupera 20 de HP.
+ITEM_SACRED_ASH: Reanima todos os Pokémon desmaiados.
+ITEM_SWEET_HEART: Chocolate doce que recupera 20 de HP.
+ITEM_MAX_HONEY: Reanima um Pokémon com todo o HP.
+ITEM_PEWTER_CRUNCHIES: Quitute local que cura todas as condições.
+ITEM_RAGE_CANDY_BAR: Quitute local que cura todas as condições.
+ITEM_LAVA_COOKIE: Quitute local que cura todas as condições.
+ITEM_OLD_GATEAU: Quitute local que cura todas as condições.
+ITEM_CASTELIACONE: Quitute local que cura todas as condições.
+ITEM_LUMIOSE_GALETTE: Quitute local que cura todas as condições.
+ITEM_SHALOUR_SABLE: Quitute local que cura todas as condições.
+ITEM_BIG_MALASADA: Quitute local que cura todas as condições.
+ITEM_HP_UP: Aumenta o HP base de um Pokémon.
+ITEM_PROTEIN: Aumenta o Ataque base de um Pokémon.
+ITEM_IRON: Aumenta a Defesa base de um Pokémon.
+ITEM_CALCIUM: Aumenta o Atq. Esp. base de um Pokémon.
+ITEM_ZINC: Aumenta a Def. Esp. base de um Pokémon.
+ITEM_CARBOS: Aumenta a Velocidade base de um Pokémon.
+ITEM_PP_UP: Aumenta o PP máximo do golpe escolhido.
+ITEM_PP_MAX: Leva o PP máximo de um golpe ao limite.
+ITEM_HEALTH_FEATHER: Aumenta o HP base de um Pokémon.
+ITEM_MUSCLE_FEATHER: Aumenta o Ataque base de um Pokémon.
+ITEM_RESIST_FEATHER: Aumenta a Defesa base de um Pokémon.
+ITEM_GENIUS_FEATHER: Aumenta o Atq. Esp. base de um Pokémon.
+ITEM_CLEVER_FEATHER: Aumenta a Def. Esp. base de um Pokémon.
+ITEM_SWIFT_FEATHER: Aumenta a Velocidade base de um Pokémon.
+ITEM_ABILITY_CAPSULE: Cápsula que troca a Habilidade do Pokémon.
+ITEM_ABILITY_PATCH: Troca a Habilidade comum por uma rara.
+ITEM_LONELY_MINT: Seu aroma sobe o Ataque e baixa a Defesa.
+ITEM_ADAMANT_MINT: Seu aroma sobe o Ataque e baixa o Atq. Esp..
+ITEM_NAUGHTY_MINT: Seu aroma sobe o Ataque e baixa a Def. Esp..
+ITEM_BRAVE_MINT: Seu aroma sobe o Ataque e baixa a Velocidade.
+ITEM_BOLD_MINT: Seu aroma sobe a Defesa e baixa o Ataque.
+ITEM_IMPISH_MINT: Seu aroma sobe a Defesa e baixa o Atq. Esp..
+ITEM_LAX_MINT: Seu aroma sobe a Defesa e baixa a Def. Esp..
+ITEM_RELAXED_MINT: Seu aroma sobe a Defesa e baixa a Velocidade.
+ITEM_MODEST_MINT: Seu aroma sobe o Atq. Esp. e baixa o Ataque.
+ITEM_MILD_MINT: Seu aroma sobe o Atq. Esp. e baixa a Defesa.
+ITEM_RASH_MINT: Seu aroma sobe o Atq. Esp. e baixa a Def. Esp..
+ITEM_QUIET_MINT: Seu aroma sobe o Atq. Esp. e baixa a Velocidade.
+ITEM_CALM_MINT: Seu aroma sobe a Def. Esp. e baixa o Ataque.
+ITEM_GENTLE_MINT: Seu aroma sobe a Def. Esp. e baixa a Defesa.
+ITEM_CAREFUL_MINT: Seu aroma sobe a Def. Esp. e baixa o Atq. Esp..
+ITEM_SASSY_MINT: Seu aroma sobe a Def. Esp. e baixa a Velocidade.
+ITEM_TIMID_MINT: Seu aroma sobe a Velocidade e baixa o Ataque.
+ITEM_HASTY_MINT: Seu aroma sobe a Velocidade e baixa a Defesa.
+ITEM_JOLLY_MINT: Seu aroma sobe a Velocidade e baixa o Atq. Esp..
+ITEM_NAIVE_MINT: Seu aroma sobe a Velocidade e baixa a Def. Esp..
+ITEM_SERIOUS_MINT: Seu aroma faz os atributos crescerem por igual.
+ITEM_RARE_CANDY: Aumenta em um o nível de um Pokémon.
+ITEM_EXP_CANDY_XS: Dá muito pouca Exp. a um Pokémon.
+ITEM_EXP_CANDY_S: Dá pouca Exp. a um Pokémon.
+ITEM_EXP_CANDY_M: Dá Exp. moderada a um Pokémon.
+ITEM_EXP_CANDY_L: Dá muita Exp. a um Pokémon.
+ITEM_EXP_CANDY_XL: Dá uma enorme Exp. a um Pokémon.
+ITEM_DYNAMAX_CANDY: Aumenta em um o Nível Dynamax do Pokémon.
+ITEM_BLUE_FLUTE: Flauta de vidro que acorda Pokémon.
+ITEM_YELLOW_FLUTE: Flauta de vidro que cura a confusão.
+ITEM_RED_FLUTE: Flauta de vidro que cura a paixão.
+ITEM_BLACK_FLUTE: Flauta de vidro que afasta selvagens.
+ITEM_WHITE_FLUTE: Flauta de vidro que atrai selvagens.
+ITEM_REPEL: Afasta selvagens fracos por 100 passos.
+ITEM_SUPER_REPEL: Afasta selvagens fracos por 200 passos.
+ITEM_MAX_REPEL: Afasta selvagens fracos por 250 passos.
+ITEM_LURE: Atrai mais Pokémon por 100 passos.
+ITEM_SUPER_LURE: Atrai mais Pokémon por 200 passos.
+ITEM_MAX_LURE: Atrai mais Pokémon por 250 passos.
+ITEM_ESCAPE_ROPE: Tira você na hora de uma caverna.
+ITEM_X_ATTACK: Aumenta muito o Ataque numa batalha.
+ITEM_X_DEFENSE: Aumenta muito a Defesa numa batalha.
+ITEM_X_SP_ATK: Aumenta muito o Atq. Esp. numa batalha.
+ITEM_X_SP_DEF: Aumenta muito a Def. Esp. numa batalha.
+ITEM_X_SPEED: Aumenta muito a Velocidade numa batalha.
+ITEM_X_ACCURACY: Aumenta muito a precisão numa batalha.
+ITEM_DIRE_HIT: Aumenta a chance de crítico numa batalha.
+ITEM_GUARD_SPEC: Impede a queda de atributos na batalha.
+ITEM_POKE_DOLL: Permite fugir de qualquer selvagem.
+ITEM_FLUFFY_TAIL: Permite fugir de qualquer selvagem.
+ITEM_POKE_TOY: Permite fugir de qualquer selvagem.
+ITEM_MAX_MUSHROOMS: Aumentam todos os atributos na batalha.
+ITEM_BOTTLE_CAP: Bela tampinha com brilho prateado.
+ITEM_GOLD_BOTTLE_CAP: Bela tampinha com brilho dourado.
+ITEM_NUGGET: Pepita de ouro puro. Vende por bom preço.
+ITEM_BIG_NUGGET: Grande pepita de ouro. Vende muito bem.
+ITEM_TINY_MUSHROOM: Cogumelo comum. Vende barato.
+ITEM_BIG_MUSHROOM: Cogumelo raro. Vende por bom preço.
+ITEM_BALM_MUSHROOM: Cogumelo perfumado. Vende muito bem.
+ITEM_PEARL: Pérola bonita. Vende barato.
+ITEM_BIG_PEARL: Linda pérola grande. Vende bem.
+ITEM_PEARL_STRING: Pérolas enormes. Vendem muito bem.
+ITEM_STARDUST: Linda areia vermelha. Vende bem.
+ITEM_STAR_PIECE: Pedaço de gema vermelha. Vende muito bem.
+ITEM_COMET_SHARD: Pedaço de cometa. Vende muito bem.
+ITEM_SHOAL_SALT: Sal tirado do fundo da Shoal Cave.
+ITEM_SHOAL_SHELL: Concha achada no fundo da Shoal Cave.
+ITEM_RED_SHARD: Pedaço de um item antigo. Vende barato.
+ITEM_BLUE_SHARD: Pedaço de um item antigo. Vende barato.
+ITEM_YELLOW_SHARD: Pedaço de um item antigo. Vende barato.
+ITEM_GREEN_SHARD: Pedaço de um item antigo. Vende barato.
+ITEM_HEART_SCALE: Linda escama, cobiçada por colecionadores.
+ITEM_HONEY: Mel doce que atrai Pokémon selvagens.
+ITEM_RARE_BONE: Osso para estudo. Vende por bom preço.
+ITEM_ODD_KEYSTONE: Item vital. Às vezes se ouvem vozes nele.
+ITEM_PRETTY_FEATHER: Pena comum, sem efeito nos Pokémon.
+ITEM_RELIC_COPPER: Moeda de cobre de 3.000 anos atrás.
+ITEM_RELIC_SILVER: Moeda de prata de 3.000 anos atrás.
+ITEM_RELIC_GOLD: Moeda de ouro de 3.000 anos atrás.
+ITEM_RELIC_VASE: Vaso frágil de 3.000 anos atrás.
+ITEM_RELIC_BAND: Pulseira feita há 3.000 anos.
+ITEM_RELIC_STATUE: Estátua de pedra de 3.000 anos atrás.
+ITEM_RELIC_CROWN: Coroa pesada de 3.000 anos atrás.
+ITEM_STRANGE_SOUVENIR: Enfeite com a forma de um Pokémon de Alola.
+ITEM_HELIX_FOSSIL: Pedaço da concha de um Pokémon marinho antigo.
+ITEM_DOME_FOSSIL: Pedaço da casca de um Pokémon marinho antigo.
+ITEM_OLD_AMBER: Pedra com os genes de um Pokémon antigo.
+ITEM_ROOT_FOSSIL: Fóssil de um Pokémon do fundo do mar.
+ITEM_CLAW_FOSSIL: Fóssil de um Pokémon do fundo do mar.
+ITEM_ARMOR_FOSSIL: Parte da gola de um Pokémon terrestre antigo.
+ITEM_SKULL_FOSSIL: Parte da cabeça de um Pokémon terrestre.
+ITEM_COVER_FOSSIL: Parte das costas de um Pokémon do mar.
+ITEM_PLUME_FOSSIL: Parte da asa de um Pokémon do céu.
+ITEM_JAW_FOSSIL: Pedaço da mandíbula de um Pokémon antigo.
+ITEM_SAIL_FOSSIL: Marca da vela de pele de um Pokémon antigo.
+ITEM_FOSSILIZED_BIRD: Fóssil de um antigo Pokémon dos céus.
+ITEM_FOSSILIZED_FISH: Fóssil de um antigo Pokémon do mar.
+ITEM_FOSSILIZED_DRAKE: Fóssil de um antigo Pokémon da terra.
+ITEM_FOSSILIZED_DINO: Fóssil de um antigo Pokémon do mar.
+ITEM_GROWTH_MULCH: Não parece servir para este solo.
+ITEM_DAMP_MULCH: Não parece servir para este solo.
+ITEM_STABLE_MULCH: Não parece servir para este solo.
+ITEM_GOOEY_MULCH: Não parece servir para este solo.
+ITEM_RICH_MULCH: Não parece servir para este solo.
+ITEM_SURPRISE_MULCH: Não parece servir para este solo.
+ITEM_BOOST_MULCH: Não parece servir para este solo.
+ITEM_AMAZE_MULCH: Não parece servir para este solo.
+ITEM_RED_APRICORN: Apricorn vermelho. O cheiro arde no nariz.
+ITEM_BLUE_APRICORN: Apricorn azul. Tem um leve cheiro de grama.
+ITEM_YELLOW_APRICORN: Apricorn amarelo. Perfume leve e fresco.
+ITEM_GREEN_APRICORN: Apricorn verde. Aroma misterioso.
+ITEM_PINK_APRICORN: Apricorn rosa. Tem um perfume bem doce.
+ITEM_WHITE_APRICORN: Apricorn branco. Não tem cheiro.
+ITEM_BLACK_APRICORN: Apricorn preto. Cheiro indescritível.
+ITEM_WISHING_PIECE: Jogue numa toca para atrair um Dynamax.
+ITEM_GALARICA_TWIG: Galho de Galarica, árvore de Galar.
+ITEM_ARMORITE_ORE: Minério raro da Ilha da Armadura.
+ITEM_DYNITE_ORE: Minério misterioso da Max Lair.
+ITEM_ORANGE_MAIL: Carta com Zigzagoon na estampa. Um Pokémon a leva.
+ITEM_HARBOR_MAIL: Carta com Wingull na estampa. Um Pokémon a leva.
+ITEM_GLITTER_MAIL: Carta com Pikachu na estampa. Um Pokémon a leva.
+ITEM_MECH_MAIL: Carta com Magnemite na estampa. Um Pokémon a leva.
+ITEM_WOOD_MAIL: Carta com Slakoth na estampa. Um Pokémon a leva.
+ITEM_WAVE_MAIL: Carta com Wailmer na estampa. Um Pokémon a leva.
+ITEM_BEAD_MAIL: Carta com o retrato do Pokémon que a leva.
+ITEM_SHADOW_MAIL: Carta com Duskull na estampa. Um Pokémon a leva.
+ITEM_TROPIC_MAIL: Carta com Bellossom na estampa. Um Pokémon a leva.
+ITEM_DREAM_MAIL: Carta com o retrato do Pokémon que a leva.
+ITEM_FAB_MAIL: Carta com estampa luxuosa para um Pokémon levar.
+ITEM_RETRO_MAIL: Carta com o desenho de três Pokémon.
+ITEM_FIRE_STONE: Faz certas espécies de Pokémon evoluírem.
+ITEM_WATER_STONE: Faz certas espécies de Pokémon evoluírem.
+ITEM_THUNDER_STONE: Faz certas espécies de Pokémon evoluírem.
+ITEM_LEAF_STONE: Faz certas espécies de Pokémon evoluírem.
+ITEM_ICE_STONE: Faz certas espécies de Pokémon evoluírem.
+ITEM_SUN_STONE: Faz certas espécies de Pokémon evoluírem.
+ITEM_MOON_STONE: Faz certas espécies de Pokémon evoluírem.
+ITEM_SHINY_STONE: Faz certas espécies de Pokémon evoluírem.
+ITEM_DUSK_STONE: Faz certas espécies de Pokémon evoluírem.
+ITEM_DAWN_STONE: Faz certas espécies de Pokémon evoluírem.
+ITEM_SWEET_APPLE: Maçã peculiar que faz certos Pokémon evoluírem.
+ITEM_TART_APPLE: Maçã peculiar que faz certos Pokémon evoluírem.
+ITEM_CRACKED_POT: Bule peculiar que faz certos Pokémon evoluírem.
+ITEM_CHIPPED_POT: Bule peculiar que faz certos Pokémon evoluírem.
+ITEM_GALARICA_CUFF: Pulseira que alegra Slowpoke de Galar.
+ITEM_GALARICA_WREATH: Coroa que alegra Slowpoke de Galar.
+ITEM_DRAGON_SCALE: Escama estranha de Pokémon de Dragão.
+ITEM_UPGRADE: Caixa peculiar feita pela Silph Co.
+ITEM_PROTECTOR: Item protetor que certo Pokémon adora.
+ITEM_ELECTIRIZER: Caixa de energia elétrica que certo Pokémon adora.
+ITEM_MAGMARIZER: Caixa de magma que certo Pokémon adora.
+ITEM_DUBIOUS_DISC: Disco transparente cheio de dados duvidosos.
+ITEM_REAPER_CLOTH: Pano com energia que certo Pokémon adora.
+ITEM_PRISM_SCALE: Escama que faz certos Pokémon evoluírem.
+ITEM_WHIPPED_DREAM: Doce macio que certo Pokémon adora.
+ITEM_SACHET: Sachê perfumado que certo Pokémon adora.
+ITEM_OVAL_STONE: Faz certas espécies de Pokémon evoluírem.
+ITEM_STRAWBERRY_SWEET: Doce de morango. Milcery fica feliz com ele.
+ITEM_LOVE_SWEET: Doce de coração. Milcery fica feliz com ele.
+ITEM_BERRY_SWEET: Doce de fruta. Milcery fica feliz com ele.
+ITEM_CLOVER_SWEET: Doce de trevo. Milcery fica feliz com ele.
+ITEM_FLOWER_SWEET: Doce de flor. Milcery fica feliz com ele.
+ITEM_STAR_SWEET: Doce de estrela. Milcery fica feliz com ele.
+ITEM_RIBBON_SWEET: Doce de laço. Milcery fica feliz com ele.
+ITEM_EVERSTONE: Quem segura este item não evolui.
+ITEM_RED_NECTAR: Néctar que muda a forma de certo Pokémon.
+ITEM_YELLOW_NECTAR: Néctar que muda a forma de certo Pokémon.
+ITEM_PINK_NECTAR: Néctar que muda a forma de certo Pokémon.
+ITEM_PURPLE_NECTAR: Néctar que muda a forma de certo Pokémon.
+ITEM_FLAME_PLATE: Aumenta a força dos golpes de Fogo.
+ITEM_SPLASH_PLATE: Aumenta a força dos golpes de Água.
+ITEM_ZAP_PLATE: Aumenta a força dos golpes Elétricos.
+ITEM_MEADOW_PLATE: Aumenta a força dos golpes de Planta.
+ITEM_ICICLE_PLATE: Aumenta a força dos golpes de Gelo.
+ITEM_FIST_PLATE: Aumenta a força dos golpes de Luta.
+ITEM_TOXIC_PLATE: Aumenta a força dos golpes de Veneno.
+ITEM_EARTH_PLATE: Aumenta a força dos golpes de Terra.
+ITEM_SKY_PLATE: Aumenta a força dos golpes Voadores.
+ITEM_MIND_PLATE: Aumenta a força dos golpes Psíquicos.
+ITEM_INSECT_PLATE: Aumenta a força dos golpes de Inseto.
+ITEM_STONE_PLATE: Aumenta a força dos golpes de Pedra.
+ITEM_SPOOKY_PLATE: Aumenta a força dos golpes de Fantasma.
+ITEM_DRACO_PLATE: Aumenta a força dos golpes de Dragão.
+ITEM_DREAD_PLATE: Aumenta a força dos golpes Sombrios.
+ITEM_IRON_PLATE: Aumenta a força dos golpes de Aço.
+ITEM_PIXIE_PLATE: Aumenta a força dos golpes de Fada.
+ITEM_DOUSE_DRIVE: Techno Blast vira um golpe de Água.
+ITEM_SHOCK_DRIVE: Techno Blast vira um golpe Elétrico.
+ITEM_BURN_DRIVE: Techno Blast vira um golpe de Fogo.
+ITEM_CHILL_DRIVE: Techno Blast vira um golpe de Gelo.
+ITEM_FIRE_MEMORY: Dados do tipo Fogo. Muda Silvally.
+ITEM_WATER_MEMORY: Dados do tipo Água. Muda Silvally.
+ITEM_ELECTRIC_MEMORY: Dados do tipo Elétrico. Muda Silvally.
+ITEM_GRASS_MEMORY: Dados do tipo Planta. Muda Silvally.
+ITEM_ICE_MEMORY: Dados do tipo Gelo. Muda Silvally.
+ITEM_FIGHTING_MEMORY: Dados do tipo Luta. Muda Silvally.
+ITEM_POISON_MEMORY: Dados do tipo Veneno. Muda Silvally.
+ITEM_GROUND_MEMORY: Dados do tipo Terra. Muda Silvally.
+ITEM_FLYING_MEMORY: Dados do tipo Voador. Muda Silvally.
+ITEM_PSYCHIC_MEMORY: Dados do tipo Psíquico. Muda Silvally.
+ITEM_BUG_MEMORY: Dados do tipo Inseto. Muda Silvally.
+ITEM_ROCK_MEMORY: Dados do tipo Pedra. Muda Silvally.
+ITEM_GHOST_MEMORY: Dados do tipo Fantasma. Muda Silvally.
+ITEM_DRAGON_MEMORY: Dados do tipo Dragão. Muda Silvally.
+ITEM_DARK_MEMORY: Dados do tipo Sombrio. Muda Silvally.
+ITEM_STEEL_MEMORY: Dados do tipo Aço. Muda Silvally.
+ITEM_FAIRY_MEMORY: Dados do tipo Fada. Muda Silvally.
+ITEM_RUSTED_SWORD: Um herói deteve um desastre com esta espada.
+ITEM_RUSTED_SHIELD: Um herói deteve um desastre com este escudo.
+ITEM_RED_ORB: Esfera vermelha que guarda um poder antigo.
+ITEM_BLUE_ORB: Esfera azul que guarda um poder antigo.
+ITEM_VENUSAURITE: Faz Venusaur Mega Evoluir na batalha.
+ITEM_CHARIZARDITE_X: Faz Charizard Mega Evoluir na batalha.
+ITEM_CHARIZARDITE_Y: Faz Charizard Mega Evoluir na batalha.
+ITEM_BLASTOISINITE: Faz Blastoise Mega Evoluir na batalha.
+ITEM_BEEDRILLITE: Faz Beedrill Mega Evoluir na batalha.
+ITEM_PIDGEOTITE: Faz Pidgeot Mega Evoluir na batalha.
+ITEM_ALAKAZITE: Faz Alakazam Mega Evoluir na batalha.
+ITEM_SLOWBRONITE: Faz Slowbro Mega Evoluir na batalha.
+ITEM_GENGARITE: Faz Gengar Mega Evoluir na batalha.
+ITEM_KANGASKHANITE: Faz Kangaskhan Mega Evoluir na batalha.
+ITEM_PINSIRITE: Faz Pinsir Mega Evoluir na batalha.
+ITEM_GYARADOSITE: Faz Gyarados Mega Evoluir na batalha.
+ITEM_AERODACTYLITE: Faz Aerodactyl Mega Evoluir na batalha.
+ITEM_MEWTWONITE_X: Faz Mewtwo Mega Evoluir na batalha.
+ITEM_MEWTWONITE_Y: Faz Mewtwo Mega Evoluir na batalha.
+ITEM_AMPHAROSITE: Faz Ampharos Mega Evoluir na batalha.
+ITEM_STEELIXITE: Faz Steelix Mega Evoluir na batalha.
+ITEM_SCIZORITE: Faz Scizor Mega Evoluir na batalha.
+ITEM_HERACRONITE: Faz Heracross Mega Evoluir na batalha.
+ITEM_HOUNDOOMINITE: Faz Houndoom Mega Evoluir na batalha.
+ITEM_TYRANITARITE: Faz Tyranitar Mega Evoluir na batalha.
+ITEM_SCEPTILITE: Faz Sceptile Mega Evoluir na batalha.
+ITEM_BLAZIKENITE: Faz Blaziken Mega Evoluir na batalha.
+ITEM_SWAMPERTITE: Faz Swampert Mega Evoluir na batalha.
+ITEM_GARDEVOIRITE: Faz Gardevoir Mega Evoluir na batalha.
+ITEM_SABLENITE: Faz Sableye Mega Evoluir na batalha.
+ITEM_MAWILITE: Faz Mawile Mega Evoluir na batalha.
+ITEM_AGGRONITE: Faz Aggron Mega Evoluir na batalha.
+ITEM_MEDICHAMITE: Faz Medicham Mega Evoluir na batalha.
+ITEM_MANECTITE: Faz Manectric Mega Evoluir na batalha.
+ITEM_SHARPEDONITE: Faz Sharpedo Mega Evoluir na batalha.
+ITEM_CAMERUPTITE: Faz Camerupt Mega Evoluir na batalha.
+ITEM_ALTARIANITE: Faz Altaria Mega Evoluir na batalha.
+ITEM_BANETTITE: Faz Banette Mega Evoluir na batalha.
+ITEM_ABSOLITE: Faz Absol Mega Evoluir na batalha.
+ITEM_GLALITITE: Faz Glalie Mega Evoluir na batalha.
+ITEM_SALAMENCITE: Faz Salamence Mega Evoluir na batalha.
+ITEM_METAGROSSITE: Faz Metagross Mega Evoluir na batalha.
+ITEM_LATIASITE: Faz Latias Mega Evoluir na batalha.
+ITEM_LATIOSITE: Faz Latios Mega Evoluir na batalha.
+ITEM_LOPUNNITE: Faz Lopunny Mega Evoluir na batalha.
+ITEM_GARCHOMPITE: Faz Garchomp Mega Evoluir na batalha.
+ITEM_LUCARIONITE: Faz Lucario Mega Evoluir na batalha.
+ITEM_ABOMASITE: Faz Abomasnow Mega Evoluir na batalha.
+ITEM_GALLADITE: Faz Gallade Mega Evoluir na batalha.
+ITEM_AUDINITE: Faz Audino Mega Evoluir na batalha.
+ITEM_DIANCITE: Faz Diancie Mega Evoluir na batalha.
+ITEM_CLEFABLITE: Faz Clefable Mega Evoluir na batalha.
+ITEM_VICTREEBELITE: Faz Victreebel Mega Evoluir na batalha.
+ITEM_STARMINITE: Faz Starmie Mega Evoluir na batalha.
+ITEM_DRAGONINITE: Faz Dragonite Mega Evoluir na batalha.
+ITEM_MEGANIUMITE: Faz Meganium Mega Evoluir na batalha.
+ITEM_FERALIGITE: Faz Feraligatr Mega Evoluir na batalha.
+ITEM_SKARMORITE: Faz Skarmory Mega Evoluir na batalha.
+ITEM_FROSLASSITE: Faz Froslass Mega Evoluir na batalha.
+ITEM_EMBOARITE: Faz Emboar Mega Evoluir na batalha.
+ITEM_EXCADRITE: Faz Excadrill Mega Evoluir na batalha.
+ITEM_SCOLIPITE: Faz Scolipede Mega Evoluir na batalha.
+ITEM_SCRAFTINITE: Faz Scrafty Mega Evoluir na batalha.
+ITEM_EELEKTROSSITE: Faz Eelektross Mega Evoluir na batalha.
+ITEM_CHANDELURITE: Faz Chandelure Mega Evoluir na batalha.
+ITEM_CHESNAUGHTITE: Faz Chesnaught Mega Evoluir na batalha.
+ITEM_DELPHOXITE: Faz Delphox Mega Evoluir na batalha.
+ITEM_GRENINJITE: Faz Greninja Mega Evoluir na batalha.
+ITEM_PYROARITE: Faz Pyroar Mega Evoluir na batalha.
+ITEM_FLOETTITE: Faz Floette Mega Evoluir na batalha.
+ITEM_MALAMARITE: Faz Malamar Mega Evoluir na batalha.
+ITEM_BARBARACITE: Faz Barbaracle Mega Evoluir na batalha.
+ITEM_DRAGALGITE: Faz Dragalge Mega Evoluir na batalha.
+ITEM_HAWLUCHANITE: Faz Hawlucha Mega Evoluir na batalha.
+ITEM_ZYGARDITE: Faz Zygarde Mega Evoluir na batalha.
+ITEM_DRAMPANITE: Faz Drampa Mega Evoluir na batalha.
+ITEM_FALINKSITE: Faz Falinks Mega Evoluir na batalha.
+ITEM_HEATRANITE: Faz Heatran Mega Evoluir na batalha.
+ITEM_DARKRANITE: Faz Darkrai Mega Evoluir na batalha.
+ITEM_ZERAORITE: Faz Zeraora Mega Evoluir na batalha.
+ITEM_RAICHUNITE_X: Faz Raichu Mega Evoluir na batalha.
+ITEM_RAICHUNITE_Y: Faz Raichu Mega Evoluir na batalha.
+ITEM_CHIMECHITE: Faz Chimecho Mega Evoluir na batalha.
+ITEM_ABSOLITE_Z: Faz Absol Mega Evoluir na batalha.
+ITEM_STARAPTITE: Faz Staraptor Mega Evoluir na batalha.
+ITEM_GARCHOMPITE_Z: Faz Garchomp Mega Evoluir na batalha.
+ITEM_LUCARIONITE_Z: Faz Lucario Mega Evoluir na batalha.
+ITEM_GOLURKITE: Faz Golurk Mega Evoluir na batalha.
+ITEM_MEOWSTICITE: Faz Meowstic Mega Evoluir na batalha.
+ITEM_CRABOMINITE: Faz Crabominable Mega Evoluir na batalha.
+ITEM_GOLISOPITE: Faz Golisopod Mega Evoluir na batalha.
+ITEM_MAGEARNITE: Faz Magearna Mega Evoluir na batalha.
+ITEM_SCOVILLAINITE: Faz Scovillain Mega Evoluir na batalha.
+ITEM_BAXCALIBRITE: Faz Baxcalibur Mega Evoluir na batalha.
+ITEM_TATSUGIRINITE: Faz Tatsugiri Mega Evoluir na batalha.
+ITEM_GLIMMORANITE: Faz Glimmora Mega Evoluir na batalha.
+ITEM_NORMAL_GEM: Reforça uma vez um golpe Normal.
+ITEM_FIRE_GEM: Reforça uma vez um golpe de Fogo.
+ITEM_WATER_GEM: Reforça uma vez um golpe de Água.
+ITEM_ELECTRIC_GEM: Reforça uma vez um golpe Elétrico.
+ITEM_GRASS_GEM: Reforça uma vez um golpe de Planta.
+ITEM_ICE_GEM: Reforça uma vez um golpe de Gelo.
+ITEM_FIGHTING_GEM: Reforça uma vez um golpe de Luta.
+ITEM_POISON_GEM: Reforça uma vez um golpe de Veneno.
+ITEM_GROUND_GEM: Reforça uma vez um golpe de Terra.
+ITEM_FLYING_GEM: Reforça uma vez um golpe Voador.
+ITEM_PSYCHIC_GEM: Reforça uma vez um golpe Psíquico.
+ITEM_BUG_GEM: Reforça uma vez um golpe de Inseto.
+ITEM_ROCK_GEM: Reforça uma vez um golpe de Pedra.
+ITEM_GHOST_GEM: Reforça uma vez um golpe de Fantasma.
+ITEM_DRAGON_GEM: Reforça uma vez um golpe de Dragão.
+ITEM_DARK_GEM: Reforça uma vez um golpe Sombrio.
+ITEM_STEEL_GEM: Reforça uma vez um golpe de Aço.
+ITEM_FAIRY_GEM: Reforça uma vez um golpe de Fada.
+ITEM_NORMALIUM_Z: Golpes Normais viram Golpes Z.
+ITEM_FIRIUM_Z: Golpes de Fogo viram Golpes Z.
+ITEM_WATERIUM_Z: Golpes de Água viram Golpes Z.
+ITEM_ELECTRIUM_Z: Golpes Elétricos viram Golpes Z.
+ITEM_GRASSIUM_Z: Golpes de Planta viram Golpes Z.
+ITEM_ICIUM_Z: Golpes de Gelo viram Golpes Z.
+ITEM_FIGHTINIUM_Z: Golpes de Luta viram Golpes Z.
+ITEM_POISONIUM_Z: Golpes de Veneno viram Golpes Z.
+ITEM_GROUNDIUM_Z: Golpes de Terra viram Golpes Z.
+ITEM_FLYINIUM_Z: Golpes Voadores viram Golpes Z.
+ITEM_PSYCHIUM_Z: Golpes Psíquicos viram Golpes Z.
+ITEM_BUGINIUM_Z: Golpes de Inseto viram Golpes Z.
+ITEM_ROCKIUM_Z: Golpes de Pedra viram Golpes Z.
+ITEM_GHOSTIUM_Z: Golpes de Fantasma viram Golpes Z.
+ITEM_DRAGONIUM_Z: Golpes de Dragão viram Golpes Z.
+ITEM_DARKINIUM_Z: Golpes Sombrios viram Golpes Z.
+ITEM_STEELIUM_Z: Golpes de Aço viram Golpes Z.
+ITEM_FAIRIUM_Z: Golpes de Fada viram Golpes Z.
+ITEM_PIKANIUM_Z: Volt Tackle de Pikachu vira Golpe Z.
+ITEM_EEVIUM_Z: Last Resort de Eevee vira Golpe Z.
+ITEM_SNORLIUM_Z: Giga Impact de Snorlax vira Golpe Z.
+ITEM_MEWNIUM_Z: Psychic de Mew vira Golpe Z.
+ITEM_DECIDIUM_Z: Spirit Shackle de Decidueye vira Golpe Z.
+ITEM_INCINIUM_Z: Darkest Lariat de Incineroar vira Golpe Z.
+ITEM_PRIMARIUM_Z: Sparkling Aria de Primarina vira Golpe Z.
+ITEM_LYCANIUM_Z: Stone Edge de Lycanroc vira Golpe Z.
+ITEM_MIMIKIUM_Z: Play Rough de Mimikyu vira Golpe Z.
+ITEM_KOMMONIUM_Z: Clanging Scales de Kommo-o vira Golpe Z.
+ITEM_TAPUNIUM_Z: Nature's Madness dos tapus vira Golpe Z.
+ITEM_SOLGANIUM_Z: Sunsteel Strike de Solgaleo vira Golpe Z.
+ITEM_LUNALIUM_Z: Moongeist Beam de Lunala vira Golpe Z.
+ITEM_MARSHADIUM_Z: Spectral Thief de Marshadow vira Golpe Z.
+ITEM_ALORAICHIUM_Z: Thunderbolt de Raichu de Alola vira Golpe Z.
+ITEM_PIKASHUNIUM_Z: Thunderbolt de Pikachu de boné vira Golpe Z.
+ITEM_ULTRANECROZIUM_Z: Photon Geyser de Necrozma vira Golpe Z.
+ITEM_LIGHT_BALL: Aumenta o Ataque e o Atq. Esp. de Pikachu.
+ITEM_LEEK: Mais críticos para Farfetch'd e Sirfetch'd.
+ITEM_THICK_CLUB: Aumenta o Ataque de Cubone e Marowak.
+ITEM_LUCKY_PUNCH: Mais golpes críticos para Chansey.
+ITEM_METAL_POWDER: Aumenta a Defesa de Ditto.
+ITEM_QUICK_POWDER: Aumenta a Velocidade de Ditto.
+ITEM_DEEP_SEA_SCALE: Aumenta a Def. Esp. de Clamperl.
+ITEM_DEEP_SEA_TOOTH: Aumenta o Atq. Esp. de Clamperl.
+ITEM_SOUL_DEW: Latios e Latias: Psíquico e Dragão mais fortes.
+ITEM_ADAMANT_ORB: Dialga: golpes de Dragão e Aço mais fortes.
+ITEM_LUSTROUS_ORB: Palkia: golpes de Dragão e Água mais fortes.
+ITEM_GRISEOUS_ORB: Giratina: Dragão e Fantasma mais fortes.
+ITEM_SEA_INCENSE: Aumenta a força dos golpes de Água.
+ITEM_LAX_INCENSE: Reduz a precisão do rival.
+ITEM_ODD_INCENSE: Aumenta a força dos golpes Psíquicos.
+ITEM_ROCK_INCENSE: Aumenta a força dos golpes de Pedra.
+ITEM_FULL_INCENSE: Quem o segura age mais devagar.
+ITEM_WAVE_INCENSE: Aumenta a força dos golpes de Água.
+ITEM_ROSE_INCENSE: Aumenta a força dos golpes de Planta.
+ITEM_LUCK_INCENSE: Dobra o dinheiro se quem o segura lutar.
+ITEM_PURE_INCENSE: Ajuda a afastar Pokémon selvagens.
+ITEM_RED_SCARF: Aumenta o Estilo nos Concursos.
+ITEM_BLUE_SCARF: Aumenta a Beleza nos Concursos.
+ITEM_PINK_SCARF: Aumenta a Fofura nos Concursos.
+ITEM_GREEN_SCARF: Aumenta a Inteligência nos Concursos.
+ITEM_YELLOW_SCARF: Aumenta a Força nos Concursos.
+ITEM_MACHO_BRACE: Ajuda a crescer, mas reduz a Velocidade.
+ITEM_POWER_WEIGHT: Ajuda o HP a crescer, mas reduz a Velocidade.
+ITEM_POWER_BRACER: Ajuda o Ataque a crescer; reduz a Velocidade.
+ITEM_POWER_BELT: Ajuda a Defesa a crescer; reduz a Velocidade.
+ITEM_POWER_LENS: Ajuda o Atq. Esp. a crescer; reduz a Velocidade.
+ITEM_POWER_BAND: Ajuda a Def. Esp. a crescer; reduz a Velocidade.
+ITEM_POWER_ANKLET: Ajuda a Velocidade a crescer, mas a reduz na luta.
+ITEM_SILK_SCARF: Aumenta a força dos golpes Normais.
+ITEM_CHARCOAL: Aumenta a força dos golpes de Fogo.
+ITEM_MYSTIC_WATER: Aumenta a força dos golpes de Água.
+ITEM_MAGNET: Aumenta a força dos golpes Elétricos.
+ITEM_MIRACLE_SEED: Aumenta a força dos golpes de Planta.
+ITEM_NEVER_MELT_ICE: Aumenta a força dos golpes de Gelo.
+ITEM_BLACK_BELT: Aumenta a força dos golpes de Luta.
+ITEM_POISON_BARB: Aumenta a força dos golpes de Veneno.
+ITEM_SOFT_SAND: Aumenta a força dos golpes de Terra.
+ITEM_SHARP_BEAK: Aumenta a força dos golpes Voadores.
+ITEM_TWISTED_SPOON: Aumenta a força dos golpes Psíquicos.
+ITEM_SILVER_POWDER: Aumenta a força dos golpes de Inseto.
+ITEM_HARD_STONE: Aumenta a força dos golpes de Pedra.
+ITEM_SPELL_TAG: Aumenta a força dos golpes de Fantasma.
+ITEM_DRAGON_FANG: Aumenta a força dos golpes de Dragão.
+ITEM_BLACK_GLASSES: Aumenta a força dos golpes Sombrios.
+ITEM_METAL_COAT: Aumenta a força dos golpes de Aço.
+ITEM_CHOICE_BAND: Aumenta o Ataque, mas só permite um golpe.
+ITEM_CHOICE_SPECS: Aumenta o Atq. Esp., mas só permite um golpe.
+ITEM_CHOICE_SCARF: Aumenta a Velocidade, mas só permite um golpe.
+ITEM_FLAME_ORB: Esfera bizarra que queima quem a segura.
+ITEM_TOXIC_ORB: Esfera bizarra que envenena quem a segura.
+ITEM_DAMP_ROCK: Prolonga a chuva criada por quem a segura.
+ITEM_HEAT_ROCK: Prolonga o sol criado por quem a segura.
+ITEM_SMOOTH_ROCK: Prolonga a areia criada por quem a segura.
+ITEM_ICY_ROCK: Prolonga o granizo ou a neve de quem a segura.
+ITEM_ELECTRIC_SEED: Campo elétrico: aumenta a Defesa uma vez.
+ITEM_PSYCHIC_SEED: Campo psíquico: aumenta a Def. Esp. uma vez.
+ITEM_MISTY_SEED: Campo de névoa: aumenta a Def. Esp. uma vez.
+ITEM_GRASSY_SEED: Campo de grama: aumenta a Defesa uma vez.
+ITEM_ABSORB_BULB: Golpe de Água sofrido aumenta o Atq. Esp.
+ITEM_CELL_BATTERY: Golpe Elétrico sofrido aumenta o Ataque.
+ITEM_LUMINOUS_MOSS: Golpe de Água sofrido aumenta a Def. Esp.
+ITEM_SNOWBALL: Golpe de Gelo sofrido aumenta o Ataque.
+ITEM_BRIGHT_POWDER: Seu brilho reduz a precisão do rival.
+ITEM_WHITE_HERB: Restaura uma vez um atributo reduzido.
+ITEM_EXP_SHARE: Quem o segura também ganha Exp. das batalhas.
+ITEM_QUICK_CLAW: Às vezes deixa atacar primeiro.
+ITEM_SOOTHE_BELL: Acalma o espírito e aumenta a amizade.
+ITEM_MENTAL_HERB: Livra uma vez de efeitos que prendem golpes.
+ITEM_KINGS_ROCK: O rival atingido pode hesitar.
+ITEM_AMULET_COIN: Dobra o dinheiro se quem o segura lutar.
+ITEM_CLEANSE_TAG: Ajuda a afastar Pokémon selvagens.
+ITEM_SMOKE_BALL: Garante a fuga de Pokémon selvagens.
+ITEM_FOCUS_BAND: Às vezes evita o desmaio.
+ITEM_LUCKY_EGG: Aumenta a Exp. ganha nas batalhas.
+ITEM_SCOPE_LENS: Aumenta a chance de golpe crítico.
+ITEM_LEFTOVERS: Recupera HP aos poucos na batalha.
+ITEM_SHELL_BELL: Recupera HP ao atingir o rival.
+ITEM_WIDE_LENS: Lente que aumenta a precisão dos golpes.
+ITEM_MUSCLE_BAND: Faixa que reforça um pouco golpes físicos.
+ITEM_WISE_GLASSES: Óculos que reforçam um pouco golpes especiais.
+ITEM_EXPERT_BELT: Cinto que reforça golpes supereficazes.
+ITEM_LIGHT_CLAY: Barreiras como Light Screen duram mais.
+ITEM_LIFE_ORB: Reforça golpes, mas gasta HP ao acertar.
+ITEM_POWER_HERB: Usa na hora um golpe que precisa carregar.
+ITEM_FOCUS_SASH: Com HP cheio, resiste a um nocaute com 1 HP.
+ITEM_ZOOM_LENS: Mais precisão para quem age depois do rival.
+ITEM_METRONOME: Reforça um golpe usado várias vezes seguidas.
+ITEM_IRON_BALL: Reduz a Velocidade; golpes de Terra acertam.
+ITEM_LAGGING_TAIL: Quem o segura age mais devagar.
+ITEM_DESTINY_KNOT: Se quem o segura se apaixonar, o rival também.
+ITEM_BLACK_SLUDGE: Recupera HP de tipos Veneno. Fere os outros.
+ITEM_GRIP_CLAW: Golpes como Bind e Wrap duram mais.
+ITEM_STICKY_BARB: Fere a cada turno. Gruda em quem encosta.
+ITEM_SHED_SHELL: Permite sempre trocar de Pokémon.
+ITEM_BIG_ROOT: Golpes que roubam HP recuperam mais.
+ITEM_RAZOR_CLAW: Aumenta a chance de golpe crítico.
+ITEM_RAZOR_FANG: O rival atingido pode hesitar.
+ITEM_EVIOLITE: Mais defesas para quem ainda pode evoluir.
+ITEM_FLOAT_STONE: Pedra leve que reduz o peso de quem a segura.
+ITEM_ROCKY_HELMET: Fere os rivais que fazem contato.
+ITEM_AIR_BALLOON: Faz flutuar, mas estoura com um golpe.
+ITEM_RED_CARD: Expulsa da batalha o rival que atacar.
+ITEM_RING_TARGET: Golpes sem efeito por tipo passam a acertar.
+ITEM_BINDING_BAND: Reforça os golpes que prendem o rival.
+ITEM_EJECT_BUTTON: Quem o segura é trocado ao ser atingido.
+ITEM_WEAKNESS_POLICY: Atingido por supereficaz, sobe muito os ataques.
+ITEM_ASSAULT_VEST: Mais Def. Esp., mas sem golpes de condição.
+ITEM_SAFETY_GOGGLES: Protegem do clima, de pós e de esporos.
+ITEM_ADRENALINE_ORB: Aumenta a Velocidade se for intimidado.
+ITEM_TERRAIN_EXTENDER: Prolonga o campo criado por quem o segura.
+ITEM_PROTECTIVE_PADS: Protegem dos efeitos causados por contato.
+ITEM_THROAT_SPRAY: Golpes de som aumentam o Atq. Esp.
+ITEM_EJECT_PACK: Quem o segura é trocado se um atributo cair.
+ITEM_HEAVY_DUTY_BOOTS: Protegem das armadilhas do campo.
+ITEM_BLUNDER_POLICY: Errar um golpe aumenta muito a Velocidade.
+ITEM_ROOM_SERVICE: Reduz a Velocidade durante o Trick Room.
+ITEM_UTILITY_UMBRELLA: Protege dos efeitos da chuva e do sol.
+ITEM_CHERI_BERRY: Segurada, cura a paralisia na batalha.
+ITEM_CHESTO_BERRY: Segurada, acorda o Pokémon na batalha.
+ITEM_PECHA_BERRY: Segurada, cura o veneno na batalha.
+ITEM_RAWST_BERRY: Segurada, cura a queimadura na batalha.
+ITEM_ASPEAR_BERRY: Segurada, descongela na batalha.
+ITEM_LEPPA_BERRY: Segurada, recupera 10 PP na batalha.
+ITEM_ORAN_BERRY: Segurada, recupera 10 de HP na batalha.
+ITEM_PERSIM_BERRY: Segurada, cura a confusão na batalha.
+ITEM_LUM_BERRY: Segurada, cura qualquer condição na batalha.
+ITEM_SITRUS_BERRY: Segurada, recupera um pouco de HP.
+ITEM_FIGY_BERRY: Recupera HP, mas confunde se odiar o sabor.
+ITEM_WIKI_BERRY: Recupera HP, mas confunde se odiar o sabor.
+ITEM_MAGO_BERRY: Recupera HP, mas confunde se odiar o sabor.
+ITEM_AGUAV_BERRY: Recupera HP, mas confunde se odiar o sabor.
+ITEM_IAPAPA_BERRY: Recupera HP, mas confunde se odiar o sabor.
+ITEM_RAZZ_BERRY: Ingrediente de {POKEBLOCK}. Plante para colher Razz.
+ITEM_BLUK_BERRY: Ingrediente de {POKEBLOCK}. Plante para colher Bluk.
+ITEM_NANAB_BERRY: Ingrediente de {POKEBLOCK}. Plante para colher Nanab.
+ITEM_WEPEAR_BERRY: Ingrediente de {POKEBLOCK}. Plante para colher Wepear.
+ITEM_PINAP_BERRY: Ingrediente de {POKEBLOCK}. Plante para colher Pinap.
+ITEM_POMEG_BERRY: Aumenta a amizade, mas reduz o HP base.
+ITEM_KELPSY_BERRY: Aumenta a amizade, mas reduz o Ataque base.
+ITEM_QUALOT_BERRY: Aumenta a amizade, mas reduz a Defesa base.
+ITEM_HONDEW_BERRY: Aumenta a amizade, mas reduz o Atq. Esp. base.
+ITEM_GREPA_BERRY: Aumenta a amizade, mas reduz a Def. Esp. base.
+ITEM_TAMATO_BERRY: Aumenta a amizade, mas reduz a Velocidade base.
+ITEM_CORNN_BERRY: Ingrediente de {POKEBLOCK}. Plante para colher Cornn.
+ITEM_MAGOST_BERRY: Ingrediente de {POKEBLOCK}. Plante para colher Magost.
+ITEM_RABUTA_BERRY: Ingrediente de {POKEBLOCK}. Plante para colher Rabuta.
+ITEM_NOMEL_BERRY: Ingrediente de {POKEBLOCK}. Plante para colher Nomel.
+ITEM_SPELON_BERRY: Ingrediente de {POKEBLOCK}. Plante para colher Spelon.
+ITEM_PAMTRE_BERRY: Ingrediente de {POKEBLOCK}. Plante para colher Pamtre.
+ITEM_WATMEL_BERRY: Ingrediente de {POKEBLOCK}. Plante para colher Watmel.
+ITEM_DURIN_BERRY: Ingrediente de {POKEBLOCK}. Plante para colher Durin.
+ITEM_BELUE_BERRY: Ingrediente de {POKEBLOCK}. Plante para colher Belue.
+ITEM_CHILAN_BERRY: Enfraquece um golpe Normal.
+ITEM_OCCA_BERRY: Enfraquece um golpe de Fogo supereficaz.
+ITEM_PASSHO_BERRY: Enfraquece um golpe de Água supereficaz.
+ITEM_WACAN_BERRY: Enfraquece um golpe Elétrico supereficaz.
+ITEM_RINDO_BERRY: Enfraquece um golpe de Planta supereficaz.
+ITEM_YACHE_BERRY: Enfraquece um golpe de Gelo supereficaz.
+ITEM_CHOPLE_BERRY: Enfraquece um golpe de Luta supereficaz.
+ITEM_KEBIA_BERRY: Enfraquece um golpe de Veneno supereficaz.
+ITEM_SHUCA_BERRY: Enfraquece um golpe de Terra supereficaz.
+ITEM_COBA_BERRY: Enfraquece um golpe Voador supereficaz.
+ITEM_PAYAPA_BERRY: Enfraquece um golpe Psíquico supereficaz.
+ITEM_TANGA_BERRY: Enfraquece um golpe de Inseto supereficaz.
+ITEM_CHARTI_BERRY: Enfraquece um golpe de Pedra supereficaz.
+ITEM_KASIB_BERRY: Enfraquece um golpe de Fantasma supereficaz.
+ITEM_HABAN_BERRY: Enfraquece um golpe de Dragão supereficaz.
+ITEM_COLBUR_BERRY: Enfraquece um golpe Sombrio supereficaz.
+ITEM_BABIRI_BERRY: Enfraquece um golpe de Aço supereficaz.
+ITEM_ROSELI_BERRY: Enfraquece um golpe de Fada supereficaz.
+ITEM_LIECHI_BERRY: Em apuros, aumenta o Ataque.
+ITEM_GANLON_BERRY: Em apuros, aumenta a Defesa.
+ITEM_SALAC_BERRY: Em apuros, aumenta a Velocidade.
+ITEM_PETAYA_BERRY: Em apuros, aumenta o Atq. Esp.
+ITEM_APICOT_BERRY: Em apuros, aumenta a Def. Esp.
+ITEM_LANSAT_BERRY: Em apuros, aumenta a chance de crítico.
+ITEM_STARF_BERRY: Em apuros, aumenta muito um atributo.
+ITEM_ENIGMA_BERRY: Recupera HP ao sofrer um golpe supereficaz.
+ITEM_MICLE_BERRY: Em apuros, aumenta a precisão.
+ITEM_CUSTAP_BERRY: Em apuros, age primeiro uma única vez.
+ITEM_JABOCA_BERRY: Um golpe físico sofrido também fere o rival.
+ITEM_ROWAP_BERRY: Um golpe especial sofrido também fere o rival.
+ITEM_KEE_BERRY: Golpe físico sofrido aumenta a Defesa.
+ITEM_MARANGA_BERRY: Golpe especial sofrido aumenta a Def. Esp.
+ITEM_ENIGMA_BERRY_E_READER: Ingrediente de {POKEBLOCK}. Plante para descobrir.
+ITEM_TM_FOCUS_PUNCH: Forte, mas falha se for atingido antes.
+ITEM_TM_DRAGON_CLAW: Rasga o rival com garras longas e afiadas.
+ITEM_TM_WATER_PULSE: Onda ultrassônica que pode confundir.
+ITEM_TM_CALM_MIND: Concentra a mente: sobe Atq. e Def. Esp.
+ITEM_TM_ROAR: Rugido que troca o rival ou acaba a batalha.
+ITEM_TM_TOXIC: Envenena o rival, e o veneno só piora.
+ITEM_TM_HAIL: Fere todos, menos Gelo, por 5 turnos.
+ITEM_TM_BULK_UP: Infla os músculos: sobe Ataque e Defesa.
+ITEM_TM_BULLET_SEED: Dispara de 2 a 5 sementes seguidas.
+ITEM_TM_HIDDEN_POWER: O tipo varia de Pokémon para Pokémon.
+ITEM_TM_SUNNY_DAY: Reforça golpes de Fogo por 5 turnos.
+ITEM_TM_TAUNT: O rival só pode atacar por 3 turnos.
+ITEM_TM_ICE_BEAM: Raio gelado que pode congelar o rival.
+ITEM_TM_BLIZZARD: Nevasca brutal que pode congelar o rival.
+ITEM_TM_HYPER_BEAM: Muito forte, mas exige um turno de descanso.
+ITEM_TM_LIGHT_SCREEN: Parede de luz que reduz o dano especial.
+ITEM_TM_PROTECT: Anula todo o dano, mas falha se repetido.
+ITEM_TM_RAIN_DANCE: Reforça golpes de Água por 5 turnos.
+ITEM_TM_GIGA_DRAIN: Recupera metade do dano causado.
+ITEM_TM_SAFEGUARD: Protege os aliados de condições por 5 turnos.
+ITEM_TM_FRUSTRATION: Quanto menos gosta de você, mais forte.
+ITEM_TM_SOLAR_BEAM: Absorve luz no 1.o turno e ataca no 2.o.
+ITEM_TM_IRON_TAIL: Cauda dura que pode reduzir a Defesa.
+ITEM_TM_THUNDERBOLT: Forte descarga que pode paralisar.
+ITEM_TM_THUNDER: Um raio atinge o rival e pode paralisar.
+ITEM_TM_EARTHQUAKE: Terremoto que atinge todos os outros.
+ITEM_TM_RETURN: Quanto mais gosta de você, mais forte.
+ITEM_TM_DIG: Cava no 1.o turno e ataca no 2.o.
+ITEM_TM_PSYCHIC: Forte ataque que pode baixar a Def. Esp.
+ITEM_TM_SHADOW_BALL: Bola escura que pode baixar a Def. Esp.
+ITEM_TM_BRICK_BREAK: Quebra barreiras como Light Screen e fere.
+ITEM_TM_DOUBLE_TEAM: Cria cópias ilusórias e aumenta a evasão.
+ITEM_TM_REFLECT: Parede de luz que reduz o dano físico.
+ITEM_TM_SHOCK_WAVE: Choque elétrico que nunca erra.
+ITEM_TM_FLAMETHROWER: Jato de fogo que pode queimar o rival.
+ITEM_TM_SLUDGE_BOMB: Joga lama tóxica que pode envenenar.
+ITEM_TM_SANDSTORM: Tempestade de areia que fere por 5 turnos.
+ITEM_TM_FIRE_BLAST: Forte ataque de fogo que pode queimar.
+ITEM_TM_ROCK_TOMB: Pedras prendem o rival e baixam a Velocidade.
+ITEM_TM_AERIAL_ACE: Ataque rapidíssimo, impossível de evitar.
+ITEM_TM_TORMENT: Impede o rival de repetir o mesmo golpe.
+ITEM_TM_FACADE: Mais forte com veneno, queimadura ou paralisia.
+ITEM_TM_SECRET_POWER: O efeito extra depende do lugar.
+ITEM_TM_REST: Dorme 2 turnos e recupera HP e condição.
+ITEM_TM_ATTRACT: O gênero oposto tem dificuldade de atacar.
+ITEM_TM_THIEF: Ataca e rouba o item do rival.
+ITEM_TM_STEEL_WING: Golpe de asa que pode aumentar a Defesa.
+ITEM_TM_SKILL_SWAP: Troca de Habilidade com o rival no turno.
+ITEM_TM_SNATCH: Rouba o próximo golpe de cura ou atributo.
+ITEM_TM_OVERHEAT: Força total, mas baixa muito o Atq. Esp.
+ITEM_TM51: ?????
+ITEM_TM52: ?????
+ITEM_TM53: ?????
+ITEM_TM54: ?????
+ITEM_TM55: ?????
+ITEM_TM56: ?????
+ITEM_TM57: ?????
+ITEM_TM58: ?????
+ITEM_TM59: ?????
+ITEM_TM60: ?????
+ITEM_TM61: ?????
+ITEM_TM62: ?????
+ITEM_TM63: ?????
+ITEM_TM64: ?????
+ITEM_TM65: ?????
+ITEM_TM66: ?????
+ITEM_TM67: ?????
+ITEM_TM68: ?????
+ITEM_TM69: ?????
+ITEM_TM70: ?????
+ITEM_TM71: ?????
+ITEM_TM72: ?????
+ITEM_TM73: ?????
+ITEM_TM74: ?????
+ITEM_TM75: ?????
+ITEM_TM76: ?????
+ITEM_TM77: ?????
+ITEM_TM78: ?????
+ITEM_TM79: ?????
+ITEM_TM80: ?????
+ITEM_TM81: ?????
+ITEM_TM82: ?????
+ITEM_TM83: ?????
+ITEM_TM84: ?????
+ITEM_TM85: ?????
+ITEM_TM86: ?????
+ITEM_TM87: ?????
+ITEM_TM88: ?????
+ITEM_TM89: ?????
+ITEM_TM90: ?????
+ITEM_TM91: ?????
+ITEM_TM92: ?????
+ITEM_TM93: ?????
+ITEM_TM94: ?????
+ITEM_TM95: ?????
+ITEM_TM96: ?????
+ITEM_TM97: ?????
+ITEM_TM98: ?????
+ITEM_TM99: ?????
+ITEM_TM100: ?????
+ITEM_HM_CUT: Ataca com lâminas ou garras afiadas.
+ITEM_HM_FLY: Voa no 1.o turno e ataca no 2.o.
+ITEM_HM_SURF: Cria uma onda enorme que cai sobre todos.
+ITEM_HM_STRENGTH: Junta uma força enorme e bate no rival.
+ITEM_HM_FLASH: Clarão forte que baixa a precisão.
+ITEM_HM_ROCK_SMASH: Quebra pedras e pode baixar a Defesa.
+ITEM_HM_WATERFALL: Força de subir cachoeira. Pode fazer hesitar.
+ITEM_HM_DIVE: Mergulha no 1.o turno e ataca no 2.o.
+ITEM_OVAL_CHARM: Aumenta a chance de achar Ovos Pokémon.
+ITEM_SHINY_CHARM: Aumenta a chance de achar Pokémon Shiny.
+ITEM_CATCHING_CHARM: Aumenta a chance de captura crítica.
+ITEM_EXP_CHARM: Aumenta a Exp. que os Pokémon ganham.
+ITEM_ROTOM_CATALOG: Rotom entra e sai dos aparelhos da lista.
+ITEM_GRACIDEA: Flor dada como sinal de gratidão.
+ITEM_REVEAL_GLASS: Devolve a um Pokémon sua forma original.
+ITEM_DNA_SPLICERS: Funde Kyurem com certo Pokémon.
+ITEM_ZYGARDE_CUBE: Muda as formas de Zygarde.
+ITEM_PRISON_BOTTLE: Garrafa que selou certo Pokémon há muito tempo.
+ITEM_N_SOLARIZER: Funde ou separa Necrozma e Solgaleo.
+ITEM_N_LUNARIZER: Funde ou separa Necrozma e Lunala.
+ITEM_REINS_OF_UNITY: Une ou separa Calyrex e sua montaria.
+ITEM_MEGA_RING: Permite a Mega Evolução com Mega Stones.
+ITEM_Z_POWER_RING: Anel que permite aos Pokémon usar o Poder Z.
+ITEM_DYNAMAX_BAND: Permite o Dynamax num Ponto de Poder.
+ITEM_BICYCLE: Bicicleta dobrável, mais rápida que os tênis.
+ITEM_MACH_BIKE: Bicicleta que dobra sua velocidade ou mais.
+ITEM_ACRO_BIKE: Bicicleta que pula e anda numa roda só.
+ITEM_OLD_ROD: Pesca Pokémon em qualquer água.
+ITEM_GOOD_ROD: Vara decente para pescar Pokémon.
+ITEM_SUPER_ROD: A melhor vara para pescar Pokémon.
+ITEM_DOWSING_MACHINE: Apita quando há um item escondido.
+ITEM_TOWN_MAP: Mostra onde você está a qualquer hora.
+ITEM_VS_SEEKER: Recarregável: mostra quem quer revanche.
+ITEM_TM_CASE: Estojo prático que guarda TMs e HMs.
+ITEM_BERRY_POUCH: Bolsinha prática que guarda Frutas.
+ITEM_POKEMON_BOX_LINK: Dá acesso às caixas de Pokémon.
+ITEM_COIN_CASE: Estojo que guarda até 9.999 Fichas.
+ITEM_POWDER_JAR: Guarda o Berry Powder do Berry Crusher.
+ITEM_WAILMER_PAIL: Regador para Frutas e plantas.
+ITEM_POKE_RADAR: Procura Pokémon escondidos na grama.
+ITEM_POKEBLOCK_CASE: Estojo para {POKEBLOCK}s feitos no Berry Blender.
+ITEM_SOOT_SACK: Saco para juntar cinza vulcânica.
+ITEM_POKE_FLUTE: Flauta de som doce que acorda Pokémon.
+ITEM_FAME_CHECKER: Guarda informações sobre gente famosa.
+ITEM_TEACHY_TV: TV com um programa de dicas para Treinadores.
+ITEM_SS_TICKET: Passagem exigida para viajar na balsa.
+ITEM_EON_TICKET: Passagem para uma ilha distante ao sul.
+ITEM_MYSTIC_TICKET: Passagem para o navio da Navel Rock.
+ITEM_AURORA_TICKET: Passagem para o navio da Birth Island.
+ITEM_OLD_SEA_MAP: Carta náutica gasta que leva a certa ilha.
+ITEM_LETTER: Carta do Presidente da Devon Corp. para Steven.
+ITEM_DEVON_PARTS: Pacote com peças de máquina da Devon.
+ITEM_GO_GOGGLES: Óculos que protegem das tempestades de areia.
+ITEM_DEVON_SCOPE: Aparelho da Devon que revela Pokémon invisíveis.
+ITEM_BASEMENT_KEY: Chave de New Mauville, sob Mauville City.
+ITEM_SCANNER: Aparelho achado no Navio Abandonado.
+ITEM_STORAGE_KEY: Chave do depósito do Navio Abandonado.
+ITEM_KEY_TO_ROOM_1: Abre uma porta do Navio Abandonado.
+ITEM_KEY_TO_ROOM_2: Abre uma porta do Navio Abandonado.
+ITEM_KEY_TO_ROOM_4: Abre uma porta do Navio Abandonado.
+ITEM_KEY_TO_ROOM_6: Abre uma porta do Navio Abandonado.
+ITEM_METEORITE: Rocha que muda a Forma de certo Pokémon.
+ITEM_MAGMA_EMBLEM: Medalha com a marca da Equipe Magma.
+ITEM_CONTEST_PASS: Passe exigido para entrar nos Concursos.
+ITEM_PARCEL: Pacote do Mercado para o Prof. Oak.
+ITEM_SECRET_KEY: Chave do Ginásio da Cinnabar Island.
+ITEM_BIKE_VOUCHER: Vale para pegar uma bicicleta na loja.
+ITEM_GOLD_TEETH: Dentadura de ouro do Diretor da Safari Zone.
+ITEM_CARD_KEY: Cartão que abre portas da Silph Co.
+ITEM_LIFT_KEY: Chave do elevador da base da Equipe Rocket.
+ITEM_SILPH_SCOPE: Aparelho da Silph Co. que revela o invisível.
+ITEM_TRI_PASS: Passe da balsa para as ilhas One, Two e Three.
+ITEM_RAINBOW_PASS: Balsa entre Vermilion e as Sevii Islands.
+ITEM_TEA: Chá que mata a sede, feito por uma senhora.
+ITEM_RUBY: Linda gema vermelha, símbolo da paixão.
+ITEM_SAPPHIRE: Linda gema azul, símbolo da honestidade.
+ITEM_ABILITY_SHIELD: Impede que a Habilidade seja mudada.
+ITEM_CLEAR_AMULET: Impede a queda de atributos.
+ITEM_PUNCHING_GLOVE: Socos mais fortes e sem contato.
+ITEM_COVERT_CLOAK: Protege dos efeitos extras dos golpes.
+ITEM_LOADED_DICE: Golpes múltiplos acertam mais vezes.
+ITEM_AUSPICIOUS_ARMOR: Armadura que faz certo Pokémon evoluir.
+ITEM_BOOSTER_ENERGY: Reforça Pokémon com certas Habilidades.
+ITEM_BIG_BAMBOO_SHOOT: Broto de bambu grande. Gourmets adoram.
+ITEM_GIMMIGHOUL_COIN: Moeda que Gimmighoul junta como tesouro.
+ITEM_LEADERS_CREST: Lâmina que um Bisharp chefe de grupo leva.
+ITEM_MALICIOUS_ARMOR: Armadura que faz certo Pokémon evoluir.
+ITEM_MIRROR_HERB: Copia uma vez os aumentos do rival.
+ITEM_SCROLL_OF_DARKNESS: Pergaminho que faz certo Pokémon evoluir.
+ITEM_SCROLL_OF_WATERS: Pergaminho que faz certo Pokémon evoluir.
+ITEM_TERA_ORB: Carregada, permite Terastalizar Pokémon.
+ITEM_TINY_BAMBOO_SHOOT: Broto de bambu pequeno. Gourmets adoram.
+ITEM_BUG_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_DARK_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_DRAGON_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_ELECTRIC_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_FAIRY_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_FIGHTING_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_FIRE_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_FLYING_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_GHOST_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_GRASS_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_GROUND_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_ICE_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_NORMAL_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_POISON_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_PSYCHIC_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_ROCK_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_STEEL_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_WATER_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_ADAMANT_CRYSTAL: Gema brilhante que muda a forma de Dialga.
+ITEM_GRISEOUS_CORE: Gema brilhante que muda a forma de Giratina.
+ITEM_LUSTROUS_GLOBE: Gema brilhante que muda a forma de Palkia.
+ITEM_BLACK_AUGURITE: Pedra preta que certo Pokémon adora.
+ITEM_LINKING_CORD: Cordão com energia que certos Pokémon adoram.
+ITEM_PEAT_BLOCK: Bloco de turfa que certo Pokémon adora.
+ITEM_BERSERK_GENE: Sobe muito o Ataque, mas confunde.
+ITEM_FAIRY_FEATHER: Aumenta a força dos golpes de Fada.
+ITEM_SYRUPY_APPLE: Maçã peculiar que faz certos Pokémon evoluírem.
+ITEM_UNREMARKABLE_TEACUP: Xícara que faz certo Pokémon evoluir.
+ITEM_MASTERPIECE_TEACUP: Xícara que faz certo Pokémon evoluir.
+ITEM_CORNERSTONE_MASK: Ogerpon usa o tipo Pedra na batalha.
+ITEM_WELLSPRING_MASK: Ogerpon usa o tipo Água na batalha.
+ITEM_HEARTHFLAME_MASK: Ogerpon usa o tipo Fogo na batalha.
+ITEM_HEALTH_MOCHI: Aumenta o HP base de um Pokémon.
+ITEM_MUSCLE_MOCHI: Aumenta o Ataque base de um Pokémon.
+ITEM_RESIST_MOCHI: Aumenta a Defesa base de um Pokémon.
+ITEM_GENIUS_MOCHI: Aumenta o Atq. Esp. base de um Pokémon.
+ITEM_CLEVER_MOCHI: Aumenta a Def. Esp. base de um Pokémon.
+ITEM_SWIFT_MOCHI: Aumenta a Velocidade base de um Pokémon.
+ITEM_FRESH_START_MOCHI: Bolinho que zera os atributos base.
+ITEM_GLIMMERING_CHARM: Mais Tera Shards ao vencer raids.
+ITEM_METAL_ALLOY: Metal que faz certo Pokémon evoluir.
+ITEM_STELLAR_TERA_SHARD: Cacos deixados por um Pokémon Tera.
+ITEM_JUBILIFE_MUFFIN: Quitute local que cura todas as condições.
+ITEM_REMEDY: Pó amargo que recupera 20 de HP.
+ITEM_FINE_REMEDY: Pó amargo que recupera 60 de HP.
+ITEM_SUPERB_REMEDY: Pó amargo que recupera 120 de HP.
+ITEM_AUX_EVASION: Aumenta muito a evasão numa batalha.
+ITEM_AUX_GUARD: Aumenta muito as defesas numa batalha.
+ITEM_AUX_POWER: Aumenta muito os ataques numa batalha.
+ITEM_AUX_POWERGUARD: Aumenta muito ataques e defesas na batalha.
+ITEM_CHOICE_DUMPLING: ?????
+ITEM_SWAP_SNACK: ?????
+ITEM_TWICE_SPICED_RADISH: ?????
+ITEM_POKESHI_DOLL: Brinquedo de madeira com forma de Pokémon.
+ITEM_ANCHOR_COMPASS: Não aponta o norte, e sim as lendas do mundo.

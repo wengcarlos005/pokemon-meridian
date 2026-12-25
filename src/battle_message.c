@@ -1505,37 +1505,37 @@ const u8 gText_CommaSpace[] = _(", ");
 const u8 gText_Space2[] = _(" ");
 const u8 gText_LineBreak[] = _("\l");
 const u8 gText_NewLine[] = _("\n");
-const u8 gText_Are[] = _("are");
-const u8 gText_Are2[] = _("are");
+const u8 gText_Are[] = _("são");
+const u8 gText_Are2[] = _("são");
 const u8 gText_BadEgg[] = _("Ovo Estragado");
 const u8 gText_BattleWallyName[] = _("WALLY");
 const u8 gText_Win[] = _("{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Vitória");
 const u8 gText_Loss[] = _("{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Derrota");
 const u8 gText_Draw[] = _("{BACKGROUND TRANSPARENT}{ACCENT TRANSPARENT}Empate");
-static const u8 sText_SpaceIs[] = _(" is");
+static const u8 sText_SpaceIs[] = _(" é");
 static const u8 sText_ApostropheS[] = _("'s");
-const u8 gText_BattleTourney[] = _("BATTLE TOURNEY");
+const u8 gText_BattleTourney[] = _("TORNEIO");
 
 const u8 *const gRoundsStringTable[DOME_ROUNDS_COUNT] =
 {
-    [DOME_ROUND1]    = COMPOUND_STRING("Round 1"),
-    [DOME_ROUND2]    = COMPOUND_STRING("Round 2"),
+    [DOME_ROUND1]    = COMPOUND_STRING("Rodada 1"),
+    [DOME_ROUND2]    = COMPOUND_STRING("Rodada 2"),
     [DOME_SEMIFINAL] = COMPOUND_STRING("Semifinal"),
     [DOME_FINAL]     = COMPOUND_STRING("Final"),
 };
 
-const u8 gText_TheGreatNewHope[] = _("The great new hope!\p");
-const u8 gText_WillChampionshipDreamComeTrue[] = _("Will the championship dream come true?!\p");
-const u8 gText_AFormerChampion[] = _("A former champion!\p");
-const u8 gText_ThePreviousChampion[] = _("The previous champion!\p");
-const u8 gText_TheUnbeatenChampion[] = _("The unbeaten champion!\p");
+const u8 gText_TheGreatNewHope[] = _("A grande nova esperança!\p");
+const u8 gText_WillChampionshipDreamComeTrue[] = _("O sonho do título vai se realizar?!\p");
+const u8 gText_AFormerChampion[] = _("Já foi campeão!\p");
+const u8 gText_ThePreviousChampion[] = _("O campeão anterior!\p");
+const u8 gText_TheUnbeatenChampion[] = _("O campeão invicto!\p");
 const u8 gText_PlayerMon1Name[] = _("{B_PLAYER_MON1_NAME}");
 const u8 gText_Vs[] = _("VS");
 const u8 gText_OpponentMon1Name[] = _("{B_OPPONENT_MON1_NAME}");
-const u8 gText_Mind[] = _("Mind");
-const u8 gText_Skill[] = _("Skill");
-const u8 gText_Body[] = _("Body");
-const u8 gText_Judgment[] = _("{B_BUFF1}{CLEAR 13}Judgment{CLEAR 13}{B_BUFF2}");
+const u8 gText_Mind[] = _("Mente");
+const u8 gText_Skill[] = _("Técnica");
+const u8 gText_Body[] = _("Corpo");
+const u8 gText_Judgment[] = _("{B_BUFF1}{CLEAR 13}Resultado{CLEAR 13}{B_BUFF2}");
 static const u8 sText_TwoTrainersSentPkmn[] = _("{B_TRAINER1_NAME_WITH_CLASS} enviou {B_OPPONENT_MON1_NAME}!\p{B_TRAINER2_NAME_WITH_CLASS} enviou {B_OPPONENT_MON2_NAME}!");
 static const u8 sText_Trainer2SentOutPkmn[] = _("{B_TRAINER2_NAME_WITH_CLASS} enviou {B_BUFF1}!");
 static const u8 sText_TwoTrainersWantToBattle[] = _("{B_TRAINER1_NAME_WITH_CLASS} e {B_TRAINER2_NAME_WITH_CLASS} querem batalhar!\p");
@@ -1556,15 +1556,15 @@ const u16 gBattlePalaceFlavorTextTable[] =
 
 const u8 *const gRefereeStringsTable[] =
 {
-    [B_MSG_REF_NOTHING_IS_DECIDED] = COMPOUND_STRING("REFEREE: If nothing is decided in 3 turns, we will go to judging!"),
-    [B_MSG_REF_THATS_IT]           = COMPOUND_STRING("REFEREE: That's it! We will now go to judging to determine the winner!"),
-    [B_MSG_REF_JUDGE_MIND]         = COMPOUND_STRING("REFEREE: Judging category 1, Mind! The POKéMON showing the most guts!\p"),
-    [B_MSG_REF_JUDGE_SKILL]        = COMPOUND_STRING("REFEREE: Judging category 2, Skill! The POKéMON using moves the best!\p"),
-    [B_MSG_REF_JUDGE_BODY]         = COMPOUND_STRING("REFEREE: Judging category 3, Body! The POKéMON with the most vitality!\p"),
-    [B_MSG_REF_PLAYER_WON]         = COMPOUND_STRING("REFEREE: Judgment: {B_BUFF1} to {B_BUFF2}! The winner is {B_PLAYER_NAME}'s {B_PLAYER_MON1_NAME}!\p"),
-    [B_MSG_REF_OPPONENT_WON]       = COMPOUND_STRING("REFEREE: Judgment: {B_BUFF1} to {B_BUFF2}! The winner is {B_TRAINER1_NAME}'s {B_OPPONENT_MON1_NAME}!\p"),
-    [B_MSG_REF_DRAW]               = COMPOUND_STRING("REFEREE: Judgment: 3 to 3! We have a draw!\p"),
-    [B_MSG_REF_COMMENCE_BATTLE]    = COMPOUND_STRING("REFEREE: {B_PLAYER_MON1_NAME} VS {B_OPPONENT_MON1_NAME}! Commence battling!"),
+    [B_MSG_REF_NOTHING_IS_DECIDED] = COMPOUND_STRING("JUIZ: Se nada se decidir em 3 turnos, haverá julgamento!"),
+    [B_MSG_REF_THATS_IT]           = COMPOUND_STRING("JUIZ: Acabou! Agora o julgamento vai definir quem venceu!"),
+    [B_MSG_REF_JUDGE_MIND]         = COMPOUND_STRING("JUIZ: Critério 1, Mente! O POKéMON que mostrou mais garra!\p"),
+    [B_MSG_REF_JUDGE_SKILL]        = COMPOUND_STRING("JUIZ: Critério 2, Técnica! O POKéMON que usou melhor os golpes!\p"),
+    [B_MSG_REF_JUDGE_BODY]         = COMPOUND_STRING("JUIZ: Critério 3, Corpo! O POKéMON com mais vitalidade!\p"),
+    [B_MSG_REF_PLAYER_WON]         = COMPOUND_STRING("JUIZ: Resultado: {B_BUFF1} a {B_BUFF2}! A vitória é de {B_PLAYER_MON1_NAME}, de {B_PLAYER_NAME}!\p"),
+    [B_MSG_REF_OPPONENT_WON]       = COMPOUND_STRING("JUIZ: Resultado: {B_BUFF1} a {B_BUFF2}! A vitória é de {B_OPPONENT_MON1_NAME}, de {B_TRAINER1_NAME}!\p"),
+    [B_MSG_REF_DRAW]               = COMPOUND_STRING("JUIZ: Resultado: 3 a 3! Temos um empate!\p"),
+    [B_MSG_REF_COMMENCE_BATTLE]    = COMPOUND_STRING("JUIZ: {B_PLAYER_MON1_NAME} VS {B_OPPONENT_MON1_NAME}! Que comece a batalha!"),
 };
 
 static const u8 sText_Trainer1Fled[] = _("{PLAY_SE SE_FLEE}{B_TRAINER1_NAME_WITH_CLASS} fugiu!");

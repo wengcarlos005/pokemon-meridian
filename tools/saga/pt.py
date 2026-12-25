@@ -27,6 +27,11 @@ FILES = {"inc": [*ROOT.glob("data/maps/*/*.inc"), *ROOT.glob("data/scripts/*.inc
          "c": [ROOT / f for f in ("src/strings.c", "src/battle_message.c", "src/start_menu.c", "src/party_menu.c", "src/data/party_menu.h",
                                   "src/main_menu.c", "src/option_menu.c", "src/oak_speech.c", "src/battle_controller_oak_old_man.c", "src/saga_compass.c", "src/data/saga/influences.h")]}
 
+# descriptions inside the big tables: file, lines and pixels of their window
+BLOCKS = {"src/data/items.h": (3, 108), "src/data/moves_info.h": (2, 154), "src/data/abilities.h": (1, 999)}
+BLOCK = re.compile(r"(\n    \[(\w+)\]\s*=\s*\{\n)(.*?)(\n(?:    )?\},)", re.S)
+DESCRIPTION = re.compile(r"(\.description\s*=\s*)(.*?)(,(?:\s*//[^\n]*)?(?=\n\s*(?:\.\w+(?:\[[^\n]*?\])?\s*=|#)|\s*\Z))", re.S)
+
 
 def widths():
     chars = {}
@@ -172,6 +177,24 @@ def apply():
         new = SOURCE.sub(source, old)
         if new != old:
             f.write_text(new)
+    for f, (most, box) in BLOCKS.items():
+        old = (ROOT / f).read_text()
+
+        def block(m):
+            if m[2] not in table:
+                return m[0]
+            used.add(m[2])
+            lines = [l.replace("$", "") for l in still(table[m[2]][0], box)]
+            if len(lines) > most:
+                print(f"{f}: {m[2]} takes {len(lines)} lines")
+            text = "\n".join(f'            "{l}"' for l in lines)
+            body, n = DESCRIPTION.subn(lambda d: f"{d[1]}COMPOUND_STRING(\n{text}){d[3]}", m[3])
+            if not n:
+                print(f"{f}: {m[2]} has no description")
+            return m[1] + body + m[4]
+        new = BLOCK.sub(block, old)
+        if new != old:
+            (ROOT / f).write_text(new)
     for name in sorted(set(table) - used):
         print("no such text:", name)
     print(f"{len(used)} texts in Portuguese")

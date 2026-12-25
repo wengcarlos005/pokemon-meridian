@@ -1,0 +1,318 @@
+# Habilidades
+ABILITY_NONE: Sem habilidade.
+ABILITY_STENCH: Golpes podem fazer hesitar.
+ABILITY_DRIZZLE: Faz chover na batalha.
+ABILITY_SPEED_BOOST: VELOCIDADE sobe todo turno.
+ABILITY_BATTLE_ARMOR: Bloqueia golpes críticos.
+ABILITY_STURDY: Resiste a nocaute de 1 golpe.
+ABILITY_DAMP: Impede autodestruição.
+ABILITY_LIMBER: Impede a paralisia.
+ABILITY_SAND_VEIL: Evasão sobe na areia.
+ABILITY_STATIC: Contato pode paralisar.
+ABILITY_VOLT_ABSORB: Golpe Elétrico recupera HP.
+ABILITY_WATER_ABSORB: Golpe de Água recupera HP.
+ABILITY_OBLIVIOUS: Bloqueia Attract e Taunt.
+ABILITY_CLOUD_NINE: Anula os efeitos do clima.
+ABILITY_COMPOUND_EYES: Aumenta a precisão.
+ABILITY_INSOMNIA: Impede o sono.
+ABILITY_COLOR_CHANGE: Vira o tipo do golpe sofrido.
+ABILITY_IMMUNITY: Impede o veneno.
+ABILITY_FLASH_FIRE: Fogo sofrido fortalece Fogo.
+ABILITY_SHIELD_DUST: Bloqueia efeitos extras.
+ABILITY_OWN_TEMPO: Impede a confusão.
+ABILITY_SUCTION_CUPS: Não pode ser expulso.
+ABILITY_INTIMIDATE: Ao entrar, baixa o Atq. rival.
+ABILITY_SHADOW_TAG: Impede a fuga dos rivais.
+ABILITY_ROUGH_SKIN: Contato fere o rival.
+ABILITY_WONDER_GUARD: Só sofre supereficazes.
+ABILITY_LEVITATE: Imune a golpes de Terra.
+ABILITY_EFFECT_SPORE: Contato: ven./sono/paralisia.
+ABILITY_SYNCHRONIZE: Repassa queim./par./veneno.
+ABILITY_CLEAR_BODY: Atributos não baixam.
+ABILITY_NATURAL_CURE: Trocar cura a condição.
+ABILITY_LIGHTNING_ROD: Atrai Elétrico, sobe Atq. Esp.
+ABILITY_SERENE_GRACE: Mais chance de efeito extra.
+ABILITY_SWIFT_SWIM: Mais rápido na chuva.
+ABILITY_CHLOROPHYLL: Mais rápido no sol.
+ABILITY_TRACE: Copia a habilidade do rival.
+ABILITY_HUGE_POWER: Dobra o Ataque.
+ABILITY_POISON_POINT: Contato pode envenenar.
+ABILITY_INNER_FOCUS: Nunca hesita.
+ABILITY_MAGMA_ARMOR: Impede o congelamento.
+ABILITY_WATER_VEIL: Impede a queimadura.
+ABILITY_MAGNET_PULL: Prende rivais de Aço.
+ABILITY_SOUNDPROOF: Imune a golpes de som.
+ABILITY_RAIN_DISH: Chuva recupera um pouco de HP.
+ABILITY_SAND_STREAM: Cria tempestade de areia.
+ABILITY_PRESSURE: Rival gasta mais PP.
+ABILITY_THICK_FAT: Metade do dano: Fogo e Gelo.
+ABILITY_EARLY_BIRD: Acorda duas vezes mais rápido.
+ABILITY_FLAME_BODY: Contato pode queimar.
+ABILITY_RUN_AWAY: Fuga sempre garantida.
+ABILITY_KEEN_EYE: Precisão não baixa.
+ABILITY_HYPER_CUTTER: Ataque não baixa.
+ABILITY_PICKUP: Pode achar itens.
+ABILITY_TRUANT: Age um turno sim, outro não.
+ABILITY_HUSTLE: Mais força, menos precisão.
+ABILITY_CUTE_CHARM: Contato pode apaixonar.
+ABILITY_FORECAST: Muda com o clima.
+ABILITY_STICKY_HOLD: Não perde o item.
+ABILITY_SHED_SKIN: Pode curar a própria condição.
+ABILITY_GUTS: Com condição, sobe o Ataque.
+ABILITY_MARVEL_SCALE: Com condição, sobe a Defesa.
+ABILITY_LIQUID_OOZE: Fere quem drena seu HP.
+ABILITY_OVERGROW: HP baixo: Planta mais forte.
+ABILITY_BLAZE: HP baixo: Fogo mais forte.
+ABILITY_TORRENT: HP baixo: Água mais forte.
+ABILITY_SWARM: HP baixo: Inseto mais forte.
+ABILITY_ROCK_HEAD: Não sofre dano de recuo.
+ABILITY_DROUGHT: Traz sol forte à batalha.
+ABILITY_ARENA_TRAP: Impede a fuga dos rivais.
+ABILITY_VITAL_SPIRIT: Impede o sono.
+ABILITY_WHITE_SMOKE: Atributos não baixam.
+ABILITY_PURE_POWER: Dobra o Ataque.
+ABILITY_SHELL_ARMOR: Bloqueia golpes críticos.
+ABILITY_AIR_LOCK: Anula os efeitos do clima.
+ABILITY_TANGLED_FEET: Confuso, evasão sobe.
+ABILITY_MOTOR_DRIVE: Golpe Elétrico: Veloc. sobe.
+ABILITY_RIVALRY: Forte contra o mesmo gênero.
+ABILITY_STEADFAST: Hesitar aumenta a Veloc.
+ABILITY_SNOW_CLOAK: Evasão sobe em granizo ou neve.
+ABILITY_GLUTTONY: Come Frutas com meio HP.
+ABILITY_ANGER_POINT: Crítico sofrido: Ataque máximo.
+ABILITY_UNBURDEN: Sem o item, fica mais rápido.
+ABILITY_HEATPROOF: Metade do dano de Fogo.
+ABILITY_SIMPLE: Dobra mudanças de atributo.
+ABILITY_DRY_SKIN: Calor fere, Água recupera.
+ABILITY_DOWNLOAD: Sobe Atq. conforme o rival.
+ABILITY_IRON_FIST: Socos mais fortes.
+ABILITY_POISON_HEAL: Veneno recupera HP.
+ABILITY_ADAPTABILITY: Golpes do próprio tipo: + força.
+ABILITY_SKILL_LINK: Golpes múltiplos no máximo.
+ABILITY_HYDRATION: Chuva cura a condição.
+ABILITY_SOLAR_POWER: Sol dá força, mas fere.
+ABILITY_QUICK_FEET: Com condição, sobe a Veloc.
+ABILITY_NORMALIZE: Golpes viram tipo Normal.
+ABILITY_SNIPER: Críticos mais fortes.
+ABILITY_MAGIC_GUARD: Só sofre dano de ataques.
+ABILITY_NO_GUARD: Todo golpe acerta.
+ABILITY_STALL: Sempre age por último.
+ABILITY_TECHNICIAN: Golpes fracos ficam fortes.
+ABILITY_LEAF_GUARD: Sol impede condições.
+ABILITY_KLUTZ: Não consegue usar itens.
+ABILITY_MOLD_BREAKER: Golpes ignoram habilidades.
+ABILITY_SUPER_LUCK: Mais golpes críticos.
+ABILITY_AFTERMATH: Ao desmaiar, fere o rival.
+ABILITY_ANTICIPATION: Pressente golpes perigosos.
+ABILITY_FOREWARN: Descobre um golpe do rival.
+ABILITY_UNAWARE: Ignora atributos do rival.
+ABILITY_TINTED_LENS: Pouco eficazes ficam fortes.
+ABILITY_FILTER: Enfraquece supereficazes.
+ABILITY_SLOW_START: Leva 5 turnos para embalar.
+ABILITY_SCRAPPY: Normal e Lutador ferem Fantasma.
+ABILITY_STORM_DRAIN: Atrai Água, sobe Atq. Esp.
+ABILITY_ICE_BODY: Granizo ou neve recupera HP.
+ABILITY_SOLID_ROCK: Enfraquece supereficazes.
+ABILITY_SNOW_WARNING: Traz neve à batalha.
+ABILITY_HONEY_GATHER: Pode juntar Honey.
+ABILITY_FRISK: Vê o item do rival.
+ABILITY_RECKLESS: Golpes de recuo mais fortes.
+ABILITY_MULTITYPE: Vira o tipo da Plate ou Z.
+ABILITY_FLOWER_GIFT: Sol: Atq. e Def. Esp. do time.
+ABILITY_BAD_DREAMS: Fere rivais que dormem.
+ABILITY_PICKPOCKET: Atingido, rouba o item.
+ABILITY_SHEER_FORCE: Mais força, sem efeito extra.
+ABILITY_CONTRARY: Inverte mudanças de atributo.
+ABILITY_UNNERVE: Rivais não comem Frutas.
+ABILITY_DEFIANT: Atributo baixou? Atq. sobe.
+ABILITY_DEFEATIST: Meio HP: metade da força.
+ABILITY_CURSED_BODY: Contato pode travar o golpe.
+ABILITY_HEALER: Pode curar o aliado.
+ABILITY_FRIEND_GUARD: Aliados sofrem menos dano.
+ABILITY_WEAK_ARMOR: Golpes mudam Def. e Veloc.
+ABILITY_HEAVY_METAL: Dobra o peso.
+ABILITY_LIGHT_METAL: Metade do peso.
+ABILITY_MULTISCALE: HP cheio reduz o dano.
+ABILITY_TOXIC_BOOST: Envenenado, sobe o Ataque.
+ABILITY_FLARE_BOOST: Queimado, sobe o Atq. Esp.
+ABILITY_HARVEST: Pode recriar a Fruta.
+ABILITY_TELEPATHY: Desvia de golpes do aliado.
+ABILITY_MOODY: Atributos mudam todo turno.
+ABILITY_OVERCOAT: Imune a clima e pós.
+ABILITY_POISON_TOUCH: Golpe de contato pode envenenar.
+ABILITY_REGENERATOR: Trocar recupera HP.
+ABILITY_BIG_PECKS: Defesa não baixa.
+ABILITY_SAND_RUSH: Areia aumenta a Velocidade.
+ABILITY_WONDER_SKIN: Pode evitar golpes de condição.
+ABILITY_ANALYTIC: Mais forte se agir por último.
+ABILITY_ILLUSION: Disfarça-se de um aliado.
+ABILITY_IMPOSTER: Transforma-se no rival.
+ABILITY_INFILTRATOR: Atravessa barreiras.
+ABILITY_MUMMY: Contato passa a habilidade.
+ABILITY_MOXIE: Nocautear aumenta o Ataque.
+ABILITY_JUSTIFIED: Golpe Sombrio: Ataque sobe.
+ABILITY_RATTLED: Assustado, Velocidade sobe.
+ABILITY_MAGIC_BOUNCE: Reflete golpes de condição.
+ABILITY_SAP_SIPPER: Golpe de Planta: Ataque sobe.
+ABILITY_PRANKSTER: Golpes de condição vêm antes.
+ABILITY_SAND_FORCE: Mais forte na areia.
+ABILITY_IRON_BARBS: Contato fere o rival.
+ABILITY_ZEN_MODE: Muda de forma com meio HP.
+ABILITY_VICTORY_STAR: Aliados acertam mais.
+ABILITY_TURBOBLAZE: Golpes ignoram habilidades.
+ABILITY_TERAVOLT: Golpes ignoram habilidades.
+ABILITY_AROMA_VEIL: Protege a mente dos aliados.
+ABILITY_FLOWER_VEIL: Protege aliados de Planta.
+ABILITY_CHEEK_POUCH: Comer Fruta recupera HP.
+ABILITY_PROTEAN: Vira o tipo do golpe que usa.
+ABILITY_FUR_COAT: Metade do dano físico.
+ABILITY_MAGICIAN: Rouba o item do rival.
+ABILITY_BULLETPROOF: Imune a bolas e bombas.
+ABILITY_COMPETITIVE: Atributo baixou? Atq. Esp. sobe.
+ABILITY_STRONG_JAW: Mordidas mais fortes.
+ABILITY_REFRIGERATE: Golpes Normais viram Gelo.
+ABILITY_SWEET_VEIL: Aliados não dormem.
+ABILITY_STANCE_CHANGE: Muda de forma ao lutar.
+ABILITY_GALE_WINGS: Golpes Voadores vêm antes.
+ABILITY_MEGA_LAUNCHER: Golpes de pulso mais fortes.
+ABILITY_GRASS_PELT: Campo de grama: Defesa sobe.
+ABILITY_SYMBIOSIS: Passa o item ao aliado.
+ABILITY_TOUGH_CLAWS: Golpes de contato mais fortes.
+ABILITY_PIXILATE: Golpes Normais viram Fada.
+ABILITY_GOOEY: Contato baixa a Veloc. rival.
+ABILITY_AERILATE: Golpes Normais viram Voador.
+ABILITY_PARENTAL_BOND: Mãe e filhote atacam juntos.
+ABILITY_DARK_AURA: Todo golpe Sombrio mais forte.
+ABILITY_FAIRY_AURA: Todo golpe Fada mais forte.
+ABILITY_AURA_BREAK: Inverte habilidades de Aura.
+ABILITY_PRIMORDIAL_SEA: Traz chuva torrencial.
+ABILITY_DESOLATE_LAND: Traz sol extremo.
+ABILITY_DELTA_STREAM: Traz ventos fortes.
+ABILITY_STAMINA: Atingido, a Defesa sobe.
+ABILITY_WIMP_OUT: Sai de campo com meio HP.
+ABILITY_EMERGENCY_EXIT: Sai de campo com meio HP.
+ABILITY_WATER_COMPACTION: Golpe de Água: Defesa sobe.
+ABILITY_MERCILESS: Crítico em rival envenenado.
+ABILITY_SHIELDS_DOWN: A casca quebra com meio HP.
+ABILITY_STAKEOUT: Forte contra quem acabou de entrar.
+ABILITY_WATER_BUBBLE: Protege de Fogo e queimadura.
+ABILITY_STEELWORKER: Golpes de Aço mais fortes.
+ABILITY_BERSERK: Meio HP: Atq. Esp. sobe.
+ABILITY_SLUSH_RUSH: Granizo ou neve: Veloc. sobe.
+ABILITY_LONG_REACH: Seus golpes não fazem contato.
+ABILITY_LIQUID_VOICE: Golpes de som viram Água.
+ABILITY_TRIAGE: Golpes de cura vêm antes.
+ABILITY_GALVANIZE: Golpes Normais viram Elétrico.
+ABILITY_SURGE_SURFER: Campo elétrico: Veloc. sobe.
+ABILITY_SCHOOLING: HP alto: forma um cardume.
+ABILITY_DISGUISE: O disfarce protege uma vez.
+ABILITY_BATTLE_BOND: Muda de forma ao nocautear.
+ABILITY_POWER_CONSTRUCT: Muda de Forma com meio HP.
+ABILITY_CORROSION: Envenena até Aço e Veneno.
+ABILITY_COMATOSE: Sempre cochilando.
+ABILITY_QUEENLY_MAJESTY: Bloqueia golpes prioritários.
+ABILITY_INNARDS_OUT: Ao desmaiar, fere o rival.
+ABILITY_DANCER: Dança junto com os outros.
+ABILITY_BATTERY: Sobe o Atq. Esp. do aliado.
+ABILITY_FLUFFY: Contato fere menos, Fogo mais.
+ABILITY_DAZZLING: Bloqueia golpes prioritários.
+ABILITY_SOUL_HEART: Desmaios sobem o Atq. Esp.
+ABILITY_TANGLING_HAIR: Contato baixa a Veloc. rival.
+ABILITY_RECEIVER: Herda a habilidade do aliado.
+ABILITY_POWER_OF_ALCHEMY: Herda a habilidade do aliado.
+ABILITY_BEAST_BOOST: Nocaute sobe o melhor atributo.
+ABILITY_RKS_SYSTEM: Vira o tipo da memória.
+ABILITY_ELECTRIC_SURGE: Eletrifica o campo.
+ABILITY_PSYCHIC_SURGE: Deixa o campo estranho.
+ABILITY_MISTY_SURGE: Cobre o campo de névoa.
+ABILITY_GRASSY_SURGE: Cobre o campo de grama.
+ABILITY_FULL_METAL_BODY: Atributos não baixam.
+ABILITY_SHADOW_SHIELD: HP cheio reduz o dano.
+ABILITY_PRISM_ARMOR: Enfraquece supereficazes.
+ABILITY_NEUROFORCE: Supereficazes mais fortes.
+ABILITY_INTREPID_SWORD: Ao entrar, sobe o Ataque 1 vez.
+ABILITY_DAUNTLESS_SHIELD: Ao entrar, sobe a Defesa 1 vez.
+ABILITY_LIBERO: Vira o tipo do golpe que usa.
+ABILITY_BALL_FETCH: Busca a primeira Ball perdida.
+ABILITY_COTTON_DOWN: Atingido, baixa a Veloc. alheia.
+ABILITY_PROPELLER_TAIL: Ignora quem atrai golpes.
+ABILITY_MIRROR_ARMOR: Devolve quedas de atributo.
+ABILITY_GULP_MISSILE: Após Dive, cospe se atingido.
+ABILITY_STALWART: Ignora quem atrai golpes.
+ABILITY_STEAM_ENGINE: Fogo e Água sobem a Veloc.
+ABILITY_PUNK_ROCK: Som mais forte; resiste a som.
+ABILITY_SAND_SPIT: Atingido, cria areia.
+ABILITY_ICE_SCALES: Metade do dano especial.
+ABILITY_RIPEN: Dobra o efeito das Frutas.
+ABILITY_ICE_FACE: Granizo e neve refazem a face.
+ABILITY_POWER_SPOT: Golpes do aliado mais fortes.
+ABILITY_MIMICRY: Muda de tipo com o campo.
+ABILITY_SCREEN_CLEANER: Ao entrar, desfaz barreiras.
+ABILITY_STEELY_SPIRIT: Aço dos aliados mais forte.
+ABILITY_PERISH_BODY: Contato: ambos caem em 3 turnos.
+ABILITY_WANDERING_SPIRIT: Contato troca as habilidades.
+ABILITY_GORILLA_TACTICS: Sobe o Ataque e trava o golpe.
+ABILITY_NEUTRALIZING_GAS: Anula habilidades alheias.
+ABILITY_PASTEL_VEIL: Aliados não se envenenam.
+ABILITY_HUNGER_SWITCH: Muda de forma todo turno.
+ABILITY_QUICK_DRAW: Às vezes age primeiro.
+ABILITY_UNSEEN_FIST: Contato atravessa a proteção.
+ABILITY_CURIOUS_MEDICINE: Zera atributos do aliado.
+ABILITY_TRANSISTOR: Golpes Elétricos mais fortes.
+ABILITY_DRAGONS_MAW: Golpes de Dragão mais fortes.
+ABILITY_CHILLING_NEIGH: Nocautear aumenta o Ataque.
+ABILITY_GRIM_NEIGH: Nocautear sobe o Atq. Esp.
+ABILITY_AS_ONE_ICE_RIDER: Unnerve e Chilling Neigh.
+ABILITY_AS_ONE_SHADOW_RIDER: Unnerve e Grim Neigh.
+ABILITY_LINGERING_AROMA: Contato passa a habilidade.
+ABILITY_SEED_SOWER: Atingido, cria campo de grama.
+ABILITY_THERMAL_EXCHANGE: Golpe de Fogo: Ataque sobe.
+ABILITY_ANGER_SHELL: Meio HP muda os atributos.
+ABILITY_PURIFYING_SALT: Resiste a condições e Fantasma.
+ABILITY_WELL_BAKED_BODY: Golpe de Fogo: Defesa sobe.
+ABILITY_WIND_RIDER: Golpes de vento sobem o Ataque.
+ABILITY_GUARD_DOG: Intimidado, o Ataque sobe.
+ABILITY_ROCKY_PAYLOAD: Golpes de Pedra mais fortes.
+ABILITY_WIND_POWER: O vento o deixa carregado.
+ABILITY_ZERO_TO_HERO: Muda de forma ao trocar.
+ABILITY_COMMANDER: Comanda de dentro de Dondozo.
+ABILITY_ELECTROMORPHOSIS: Atingido, fica carregado.
+ABILITY_PROTOSYNTHESIS: Sol sobe o melhor atributo.
+ABILITY_QUARK_DRIVE: Campo elétrico: melhor atributo.
+ABILITY_GOOD_AS_GOLD: Imune a golpes de condição.
+ABILITY_VESSEL_OF_RUIN: Reduz o Atq. Esp. dos outros.
+ABILITY_SWORD_OF_RUIN: Reduz a Defesa dos outros.
+ABILITY_TABLETS_OF_RUIN: Reduz o Ataque dos outros.
+ABILITY_BEADS_OF_RUIN: Reduz a Def. Esp. dos outros.
+ABILITY_ORICHALCUM_PULSE: Traz sol e sobe o Ataque.
+ABILITY_HADRON_ENGINE: Eletrifica e sobe o Atq. Esp.
+ABILITY_OPPORTUNIST: Copia o aumento do rival.
+ABILITY_CUD_CHEW: Come a Fruta de novo depois.
+ABILITY_SHARPNESS: Golpes cortantes mais fortes.
+ABILITY_SUPREME_OVERLORD: Aliados caídos dão força.
+ABILITY_COSTAR: Copia atributos do aliado.
+ABILITY_TOXIC_DEBRIS: Atingido, espalha espinhos.
+ABILITY_ARMOR_TAIL: Bloqueia golpes prioritários.
+ABILITY_EARTH_EATER: Golpe de Terra recupera HP.
+ABILITY_MYCELIUM_MIGHT: Golpes de condição não falham.
+ABILITY_HOSPITALITY: Ao entrar, cura o aliado.
+ABILITY_MINDS_EYE: Acerta Fantasmas e evasivos.
+ABILITY_EMBODY_ASPECT_TEAL_MASK: Terastal sobe a Velocidade.
+ABILITY_EMBODY_ASPECT_HEARTHFLAME_MASK: Terastal sobe o Ataque.
+ABILITY_EMBODY_ASPECT_WELLSPRING_MASK: Terastal sobe a Def. Esp.
+ABILITY_EMBODY_ASPECT_CORNERSTONE_MASK: Terastal sobe a Defesa.
+ABILITY_TOXIC_CHAIN: Pode envenenar gravemente.
+ABILITY_SUPERSWEET_SYRUP: Baixa a evasão rival 1 vez.
+ABILITY_TERA_SHIFT: Muda de forma ao entrar.
+ABILITY_TERA_SHELL: HP cheio resiste a tudo.
+ABILITY_TERAFORM_ZERO: Zera clima e campo.
+ABILITY_POISON_PUPPETEER: O veneno também confunde.
+ABILITY_PIERCING_DRILL: Contato atravessa a proteção.
+ABILITY_DRAGONIZE: Golpes Normais viram Dragão.
+ABILITY_EELEVATE: Levitate e Beast Boost.
+ABILITY_314: Sem habilidade especial.
+ABILITY_MEGA_SOL: Age como se houvesse sol.
+ABILITY_FIRE_MANE: Golpes de Fogo mais fortes.
+ABILITY_317: Sem habilidade especial.
+ABILITY_SPICY_SPRAY: Atingido, queima o rival.
+ABILITY_AURA_GUARD: Metade do dano de contato.

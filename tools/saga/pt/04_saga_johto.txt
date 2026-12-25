@@ -164,9 +164,6 @@ Johto_Text_ElmAfter: ELM: Vá para o oeste, por CHERRYGROVE, até VIOLET. Oito G
 Johto_Text_NoRoom: ELM: Você não tem espaço para outro POKéMON!
 SSMeridian_Text_JohtoLocked: CAPITÃO: JOHTO segue as tradições. Lá só recebem um CAMPEÃO de HOENN. Vença aquela LIGA primeiro.
 SSMeridian_Text_JohtoFirstTime: CAPITÃO: Duas coroas! JOHTO mandou uma carta assim que soube. / O PROF. ELM espera em NEW BARK. Ele diz que os rádios estão cantando…
-SSMeridian_Text_Beyond: ALÉM DO MAPA
-SSMeridian_Text_BeyondLocked: CAPITÃO: Depois de JOHTO só há papel em branco. / LINDEN não traça mais uma linha até você ser CAMPEÃO das duas regiões.
-SSMeridian_Text_Beyond1: CAPITÃO: CAMPEÃO de três regiões! O novo mapa leva a SINNOH. / É uma viagem só de ida. Termine o que quiser aqui e depois salve o jogo. / O EPISÓDIO 2 vai reconhecer o seu save, e toda a sua equipe vai junto!
 SSMeridian_Text_NoPortYet: CAPITÃO: O porto de SINNOH ainda não está no mapa. Dê um tempo a LINDEN.
 SSMeridian_Text_WhereTo: CAPITÃO: O S.S. MERIDIAN vai para onde a agulha for. Qual é o rumo?
 SSMeridian_Text_SetSail: CAPITÃO: Certo! Segure o chapéu!

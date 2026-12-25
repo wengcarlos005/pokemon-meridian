@@ -1,0 +1,936 @@
+# Golpes
+MOVE_NONE: 
+MOVE_POUND: Bate no rival com as patas ou a cauda.
+MOVE_KARATE_CHOP: Golpe de mão com alta chance de crítico.
+MOVE_DOUBLE_SLAP: Dá de 2 a 5 tapas seguidos no rival.
+MOVE_COMET_PUNCH: Dá de 2 a 5 socos seguidos no rival.
+MOVE_MEGA_PUNCH: Um soco dado com força incrível.
+MOVE_PAY_DAY: Joga moedas no rival. O dinheiro fica com você.
+MOVE_FIRE_PUNCH: Soco de fogo que pode queimar o rival.
+MOVE_ICE_PUNCH: Soco de gelo que pode congelar o rival.
+MOVE_THUNDER_PUNCH: Soco elétrico que pode paralisar o rival.
+MOVE_SCRATCH: Arranha o rival com garras afiadas.
+MOVE_VISE_GRIP: Prende o rival com pinças grandes e fortes.
+MOVE_GUILLOTINE: Pinça poderosa que nocauteia de uma vez.
+MOVE_RAZOR_WIND: Golpe de 2 turnos com alta chance de crítico.
+MOVE_SWORDS_DANCE: Dança de luta que aumenta muito o Ataque.
+MOVE_CUT: Corta o rival com lâminas ou garras afiadas.
+MOVE_GUST: Atinge o rival com o vento das asas.
+MOVE_WING_ATTACK: Bate no rival com as asas bem abertas.
+MOVE_WHIRLWIND: Sopra o rival: troca-o ou encerra a batalha.
+MOVE_FLY: Voa no 1.o turno e ataca no seguinte.
+MOVE_BIND: Prende e aperta o rival por 4 ou 5 turnos.
+MOVE_SLAM: Bate no rival com a cauda, um cipó etc.
+MOVE_VINE_WHIP: Chicoteia o rival com cipós finos.
+MOVE_STOMP: Pisa no rival com força. Pode fazer hesitar.
+MOVE_DOUBLE_KICK: Dois chutes seguidos no rival.
+MOVE_MEGA_KICK: Um chute extremamente forte.
+MOVE_JUMP_KICK: Voadora forte. Se errar, quem chuta se fere.
+MOVE_ROLLING_KICK: Chute giratório rápido. Pode fazer hesitar.
+MOVE_SAND_ATTACK: Joga areia no rosto e baixa a precisão do rival.
+MOVE_HEADBUTT: Cabeçada que pode fazer hesitar.
+MOVE_HORN_ATTACK: Espeta o rival com chifres afiados.
+MOVE_FURY_ATTACK: Espeta o rival de 2 a 5 vezes com chifres etc.
+MOVE_HORN_DRILL: Chifre que gira como broca: nocaute certo.
+MOVE_TACKLE: Investe contra o rival com o corpo todo.
+MOVE_BODY_SLAM: Joga o corpo todo. Pode paralisar.
+MOVE_WRAP: Enrola e aperta o rival por 4 ou 5 turnos.
+MOVE_TAKE_DOWN: Investida imprudente que também fere o usuário.
+MOVE_THRASH: Fúria de 2 a 3 turnos que confunde o usuário.
+MOVE_DOUBLE_EDGE: Investida arriscada que também fere o usuário.
+MOVE_TAIL_WHIP: Abana a cauda e baixa a Defesa dos rivais.
+MOVE_POISON_STING: Ferrão tóxico que pode envenenar.
+MOVE_TWINEEDLE: Dois ferrões atingem o rival. Pode envenenar.
+MOVE_PIN_MISSILE: Dispara de 2 a 5 espinhos afiados.
+MOVE_LEER: Olhar que assusta e baixa a Defesa dos rivais.
+MOVE_BITE: Morde com presas cruéis. Pode fazer hesitar.
+MOVE_GROWL: Rosnado fofo que baixa o Ataque dos rivais.
+MOVE_ROAR: Assusta o rival: troca-o ou encerra a batalha.
+MOVE_SING: Canção suave que faz o rival dormir.
+MOVE_SUPERSONIC: Ondas sonoras bizarras que confundem.
+MOVE_SONIC_BOOM: Onda de choque que sempre tira 20 de HP.
+MOVE_DISABLE: O rival não usa seu último golpe por 4 turnos.
+MOVE_ACID: Ácido corrosivo. Pode baixar a Def. Esp.
+MOVE_EMBER: Fogo fraco que pode queimar o rival.
+MOVE_FLAMETHROWER: Fogo poderoso que pode queimar o rival.
+MOVE_MIST: Névoa que protege os atributos dos aliados.
+MOVE_WATER_GUN: Esguicha água no rival.
+MOVE_HYDRO_PUMP: Jato de água de alta pressão.
+MOVE_SURF: Cria uma onda enorme que cai sobre todos.
+MOVE_ICE_BEAM: Raio gelado que pode congelar o rival.
+MOVE_BLIZZARD: Tempestade de gelo que pode congelar.
+MOVE_PSYBEAM: Raio peculiar que pode confundir o rival.
+MOVE_BUBBLE_BEAM: Jato de bolhas. Pode baixar a Velocidade.
+MOVE_AURORA_BEAM: Raio de arco-íris que pode baixar o Ataque.
+MOVE_HYPER_BEAM: Muito forte, mas para o usuário por um turno.
+MOVE_PECK: Bica o rival com o bico afiado.
+MOVE_DRILL_PECK: O bico gira e perfura como uma broca.
+MOVE_SUBMISSION: Arremesso imprudente que também fere o usuário.
+MOVE_LOW_KICK: Chute que fere mais os rivais pesados.
+MOVE_COUNTER: Devolve em dobro um golpe físico.
+MOVE_SEISMIC_TOSS: O dano é igual ao nível do usuário.
+MOVE_STRENGTH: Junta uma força enorme e bate no rival.
+MOVE_ABSORB: Absorve metade do dano causado.
+MOVE_MEGA_DRAIN: Absorve metade do dano causado.
+MOVE_LEECH_SEED: Planta uma semente que rouba HP todo turno.
+MOVE_GROWTH: O corpo cresce: sobem o Ataque e o Atq. Esp.
+MOVE_RAZOR_LEAF: Folhas cortantes. Alta chance de crítico.
+MOVE_SOLAR_BEAM: Absorve luz num turno e ataca no seguinte.
+MOVE_POISON_POWDER: Espalha um pó que envenena o rival.
+MOVE_STUN_SPORE: Espalha um pó que paralisa o rival.
+MOVE_SLEEP_POWDER: Espalha um pó que faz o rival dormir.
+MOVE_PETAL_DANCE: Fúria de 2 a 3 turnos que confunde o usuário.
+MOVE_STRING_SHOT: Prende com fios e baixa muito a Velocidade.
+MOVE_DRAGON_RAGE: Onda de choque que sempre tira 40 de HP.
+MOVE_FIRE_SPIN: Prende num anel de fogo por 4 ou 5 turnos.
+MOVE_THUNDER_SHOCK: Descarga elétrica que pode paralisar.
+MOVE_THUNDERBOLT: Forte descarga que pode paralisar o rival.
+MOVE_THUNDER_WAVE: Choque fraco que paralisa o rival.
+MOVE_THUNDER: Um raio cai sobre o rival. Pode paralisar.
+MOVE_ROCK_THROW: Joga pedras pequenas no rival.
+MOVE_EARTHQUAKE: Forte terremoto que atinge todos os outros.
+MOVE_FISSURE: Derruba o rival numa fenda: nocaute certo.
+MOVE_DIG: Cava no 1.o turno e ataca no seguinte.
+MOVE_TOXIC: Envenena o rival, e o veneno só piora.
+MOVE_CONFUSION: Ataque psíquico que pode confundir.
+MOVE_PSYCHIC: Forte ataque psíquico. Pode baixar a Def. Esp.
+MOVE_HYPNOSIS: Hipnotiza e faz dormir.
+MOVE_MEDITATE: Medita em paz e aumenta o Ataque.
+MOVE_AGILITY: Relaxa o corpo e aumenta muito a Velocidade.
+MOVE_QUICK_ATTACK: Ataque rapidíssimo que sempre vem primeiro.
+MOVE_RAGE: O Ataque sobe a cada golpe sofrido.
+MOVE_TELEPORT: Troca de lugar com outro Pokémon da equipe.
+MOVE_NIGHT_SHADE: O dano é igual ao nível do usuário.
+MOVE_MIMIC: Copia o último golpe do rival nesta batalha.
+MOVE_SCREECH: Guincho que baixa muito a Defesa do rival.
+MOVE_DOUBLE_TEAM: Cria cópias ilusórias e aumenta a evasão.
+MOVE_RECOVER: Recupera até metade do HP máximo.
+MOVE_HARDEN: Enrijece os músculos e aumenta a Defesa.
+MOVE_MINIMIZE: Encolhe o corpo e aumenta muito a evasão.
+MOVE_SMOKESCREEN: Fumaça ou tinta que baixa a precisão do rival.
+MOVE_CONFUSE_RAY: Raio sinistro que confunde o rival.
+MOVE_WITHDRAW: Recolhe-se na casca e aumenta a Defesa.
+MOVE_DEFENSE_CURL: Enrola-se, esconde pontos fracos: Defesa sobe.
+MOVE_BARRIER: Cria uma barreira que aumenta muito a Defesa.
+MOVE_LIGHT_SCREEN: Luz que reduz o dano especial por 5 turnos.
+MOVE_HAZE: Névoa negra que anula mudanças de atributo.
+MOVE_REFLECT: Luz que reduz o dano físico por 5 turnos.
+MOVE_FOCUS_ENERGY: Concentra-se e aumenta a chance de crítico.
+MOVE_BIDE: Aguenta 2 turnos e devolve o dano em dobro.
+MOVE_METRONOME: Balança o dedo e usa um golpe qualquer.
+MOVE_MIRROR_MOVE: Responde ao rival com o mesmo golpe.
+MOVE_SELF_DESTRUCT: Dano enorme, mas o usuário desmaia.
+MOVE_EGG_BOMB: Joga um ovo com força no rival.
+MOVE_LICK: Lambe com a língua comprida. Pode paralisar.
+MOVE_SMOG: Gás de escapamento que pode envenenar.
+MOVE_SLUDGE: Joga lama tóxica. Pode envenenar.
+MOVE_BONE_CLUB: Bate com um osso. Pode fazer hesitar.
+MOVE_FIRE_BLAST: Queima tudo o que atinge. Pode queimar.
+MOVE_WATERFALL: Sobe cachoeiras. Pode fazer o rival hesitar.
+MOVE_CLAMP: Prende e aperta o rival por 4 ou 5 turnos.
+MOVE_SWIFT: Raios em forma de estrela que nunca erram.
+MOVE_SKULL_BASH: Encolhe-se, sobe a Defesa e ataca depois.
+MOVE_SPIKE_CANNON: Dispara de 2 a 5 espinhos afiados.
+MOVE_CONSTRICT: Aperta e machuca. Pode baixar a Velocidade.
+MOVE_AMNESIA: Esquece algo e aumenta muito a Def. Esp.
+MOVE_KINESIS: Distrai o rival e baixa sua precisão.
+MOVE_SOFT_BOILED: Recupera até metade do HP máximo.
+MOVE_HIGH_JUMP_KICK: Joelhada voadora. Se errar, o usuário se fere.
+MOVE_GLARE: Olhar que assusta e paralisa o rival.
+MOVE_DREAM_EATER: Absorve metade do dano de um rival que dorme.
+MOVE_POISON_GAS: Envolve os rivais num gás que envenena.
+MOVE_BARRAGE: Joga de 2 a 5 objetos redondos no rival.
+MOVE_LEECH_LIFE: Rouba metade do dano causado.
+MOVE_LOVELY_KISS: Um beijo de cara feia que faz dormir.
+MOVE_SKY_ATTACK: 2 turnos. Pode fazer hesitar; mais crítico.
+MOVE_TRANSFORM: Muda as células e vira uma cópia do rival.
+MOVE_BUBBLE: Ataca com bolhas. Pode baixar a Velocidade.
+MOVE_DIZZY_PUNCH: Soco ritmado que pode confundir o rival.
+MOVE_SPORE: Nuvem de esporos que sempre faz dormir.
+MOVE_FLASH: Clarão forte que baixa a precisão.
+MOVE_PSYWAVE: Onda psíquica de força variável.
+MOVE_SPLASH: É só um respingo... Não tem efeito nenhum.
+MOVE_ACID_ARMOR: O corpo vira líquido: a Defesa sobe muito.
+MOVE_CRABHAMMER: Martela com a pinça. Alta chance de crítico.
+MOVE_EXPLOSION: Dano enorme, mas o usuário desmaia.
+MOVE_FURY_SWIPES: Arranha o rival de 2 a 5 vezes.
+MOVE_BONEMERANG: Bumerangue de osso que atinge duas vezes.
+MOVE_REST: Dorme 2 turnos e recupera HP e condição.
+MOVE_ROCK_SLIDE: Joga pedras enormes. Pode fazer hesitar.
+MOVE_HYPER_FANG: Ataca com presas afiadas. Pode fazer hesitar.
+MOVE_SHARPEN: Reduz os polígonos e aumenta o Ataque.
+MOVE_CONVERSION: O usuário vira o tipo do seu primeiro golpe.
+MOVE_TRI_ATTACK: Três raios. Pode queimar, paralisar ou congelar.
+MOVE_SUPER_FANG: Presas afiadas que tiram metade do HP do rival.
+MOVE_SLASH: Rasga com garras etc. Alta chance de crítico.
+MOVE_SUBSTITUTE: Gasta 1/4 do HP máximo e cria um dublê.
+MOVE_STRUGGLE: Só sem PP nenhum. Também fere um pouco o usuário.
+MOVE_SKETCH: Copia para sempre o último golpe do rival.
+MOVE_TRIPLE_KICK: 3 chutes seguidos, cada vez mais fortes.
+MOVE_THIEF: Ataca e rouba o item do rival.
+MOVE_SPIDER_WEB: Enreda o rival: não foge nem troca.
+MOVE_MIND_READER: Lê o rival e garante o próximo golpe.
+MOVE_NIGHTMARE: Tira 1/4 do HP de quem dorme, todo turno.
+MOVE_FLAME_WHEEL: Investida em chamas que pode queimar.
+MOVE_SNORE: Só funciona dormindo. Pode fazer hesitar.
+MOVE_CURSE: Golpe que funciona diferente para Fantasmas.
+MOVE_FLAIL: Mais forte quanto menos HP o usuário tiver.
+MOVE_CONVERSION_2: Fica resistente ao tipo do último ataque.
+MOVE_AEROBLAST: Rajada de vácuo. Alta chance de crítico.
+MOVE_COTTON_SPORE: Esporos que baixam muito a Velocidade.
+MOVE_REVERSAL: Mais forte quanto menos HP o usuário tiver.
+MOVE_SPITE: Por rancor, tira 4 PP do último golpe do rival.
+MOVE_POWDER_SNOW: Vento com neve que pode congelar os rivais.
+MOVE_PROTECT: Evita o ataque, mas falha se repetido.
+MOVE_MACH_PUNCH: Soco veloz que vem primeiro.
+MOVE_SCARY_FACE: Cara assustadora que baixa muito a Velocidade.
+MOVE_FEINT_ATTACK: Atrai o rival e ataca sem falhar.
+MOVE_SWEET_KISS: Um beijo com olhar fofo que confunde.
+MOVE_BELLY_DRUM: Gasta metade do HP e leva o Ataque ao máximo.
+MOVE_SLUDGE_BOMB: Joga lama tóxica. Pode envenenar.
+MOVE_MUD_SLAP: Joga lama no rosto e baixa a precisão.
+MOVE_OCTAZOOKA: Bola de tinta. Pode baixar a precisão.
+MOVE_SPIKES: Espinhos que ferem quem entra na batalha.
+MOVE_ZAP_CANNON: Forte e sempre paralisa, mas pouco preciso.
+MOVE_FORESIGHT: Anula a evasão e a imunidade de Fantasma.
+MOVE_DESTINY_BOND: Se o usuário desmaiar, o rival também cai.
+MOVE_PERISH_SONG: Quem ouvir esta canção desmaia em 3 turnos.
+MOVE_ICY_WIND: Vento gelado que baixa a Velocidade.
+MOVE_DETECT: Evita o ataque, mas falha se repetido.
+MOVE_BONE_RUSH: Bate no rival de 2 a 5 vezes com um osso.
+MOVE_LOCK_ON: Mira no rival e garante o próximo golpe.
+MOVE_OUTRAGE: Fúria de 2 a 3 turnos que confunde o usuário.
+MOVE_SANDSTORM: Tempestade de areia que dura 5 turnos.
+MOVE_GIGA_DRAIN: Rouba metade do dano causado.
+MOVE_ENDURE: Aguenta tudo por 1 turno, com ao menos 1 HP.
+MOVE_CHARM: Encanta o rival e baixa muito seu Ataque.
+MOVE_ROLLOUT: Dura 5 turnos, cada vez mais forte.
+MOVE_FALSE_SWIPE: Ataque que deixa o rival com ao menos 1 HP.
+MOVE_SWAGGER: Confunde o rival, mas aumenta muito seu Ataque.
+MOVE_MILK_DRINK: Recupera até metade do HP máximo.
+MOVE_SPARK: Investida elétrica que pode paralisar.
+MOVE_FURY_CUTTER: Fica mais forte a cada acerto seguido.
+MOVE_STEEL_WING: Bate com asas duras. Pode subir a Defesa.
+MOVE_MEAN_LOOK: Olhar maldoso que impede a fuga do rival.
+MOVE_ATTRACT: O gênero oposto tem dificuldade de atacar.
+MOVE_SLEEP_TALK: Dormindo, usa um dos seus golpes ao acaso.
+MOVE_HEAL_BELL: Sino suave que cura as condições da equipe.
+MOVE_RETURN: Mais forte quanto maior a amizade.
+MOVE_PRESENT: Um presente que é bomba. Pode recuperar HP.
+MOVE_FRUSTRATION: Mais forte quanto menos gosta do Treinador.
+MOVE_SAFEGUARD: Protege os aliados de condições por 5 turnos.
+MOVE_PAIN_SPLIT: Soma o HP dos dois e divide por igual.
+MOVE_SACRED_FIRE: Fogo místico que pode queimar.
+MOVE_MAGNITUDE: Tremor de terra de força aleatória.
+MOVE_DYNAMIC_PUNCH: Forte e sempre confunde, mas pouco preciso.
+MOVE_MEGAHORN: Investida brutal com chifres enormes.
+MOVE_DRAGON_BREATH: Sopro que atinge o rival. Pode paralisar.
+MOVE_BATON_PASS: Troca de Pokémon e mantém os efeitos.
+MOVE_ENCORE: O rival repete seu último golpe por 3 turnos.
+MOVE_PURSUIT: Dano em dobro se o rival estiver trocando.
+MOVE_RAPID_SPIN: Gira, remove armadilhas e sobe a Velocidade.
+MOVE_SWEET_SCENT: Perfume que baixa muito a evasão dos rivais.
+MOVE_IRON_TAIL: Cauda dura como pedra. Pode baixar a Defesa.
+MOVE_METAL_CLAW: Garras que podem aumentar o próprio Ataque.
+MOVE_VITAL_THROW: Age por último, mas nunca erra.
+MOVE_MORNING_SUN: Recupera HP. A quantidade varia com o clima.
+MOVE_SYNTHESIS: Recupera HP. A quantidade varia com o clima.
+MOVE_MOONLIGHT: Recupera HP. A quantidade varia com o clima.
+MOVE_HIDDEN_POWER: A eficácia varia com o usuário.
+MOVE_CROSS_CHOP: Dois golpes cruzados. Alta chance de crítico.
+MOVE_TWISTER: Tornado violento. Pode fazer hesitar.
+MOVE_RAIN_DANCE: Reforça golpes de Água por 5 turnos.
+MOVE_SUNNY_DAY: Reforça golpes de Fogo por 5 turnos.
+MOVE_CRUNCH: Mastiga com presas. Pode baixar a Defesa.
+MOVE_MIRROR_COAT: Devolve em dobro um golpe especial.
+MOVE_PSYCH_UP: Copia as mudanças de atributo do rival.
+MOVE_EXTREME_SPEED: Ataque fortíssimo que sempre vem primeiro.
+MOVE_ANCIENT_POWER: Pode aumentar todos os atributos.
+MOVE_SHADOW_BALL: Bola escura que pode baixar a Def. Esp.
+MOVE_FUTURE_SIGHT: Concentra poder e ataca 2 turnos depois.
+MOVE_ROCK_SMASH: Quebra pedras. Pode baixar a Defesa.
+MOVE_WHIRLPOOL: Prende num redemoinho por 4 ou 5 turnos.
+MOVE_BEAT_UP: Chama os Pokémon da equipe para o ataque.
+MOVE_FAKE_OUT: Só no 1.o turno: vem primeiro e faz hesitar.
+MOVE_UPROAR: Faz algazarra por 3 turnos e impede o sono.
+MOVE_STOCKPILE: Acumula poder até 3 vezes. Sobe as defesas.
+MOVE_SPIT_UP: Solta o poder acumulado. Quanto mais, melhor.
+MOVE_SWALLOW: Engole o poder acumulado e recupera HP.
+MOVE_HEAT_WAVE: Sopro quente nos rivais. Pode queimar.
+MOVE_HAIL: Chama um granizo que fere todo turno.
+MOVE_TORMENT: O rival não pode repetir o mesmo golpe.
+MOVE_FLATTER: Confunde o rival, mas aumenta muito o Atq. Esp.
+MOVE_WILL_O_WISP: Fogo intenso que queima o rival.
+MOVE_MEMENTO: Desmaia e baixa muito os ataques do rival.
+MOVE_FACADE: Mais forte com queimadura, paralisia ou veneno.
+MOVE_FOCUS_PUNCH: Concentra-se antes. Falha se for atingido.
+MOVE_SMELLING_SALTS: Forte contra rival paralisado, mas o cura.
+MOVE_FOLLOW_ME: Chama a atenção: os rivais só atacam o usuário.
+MOVE_NATURE_POWER: O tipo de ataque varia com o lugar.
+MOVE_CHARGE: Reforça o próximo Elétrico e sobe a Def. Esp.
+MOVE_TAUNT: O rival só pode atacar por 3 turnos.
+MOVE_HELPING_HAND: Aumenta a força do golpe de um aliado.
+MOVE_TRICK: Engana o rival e troca os itens dos dois.
+MOVE_ROLE_PLAY: Imita o alvo e copia sua Habilidade.
+MOVE_WISH: Um desejo que recupera HP no turno seguinte.
+MOVE_ASSIST: Usa ao acaso um golpe de alguém da equipe.
+MOVE_INGRAIN: Raízes que recuperam HP. Não pode mais trocar.
+MOVE_SUPERPOWER: Forte, mas baixa o próprio Ataque e a Defesa.
+MOVE_MAGIC_COAT: Reflete efeitos especiais de volta ao rival.
+MOVE_RECYCLE: Recicla um item usado para usar de novo.
+MOVE_REVENGE: Mais forte se o rival o feriu antes.
+MOVE_BRICK_BREAK: Quebra barreiras como Reflect e fere.
+MOVE_YAWN: Faz o rival bocejar e dormir no turno seguinte.
+MOVE_KNOCK_OFF: Fere mais quem tem item, e derruba o item.
+MOVE_ENDEAVOR: Iguala o HP do rival ao do usuário.
+MOVE_ERUPTION: Mais forte quanto mais HP o usuário tiver.
+MOVE_SKILL_SWAP: Troca de Habilidade com o alvo.
+MOVE_IMPRISON: Rivais não usam golpes que o usuário conhece.
+MOVE_REFRESH: Cura veneno, paralisia ou queimadura.
+MOVE_GRUDGE: Se desmaiar, zera o PP do golpe que o derrubou.
+MOVE_SNATCH: Rouba o próximo golpe de cura ou atributo.
+MOVE_SECRET_POWER: O efeito extra varia com o lugar.
+MOVE_DIVE: Mergulha no 1.o turno e ataca no seguinte.
+MOVE_ARM_THRUST: De 2 a 5 golpes com a palma da mão.
+MOVE_CAMOUFLAGE: Muda o tipo do Pokémon conforme o lugar.
+MOVE_TAIL_GLOW: Brilho que aumenta demais o Atq. Esp.
+MOVE_LUSTER_PURGE: Explosão de luz. Pode baixar a Def. Esp.
+MOVE_MIST_BALL: Rajada de penugem. Pode baixar o Atq. Esp.
+MOVE_FEATHER_DANCE: Penugem que baixa muito o Ataque do rival.
+MOVE_TEETER_DANCE: Confunde todos os outros.
+MOVE_BLAZE_KICK: Alta chance de crítico. Pode queimar.
+MOVE_MUD_SPORT: Lama que enfraquece Elétricos por 5 turnos.
+MOVE_ICE_BALL: 5 turnos, mais forte a cada acerto.
+MOVE_NEEDLE_ARM: Ataca com braços espinhosos. Pode fazer hesitar.
+MOVE_SLACK_OFF: Relaxa e recupera metade do HP máximo.
+MOVE_HYPER_VOICE: Voz altíssima que fere com ondas sonoras.
+MOVE_POISON_FANG: Presas afiadas. Pode envenenar gravemente.
+MOVE_CRUSH_CLAW: Garras que rasgam. Pode baixar a Defesa.
+MOVE_BLAST_BURN: Muito forte, mas para o usuário por um turno.
+MOVE_HYDRO_CANNON: Muito forte, mas para o usuário por um turno.
+MOVE_METEOR_MASH: Soco de meteoro. Pode aumentar o Ataque.
+MOVE_ASTONISH: Um susto que pode fazer o rival hesitar.
+MOVE_WEATHER_BALL: O tipo e a força mudam com o clima.
+MOVE_AROMATHERAPY: Aroma suave que cura todas as condições.
+MOVE_FAKE_TEARS: Finge chorar e baixa muito a Def. Esp.
+MOVE_AIR_CUTTER: Vento cortante. Alta chance de crítico.
+MOVE_OVERHEAT: Força total, mas baixa muito o Atq. Esp.
+MOVE_ODOR_SLEUTH: Anula a evasão e a imunidade de Fantasma.
+MOVE_ROCK_TOMB: Pedras que prendem e baixam a Velocidade.
+MOVE_SILVER_WIND: Vento com pó. Pode subir todos os atributos.
+MOVE_METAL_SOUND: Rangido horrível que baixa muito a Def. Esp.
+MOVE_GRASS_WHISTLE: Melodia agradável que faz o rival dormir.
+MOVE_TICKLE: Cócegas que baixam o Ataque e a Defesa.
+MOVE_COSMIC_POWER: Poder místico que sobe a Defesa e a Def. Esp.
+MOVE_WATER_SPOUT: Mais forte se o usuário tiver muito HP.
+MOVE_SIGNAL_BEAM: Raio estranho que pode confundir o rival.
+MOVE_SHADOW_PUNCH: Soco das sombras, impossível de evitar.
+MOVE_EXTRASENSORY: Poder peculiar. Pode fazer hesitar.
+MOVE_SKY_UPPERCUT: Gancho que salta em direção ao céu.
+MOVE_SAND_TOMB: Prende em areia movediça por 4 ou 5 turnos.
+MOVE_SHEER_COLD: Nocaute certo. Difícil de acertar sem ser Gelo.
+MOVE_MUDDY_WATER: Água lamacenta. Pode baixar a precisão.
+MOVE_BULLET_SEED: Dispara de 2 a 5 sementes seguidas.
+MOVE_AERIAL_ACE: Ataque rapidíssimo, impossível de evitar.
+MOVE_ICICLE_SPEAR: Dispara de 2 a 5 lanças de gelo seguidas.
+MOVE_IRON_DEFENSE: Endurece o corpo e aumenta muito a Defesa.
+MOVE_BLOCK: Fecha o caminho e impede a fuga do rival.
+MOVE_HOWL: Uivo que anima e aumenta o Ataque dos aliados.
+MOVE_DRAGON_CLAW: Rasga o rival com garras afiadas.
+MOVE_FRENZY_PLANT: Muito forte, mas para o usuário por um turno.
+MOVE_BULK_UP: Infla os músculos: sobem Ataque e Defesa.
+MOVE_BOUNCE: Salta e cai no turno seguinte. Pode paralisar.
+MOVE_MUD_SHOT: Joga lama no rival e baixa a Velocidade.
+MOVE_POISON_TAIL: Alta chance de crítico. Pode envenenar.
+MOVE_COVET: Pede com jeitinho e fica com o item do rival.
+MOVE_VOLT_TACKLE: Investida que fere o usuário. Pode paralisar.
+MOVE_MAGICAL_LEAF: Folha estranha, impossível de evitar.
+MOVE_WATER_SPORT: Água que enfraquece Fogo por 5 turnos.
+MOVE_CALM_MIND: Concentra a mente: sobem Atq. e Def. Esp.
+MOVE_LEAF_BLADE: Folha afiada. Alta chance de crítico.
+MOVE_DRAGON_DANCE: Dança mística: sobem Ataque e Velocidade.
+MOVE_ROCK_BLAST: Joga de 2 a 5 pedras seguidas no rival.
+MOVE_SHOCK_WAVE: Ataque elétrico rápido que nunca erra.
+MOVE_WATER_PULSE: Ondas ultrassônicas. Pode confundir o rival.
+MOVE_DOOM_DESIRE: Chama uma luz forte que ataca 2 turnos depois.
+MOVE_PSYCHO_BOOST: Força total, mas baixa muito o Atq. Esp.
+MOVE_ROOST: Recupera metade do HP máximo.
+MOVE_GRAVITY: Aumenta a gravidade: ninguém mais levita.
+MOVE_MIRACLE_EYE: Anula a evasão e a imunidade de Sombrio.
+MOVE_WAKE_UP_SLAP: Forte contra quem dorme, mas o acorda.
+MOVE_HAMMER_ARM: Punho pesado. Baixa a própria Velocidade.
+MOVE_GYRO_BALL: Gira e fere mais os rivais mais rápidos.
+MOVE_HEALING_WISH: Desmaia para curar todo o próximo Pokémon.
+MOVE_BRINE: Dano em dobro se o rival tiver até meio HP.
+MOVE_NATURAL_GIFT: A eficácia varia com a Fruta segurada.
+MOVE_FEINT: Atinge quem se protege e desfaz a proteção.
+MOVE_PLUCK: Come a Fruta do rival e ganha o efeito.
+MOVE_TAILWIND: Vento que acelera os aliados por 4 turnos.
+MOVE_ACUPRESSURE: Aumenta muito um dos atributos.
+MOVE_METAL_BURST: Revida contra o último rival que o feriu.
+MOVE_U_TURN: Ataca e volta, trocando de Pokémon.
+MOVE_CLOSE_COMBAT: Luta corpo a corpo. Baixa as próprias defesas.
+MOVE_PAYBACK: Mais forte se o usuário agir por último.
+MOVE_ASSURANCE: Mais forte se o rival já foi ferido.
+MOVE_EMBARGO: Impede o rival de usar itens.
+MOVE_FLING: A eficácia varia com o item segurado.
+MOVE_PSYCHO_SHIFT: Passa a própria condição para o rival.
+MOVE_TRUMP_CARD: Quanto menos PP o golpe tiver, mais forte.
+MOVE_HEAL_BLOCK: Rivais não recuperam HP por 5 turnos.
+MOVE_WRING_OUT: Mais forte quanto mais HP o rival tiver.
+MOVE_POWER_TRICK: Troca o próprio Ataque pela Defesa.
+MOVE_GASTRO_ACID: Suco gástrico que anula a Habilidade do rival.
+MOVE_LUCKY_CHANT: Impede golpes críticos dos rivais.
+MOVE_ME_FIRST: Usa o golpe do rival antes, e mais forte.
+MOVE_COPYCAT: Imita o último golpe usado pelo rival.
+MOVE_POWER_SWAP: Troca mudanças de Ataque e Atq. Esp.
+MOVE_GUARD_SWAP: Troca mudanças de Defesa e Def. Esp.
+MOVE_PUNISHMENT: Mais forte quanto mais o rival se reforçou.
+MOVE_LAST_RESORT: Só após usar todos os outros golpes.
+MOVE_WORRY_SEED: Semente que dá Insomnia ao rival.
+MOVE_SUCKER_PUNCH: Vem primeiro se o rival for atacar.
+MOVE_TOXIC_SPIKES: Espinhos que envenenam quem entra.
+MOVE_HEART_SWAP: Troca mudanças de atributo com o rival.
+MOVE_AQUA_RING: Véu de água que recupera HP.
+MOVE_MAGNET_RISE: Flutua com eletromagnetismo.
+MOVE_FLARE_BLITZ: Pode queimar o rival. Também fere o usuário.
+MOVE_FORCE_PALM: Onda de choque que pode paralisar o rival.
+MOVE_AURA_SPHERE: Explosão de aura, impossível de evitar.
+MOVE_ROCK_POLISH: Lustra o corpo e aumenta muito a Velocidade.
+MOVE_POISON_JAB: Estocada que pode envenenar o rival.
+MOVE_DARK_PULSE: Aura horrível. Pode fazer hesitar.
+MOVE_NIGHT_SLASH: Corta num instante. Alta chance de crítico.
+MOVE_AQUA_TAIL: Balança a cauda como uma onda.
+MOVE_SEED_BOMB: Bombardeio de sementes duras.
+MOVE_AIR_SLASH: Lâmina de ar. Pode fazer hesitar.
+MOVE_X_SCISSOR: Corta em X com foices, garras etc.
+MOVE_BUG_BUZZ: Onda sonora que pode baixar a Def. Esp.
+MOVE_DRAGON_PULSE: Cria uma onda de choque contra o rival.
+MOVE_DRAGON_RUSH: Investida ameaçadora. Pode fazer hesitar.
+MOVE_POWER_GEM: Raios de luz que brilham como joias.
+MOVE_DRAIN_PUNCH: Soco que absorve metade do dano causado.
+MOVE_VACUUM_WAVE: Gira os punhos: a onda vem primeiro.
+MOVE_FOCUS_BLAST: Poder total. Pode baixar a Def. Esp.
+MOVE_ENERGY_BALL: Poder da natureza. Pode baixar a Def. Esp.
+MOVE_BRAVE_BIRD: Voo rasante que também fere o usuário.
+MOVE_EARTH_POWER: O chão entra em erupção. Pode baixar a Def. Esp.
+MOVE_SWITCHEROO: Troca de item com o rival num piscar de olhos.
+MOVE_GIGA_IMPACT: Muito forte, mas para o usuário por um turno.
+MOVE_NASTY_PLOT: Pensamentos maus: o Atq. Esp. sobe muito.
+MOVE_BULLET_PUNCH: Soco rápido como bala. Sempre vem primeiro.
+MOVE_AVALANCHE: Mais forte se o rival o feriu antes.
+MOVE_ICE_SHARD: Pedaço de gelo que sempre vem primeiro.
+MOVE_SHADOW_CLAW: Garra das sombras. Alta chance de crítico.
+MOVE_THUNDER_FANG: Pode fazer hesitar ou paralisar o rival.
+MOVE_ICE_FANG: Pode fazer hesitar ou congelar o rival.
+MOVE_FIRE_FANG: Pode fazer hesitar ou queimar o rival.
+MOVE_SHADOW_SNEAK: Estica a sombra e ataca primeiro.
+MOVE_MUD_BOMB: Bola de lama que fere e baixa a precisão.
+MOVE_PSYCHO_CUT: Lâminas psíquicas. Alta chance de crítico.
+MOVE_ZEN_HEADBUTT: Forte cabeçada. Pode fazer hesitar.
+MOVE_MIRROR_SHOT: Clarão que fere e baixa a precisão.
+MOVE_FLASH_CANNON: Explosão de luz. Pode baixar a Def. Esp.
+MOVE_ROCK_CLIMB: Investida que pode confundir o rival.
+MOVE_DEFOG: Remove obstáculos e baixa a evasão.
+MOVE_TRICK_ROOM: Os mais lentos agem primeiro por 5 turnos.
+MOVE_DRACO_METEOR: Cometas do céu. Baixa muito o Atq. Esp.
+MOVE_DISCHARGE: Descarga em todos os outros. Pode paralisar.
+MOVE_LAVA_PLUME: Chamas em todos os outros. Pode queimar.
+MOVE_LEAF_STORM: Tempestade de folhas. Baixa muito o Atq. Esp.
+MOVE_POWER_WHIP: Chicoteia com cipós ou tentáculos.
+MOVE_ROCK_WRECKER: Muito forte, mas para o usuário por um turno.
+MOVE_CROSS_POISON: Corte com mais crítico. Pode envenenar.
+MOVE_GUNK_SHOT: Joga lixo imundo no rival. Pode envenenar.
+MOVE_IRON_HEAD: Cabeçada de ferro. Pode fazer hesitar.
+MOVE_MAGNET_BOMB: Lança um ímã que nunca erra.
+MOVE_STONE_EDGE: Pedras pontudas. Alta chance de crítico.
+MOVE_CAPTIVATE: Baixa muito o Atq. Esp. do gênero oposto.
+MOVE_STEALTH_ROCK: Pedras flutuantes que ferem quem entra.
+MOVE_GRASS_KNOT: Rasteira que fere mais os rivais pesados.
+MOVE_CHATTER: Onda sonora que confunde.
+MOVE_JUDGMENT: O tipo varia com a Plate segurada.
+MOVE_BUG_BITE: Come a Fruta do rival e ganha o efeito.
+MOVE_CHARGE_BEAM: Raio elétrico. Pode aumentar o Atq. Esp.
+MOVE_WOOD_HAMMER: Joga o corpo no rival. O usuário também se fere.
+MOVE_AQUA_JET: Avança em alta velocidade e vem primeiro.
+MOVE_ATTACK_ORDER: Os súditos atacam. Alta chance de crítico.
+MOVE_DEFEND_ORDER: Súditos viram escudo: Defesa e Def. Esp. sobem.
+MOVE_HEAL_ORDER: Os súditos curam até metade do HP máximo.
+MOVE_HEAD_SMASH: Cabeçada arriscada que fere muito o usuário.
+MOVE_DOUBLE_HIT: Bate duas vezes com a cauda etc.
+MOVE_ROAR_OF_TIME: Muito forte, mas para o usuário por um turno.
+MOVE_SPACIAL_REND: Rasga o rival e o espaço. Mais crítico.
+MOVE_LUNAR_DANCE: Desmaia para curar HP, PP e condição do próximo.
+MOVE_CRUSH_GRIP: Mais forte quanto mais HP o rival tiver.
+MOVE_MAGMA_STORM: Prende num vórtice de fogo por 4 ou 5 turnos.
+MOVE_DARK_VOID: Arrasta os rivais à escuridão e faz dormir.
+MOVE_SEED_FLARE: Onda de choque que baixa muito a Def. Esp.
+MOVE_OMINOUS_WIND: Vento sinistro. Pode subir todos os atributos.
+MOVE_SHADOW_FORCE: Some e ataca no turno seguinte. Ignora proteção.
+MOVE_HONE_CLAWS: Afia as garras: sobem o Ataque e a precisão.
+MOVE_WIDE_GUARD: Evita golpes em área por um turno.
+MOVE_GUARD_SPLIT: Divide por igual a Defesa e a Def. Esp.
+MOVE_POWER_SPLIT: Divide por igual o Ataque e o Atq. Esp.
+MOVE_WONDER_ROOM: Defesa e Def. Esp. trocadas por 5 turnos.
+MOVE_PSYSHOCK: Onda psíquica que causa dano físico.
+MOVE_VENOSHOCK: Dano em dobro se o rival estiver envenenado.
+MOVE_AUTOTOMIZE: Perde peso e aumenta muito a Velocidade.
+MOVE_RAGE_POWDER: Pó que faz os rivais atacarem só o usuário.
+MOVE_TELEKINESIS: O rival flutua: fácil de acertar por 3 turnos.
+MOVE_MAGIC_ROOM: Itens segurados não funcionam por 5 turnos.
+MOVE_SMACK_DOWN: Joga uma pedra e derruba o rival no chão.
+MOVE_STORM_THROW: Golpe feroz que é sempre crítico.
+MOVE_FLAME_BURST: Chama que explode e fere todos os rivais.
+MOVE_SLUDGE_WAVE: Onda de lama tóxica em todos. Pode envenenar.
+MOVE_QUIVER_DANCE: Sobem Atq. Esp., Def. Esp. e Velocidade.
+MOVE_HEAVY_SLAM: Mais forte quanto mais pesado que o rival.
+MOVE_SYNCHRONOISE: Fere todos os Pokémon do tipo do usuário.
+MOVE_ELECTRO_BALL: Esfera que fere mais os rivais lentos.
+MOVE_SOAK: Encharca o rival, que vira tipo Água.
+MOVE_FLAME_CHARGE: Ataca coberto de chamas. Sobe a Velocidade.
+MOVE_COIL: Enrola-se: Ataque, Defesa e precisão sobem.
+MOVE_LOW_SWEEP: Ataca as pernas e baixa a Velocidade.
+MOVE_ACID_SPRAY: Ácido corrosivo que baixa muito a Def. Esp.
+MOVE_FOUL_PLAY: Mais forte quanto maior o Ataque do rival.
+MOVE_SIMPLE_BEAM: Raio que muda a Habilidade para Simple.
+MOVE_ENTRAINMENT: O rival imita o usuário e ganha sua Habilidade.
+MOVE_AFTER_YOU: Ajuda o alvo a agir logo em seguida.
+MOVE_ROUND: Canção que fere. Outros podem cantar junto.
+MOVE_ECHOED_VOICE: Mais forte a cada turno em que é usado.
+MOVE_CHIP_AWAY: Ignora as mudanças de atributo do rival.
+MOVE_CLEAR_SMOG: Névoa branca que zera mudanças de atributo.
+MOVE_STORED_POWER: Mais forte quanto mais atributos aumentados.
+MOVE_QUICK_GUARD: Evita golpes prioritários por um turno.
+MOVE_ALLY_SWITCH: Troca de lugar com o parceiro.
+MOVE_SCALD: Água fervente no rival. Pode queimar.
+MOVE_SHELL_SMASH: Ataques e Velocidade sobem muito; defesas caem.
+MOVE_HEAL_PULSE: Recupera até metade do HP máximo do alvo.
+MOVE_HEX: Dano em dobro se o rival tiver uma condição.
+MOVE_SKY_DROP: Leva o rival ao céu e o solta no turno seguinte.
+MOVE_SHIFT_GEAR: Gira as engrenagens: Ataque e Velocidade sobem.
+MOVE_CIRCLE_THROW: Arremessa o rival: troca ou encerra a batalha.
+MOVE_INCINERATE: Queima certos itens, que ficam inúteis.
+MOVE_QUASH: Pressiona o rival, que age por último.
+MOVE_ACROBATICS: Dano em dobro se o usuário não tiver item.
+MOVE_REFLECT_TYPE: Copia o tipo do rival.
+MOVE_RETALIATE: Mais forte se um aliado acabou de cair.
+MOVE_FINAL_GAMBIT: Desmaia e causa dano igual ao próprio HP.
+MOVE_BESTOW: Dá o próprio item ao rival.
+MOVE_INFERNO: Forte e sempre queima, mas pouco preciso.
+MOVE_WATER_PLEDGE: Coluna de água. Pode criar um arco-íris.
+MOVE_FIRE_PLEDGE: Coluna de fogo. Pode incendiar a grama.
+MOVE_GRASS_PLEDGE: Coluna de grama. Pode criar um pântano.
+MOVE_VOLT_SWITCH: Ataca e volta, trocando de Pokémon.
+MOVE_STRUGGLE_BUG: Resiste e ataca os rivais. Baixa o Atq. Esp.
+MOVE_BULLDOZE: Pisa forte no chão. Atinge todos: menos Veloc.
+MOVE_FROST_BREATH: Sopro gelado que é sempre crítico.
+MOVE_DRAGON_TAIL: Afasta o rival: troca ou encerra a batalha.
+MOVE_WORK_UP: Anima-se: sobem o Ataque e o Atq. Esp.
+MOVE_ELECTROWEB: Rede elétrica que baixa a Velocidade.
+MOVE_WILD_CHARGE: Investida elétrica que também fere o usuário.
+MOVE_DRILL_RUN: Gira como broca. Alta chance de crítico.
+MOVE_DUAL_CHOP: Golpes brutais que atingem duas vezes.
+MOVE_HEART_STAMP: Golpe súbito após um gesto fofo. Faz hesitar.
+MOVE_HORN_LEECH: Chifres que absorvem metade do dano causado.
+MOVE_SACRED_SWORD: Ignora as mudanças de atributo do rival.
+MOVE_RAZOR_SHELL: Conchas afiadas. Pode baixar a Defesa.
+MOVE_HEAT_CRASH: Mais forte quanto mais pesado que o rival.
+MOVE_LEAF_TORNADO: Tornado de folhas. Fere e baixa a precisão.
+MOVE_STEAMROLLER: Esmaga com o corpo. Pode fazer hesitar.
+MOVE_COTTON_GUARD: Cobre-se de algodão: a Defesa sobe demais.
+MOVE_NIGHT_DAZE: Onda negra. Pode baixar a precisão.
+MOVE_PSYSTRIKE: Onda psíquica que causa dano físico.
+MOVE_TAIL_SLAP: Bate com a cauda de 2 a 5 vezes.
+MOVE_HURRICANE: Prende num vento feroz. Pode confundir.
+MOVE_HEAD_CHARGE: Cabeçada peluda que fere um pouco o usuário.
+MOVE_GEAR_GRIND: Joga duas engrenagens de aço.
+MOVE_SEARING_SHOT: Chamas em todos os outros. Pode queimar.
+MOVE_TECHNO_BLAST: O tipo varia com o Drive segurado.
+MOVE_RELIC_SONG: Canção antiga. Pode fazer dormir.
+MOVE_SECRET_SWORD: Corta com o chifre e causa dano físico.
+MOVE_GLACIATE: Ar congelante que baixa a Velocidade.
+MOVE_BOLT_STRIKE: Enorme carga de raios. Pode paralisar.
+MOVE_BLUE_FLARE: Envolve o rival em chamas azuis. Pode queimar.
+MOVE_FIERY_DANCE: Dança em chamas. Pode aumentar o Atq. Esp.
+MOVE_FREEZE_SHOCK: 2 turnos, muito forte. Pode paralisar.
+MOVE_ICE_BURN: 2 turnos, muito forte. Pode queimar.
+MOVE_SNARL: Gritaria que baixa o Atq. Esp. dos rivais.
+MOVE_ICICLE_CRASH: Derruba gelo pontudo. Pode fazer hesitar.
+MOVE_V_CREATE: Fortíssimo. Baixa Defesa, Def. Esp. e Veloc.
+MOVE_FUSION_FLARE: Bola de fogo. Combina com um raio.
+MOVE_FUSION_BOLT: Um raio. Combina com uma bola de fogo.
+MOVE_FLYING_PRESS: Dano de Luta e Voador ao mesmo tempo.
+MOVE_MAT_BLOCK: Evita golpes de dano. Só no 1.o turno.
+MOVE_BELCH: Um arroto e tanto. Só após comer uma Fruta.
+MOVE_ROTOTILLER: Planta: sobem o Ataque e o Atq. Esp.
+MOVE_STICKY_WEB: Teia grudenta que atrasa quem entra.
+MOVE_FELL_STINGER: Se nocautear, o Ataque sobe demais.
+MOVE_PHANTOM_FORCE: Some e ataca no turno seguinte. Ignora proteção.
+MOVE_TRICK_OR_TREAT: Doces ou travessuras: soma Fantasma ao rival.
+MOVE_NOBLE_ROAR: Rugido que baixa o Ataque e o Atq. Esp.
+MOVE_ION_DELUGE: Golpes Normais ficam eletrizados.
+MOVE_PARABOLIC_CHARGE: Fere todos os outros e recupera metade.
+MOVE_FORESTS_CURSE: Maldição que soma o tipo Planta ao rival.
+MOVE_PETAL_BLIZZARD: Tempestade de pétalas que atinge todos.
+MOVE_FREEZE_DRY: Supereficaz contra Água. Pode congelar.
+MOVE_DISARMING_VOICE: Voz encantadora, impossível de evitar.
+MOVE_PARTING_SHOT: Baixa Ataque e Atq. Esp. do rival e troca.
+MOVE_TOPSY_TURVY: Inverte as mudanças de atributo do alvo.
+MOVE_DRAINING_KISS: Beijo que rouba mais da metade do dano.
+MOVE_CRAFTY_SHIELD: Evita golpes de condição por um turno.
+MOVE_FLOWER_SHIELD: Aumenta a Defesa dos Pokémon de Planta.
+MOVE_GRASSY_TERRAIN: Grama por 5 turnos. Recupera HP.
+MOVE_MISTY_TERRAIN: Névoa por 5 turnos. Impede condições.
+MOVE_ELECTRIFY: O próximo golpe do rival vira Elétrico.
+MOVE_PLAY_ROUGH: Brinca pesado. Pode baixar o Ataque.
+MOVE_FAIRY_WIND: Vento de fada que atinge o rival.
+MOVE_MOONBLAST: Poder da lua. Pode baixar o Atq. Esp.
+MOVE_BOOMBURST: Som destruidor que atinge todos.
+MOVE_FAIRY_LOCK: Tranca o campo: ninguém sai no próximo turno.
+MOVE_KINGS_SHIELD: Evita o dano e baixa o Ataque no contato.
+MOVE_PLAY_NICE: Faz amizade e baixa o Ataque sem falhar.
+MOVE_CONFIDE: Conta um segredo e baixa o Atq. Esp.
+MOVE_DIAMOND_STORM: Tempestade de diamantes. Pode subir a Defesa.
+MOVE_STEAM_ERUPTION: Vapor fervente. Pode queimar o rival.
+MOVE_HYPERSPACE_HOLE: Ataca pelo hiperespaço. Ignora proteção.
+MOVE_WATER_SHURIKEN: De 2 a 5 estrelas de água. Vem primeiro.
+MOVE_MYSTICAL_FIRE: Fogo especial bem quente. Baixa o Atq. Esp.
+MOVE_SPIKY_SHIELD: Evita o ataque e fere quem encostar.
+MOVE_AROMATIC_MIST: Aumenta a Def. Esp. do parceiro.
+MOVE_EERIE_IMPULSE: Pulso que baixa muito o Atq. Esp.
+MOVE_VENOM_DRENCH: Baixa os ataques e a Veloc. de envenenados.
+MOVE_POWDER: Fere o rival se ele usar um golpe de Fogo.
+MOVE_GEOMANCY: No 2.o turno sobem Atq./Def. Esp. e Veloc.
+MOVE_MAGNETIC_FLUX: Sobe as defesas de quem tem Plus ou Minus.
+MOVE_HAPPY_HOUR: Dobra o dinheiro ganho na batalha.
+MOVE_ELECTRIC_TERRAIN: Eletrifica o chão por 5 turnos. Impede o sono.
+MOVE_DAZZLING_GLEAM: Clarão forte que fere os rivais.
+MOVE_CELEBRATE: Parabeniza você no seu dia especial.
+MOVE_HOLD_HANDS: O usuário e o aliado dão as mãos, felizes.
+MOVE_BABY_DOLL_EYES: Baixa o Ataque do rival antes que ele aja.
+MOVE_NUZZLE: Esfrega as bochechas e paralisa o rival.
+MOVE_HOLD_BACK: Ataque que deixa o rival com ao menos 1 HP.
+MOVE_INFESTATION: Infesta e ataca o rival por 4 ou 5 turnos.
+MOVE_POWER_UP_PUNCH: Soco duro que aumenta o próprio Ataque.
+MOVE_OBLIVION_WING: Absorve mais da metade do dano causado.
+MOVE_THOUSAND_ARROWS: Atinge até quem voa e o derruba no chão.
+MOVE_THOUSAND_WAVES: Quem a onda atinge não pode mais fugir.
+MOVE_LANDS_WRATH: Reúne a energia da terra contra os rivais.
+MOVE_LIGHT_OF_RUIN: Enorme raio de luz que também fere o usuário.
+MOVE_ORIGIN_PULSE: Raios de luz azul que atingem os dois rivais.
+MOVE_PRECIPICE_BLADES: Lâminas de pedra que atingem os dois rivais.
+MOVE_DRAGON_ASCENT: Mergulha do céu. Baixa as próprias defesas.
+MOVE_HYPERSPACE_FURY: Ignora proteção, mas baixa a própria Defesa.
+MOVE_SHORE_UP: Recupera HP. Mais ainda na areia.
+MOVE_FIRST_IMPRESSION: Forte e vem primeiro. Só no 1.o turno.
+MOVE_BANEFUL_BUNKER: Protege-se e envenena quem encostar.
+MOVE_SPIRIT_SHACKLE: O rival atingido não pode mais fugir.
+MOVE_DARKEST_LARIAT: Gira os braços. Ignora mudanças de atributo.
+MOVE_SPARKLING_ARIA: Canta com bolhas. Cura queimaduras.
+MOVE_ICE_HAMMER: Punho pesado. Baixa a própria Velocidade.
+MOVE_FLORAL_HEALING: Recupera HP do alvo. Mais no campo de grama.
+MOVE_HIGH_HORSEPOWER: Bate no rival com o corpo inteiro.
+MOVE_STRENGTH_SAP: Recupera HP igual ao Ataque do rival e o baixa.
+MOVE_SOLAR_BLADE: Carrega e, no turno seguinte, corta com luz.
+MOVE_LEAFAGE: Ataca com uma chuva de folhinhas.
+MOVE_SPOTLIGHT: O rival ataca o Pokémon sob o holofote.
+MOVE_TOXIC_THREAD: Fio que envenena e baixa a Velocidade.
+MOVE_LASER_FOCUS: Garante que o próximo golpe seja crítico.
+MOVE_GEAR_UP: Sobe os ataques de quem tem Plus ou Minus.
+MOVE_THROAT_CHOP: Impede golpes de som por 2 turnos.
+MOVE_POLLEN_PUFF: Explode no rival, mas recupera HP do aliado.
+MOVE_ANCHOR_SHOT: Prende o rival com uma corrente: sem fuga.
+MOVE_PSYCHIC_TERRAIN: Chão estranho por 5 turnos. Sem prioridade.
+MOVE_LUNGE: Salta no rival e baixa seu Ataque.
+MOVE_FIRE_LASH: Chicote de fogo que baixa a Defesa.
+MOVE_POWER_TRIP: Mais forte quanto mais atributos aumentados.
+MOVE_BURN_UP: Queima tudo e perde o tipo Fogo.
+MOVE_SPEED_SWAP: Troca a Velocidade com o alvo.
+MOVE_SMART_STRIKE: Chifre certeiro que nunca erra.
+MOVE_PURIFY: Cura a condição do rival e recupera HP.
+MOVE_REVELATION_DANCE: Dança mística do tipo principal do usuário.
+MOVE_CORE_ENFORCER: Raio que anula a Habilidade do rival.
+MOVE_TROP_KICK: Chute intenso dos trópicos. Baixa o Ataque.
+MOVE_INSTRUCT: Manda o alvo repetir seu último golpe.
+MOVE_BEAK_BLAST: Aquece o bico e age por último. Contato queima.
+MOVE_CLANGING_SCALES: Barulho enorme, mas baixa a própria Defesa.
+MOVE_DRAGON_HAMMER: Usa o corpo inteiro como um martelo.
+MOVE_BRUTAL_SWING: Gira com violência e fere todos em volta.
+MOVE_AURORA_VEIL: Reduz todo o dano, só no granizo ou na neve.
+MOVE_SHELL_TRAP: Armadilha de casca que fere no contato.
+MOVE_FLEUR_CANNON: Raio forte, mas baixa muito o Atq. Esp.
+MOVE_PSYCHIC_FANGS: Presas psíquicas que destroem barreiras.
+MOVE_STOMPING_TANTRUM: Força em dobro se o último golpe falhou.
+MOVE_SHADOW_BONE: Osso assombrado. Pode baixar a Defesa.
+MOVE_ACCELEROCK: Pedra veloz que sempre vem primeiro.
+MOVE_LIQUIDATION: Bate com água. Pode baixar a Defesa.
+MOVE_PRISMATIC_LASER: Laser fortíssimo que exige descanso depois.
+MOVE_SPECTRAL_THIEF: Rouba os aumentos do alvo e ataca.
+MOVE_SUNSTEEL_STRIKE: Golpe solar que ignora Habilidades.
+MOVE_MOONGEIST_BEAM: Raio lunar que ignora Habilidades.
+MOVE_TEARFUL_LOOK: Olhos marejados: baixa Ataque e Atq. Esp.
+MOVE_ZING_ZAP: Impacto elétrico que pode fazer hesitar.
+MOVE_NATURES_MADNESS: A natureza corta o HP do rival pela metade.
+MOVE_MULTI_ATTACK: Ataque que muda com a Memory segurada.
+MOVE_MIND_BLOWN: Explode a própria cabeça e fere todos em volta.
+MOVE_PLASMA_FISTS: Punhos elétricos. Golpes Normais eletrizam.
+MOVE_PHOTON_GEYSER: Usa o maior atributo de ataque do usuário.
+MOVE_ZIPPY_ZAP: Vem primeiro e aumenta a evasão.
+MOVE_SPLISHY_SPLASH: Onda elétrica enorme que pode paralisar.
+MOVE_FLOATY_FALL: Flutua e mergulha. Pode fazer hesitar.
+MOVE_PIKA_PAPOW: Mais forte com o amor de Pikachu. Nunca erra.
+MOVE_BOUNCY_BUBBLE: Bolhas que absorvem todo o dano causado.
+MOVE_BUZZY_BUZZ: Choque elétrico que sempre paralisa.
+MOVE_SIZZLY_SLIDE: Investida em chamas que sempre queima.
+MOVE_GLITZY_GLOW: Ergue luz que reduz golpes especiais.
+MOVE_BADDY_BAD: Faz pose de mau: parede contra golpes físicos.
+MOVE_SAPPY_SEED: Espalha sementes que drenam HP todo turno.
+MOVE_FREEZY_FROST: Cristal que zera mudanças de atributo.
+MOVE_SPARKLY_SWIRL: Redemoinho perfumado que cura a equipe.
+MOVE_VEEVEE_VOLLEY: Mais forte com o amor de Eevee. Nunca erra.
+MOVE_DOUBLE_IRON_BASH: Gira e bate com os braços. Pode fazer hesitar.
+MOVE_DYNAMAX_CANNON: Energia do núcleo. O dobro contra Dynamax.
+MOVE_SNIPE_SHOT: Ignora quem tenta atrair os golpes.
+MOVE_JAW_LOCK: Nem o usuário nem o alvo podem fugir.
+MOVE_STUFF_CHEEKS: Come a própria Fruta e sobe muito a Defesa.
+MOVE_NO_RETREAT: Sobem todos os atributos, mas não pode sair.
+MOVE_TAR_SHOT: Baixa a Velocidade e deixa fraco a Fogo.
+MOVE_MAGIC_POWDER: Pó mágico que torna o alvo Psíquico.
+MOVE_DRAGON_DARTS: Ataca duas vezes. Com dois alvos, um em cada.
+MOVE_TEATIME: Hora do chá: todos comem suas Frutas.
+MOVE_OCTOLOCK: Impede a fuga e baixa as defesas todo turno.
+MOVE_BOLT_BEAK: Força em dobro se agir antes do rival.
+MOVE_FISHIOUS_REND: Força em dobro se agir antes do rival.
+MOVE_COURT_CHANGE: Troca os efeitos dos dois lados do campo.
+MOVE_CLANGOROUS_SOUL: Gasta HP e aumenta todos os atributos.
+MOVE_BODY_PRESS: Mais forte quanto maior a própria Defesa.
+MOVE_DECORATE: Sobe muito o Ataque e o Atq. Esp. do alvo.
+MOVE_DRUM_BEATING: Toca tambor. Baixa a Velocidade do rival.
+MOVE_SNAP_TRAP: Prende o alvo por 4 ou 5 turnos.
+MOVE_PYRO_BALL: Chuta uma bola de fogo. Pode queimar.
+MOVE_BEHEMOTH_BLADE: Ataca como espada. O dobro contra Dynamax.
+MOVE_BEHEMOTH_BASH: Ataca como escudo. O dobro contra Dynamax.
+MOVE_AURA_WHEEL: Sobe a Velocidade. O tipo depende da forma.
+MOVE_BREAKING_SWIPE: Golpe de cauda que baixa o Ataque.
+MOVE_BRANCH_POKE: Cutuca o alvo com um galho pontudo.
+MOVE_OVERDRIVE: Toca guitarra e causa fortes vibrações.
+MOVE_APPLE_ACID: Ácido de maçã que baixa a Def. Esp.
+MOVE_GRAV_APPLE: Derruba uma maçã do alto. Baixa a Defesa.
+MOVE_SPIRIT_BREAK: Golpe que quebra o espírito: menos Atq. Esp.
+MOVE_STRANGE_STEAM: Vapor estranho que pode confundir o rival.
+MOVE_LIFE_DEW: Água que recupera HP de si e dos aliados.
+MOVE_OBSTRUCT: Protege-se. O contato baixa muito a Defesa.
+MOVE_FALSE_SURRENDER: Curva-se e espeta com o cabelo. Nunca erra.
+MOVE_METEOR_ASSAULT: Ataca com um alho-poró grosso e descansa.
+MOVE_ETERNABEAM: O maior golpe de Eternatus. Descansa depois.
+MOVE_STEEL_BEAM: Raio de aço do corpo. Fere o usuário.
+MOVE_EXPANDING_FORCE: No campo psíquico, mais forte e atinge todos.
+MOVE_STEEL_ROLLER: Destrói o campo especial. Falha sem ele.
+MOVE_SCALE_SHOT: 2 a 5 escamas. Sobe Velocidade, baixa Defesa.
+MOVE_METEOR_BEAM: 2 turnos. Sobe o Atq. Esp. antes de atacar.
+MOVE_SHELL_SIDE_ARM: Usa o melhor: físico ou especial. Envenena.
+MOVE_MISTY_EXPLOSION: Atinge todos e desmaia. Mais forte na névoa.
+MOVE_GRASSY_GLIDE: Desliza no chão. Vem primeiro na grama.
+MOVE_RISING_VOLTAGE: Força em dobro no campo elétrico.
+MOVE_TERRAIN_PULSE: O tipo e a força mudam com o campo.
+MOVE_SKITTER_SMACK: Ataca por trás e baixa o Atq. Esp.
+MOVE_BURNING_JEALOUSY: Queima quem aumentou atributos neste turno.
+MOVE_LASH_OUT: O dobro se seus atributos caíram neste turno.
+MOVE_POLTERGEIST: Ataca com o item do rival. Falha se não houver.
+MOVE_CORROSIVE_GAS: Gás ácido que derrete os itens de todos.
+MOVE_COACHING: Treina os aliados: sobem Ataque e Defesa.
+MOVE_FLIP_TURN: Ataca e volta, trocando de Pokémon.
+MOVE_TRIPLE_AXEL: 3 chutes, cada um mais forte que o outro.
+MOVE_DUAL_WINGBEAT: Bate com as asas duas vezes seguidas.
+MOVE_SCORCHING_SANDS: Areia escaldante. Pode queimar.
+MOVE_JUNGLE_HEALING: Cura HP e condição de si e dos aliados.
+MOVE_WICKED_BLOW: Domina o estilo Sombrio: sempre crítico.
+MOVE_SURGING_STRIKES: Domina o estilo Água: 3 golpes críticos.
+MOVE_THUNDER_CAGE: Jaula elétrica que prende por 4 ou 5 turnos.
+MOVE_DRAGON_ENERGY: Mais forte quanto mais HP o usuário tiver.
+MOVE_FREEZING_GLARE: Poder psíquico nos olhos. Pode congelar.
+MOVE_FIERY_WRATH: Ataque movido a ira. Pode fazer hesitar.
+MOVE_THUNDEROUS_KICK: Chute de relâmpago que baixa a Defesa.
+MOVE_GLACIAL_LANCE: Lança de gelo e nevasca nos rivais.
+MOVE_ASTRAL_BARRAGE: Uma multidão de fantasminhas nos rivais.
+MOVE_EERIE_SPELL: Ataque psíquico que tira 3 PP do último golpe.
+MOVE_DIRE_CLAW: Mais crítico. Paralisa, envenena ou faz dormir.
+MOVE_PSYSHIELD_BASH: Energia psíquica. Pode aumentar a Defesa.
+MOVE_POWER_SHIFT: Troca o próprio Ataque pela Defesa.
+MOVE_STONE_AXE: Deixa pedras sob o rival.
+MOVE_SPRINGTIDE_STORM: Ventos ferozes. Varia com a forma do usuário.
+MOVE_MYSTICAL_POWER: Poder misterioso que sobe o Atq. Esp.
+MOVE_RAGING_FURY: Fúria de 2 a 3 turnos que confunde o usuário.
+MOVE_WAVE_CRASH: Investida de água que também fere o usuário.
+MOVE_CHLOROBLAST: Explosão de clorofila que fere o usuário.
+MOVE_MOUNTAIN_GALE: Blocos de gelo gigantes. Pode fazer hesitar.
+MOVE_VICTORY_DANCE: Dança: sobem Ataque, Defesa e Velocidade.
+MOVE_HEADLONG_RUSH: Investida total. Baixa as próprias defesas.
+MOVE_BARB_BARRAGE: Pode envenenar. Mais forte contra envenenados.
+MOVE_ESPER_WING: Mais crítico. Aumenta a própria Velocidade.
+MOVE_BITTER_MALICE: Rancor arrepiante que baixa o Ataque.
+MOVE_SHELTER: Endurece a pele e sobe muito a Defesa.
+MOVE_TRIPLE_ARROWS: Mais crítico. Baixa a Defesa ou faz hesitar.
+MOVE_INFERNAL_PARADE: Mais forte contra condições. Pode queimar.
+MOVE_CEASELESS_EDGE: Deixa espinhos sob o rival.
+MOVE_BLEAKWIND_STORM: Ventos gelados. Pode baixar a Velocidade.
+MOVE_WILDBOLT_STORM: Tempestade brutal. Pode paralisar.
+MOVE_SANDSEAR_STORM: Areia escaldante. Pode queimar.
+MOVE_LUNAR_BLESSING: Recupera HP e cura a si e ao aliado.
+MOVE_TAKE_HEART: Cura a condição e sobe os ataques.
+MOVE_TERA_BLAST: Terastalizado, ataca com o tipo Tera.
+MOVE_SILK_TRAP: Protege-se. O contato baixa a Velocidade.
+MOVE_AXE_KICK: Se errar, fere o usuário. Pode confundir.
+MOVE_LAST_RESPECTS: Mais forte para cada aliado caído.
+MOVE_LUMINA_CRASH: Luz que afeta a mente: baixa muito a Def. Esp.
+MOVE_ORDER_UP: Sobe atributos conforme o Tatsugiri.
+MOVE_JET_PUNCH: Soco em velocidade cegante, vem primeiro.
+MOVE_SPICY_EXTRACT: Sobe muito o Ataque do alvo; Defesa despenca.
+MOVE_SPIN_OUT: Força as pernas. Baixa muito a Velocidade.
+MOVE_POPULATION_BOMB: Os companheiros atacam de uma a dez vezes.
+MOVE_ICE_SPINNER: Pés de gelo que ferem e destroem o campo.
+MOVE_GLAIVE_RUSH: O próximo ataque rival acerta com dano dobrado.
+MOVE_REVIVAL_BLESSING: Reanima um aliado com metade do HP.
+MOVE_SALT_CURE: Fere todo turno. O dobro em Aço e Água.
+MOVE_TRIPLE_DIVE: Três mergulhos seguidos que molham o alvo.
+MOVE_MORTAL_SPIN: Remove armadilhas e envenena os rivais.
+MOVE_DOODLE: Usuário e aliado copiam a Habilidade do alvo.
+MOVE_FILLET_AWAY: Gasta HP: ataques e Velocidade sobem muito.
+MOVE_KOWTOW_CLEAVE: Curva-se e corta o rival. Nunca erra.
+MOVE_FLOWER_TRICK: Buquê com truque. Sempre crítico, nunca erra.
+MOVE_TORCH_SONG: Chamas que aumentam o próprio Atq. Esp.
+MOVE_AQUA_STEP: Passos de dança que sobem a Velocidade.
+MOVE_RAGING_BULL: Quebra barreiras. O tipo depende da forma.
+MOVE_MAKE_IT_RAIN: Baixa o Atq. Esp. O dinheiro fica com você.
+MOVE_RUINATION: Desastre que tira metade do HP do rival.
+MOVE_COLLISION_COURSE: Explosão ancestral. Mais forte se supereficaz.
+MOVE_ELECTRO_DRIFT: Energia do futuro. Mais forte se supereficaz.
+MOVE_SHED_TAIL: Cria um Substitute e troca de Pokémon.
+MOVE_CHILLY_RECEPTION: Piada sem graça: cai neve e o usuário troca.
+MOVE_TIDY_UP: Limpa armadilhas; sobem Ataque e Velocidade.
+MOVE_SNOWSCAPE: Sobe a Defesa do tipo Gelo por 5 turnos.
+MOVE_POUNCE: Salta no rival e baixa sua Velocidade.
+MOVE_TRAILBLAZE: Ataque súbito que sobe a própria Velocidade.
+MOVE_CHILLING_WATER: Banho gelado que baixa o Ataque do alvo.
+MOVE_HYPER_DRILL: Ponta giratória que fura o Protect.
+MOVE_TWIN_BEAM: Dois raios místicos saem dos olhos.
+MOVE_RAGE_FIST: Mais forte quanto mais golpes sofreu.
+MOVE_ARMOR_CANNON: Dispara a armadura. Baixa as próprias defesas.
+MOVE_BITTER_BLADE: Corte que absorve metade do dano causado.
+MOVE_DOUBLE_SHOCK: Descarrega tudo e perde o tipo Elétrico.
+MOVE_GIGATON_HAMMER: Martelo enorme. Não pode ser repetido.
+MOVE_COMEUPPANCE: Revida contra o último rival que o feriu.
+MOVE_AQUA_CUTTER: Água sob pressão. Alta chance de crítico.
+MOVE_BLAZING_TORQUE: ---
+MOVE_WICKED_TORQUE: ---
+MOVE_NOXIOUS_TORQUE: ---
+MOVE_COMBAT_TORQUE: ---
+MOVE_MAGICAL_TORQUE: ---
+MOVE_PSYBLADE: Mais forte no campo elétrico.
+MOVE_HYDRO_STEAM: Mais forte sob sol intenso.
+MOVE_BLOOD_MOON: Solta a lua de sangue. Não pode ser repetido.
+MOVE_MATCHA_GOTCHA: Absorve metade do dano. Pode queimar.
+MOVE_SYRUP_BOMB: Baixa a Velocidade do rival por 3 turnos.
+MOVE_IVY_CUDGEL: O tipo muda com a máscara. Mais crítico.
+MOVE_ELECTRO_SHOT: Junta eletricidade e dispara alta tensão.
+MOVE_TERA_STARSTORM: Na Forma Estelar, atinge todos os rivais.
+MOVE_FICKLE_BEAM: Raio de luz que às vezes tem o dobro da força.
+MOVE_BURNING_BULWARK: Evita o ataque e queima quem encostar.
+MOVE_THUNDERCLAP: Vem primeiro se o rival for atacar.
+MOVE_MIGHTY_CLEAVE: Corta com luz. Ignora proteção.
+MOVE_TACHYON_CUTTER: Lâminas de partículas que atingem duas vezes.
+MOVE_HARD_PRESS: Mais forte quanto mais HP o rival tiver.
+MOVE_DRAGON_CHEER: Aliados com mais crítico; Dragões, mais ainda.
+MOVE_ALLURING_VOICE: Confunde quem aumentou atributos neste turno.
+MOVE_TEMPER_FLARE: Força em dobro se o último golpe falhou.
+MOVE_SUPERCELL_SLAM: Impacto elétrico. Se errar, fere o usuário.
+MOVE_PSYCHIC_NOISE: Som que fere e impede curas por 2 turnos.
+MOVE_UPPER_HAND: Faz hesitar quem prepara golpe prioritário.
+MOVE_MALIGNANT_CHAIN: Corrente corrosiva. Pode envenenar gravemente.
+MOVE_BREAKNECK_BLITZ: Ganha embalo e colide com o rival. Força varia.
+MOVE_ALL_OUT_PUMMELING: Lança uma esfera de energia. A força varia.
+MOVE_SUPERSONIC_SKYSTRIKE: Sobe e despenca sobre o alvo. A força varia.
+MOVE_ACID_DOWNPOUR: Afunda o alvo num pântano tóxico. Força varia.
+MOVE_TECTONIC_RAGE: Cava fundo e bate no alvo. A força varia.
+MOVE_CONTINENTAL_CRUSH: Derruba uma montanha no rival. A força varia.
+MOVE_SAVAGE_SPIN_OUT: Prende o rival com fios de seda. A força varia.
+MOVE_NEVER_ENDING_NIGHTMARE: Rancores profundos prendem o alvo. Força varia.
+MOVE_CORKSCREW_CRASH: Gira muito rápido e bate no alvo. Força varia.
+MOVE_INFERNO_OVERDRIVE: Sopra fogo intenso no alvo. A força varia.
+MOVE_HYDRO_VORTEX: Um redemoinho enorme engole o alvo. Força varia.
+MOVE_BLOOM_DOOM: Ataca com a energia das plantas. A força varia.
+MOVE_GIGAVOLT_HAVOC: Eletricidade poderosa no rival. A força varia.
+MOVE_SHATTERED_PSYCHE: Controla o alvo para feri-lo. A força varia.
+MOVE_SUBZERO_SLAMMER: Derruba a temperatura. A força varia.
+MOVE_DEVASTATING_DRAKE: A aura vira um dragão e ataca. A força varia.
+MOVE_BLACK_HOLE_ECLIPSE: Suga o alvo para as trevas. A força varia.
+MOVE_TWINKLE_TACKLE: Brinca com o alvo num lugar mágico. Força varia.
+MOVE_CATASTROPIKA: Pikachu salta com o máximo de eletricidade.
+MOVE_10000000_VOLT_THUNDERBOLT: Pikachu de boné solta um raio. Mais crítico.
+MOVE_STOKED_SPARKSURFER: Raichu de Alola ataca com tudo. Paralisa.
+MOVE_EXTREME_EVOBOOST: Os amigos dão energia: sobem todos os atributos.
+MOVE_PULVERIZING_PANCAKE: Snorlax se anima e ataca com força total.
+MOVE_GENESIS_SUPERNOVA: Mew ataca com tudo. Cria campo psíquico.
+MOVE_SINISTER_ARROW_RAID: Decidueye dispara flechas sem conta.
+MOVE_MALICIOUS_MOONSAULT: Incineroar cai sobre o alvo com força total.
+MOVE_OCEANIC_OPERETTA: Primarina joga uma massa de água no rival.
+MOVE_SPLINTERED_STORMSHARDS: Lycanroc ataca com tudo e desfaz o campo.
+MOVE_LETS_SNUGGLE_FOREVER: Mimikyu soca o alvo com força total.
+MOVE_CLANGOROUS_SOULBLAZE: Kommo-o ataca com tudo. Sobem os atributos.
+MOVE_GUARDIAN_OF_ALOLA: O espírito da terra reduz muito o HP do rival.
+MOVE_SEARING_SUNRAZE_SMASH: Solgaleo ataca com tudo. Ignora Habilidades.
+MOVE_MENACING_MOONRAZE_MAELSTROM: Lunala ataca com tudo. Ignora Habilidades.
+MOVE_LIGHT_THAT_BURNS_THE_SKY: Usa o maior ataque. Ignora Habilidades.
+MOVE_SOUL_STEALING_7_STAR_STRIKE: Marshadow soca e chuta com força total.
+MOVE_MAX_GUARD: Evita o ataque, mas falha se repetido.
+MOVE_MAX_FLARE: Dynamax de Fogo. Traz sol forte.
+MOVE_MAX_FLUTTERBY: Dynamax de Inseto. Baixa o Atq. Esp. rival.
+MOVE_MAX_LIGHTNING: Dynamax Elétrico. Eletrifica o campo.
+MOVE_MAX_STRIKE: Dynamax Normal. Baixa a Velocidade rival.
+MOVE_MAX_KNUCKLE: Dynamax de Luta. Sobe o Ataque dos aliados.
+MOVE_MAX_PHANTASM: Dynamax Fantasma. Baixa a Defesa rival.
+MOVE_MAX_HAILSTORM: Dynamax de Gelo. Traz granizo.
+MOVE_MAX_OOZE: Dynamax de Veneno. Sobe o Atq. Esp. aliado.
+MOVE_MAX_GEYSER: Dynamax de Água. Traz chuva.
+MOVE_MAX_AIRSTREAM: Dynamax Voador. Sobe a Velocidade aliada.
+MOVE_MAX_STARFALL: Dynamax de Fada. Cobre o campo de névoa.
+MOVE_MAX_WYRMWIND: Dynamax de Dragão. Baixa o Ataque rival.
+MOVE_MAX_MINDSTORM: Dynamax Psíquico. Deixa o campo estranho.
+MOVE_MAX_ROCKFALL: Dynamax de Pedra. Traz tempestade de areia.
+MOVE_MAX_QUAKE: Dynamax de Terra. Sobe a Def. Esp. aliada.
+MOVE_MAX_DARKNESS: Dynamax Sombrio. Baixa a Def. Esp. rival.
+MOVE_MAX_OVERGROWTH: Dynamax de Planta. Cobre o campo de grama.
+MOVE_MAX_STEELSPIKE: Dynamax de Aço. Sobe a Defesa aliada.
+MOVE_G_MAX_VINE_LASH: G-Max de Venusaur. Fere por 4 turnos.
+MOVE_G_MAX_WILDFIRE: G-Max de Charizard. Fere por 4 turnos.
+MOVE_G_MAX_CANNONADE: G-Max de Blastoise. Fere por 4 turnos.
+MOVE_G_MAX_BEFUDDLE: G-Max de Butterfree. Causa condições nos rivais.
+MOVE_G_MAX_VOLT_CRASH: G-Max de Pikachu. Paralisa os rivais.
+MOVE_G_MAX_GOLD_RUSH: G-Max de Meowth. Confunde os rivais.
+MOVE_G_MAX_CHI_STRIKE: G-Max de Machamp. Aliados com mais crítico.
+MOVE_G_MAX_TERROR: G-Max de Gengar. Impede a fuga do rival.
+MOVE_G_MAX_FOAM_BURST: G-Max de Kingler. Baixa muito a Velocidade.
+MOVE_G_MAX_RESONANCE: G-Max de Lapras. Reduz o dano por 5 turnos.
+MOVE_G_MAX_CUDDLE: G-Max de Eevee. Apaixona os rivais.
+MOVE_G_MAX_REPLENISH: G-Max de Snorlax. Pode devolver Frutas comidas.
+MOVE_G_MAX_MALODOR: G-Max de Garbodor. Envenena os rivais.
+MOVE_G_MAX_MELTDOWN: G-Max de Melmetal. Rivais não repetem golpes.
+MOVE_G_MAX_DRUM_SOLO: G-Max de Rillaboom. Ignora a Habilidade.
+MOVE_G_MAX_FIREBALL: G-Max de Cinderace. Ignora a Habilidade.
+MOVE_G_MAX_HYDROSNIPE: G-Max de Inteleon. Ignora a Habilidade.
+MOVE_G_MAX_WIND_RAGE: G-Max de Corviknight. Remove barreiras de luz.
+MOVE_G_MAX_GRAVITAS: G-Max de Orbeetle. Muda a gravidade por 5 turnos.
+MOVE_G_MAX_STONESURGE: G-Max de Drednaw. Espalha pedras afiadas.
+MOVE_G_MAX_VOLCALITH: G-Max de Coalossal. Fere por 4 turnos.
+MOVE_G_MAX_TARTNESS: G-Max de Flapple. Baixa a evasão rival.
+MOVE_G_MAX_SWEETNESS: G-Max de Appletun. Cura os aliados.
+MOVE_G_MAX_SANDBLAST: G-Max de Sandaconda. Prende na areia.
+MOVE_G_MAX_STUN_SHOCK: G-Max de Toxtricity. Envenena ou paralisa.
+MOVE_G_MAX_CENTIFERNO: G-Max de Centiskorch. Prende em chamas.
+MOVE_G_MAX_SMITE: G-Max de Hatterene. Confunde os rivais.
+MOVE_G_MAX_SNOOZE: G-Max de Grimmsnarl. Faz o rival dormir.
+MOVE_G_MAX_FINALE: G-Max de Alcremie. Recupera HP dos aliados.
+MOVE_G_MAX_STEELSURGE: G-Max de Copperajah. Espalha espinhos de aço.
+MOVE_G_MAX_DEPLETION: G-Max de Duraludon. Reduz o PP do alvo.
+MOVE_G_MAX_ONE_BLOW: G-Max de Urshifu. Pode ignorar o Max Guard.
+MOVE_G_MAX_RAPID_FLOW: G-Max de Urshifu. Pode ignorar o Max Guard.

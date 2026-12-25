@@ -1,0 +1,524 @@
+# Menus que faltavam: concursos, cartas, cabo, Frente de Batalha, presentes
+gText_BattleTourney: TORNEIO
+gText_TheGreatNewHope: A grande nova esperança!\p
+gText_WillChampionshipDreamComeTrue: O sonho do título vai se realizar?!\p
+gText_AFormerChampion: Já foi campeão!\p
+gText_ThePreviousChampion: O campeão anterior!\p
+gText_TheUnbeatenChampion: O campeão invicto!\p
+gText_Mind: Mente
+gText_Skill: Técnica
+gText_Body: Corpo
+gText_MainMenuMysteryGift: PRESENTE MISTERIOSO
+gText_MainMenuMysteryGift2: PRESENTE MISTERIOSO
+gText_MainMenuMysteryEvents: EVENTOS MISTERIOSOS
+gText_WirelessNotConnected: O Adaptador Sem Fio não está\nconectado.
+gText_MysteryGiftCantUse: Não dá para usar o PRESENTE com\no Adaptador Sem Fio conectado.
+gText_MysteryEventsCantUse: Não dá para usar os EVENTOS com\no Adaptador Sem Fio conectado.
+gText_XsYAnd: {STR_VAR_2} de {STR_VAR_1} e\n
+gText_XsYWereSwapped: {STR_VAR_2} de {STR_VAR_1}: trocados!{PAUSE_UNTIL_PRESS}
+gText_WhichAppliance: Pedir qual\naparelho?
+gText_ReturnToWaitingRoom: Voltar à SALA DE ESPERA?
+gText_OtherTrainersPkmnCantBeTraded: O POKéMON do outro TREINADOR não\npode ser trocado agora.
+gText_OtherTrainerCantAcceptPkmn: O outro TREINADOR não pode aceitar\nesse POKéMON agora.
+gText_CantTradeWithTrainer: Você não pode trocar com esse\nTREINADOR agora.
+gText_NotPkmnOtherTrainerWants: Esse não é o tipo de POKéMON que\no outro TREINADOR quer.
+gText_RentalPkmn: POKéMON ALUGADO
+gText_Appeal: APELO
+gText_Jam: ATRAPALHA
+gText_PeculiarEggNicePlace: Um OVO peculiar, obtido\nnum lugar agradável.
+gText_EggFromHotSprings: Um OVO de POKéMON\nobtido nas termas.
+gText_EggFromTraveler: Um OVO estranho, obtido\nde um viajante.
+gText_ApostropheSBase: : BASE
+gText_OkayToDeleteFromRegistry: Pode apagar {STR_VAR_1}\ndo REGISTRO?
+gText_RegisteredDataDeleted: O registro foi apagado.{PAUSE_UNTIL_PRESS}
+gText_NoRegistry: Não há REGISTRO.{PAUSE_UNTIL_PRESS}
+gText_DelRegist: APAGAR REG.
+gText_Decorate: DECORAR
+gText_PutAway: GUARDAR
+gText_PutOutSelectedDecorItem: Coloca o enfeite escolhido.
+gText_StoreChosenDecorInPC: Guarda o enfeite escolhido no PC.
+gText_ThrowAwayUnwantedDecors: Joga fora enfeites que não quer mais.
+gText_NoDecorations: Não há enfeites.{PAUSE_UNTIL_PRESS}
+gText_Desk: MESA
+gText_Chair: CADEIRA
+gText_Plant: PLANTA
+gText_Ornament: ENFEITE
+gText_Mat: TAPETE
+gText_Poster: PÔSTER
+gText_Doll: BONECO
+gText_Cushion: ALMOFADA
+gText_Gold: OURO
+gText_Silver: PRATA
+gText_PlaceItHere: Colocar aqui?
+gText_CantBePlacedHere: Não dá para colocar aqui.
+gText_CancelDecorating: Parar de decorar?
+gText_InUseAlready: Isto já está em uso.
+gText_NoMoreDecorations: Não cabem mais enfeites.\nO máximo é {STR_VAR_1}.
+gText_NoMoreDecorations2: Não cabem mais enfeites.\nO máximo é {STR_VAR_1}.
+gText_MustBePlacedOnDesk: Não dá para colocar aqui.\nPrecisa ser numa MESA ou similar.
+gText_CantPlaceInRoom: Este enfeite não pode ficar no\nseu próprio quarto.
+gText_CantThrowAwayInUse: Este enfeite está em uso.\nNão dá para jogar fora.
+gText_DecorationWillBeDiscarded: {STR_VAR_1}: jogar fora?\nTudo bem?
+gText_DecorationThrownAway: O enfeite foi jogado fora.
+gText_StopPuttingAwayDecorations: Parar de guardar enfeites?
+gText_NoDecorationHere: Não há enfeite aqui.
+gText_ReturnDecorationToPC: Devolver este enfeite ao PC?
+gText_DecorationReturnedToPC: O enfeite voltou para o PC.
+gText_NoDecorationsInUse: Não há enfeites em uso.{PAUSE_UNTIL_PRESS}
+gText_WhatToDoWithVar1sMail: O que fazer com a CARTA de\n{STR_VAR_1}?
+gText_MailToBagMessageErased: A CARTA voltou para a BOLSA, e a\nmensagem foi apagada.{PAUSE_UNTIL_PRESS}
+gText_CoolnessContest: CONCURSO DE ESTILO
+gText_BeautyContest: CONCURSO DE BELEZA
+gText_CutenessContest: CONCURSO DE FOFURA
+gText_SmartnessContest: CONC. DE INTELIGÊNCIA
+gText_ToughnessContest: CONCURSO DE FORÇA
+gText_Information: INFORMAÇÕES
+gText_Lv50: NV. 50
+gText_OpenLevel: NÍVEL LIVRE
+gText_BattleFrontier: FRENTE DE BATALHA
+gText_Cool: ESTILO
+gText_Beauty: BELEZA
+gText_Cute: FOFURA
+gText_Smart: INTEL.
+gText_Tough: FORÇA
+gText_Single2: SIMPLES
+gText_Double2: DUPLA
+gText_Multi: MULTI
+gText_MultiLink: MULTI-LINK
+gText_NormalTagMatch: DUPLA NORMAL
+gText_VarietyTagMatch: DUPLA VARIADA
+gText_UniqueTagMatch: DUPLA ÚNICA
+gText_ExpertTagMatch: DUPLA ESPECIAL
+gText_BattleBasics: BÁSICO DE BATALHA
+gText_PokemonNature: NATUREZA POKéMON
+gText_PokemonMoves: GOLPES POKéMON
+gText_Underpowered: POUCA FORÇA
+gText_WhenInDanger: EM PERIGO
+gText_BattlePokemon: POKéMON DE BATALHA
+gText_BattleTrainers: TREINADORES
+gText_RankingHall: SALÃO DO RANKING
+gText_ExchangeService: SERVIÇO DE TROCAS
+gText_CombineFourWordsOrPhrases: Junte quatro palavras ou frases
+gText_AndMakeYourProfile: e faça seu perfil.
+gText_CombineSixWordsOrPhrases: Junte seis palavras ou frases
+gText_AndMakeAMessage: e faça uma mensagem.
+gText_FindWordsThatDescribeYour: Ache palavras que descrevam o
+gText_FeelingsRightNow: que você sente agora.
+gText_WithFourPhrases: Com quatro frases,
+gText_CombineNineWordsOrPhrases: Junte nove palavras ou frases
+gText_AndMakeAMessage2: e faça uma mensagem.
+gText_ChangeJustOneWordOrPhrase: Mude só uma palavra ou frase
+gText_AndImproveTheBardsSong: e melhore a canção do BARDO.
+gText_YourProfile: Seu perfil
+gText_YourFeelingAtTheBattlesStart: O que sente ao começar a batalha
+gText_WhatYouSayIfYouWin: O que diz se vencer
+gText_WhatYouSayIfYouLose: O que diz se perder
+gText_TheAnswer: A resposta
+gText_TheMailMessage: A mensagem da CARTA
+gText_TheMailSalutation: A saudação da CARTA
+gText_TheBardsSong2: A nova canção
+gText_CombineTwoWordsOrPhrases: Junte duas palavras ou frases
+gText_AndMakeATrendySaying: e crie uma expressão da moda.
+gText_TheTrendySaying: A expressão da moda
+gText_IsAsShownOkay: ficou assim. Tudo certo?
+gText_CombineTwoWordsOrPhrases2: Junte duas palavras ou frases
+gText_ToTeachHerAGoodSaying: e ensine uma boa frase a ela.
+gText_FindWordsWhichFit: Ache palavras que combinem com
+gText_TheTrainersImage: a imagem do TREINADOR.
+gText_TheImage: A imagem:
+gText_OutOfTheListedChoices: Entre as opções da lista,
+gText_SelectTheAnswerToTheQuiz: escolha a resposta do quiz!
+gText_AndCreateAQuiz: e crie um quiz!
+gText_PickAWordOrPhraseAnd: Escolha uma palavra ou frase e
+gText_SetTheQuizAnswer: defina a resposta do quiz.
+gText_TheAnswerColon: A resposta:
+gText_TheQuizColon: O quiz:
+gText_ApprenticePhrase: Frase do aprendiz:
+gText_QuitEditing: Parar de editar?
+gText_StopGivingPkmnMail: Não dar mais a CARTA ao POKéMON?
+gText_AndFillOutTheQuestionnaire: e preencha o questionário.
+gText_LetsReplyToTheInterview: Vamos responder à entrevista!
+gText_AllTextBeingEditedWill: Todo o texto em edição vai
+gText_BeDeletedThatOkay: ser apagado. Tudo bem?
+gText_QuitEditing2: Parar de editar?
+gText_EditedTextWillNotBeSaved: O texto não será salvo.
+gText_IsThatOkay: Tudo bem?
+gText_PleaseEnterPhraseOrWord: Escreva uma frase ou palavra.
+gText_EntireTextCantBeDeleted: Não dá para apagar o texto todo.
+gText_OnlyOnePhrase: Só uma frase pode ser mudada.
+gText_OriginalSongWillBeUsed: A canção original será usada.
+gText_ThatsTrendyAlready: Isso já está na moda!
+gText_CombineTwoWordsOrPhrases3: Junte duas palavras ou frases.
+gText_QuitGivingInfo: Parar de dar informações?
+gText_StopGivingPkmnMail2: Não dar mais a CARTA ao POKéMON?
+gText_CreateAQuiz2: Crie um quiz!
+gText_SetTheAnswer: Defina a resposta!
+gText_CancelSelection: Cancelar a escolha?
+gText_Profile: PERFIL
+gText_AtTheBattlesStart: No começo da batalha:
+gText_UponWinningABattle: Ao vencer uma batalha:
+gText_UponLosingABattle: Ao perder uma batalha:
+gText_TheBardsSong: A Canção do BARDO
+gText_WhatsHipAndHappening: O que está na moda?
+gText_Interview: Entrevista
+gText_GoodSaying: Boa frase
+gText_FansQuestion: Pergunta do fã
+gText_ApprenticesPhrase: Frase do aprendiz
+gText_Questionnaire: QUESTIONÁRIO
+gText_YouCannotQuitHere: Não dá para sair aqui.
+gText_SectionMustBeCompleted: Esta parte é obrigatória.
+gText_F700sQuiz: Quiz de {DYNAMIC 0}
+gText_Lady: Dama
+gText_AfterYouHaveReadTheQuiz: Depois de ler a pergunta
+gText_QuestionPressTheAButton: do quiz, aperte o Botão A.
+gText_TheQuizAnswerIs: Qual é a resposta do quiz?
+gText_LikeToQuitQuiz: Quer desistir do desafio
+gText_ChallengeQuestionMark: do quiz?
+gText_IsThisQuizOK: Este quiz está bom?
+gText_CreateAQuiz: Crie um quiz!
+gText_SelectTheAnswer: Escolha a resposta!
+gText_LyricsCantBeDeleted: Não dá para apagar a letra.
+gText_Coolness: Estilo 
+gText_Beauty3: Beleza 
+gText_Cuteness: Fofura 
+gText_Smartness: Inteligência 
+gText_Toughness: Força 
+gText_GamePlayCannotBeContinued: {COLOR RED}“Não é possível continuar o jogo.\nVoltando à tela de título…”
+gText_SaveCompleteGameCannotContinue: Jogo salvo.\n{COLOR RED}“Não é possível continuar o jogo.\nVoltando à tela de título.”
+gText_Ferry: BALSA
+gText_SecretBase: BASE SECRETA
+gText_Hideout: ESCONDERIJO
+gText_ClockHasBeenReset: O relógio foi reiniciado.\nSalvando os dados. Aguarde.
+gText_NoSaveFileCantSetTime: Não há jogo salvo, então não dá\npara acertar a hora.
+gText_InGameClockUsable: Agora dá para acertar o relógio\ndo jogo.
+gText_Spicy2: picante
+gText_Dry2: seco
+gText_Sweet2: doce
+gText_Bitter2: amargo
+gText_Sour2: azedo
+gText_Single: SIMPLES
+gText_Double: DUPLA
+gText_Knockout: NOCAUTE
+gText_Mixed: MISTA
+gText_Points:  pontos
+gText_LinkBattles: BATALHAS LINK
+gText_LinkCableBattles: BATALHAS PELO CABO
+gText_WinsLosses: V:{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_1}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}  D:{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_2}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}
+gText_UnionTradesAndBattles: TROCAS E BATALHAS UNION
+gText_WaitingTrainerFinishReading: Esperando o outro TREINADOR\nterminar de ler seu CARTÃO.
+gText_PokeblocksWithFriends: {POKEBLOCK}S C/AMIGOS
+gText_WonContestsWFriends: CONCURSOS C/AMIGOS
+gText_BattlePtsWon: PONTOS DE BATALHA
+gText_BattleTower: TORRE DE BATALHA
+gText_WinsStraight: V/{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_1}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}  SEGUIDAS/{COLOR RED}{SHADOW LIGHT_RED}{STR_VAR_2}
+gText_BattleTower2: TORRE DE BATALHA
+gText_BattleDome: DOMO DE BATALHA
+gText_BattlePalace: PALÁCIO DE BATALHA
+gText_BattleFactory: FÁBRICA DE BATALHA
+gText_BattleArena: ARENA DE BATALHA
+gText_BattlePike: LANÇA DE BATALHA
+gText_BattlePyramid: PIRÂMIDE DE BATALHA
+gText_FacilitySingle: {STR_VAR_1} SIMPLES
+gText_FacilityDouble: {STR_VAR_1} DUPLA
+gText_Give: Dar
+gText_NoNeed: Não precisa
+gText_AnnouncingResults: Anúncio dos resultados!
+gText_PreliminaryResults: Os resultados preliminares!
+gText_Round2Results: Resultados da 2.a rodada!
+gText_ContestantsMonWon: {STR_VAR_2} de {STR_VAR_1} venceu!
+gText_Symbols: SÍMBOLOS
+gText_QuitChatting: Sair da conversa?
+gText_RegisterTextWhere: Registrar o texto onde?
+gText_RegisterTextHere: Registrar o texto aqui?
+gText_InputText: Escreva o texto.
+gText_F700JoinedChat: {DYNAMIC 0} entrou na conversa!
+gText_F700LeftChat: {DYNAMIC 0} saiu da conversa.
+gText_ExitingChat: Saindo da conversa…
+gText_LeaderLeftEndingChat: O LÍDER, {DYNAMIC 0}, saiu.\nA conversa acabou.
+gText_RegisteredTextChangedOKToSave: O texto registrado mudou.\nPode salvar o jogo?
+gText_AlreadySavedFile_Chat: Já existe um jogo salvo.\nPode gravar por cima?
+gText_SavingDontTurnOff_Chat: SALVANDO…\nNÃO DESLIGUE.
+gText_PlayerSavedGame_Chat: {DYNAMIC 0} salvou o jogo.
+gText_IfLeaderLeavesChatEnds: Se o LÍDER sair, a conversa\nacaba. Tudo bem?
+gText_Hello: OLÁ
+gText_Lets: VAMOS
+gText_Ok: OK!
+gText_Sorry: DESCULPE
+gText_YaySmileEmoji: OBA{EMOJI_BIGSMILE}
+gText_ThankYou: OBRIGADO
+gText_ByeBye: TCHAU!
+gText_ReadyPickBerry: Tudo pronto para o BERRY CRUSH?\nEscolha uma FRUTA para usar.\p
+gText_WaitForAllChooseBerry: Espere cada um escolher uma FRUTA.
+gText_EndedWithXUnitsPowder: {PAUSE_MUSIC}{PLAY_BGM MUS_LEVEL_UP}Você fez {STR_VAR_1} unidades de\nBERRY POWDER bem fininho.{RESUME_MUSIC}\pSeu total de BERRY POWDER é\n{STR_VAR_2}.\p
+gText_RecordingGameResults: Gravando os resultados no\njogo salvo.\lAguarde.
+gText_PlayBerryCrushAgain: Quer jogar BERRY CRUSH de novo?
+gText_YouHaveNoBerries: Você não tem FRUTAS.\nO jogo será cancelado.
+gText_MemberDroppedOut: Alguém saiu.\nO jogo será cancelado.
+gText_TimesUpNoGoodPowder: O tempo acabou.\pNão deu para fazer um bom\nBERRY POWDER…\p
+gText_SpaceTimes2:  vez(es)
+gText_Var1Berry: FRUTA {STR_VAR_1}
+gText_TimeColon: Tempo:
+gText_PressingSpeed: Velocidade:
+gText_Silkiness: Finura:
+gText_TimesPerSec:  vezes/s
+gText_PressesRankings: Ranking de Toques
+gText_CrushingResults: Resultados
+gText_NeatnessRankings: Ranking de Capricho
+gText_CoopRankings: Ranking de Cooperação
+gText_PressingPowerRankings: Ranking de Força
+gText_PressingSpeedRankings: Ranking de Velocidade
+gText_Var1Players: {STR_VAR_1} JOGADORES
+gText_SymbolsEarned: Símbolos
+gText_BattleRecord: Gravação
+gText_BattlePoints: Pontos
+gText_CheckFrontierMap: Ver o MAPA DA FRENTE DE BATALHA.
+gText_CheckTrainerCard: Ver o CARTÃO DE TREINADOR.
+gText_ViewRecordedBattle: Ver a batalha gravada.
+gText_PutAwayFrontierPass: Guardar o PASSE DA FRENTE.
+gText_CurrentBattlePoints: Seus Pontos de Batalha.
+gText_CollectedSymbols: Os Símbolos que você juntou.
+gText_BattleTowerAbilitySymbol: Torre - Símbolo da Habilidade
+gText_BattleDomeTacticsSymbol: Domo - Símbolo da Tática
+gText_BattlePalaceSpiritsSymbol: Palácio - Símbolo do Espírito
+gText_BattleArenaGutsSymbol: Arena - Símbolo da Garra
+gText_BattleFactoryKnowledgeSymbol: Fábrica - Símbolo do Saber
+gText_BattlePikeLuckSymbol: Lança - Símbolo da Sorte
+gText_BattlePyramidBraveSymbol: Pirâmide - Símbolo da Bravura
+gText_ThereIsNoBattleRecord: Não há batalha gravada.
+gText_BattleTower3: TORRE DE BATALHA
+gText_BattleDome2: DOMO DE BATALHA
+gText_BattlePalace2: PALÁCIO DE BATALHA
+gText_BattleArena2: ARENA DE BATALHA
+gText_BattleFactory2: FÁBRICA DE BATALHA
+gText_BattlePike2: LANÇA DE BATALHA
+gText_BattlePyramid2: PIRÂMIDE DE BATALHA
+gText_BattleTowerDesc: Vença todos e mire no topo!\nTesta sua habilidade.
+gText_BattleDomeDesc: Continue vencendo no torneio!\nTesta sua tática.
+gText_BattlePalaceDesc: Veja seus POKéMON lutarem sozinhos!\nTesta seu espírito.
+gText_BattleArenaDesc: Vença com POKéMON em equipe!\nTesta sua garra.
+gText_BattleFactoryDesc: Vença com POKéMON alugados!\nTesta seu conhecimento.
+gText_BattlePikeDesc: Escolha um de três caminhos!\nTesta sua sorte.
+gText_BattlePyramidDesc: Explore e chegue ao topo!\nTesta sua bravura.
+gText_Powder: PÓ
+gText_BerryPickingRecords: RECORDES DO DODRIO
+gText_BerriesPicked: FRUTAS colhidas:
+gText_BestScore: Melhor pontuação:
+gText_BerriesInRowFivePlayers: FRUTAS seguidas com cinco\njogadores:
+gText_BerryPickingResults: Resultados da colheita de FRUTAS!
+gText_AnnouncingRankings: Anúncio do ranking!
+gText_AnnouncingPrizes: Anúncio dos prêmios!
+gText_FirstPlacePrize: Quem ficou em primeiro ganha\n{DYNAMIC 0}!
+gText_CantHoldAnyMore: Não cabe mais nada!
+gText_FilledStorageSpace: Encheu todo o espaço.
+gText_WantToPlayAgain: Quer jogar de novo?
+gText_SomeoneDroppedOut: Alguém saiu.\nA conexão será cancelada.
+gText_SpacePoints:  pontos
+gText_SpacePoints2:  pontos
+gText_SpaceTimes3:  vez(es)
+gText_PkmnJumpRecords: RECORDES DO PULO POKéMON
+gText_JumpsInARow: Pulos seguidos:
+gText_BestScore2: Melhor pontuação:
+gText_ExcellentsInARow: EXCELENTES seguidos:
+gText_AwesomeWonF701F700: Pontuação incrível!\nGanhou {DYNAMIC 1} {DYNAMIC 0}!
+gText_FilledStorageSpace2: Encheu todo o espaço.
+gText_CantHoldMore: Não cabe mais nada!
+gText_WantToPlayAgain2: Quer jogar de novo?
+gText_SomeoneDroppedOut2: Alguém saiu.\nA conexão será cancelada.
+gText_LinkContestResults: Concursos Link de {PLAYER}
+gText_1st: 1.o
+gText_2nd: 2.o
+gText_3rd: 3.o
+gText_4th: 4.o
+gText_Friend: Amigo
+gText_SingleBattleRoomResults: Batalha Simples de {PLAYER}
+gText_DoubleBattleRoomResults: Batalha em Dupla de {PLAYER}
+gText_MultiBattleRoomResults: Batalha Multi de {PLAYER}
+gText_LinkMultiBattleRoomResults: Batalha Multi Link de {PLAYER}
+gText_SingleBattleTourneyResults: Torneio Simples de {PLAYER}
+gText_DoubleBattleTourneyResults: Torneio em Dupla de {PLAYER}
+gText_SingleBattleHallResults: Palácio Simples de {PLAYER}
+gText_DoubleBattleHallResults: Palácio em Dupla de {PLAYER}
+gText_BattleChoiceResults: Lança de Batalha de {PLAYER}
+gText_SetKOTourneyResults: Arena de Batalha de {PLAYER}
+gText_BattleSwapSingleResults: Fábrica Simples de {PLAYER}
+gText_BattleSwapDoubleResults: Fábrica em Dupla de {PLAYER}
+gText_BattleQuestResults: Pirâmide de {PLAYER}
+gText_Lv502: NV. 50
+gText_OpenLv: LIVRE
+gText_WinStreak: Vitórias seguidas: {STR_VAR_1}
+gText_Current: ATUAL
+gText_Record: RECORDE
+gText_Prev: ANT.
+gText_RentalSwap: Aluguel/Troca
+gText_ClearStreak: Séries seguidas: {STR_VAR_1}
+gText_Championships: Títulos: {STR_VAR_1}
+gText_RoomsCleared: Salas vencidas: {STR_VAR_1}
+gText_TimesCleared: Vezes vencidas:{CLEAR 5}{STR_VAR_1}
+gText_KOsInARow: Nocautes seguidos: {STR_VAR_1}
+gText_TimesVar1: Vezes: {STR_VAR_1}
+gText_FloorsCleared: Andares vencidos: {STR_VAR_1}
+gText_RecordsLv50: NV. 50
+gText_RecordsOpenLevel: NÍVEL LIVRE
+gText_FrontierFacilityWinStreak: Vitórias seguidas: {STR_VAR_2}
+gText_FrontierFacilityClearStreak: Séries seguidas: {STR_VAR_2}
+gText_FrontierFacilityRoomsCleared: Salas vencidas: {STR_VAR_2}
+gText_FrontierFacilityKOsStreak: Nocautes seguidos: {STR_VAR_2}
+gText_FrontierFacilityFloorsCleared: Andares vencidos: {STR_VAR_2}
+gText_FrontierFacilityTotalCaughtSpeciesBanned:  e {STR_VAR_2} das espécies\nque você capturou não podem entrar
+gText_FrontierFacilityIncluding: .\pEntre elas estão 
+gText_FrontierFacilityAreInelegible:  não podem entrar
+gText_Peekaboo: ACHEI!
+gText_CommErrorCheckConnections: Erro de comunicação…\nConfira todas as conexões e\ndesligue e ligue o aparelho.
+gText_CommErrorEllipsis: Erro de comunicação…
+gText_MoveCloserToLinkPartner: Chegue mais perto do parceiro.\nEvite obstáculos entre vocês.
+gText_ABtnRegistrationCounter: Botão A: Balcão de Registro
+gText_ABtnTitleScreen: Botão A: Tela de Título
+gText_CopperCard: COBRE
+gText_SilverCard: PRATA
+gText_GoldCard: OURO
+gText_TimeColon2: Tempo:
+gText_GameTime: Hora do jogo
+gText_RTCTime: Hora do RTC
+gText_UpdatedTime: Hora nova
+gText_MenuSafariStats: {STR_VAR_1}/{STR_VAR_2}\nBOLAS  {STR_VAR_3}
+gText_BattlePyramidFloor: Pirâmide\n{STR_VAR_1}
+gText_Floor1: Andar 1
+gText_Floor2: Andar 2
+gText_Floor3: Andar 3
+gText_Floor4: Andar 4
+gText_Floor5: Andar 5
+gText_Floor6: Andar 6
+gText_Floor7: Andar 7
+gText_Peak: Topo
+gText_LinkStandby2: Aguardando conexão…\n… … Botão B: Cancelar
+gText_PressAToLoadEvent: Aperte A para carregar o evento.\n… … Botão B: Cancelar
+gText_LoadingEvent: Carregando evento…
+gText_DontRemoveCableTurnOff: Não tire o cabo Game Link.\nNão desligue.
+gText_EventSafelyLoaded: O evento foi carregado.
+gText_LoadErrorEndingSession: Erro ao carregar.\nEncerrando.
+gText_PokedexDiploma: JOGADOR: {CLEAR 16}{COLOR RED}{SHADOW LIGHT_RED}{PLAYER}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}\n\nEste documento certifica\nque você completou\ncom sucesso a sua\nPOKéDEX {STR_VAR_1}.\n\n{CLEAR_TO 66}{COLOR RED}{SHADOW LIGHT_RED}GAME FREAK
+gText_XWillBeSentToY: {STR_VAR_2} será enviado\npara {STR_VAR_1}.
+gText_ByeByeVar1: Tchau, {STR_VAR_2}!
+gText_XSentOverY: {STR_VAR_1} enviou {STR_VAR_3}.
+gText_TakeGoodCareOfX: Cuide bem de {STR_VAR_3}!
+gText_MixingRecords: Misturando recordes…
+gText_RecordMixingComplete: Recordes misturados.\nObrigado por esperar.
+gText_RentalPkmn2: POKéMON ALUGADOS
+gText_SelectFirstPkmn: Escolha o primeiro POKéMON.
+gText_SelectSecondPkmn: Escolha o segundo POKéMON.
+gText_SelectThirdPkmn: Escolha o terceiro POKéMON.
+gText_Rent: ALUGAR
+gText_Others2: OUTROS
+gText_Deselect: DESMARCAR
+gText_TheseThreePkmnOkay: Ficar com estes três POKéMON?
+gText_CantSelectSamePkmn: Não escolha {PKMN} iguais.
+gText_PkmnSwap: TROCA DE POKéMON
+gText_SelectPkmnToSwap: Escolha o POKéMON a trocar.
+gText_SelectPkmnToAccept: Escolha o POKéMON a aceitar.
+gText_Swap: TROCAR
+gText_Rechoose: REVER
+gText_QuitSwapping: Parar de trocar?
+gText_PkmnForSwap: {PKMN} DA TROCA
+gText_Swap2: TROCAR
+gText_Accept: ACEITAR
+gText_AcceptThisPkmn: Aceitar este POKéMON?
+gText_SamePkmnInPartyAlready: Já há um {PKMN} igual na equipe.
+gText_WirelessCommStatus: Estado da Comunicação Sem Fio
+gText_PeopleTrading: Trocando:
+gText_PeopleBattling: Batalhando:
+gText_PeopleInUnionRoom: Na UNION ROOM:
+gText_PeopleCommunicating: Comunicando:
+gText_F700Players: {DYNAMIC 0} jogadores
+gText_F701Players: {DYNAMIC 1} jogadores
+gText_F702Players: {DYNAMIC 2} jogadores
+gText_F703Players: {DYNAMIC 3} jogadores
+gText_WirelessCommunication: COMUNICAÇÃO SEM FIO
+gText_Friend2: AMIGO
+gText_Receive: RECEBER
+gText_Send: ENVIAR
+gText_VarietyOfEventsImportedWireless: Vários eventos chegam pela\nComunicação Sem Fio.
+gText_WonderCardsInPossession: Leia seus WONDER CARDS.
+gText_ReadNewsThatArrived: Leia as NEWS que chegaram.
+gText_ReturnToTitle: Voltar à tela de título.
+gText_DontHaveCardNewOneInput: Você não tem um WONDER CARD,\nentão um novo será recebido.
+gText_DontHaveNewsNewOneInput: Você não tem WONDER NEWS,\nentão uma nova será recebida.
+gText_WhereShouldCardBeAccessed: De onde receber o\nWONDER CARD?
+gText_WhereShouldNewsBeAccessed: De onde receber as\nWONDER NEWS?
+gText_CommunicationStandbyBButtonCancel: Aguardando comunicação…\nBotão B: Cancelar
+gText_Communicating: Comunicando…
+gText_CommunicationCompleted: Comunicação concluída.
+gText_CommunicationError: Erro de comunicação.
+gText_CommunicationCanceled: A comunicação foi cancelada.
+gText_ThrowAwayWonderCard: Jogar fora o WONDER CARD\ne receber um novo?
+gText_HaventReceivedCardsGift: Você ainda não pegou o presente do\nCARD. Receber um novo mesmo assim?
+gText_WonderCardReceivedFrom: WONDER CARD recebido de\n{STR_VAR_1}.
+gText_WonderNewsReceivedFrom: WONDER NEWS recebida de\n{STR_VAR_1}.
+gText_WonderCardReceived: Um novo WONDER CARD chegou.
+gText_WonderNewsReceived: Uma nova WONDER NEWS chegou.
+gText_NewStampReceived: Um novo CARIMBO chegou.
+gText_NewTrainerReceived: Um novo TREINADOR chegou.
+gText_AlreadyHadCard: Você já tinha esse\nWONDER CARD.
+gText_AlreadyHadNews: Você já tinha essa\nWONDER NEWS.
+gText_AlreadyHadStamp: Você já tinha esse\nCARIMBO.
+gText_NoMoreRoomForStamps: Não cabem mais\nCARIMBOS.
+gText_RecordUploadedViaWireless: Seu recorde foi enviado pela\nCOMUNICAÇÃO SEM FIO.
+gText_CantAcceptCardFromTrainer: Você não pode aceitar um WONDER\nCARD deste TREINADOR.
+gText_CantAcceptNewsFromTrainer: Você não pode aceitar WONDER NEWS\ndeste TREINADOR.
+gText_NothingSentOver: Nada foi enviado…
+gText_WhatToDoWithCards: O que fazer com os\nWONDER CARDS?
+gText_WhatToDoWithNews: O que fazer com as\nWONDER NEWS?
+gText_SendingWonderCard: Enviando o WONDER CARD…
+gText_SendingWonderNews: Enviando a WONDER NEWS…
+gText_WonderCardSentTo: Seu WONDER CARD foi enviado\npara {STR_VAR_1}.
+gText_WonderNewsSentTo: Sua WONDER NEWS foi enviada\npara {STR_VAR_1}.
+gText_StampSentTo: CARIMBO enviado para {STR_VAR_1}.
+gText_GiftSentTo: PRESENTE enviado para {STR_VAR_1}.
+gText_OtherTrainerHasCard: O outro TREINADOR já tem o mesmo\nWONDER CARD.
+gText_OtherTrainerHasNews: O outro TREINADOR já tem a mesma\nWONDER NEWS.
+gText_OtherTrainerHasStamp: O outro TREINADOR já tem o mesmo\nCARIMBO.
+gText_OtherTrainerCanceled: O outro TREINADOR cancelou a\ncomunicação.
+gText_CantSendGiftToTrainer: Você não pode enviar um PRESENTE\na este TREINADOR.
+gText_IfThrowAwayCardEventWontHappen: Sem o CARD, o evento dele não\nacontece. Jogar fora?
+gText_OkayToDiscardNews: Pode jogar fora esta\nWONDER NEWS?
+gText_HaventReceivedGiftOkayToDiscard: Você ainda não pegou o\nPRESENTE. Jogar fora?
+gText_DataWillBeSaved: Salvando os dados.\nAguarde.
+gText_SaveCompletedPressA: Dados salvos.\nAperte o Botão A.
+gText_WonderCardThrownAway: O WONDER CARD foi jogado fora.
+gText_WonderNewsThrownAway: A WONDER NEWS foi jogada fora.
+gText_MysteryGift: PRESENTE MISTERIOSO
+gText_PickOKExit: {DPAD_UPDOWN}ESCOLHER {A_BUTTON}OK {B_BUTTON}SAIR
+gText_PickOKCancel: {DPAD_UPDOWN}ESCOLHER {A_BUTTON}OK {B_BUTTON}CANCELAR
+gText_PlayersBattleResults: BATALHAS DE {PLAYER}
+gText_TotalRecordWLD: TOTAL V:{STR_VAR_1} D:{STR_VAR_2} E:{STR_VAR_3}
+gText_WinLoseDraw: {CLEAR_TO 83}VIT.{CLEAR_TO 128}DERR.{CLEAR_TO 176}EMP.
+gText_TimeBoard: QUADRO DE TEMPOS
+gText_TimeCleared: TEMPO 
+gText_MoveRelearnerContestMovesTitle: CONCURSO
+gText_MoveRelearnerAppeal: APELO
+gText_MoveRelearnerJam: ATRAP.
+gText_CommStandbyAwaitingOtherPlayer: Aguardando comunicação…\nO outro jogador está escolhendo.
+gText_BattleWasRefused: A batalha foi recusada.{PAUSE 60}
+gText_RefusedBattle: Recusou a batalha.{PAUSE 60}
+gText_DelAll: APAGAR TUDO
+gText_Quiz: QUIZ
+gText_Answer: RESPOSTA
+gText_PokeBalls: POKé BOLAS
+gText_Berry: FRUTA
+gText_Berries: FRUTAS
+gText_SafariBalls: Safari Balls
+gText_Are: são
+gText_Are2: são
+DOME_ROUND1: Rodada 1
+DOME_ROUND2: Rodada 2
+DOME_SEMIFINAL: Semifinal
+sText_SpaceIs:  é
+B_MSG_REF_NOTHING_IS_DECIDED: JUIZ: Se nada se decidir em 3 turnos, haverá julgamento!
+B_MSG_REF_THATS_IT: JUIZ: Acabou! Agora o julgamento vai definir quem venceu!
+B_MSG_REF_JUDGE_MIND: JUIZ: Critério 1, Mente! O POKéMON que mostrou mais garra!\p
+B_MSG_REF_JUDGE_SKILL: JUIZ: Critério 2, Técnica! O POKéMON que usou melhor os golpes!\p
+B_MSG_REF_JUDGE_BODY: JUIZ: Critério 3, Corpo! O POKéMON com mais vitalidade!\p
+B_MSG_REF_PLAYER_WON: JUIZ: Resultado: {B_BUFF1} a {B_BUFF2}! A vitória é de {B_PLAYER_MON1_NAME}, de {B_PLAYER_NAME}!\p
+B_MSG_REF_OPPONENT_WON: JUIZ: Resultado: {B_BUFF1} a {B_BUFF2}! A vitória é de {B_OPPONENT_MON1_NAME}, de {B_TRAINER1_NAME}!\p
+B_MSG_REF_DRAW: JUIZ: Resultado: 3 a 3! Temos um empate!\p
+B_MSG_REF_COMMENCE_BATTLE: JUIZ: {B_PLAYER_MON1_NAME} VS {B_OPPONENT_MON1_NAME}! Que comece a batalha!
+gText_Judgment: {B_BUFF1}{CLEAR 13}Resultado{CLEAR 13}{B_BUFF2}
