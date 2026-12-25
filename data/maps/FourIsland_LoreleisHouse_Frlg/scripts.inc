@@ -33,31 +33,30 @@ FourIsland_LoreleisHouse_EventScript_Doll::
 	end
 
 FourIsland_LoreleisHouse_Text_IfAnythingWereToHappenToIsland::
-	.string "LORELEI: There's something weighing\n"
-	.string "heavily on my mind.\p"
-	.string "If anything were to happen on\n"
-	.string "the island where I was born…\p"
-	.string "I wouldn't know about it if I were\n"
-	.string "in the POKéMON LEAGUE.\p"
-	.string "I wonder if that would make me\n"
-	.string "irresponsible to my home…$"
+	.string "LORELEI: Há algo que pesa no meu\n"
+	.string "coração.\p"
+	.string "Se acontecesse alguma coisa na ilha em\n"
+	.string "que nasci…\p"
+	.string "Eu nem ficaria sabendo, lá na LIGA\n"
+	.string "POKéMON.\p"
+	.string "Será que isso me faz irresponsável com\n"
+	.string "o meu lar?$"
 
 FourIsland_LoreleisHouse_Text_IllReturnToLeagueInShortWhile::
-	.string "LORELEI: So, you managed to solve\n"
-	.string "all the problems here?\p"
-	.string "That's wonderful.\p"
-	.string "That means there isn't any reason\n"
-	.string "for me to be here all the time.\p"
-	.string "Thank you…\p"
-	.string "I'll return to the POKéMON LEAGUE\n"
-	.string "in a short while.$"
+	.string "LORELEI: Então você resolveu todos os\n"
+	.string "problemas daqui?\p"
+	.string "Que maravilha.\p"
+	.string "Quer dizer que não preciso ficar aqui o\n"
+	.string "tempo todo.\p"
+	.string "Obrigada…\p"
+	.string "Logo vou voltar para a LIGA POKéMON.$"
 
 FourIsland_LoreleisHouse_Text_WillDoWhatICanHereAndNow::
-	.string "I don't know what will happen in\n"
-	.string "the future, but…\p"
-	.string "I will do what I can here and now.\n"
-	.string "That's all I can do.$"
+	.string "Não sei o que o futuro reserva, mas…\p"
+	.string "Vou fazer o que posso, aqui e agora. É\n"
+	.string "tudo que posso fazer.$"
 
 FourIsland_LoreleisHouse_Text_StuffedMonDollsGalore::
-	.string "Stuffed POKéMON dolls galore!$"
+	.string "Bichos de pelúcia POKéMON por toda\n"
+	.string "parte!$"
 

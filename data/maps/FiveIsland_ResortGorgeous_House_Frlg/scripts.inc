@@ -141,70 +141,64 @@ FiveIsland_ResortGorgeous_House_EventScript_Butler::
 	end
 
 FiveIsland_ResortGorgeous_House_Text_PleaseHearMyWish::
-	.string "SELPHY: Oh?\n"
-	.string "Do I know you from somewhere?\p"
-	.string "Oh, but that doesn't matter.\p"
-	.string "I am exquisitely bored.\n"
-	.string "Please, hear my wish.$"
+	.string "SELPHY: Hum? Eu conheço você de algum\n"
+	.string "lugar?\p"
+	.string "Ah, não importa.\p"
+	.string "Estou morrendo de tédio. Ouça o meu\n"
+	.string "desejo.$"
 
 FiveIsland_ResortGorgeous_House_Text_WishToSeeMonPlease::
-	.string "I wish to see a POKéMON.\n"
-	.string "A darling {STR_VAR_1}.\p"
-	.string "I want to see one right away.\n"
-	.string "Please, make my wish come true.$"
+	.string "Quero ver um POKéMON. Um adorável\n"
+	.string "{STR_VAR_1}.\p"
+	.string "Quero ver um agora mesmo. Realize o meu\n"
+	.string "desejo.$"
 
 FiveIsland_ResortGorgeous_House_Text_OhImTiredOfWaiting::
-	.string "SELPHY: Oh, I'm tired of this.\n"
-	.string "I'm tired of waiting for you.\p"
-	.string "I'll forgive you this time, but\n"
-	.string "please don't fail me next time.$"
+	.string "SELPHY: Ah, cansei. Cansei de esperar\n"
+	.string "por você.\p"
+	.string "Desta vez eu perdoo, mas não falhe na\n"
+	.string "próxima.$"
 
 FiveIsland_ResortGorgeous_House_Text_MonYouCaughtForMeThankYou::
-	.string "SELPHY: Oh, hello, there.\p"
-	.string "Oh, my gracious. That must be the\n"
-	.string "{STR_VAR_1} you caught for me.\p"
-	.string "Giggle…\n"
-	.string "I see a resemblance to you.\p"
-	.string "Thank you so kindly.\p"
-	.string "… …  … …  … …\n"
-	.string "Is something the matter?\p"
-	.string "You may leave.\p"
-	.string "… …  … …  … …\n"
-	.string "Oh, fine. I understand now.\p"
-	.string "SEBASTIAN!\n"
-	.string "I need you here this instant!$"
+	.string "SELPHY: Ah, olá.\p"
+	.string "Que maravilha! Esse deve ser o\n"
+	.string "{STR_VAR_1} que você pegou para mim.\p"
+	.string "Hihi… Ele até se parece com você.\p"
+	.string "Muito obrigada.\p"
+	.string "… … … … … … Algum problema?\p"
+	.string "Pode ir.\p"
+	.string "… … … … … … Ah, está bem. Já entendi.\p"
+	.string "SEBASTIAN! Venha cá neste instante!$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerYesMyLady::
-	.string "Butler: Yes, my lady.$"
+	.string "Mordomo: Sim, minha senhora.$"
 
 FiveIsland_ResortGorgeous_House_Text_SelphyGiveTokenOfAppreciation::
-	.string "SELPHY: See to it that this person\n"
-	.string "is given a token of appreciation.$"
+	.string "SELPHY: Dê uma lembrança a esta pessoa\n"
+	.string "como agradecimento.$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerIShallDoAsYouBid::
-	.string "Butler: I shall do as you bid,\n"
-	.string "my lady.$"
+	.string "Mordomo: Farei como deseja, minha\n"
+	.string "senhora.$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerPleaseAcceptThisAsHerThanks::
-	.string "Butler: I sincerely thank you for\n"
-	.string "pleasing Lady SELPHY.\p"
-	.string "Please accept this as her thanks…$"
+	.string "Mordomo: Agradeço de coração por\n"
+	.string "alegrar Lady SELPHY.\p"
+	.string "Aceite isto em nome dela…$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerBagAppearsToBeFull::
-	.string "Butler: Your BAG appears to be\n"
-	.string "unfortunately full.$"
+	.string "Mordomo: Infelizmente, sua BOLSA\n"
+	.string "parece cheia.$"
 
 FiveIsland_ResortGorgeous_House_Text_OhHowDisappointing::
-	.string "Oh…\n"
-	.string "How disappointing.$"
+	.string "Ah… Que decepção.$"
 
 FiveIsland_ResortGorgeous_House_Text_SelphyWishYouBestOfLuck::
-	.string "SELPHY: I wish you the best of\n"
-	.string "luck.$"
+	.string "SELPHY: Desejo a você toda a sorte.$"
 
 FiveIsland_ResortGorgeous_House_Text_LadySelphySmileHasBrillianceOfSun::
-	.string "Butler: The smile of Lady SELPHY\n"
-	.string "has the brilliance of the sun.\p"
-	.string "Please, I beg you to bring joy\n"
-	.string "to Lady SELPHY.$"
+	.string "Mordomo: O sorriso de Lady SELPHY\n"
+	.string "brilha como o sol.\p"
+	.string "Por favor, eu lhe peço: traga alegria a\n"
+	.string "Lady SELPHY.$"
 

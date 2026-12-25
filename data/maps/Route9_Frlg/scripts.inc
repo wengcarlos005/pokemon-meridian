@@ -6,108 +6,95 @@ Route9_EventScript_RouteSign::
 	end
 
 Route9_Text_AliciaIntro::
-	.string "You have POKéMON with you!\n"
-	.string "You're mine!$"
+	.string "Você tem POKéMON! Já é meu!$"
 
 Route9_Text_AliciaDefeat::
-	.string "You deceived me…$"
+	.string "Você me enganou…$"
 
 Route9_Text_AliciaPostBattle::
-	.string "The tunnel coming up is pitch-black\n"
-	.string "inside.\p"
-	.string "You'll need FLASH to get through\n"
-	.string "there.$"
+	.string "O túnel ali na frente é um breu só.\p"
+	.string "Para atravessar, você precisa de FLASH.$"
 
 Route9_Text_ChrisIntro::
-	.string "Who's that walking there with those\n"
-	.string "good-looking POKéMON?$"
+	.string "Quem vem aí com esses POKéMON tão\n"
+	.string "bonitos?$"
 
 Route9_Text_ChrisDefeat::
-	.string "Out like a light!$"
+	.string "Apagou feito uma lâmpada!$"
 
 Route9_Text_ChrisPostBattle::
-	.string "Keep walking!$"
+	.string "Continue andando!$"
 
 Route9_Text_DrewIntro::
-	.string "I'm taking the ROCK TUNNEL to\n"
-	.string "go to LAVENDER…$"
+	.string "Vou para LAVENDER pelo ROCK TUNNEL…$"
 
 Route9_Text_DrewDefeat::
-	.string "Can't measure up…$"
+	.string "Não estou à altura…$"
 
 Route9_Text_DrewPostBattle::
-	.string "Are you off to ROCK TUNNEL, too?$"
+	.string "Você também vai ao ROCK TUNNEL?$"
 
 Route9_Text_CaitlinIntro::
-	.string "Don't you dare patronize me!$"
+	.string "Não ouse ter pena de mim!$"
 
 Route9_Text_CaitlinDefeat::
-	.string "No!\n"
-	.string "You're too much.$"
+	.string "Não! É demais para mim.$"
 
 Route9_Text_CaitlinPostBattle::
-	.string "You're obviously talented.\n"
-	.string "Good luck to you!$"
+	.string "Seu talento é evidente. Boa sorte!$"
 
 Route9_Text_JeremyIntro::
-	.string "Bwahaha!\n"
-	.string "Great! I was bored, eh!$"
+	.string "Buahaha! Ótimo! Eu estava com tédio!$"
 
 Route9_Text_JeremyDefeat::
-	.string "Keep it coming, eh!\p"
-	.string "Oh wait.\n"
-	.string "I'm out of POKéMON!$"
+	.string "Manda mais!\p"
+	.string "Ah, espera. Acabaram meus POKéMON!$"
 
 Route9_Text_JeremyPostBattle::
-	.string "You sure had guts standing up to\n"
-	.string "me there, eh?$"
+	.string "Precisa ter coragem para me encarar,\n"
+	.string "hein?$"
 
 Route9_Text_BriceIntro::
-	.string "Hahaha!\n"
-	.string "Aren't you a little toughie!$"
+	.string "Hahaha! Você é durão, hein!$"
 
 Route9_Text_BriceDefeat::
-	.string "What's that?$"
+	.string "O que foi isso?$"
 
 Route9_Text_BricePostBattle::
-	.string "Hahaha!\n"
-	.string "Kids should be tough!$"
+	.string "Hahaha! Criança tem que ser forte!$"
 
 Route9_Text_BrentIntro::
-	.string "I got up early every day to raise\n"
-	.string "my POKéMON from cocoons!$"
+	.string "Acordei cedo todo dia para criar meus\n"
+	.string "POKéMON desde o casulo!$"
 
 Route9_Text_BrentDefeat::
-	.string "WHAT?\p"
-	.string "What a total waste of time!$"
+	.string "O QUÊ?\p"
+	.string "Que perda de tempo total!$"
 
 Route9_Text_BrentPostBattle::
-	.string "I have to collect more than bugs\n"
-	.string "to get stronger…$"
+	.string "Preciso de mais do que insetos para\n"
+	.string "ficar forte…$"
 
 Route9_Text_AlanIntro::
-	.string "Hahahaha!\n"
-	.string "Bring it on!$"
+	.string "Hahahaha! Pode vir!$"
 
 Route9_Text_AlanDefeat::
-	.string "Hahahaha!\n"
-	.string "You beat me fair!$"
+	.string "Hahahaha! Você venceu com justiça!$"
 
 Route9_Text_AlanPostBattle::
-	.string "Hahahaha!\n"
-	.string "Us hearty guys always laugh!$"
+	.string "Hahahaha! Gente animada como nós ri\n"
+	.string "sempre!$"
 
 Route9_Text_ConnerIntro::
-	.string "Go, my super BUG POKéMON!$"
+	.string "Vão, meus super POKéMON INSETO!$"
 
 Route9_Text_ConnerDefeat::
-	.string "My bugs…$"
+	.string "Meus insetos…$"
 
 Route9_Text_ConnerPostBattle::
-	.string "If you don't like BUG POKéMON,\n"
-	.string "you bug me!$"
+	.string "Quem não gosta de POKéMON INSETO me\n"
+	.string "irrita!$"
 
 Route9_Text_RouteSign::
-	.string "ROUTE 9\n"
-	.string "CERULEAN CITY - ROCK TUNNEL$"
+	.string "ROTA 9 CERULEAN CITY - ROCK TUNNEL$"
 

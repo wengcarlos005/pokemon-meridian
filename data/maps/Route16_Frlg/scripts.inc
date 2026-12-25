@@ -74,115 +74,107 @@ Route16_EventScript_RouteSign::
 	end
 
 Route16_Text_LaoIntro::
-	.string "What do you want?$"
+	.string "O que você quer?$"
 
 Route16_Text_LaoDefeat::
-	.string "Don't you dare laugh!$"
+	.string "Não ouse rir!$"
 
 Route16_Text_LaoPostBattle::
-	.string "We like just hanging here.\n"
-	.string "What's it to you?$"
+	.string "A gente gosta de ficar aqui. Algum\n"
+	.string "problema?$"
 
 Route16_Text_KojiIntro::
-	.string "Nice BIKE!\n"
-	.string "Hand it over!$"
+	.string "Bela BICICLETA! Passe para cá!$"
 
 Route16_Text_KojiDefeat::
-	.string "Knockout!$"
+	.string "Nocaute!$"
 
 Route16_Text_KojiPostBattle::
-	.string "Forget it, who needs your BIKE!$"
+	.string "Esquece, quem precisa da sua\n"
+	.string "BICICLETA!$"
 
 Route16_Text_LukeIntro::
-	.string "Come out and play, little mouse!$"
+	.string "Venha brincar, ratinho!$"
 
 Route16_Text_LukeDefeat::
-	.string "You little rat!$"
+	.string "Seu rato!$"
 
 Route16_Text_LukePostBattle::
-	.string "I hate losing!\n"
-	.string "Get out of my face!$"
+	.string "Odeio perder! Saia da minha frente!$"
 
 Route16_Text_HideoIntro::
-	.string "Hey, you just bumped me!$"
+	.string "Ei, você esbarrou em mim!$"
 
 Route16_Text_HideoDefeat::
-	.string "Kaboom!$"
+	.string "Cabum!$"
 
 Route16_Text_HideoPostBattle::
-	.string "We'll always be hanging around here\n"
-	.string "even if you don't like it.\p"
-	.string "You can detour to VERMILION from\n"
-	.string "FUCHSIA going along the coast.$"
+	.string "A gente vai continuar por aqui, goste\n"
+	.string "você ou não.\p"
+	.string "Dá para ir de FUCHSIA a VERMILION pela\n"
+	.string "costa.$"
 
 Route16_Text_CamronIntro::
-	.string "I'm feeling hungry and mean!\n"
-	.string "I need a punching bag!$"
+	.string "Estou com fome e de mau humor! Preciso\n"
+	.string "de um saco de pancadas!$"
 
 Route16_Text_CamronDefeat::
-	.string "Bad, bad, bad!$"
+	.string "Ruim, ruim, ruim!$"
 
 Route16_Text_CamronPostBattle::
-	.string "If I'm going to have POKéMON, they\n"
-	.string "may as well be ferocious.\p"
-	.string "I'd use them to leave my enemies\n"
-	.string "in tatters.$"
+	.string "Se é para ter POKéMON, que sejam\n"
+	.string "ferozes.\p"
+	.string "Com eles, acabo com meus inimigos.$"
 
 Route16_Text_RubenIntro::
-	.string "Hey, there!\n"
-	.string "Let's have ourselves a good time!$"
+	.string "Ei, você! Vamos nos divertir!$"
 
 Route16_Text_RubenDefeat::
-	.string "Don't make me mad!$"
+	.string "Não me irrite!$"
 
 Route16_Text_RubenPostBattle::
-	.string "I get my kicks by harassing people\n"
-	.string "with my stinking POKéMON.\p"
-	.string "They're great for startling people.\n"
-	.string "And, they bite, too.$"
+	.string "Minha diversão é perturbar os outros\n"
+	.string "com meus POKéMON fedidos.\p"
+	.string "São ótimos para assustar. E também\n"
+	.string "mordem.$"
 
 Route16_Text_MonSprawledOutInSlumber::
-	.string "A POKéMON is sprawled out in\n"
-	.string "a deep and comfortable slumber.$"
+	.string "Um POKéMON está esparramado, num sono\n"
+	.string "profundo e gostoso.$"
 
 Route16_Text_CyclingRoadSign::
-	.string "Enjoy the slope!\n"
-	.string "CYCLING ROAD$"
+	.string "Aproveite a descida! CICLOVIA$"
 
 Route16_Text_RouteSign::
-	.string "ROUTE 16\n"
-	.string "CELADON CITY - FUCHSIA CITY$"
+	.string "ROTA 16 CELADON CITY - FUCHSIA CITY$"
 
 Route16_Text_JedIntro::
-	.string "JED: Our love knows no bounds.\n"
-	.string "We're in love and we show it!$"
+	.string "JED: Nosso amor não tem limites.\n"
+	.string "Estamos apaixonados, e dá para ver!$"
 
 Route16_Text_JedDefeat::
-	.string "JED: Oh, no!\n"
-	.string "My love has seen me as a loser!$"
+	.string "JED: Ah, não! Meu amor me viu perder!$"
 
 Route16_Text_JedPostBattle::
-	.string "JED: Listen, LEA.\n"
-	.string "You need to focus less on me.$"
+	.string "JED: Escute, LEA. Você precisa se\n"
+	.string "concentrar menos em mim.$"
 
 Route16_Text_JedNotEnoughMons::
-	.string "JED: You have just one POKéMON?\n"
-	.string "Is there no love in your heart?$"
+	.string "JED: Você só tem um POKéMON? Não há\n"
+	.string "amor no seu coração?$"
 
 Route16_Text_LeaIntro::
-	.string "LEA: Sometimes, the intensity of\n"
-	.string "our love scares me.$"
+	.string "LEA: Às vezes, a força do nosso amor me\n"
+	.string "assusta.$"
 
 Route16_Text_LeaDefeat::
-	.string "LEA: Ohh! But JED looks cool\n"
-	.string "even in a loss!$"
+	.string "LEA: Ahh! Mas o JED é lindo até quando\n"
+	.string "perde!$"
 
 Route16_Text_LeaPostBattle::
-	.string "LEA: Ehehe, I'm sorry.\n"
-	.string "JED is so cool.$"
+	.string "LEA: Ehehe, desculpe. O JED é tão lindo.$"
 
 Route16_Text_LeaNotEnoughMons::
-	.string "LEA: Oh, you don't have two\n"
-	.string "POKéMON with you?\p"
-	.string "Doesn't it feel lonely for you or\n"
-	.string "your POKéMON?$"
+	.string "LEA: Ah, você não tem dois POKéMON?\p"
+	.string "Você e seu POKéMON não se sentem\n"
+	.string "sozinhos?$"

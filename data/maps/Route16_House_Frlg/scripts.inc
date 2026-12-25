@@ -35,22 +35,21 @@ Route16_House_EventScript_Fearow::
 	end
 
 Route16_House_Text_FoundMySecretRetreat::
-	.string "Oh, dear.\n"
-	.string "You've found my secret retreat.\p"
-	.string "Please don't tell anyone I'm here.\n"
-	.string "I'll make it up to you with this!$"
+	.string "Ah, não. Você achou meu refúgio\n"
+	.string "secreto.\p"
+	.string "Por favor, não conte a ninguém que\n"
+	.string "estou aqui. Fique com isto em troca!$"
 
 Route16_House_Text_ReceivedHM02FromGirl::
-	.string "{PLAYER} received HM02\n"
-	.string "from the girl.$"
+	.string "{PLAYER} recebeu o HM02 da garota.$"
 
 Route16_House_Text_ExplainHM02::
-	.string "HM02 is FLY.\n"
-	.string "It's a wonderfully convenient move.\p"
-	.string "Please, put it to good use.$"
+	.string "O HM02 é FLY. É um golpe\n"
+	.string "maravilhosamente útil.\p"
+	.string "Por favor, use-o bem.$"
 
 Route16_House_Text_DontHaveAnyRoomForThis::
-	.string "You don't have any room for this.$"
+	.string "Você não tem espaço para isto.$"
 
 Route16_House_Text_Fearow::
 	.string "FEAROW: Kyueen!$"

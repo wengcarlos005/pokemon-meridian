@@ -36,19 +36,18 @@ ThreeIsland_Mart_EventScript_Youngster::
 	end
 
 ThreeIsland_Mart_Text_TrueThatCeldadonDeptStoreBigger::
-	.string "Is it true?\p"
-	.string "CELADON DEPT. STORE is several\n"
-	.string "times bigger than this shop?$"
+	.string "É verdade?\p"
+	.string "A LOJA DE DEPARTAMENTOS de CELADON é\n"
+	.string "muito maior que esta loja?$"
 
 ThreeIsland_Mart_Text_PeopleHealWithBerriesFromForest::
-	.string "I sometimes buy medicine here.\p"
-	.string "But a lot of people heal POKéMON\n"
-	.string "with BERRIES from BERRY FOREST.\p"
-	.string "After all, BERRIES are free and\n"
-	.string "they never run out.$"
+	.string "Às vezes compro remédio aqui.\p"
+	.string "Mas muita gente cura os POKéMON com\n"
+	.string "FRUTAS da BERRY FOREST.\p"
+	.string "Afinal, são de graça e nunca acabam.$"
 
 ThreeIsland_Mart_Text_BikersWereAboutToTrashMart::
-	.string "Those BIKERS were about to trash\n"
-	.string "this POKéMON MART.\p"
-	.string "Am I glad they decided to leave!$"
+	.string "Aqueles MOTOQUEIROS iam quebrar este\n"
+	.string "MERCADO POKéMON.\p"
+	.string "Que bom que resolveram ir embora!$"
 

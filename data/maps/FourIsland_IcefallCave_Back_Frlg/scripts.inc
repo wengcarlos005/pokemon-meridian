@@ -191,75 +191,64 @@ FourIsland_IcefallCave_Back_EventScript_Lorelei::
 	end
 
 FourIsland_IcefallCave_Back_Text_LoreleiKeepHandsOffMons::
-	.string "LORELEI: Keep your filthy hands\n"
-	.string "off the POKéMON in the cave!\p"
-	.string "Do as I say, or you'll have me to\n"
-	.string "answer to!$"
+	.string "LORELEI: Tirem as mãos imundas dos\n"
+	.string "POKéMON desta caverna!\p"
+	.string "Obedeçam, ou vão se ver comigo!$"
 
 FourIsland_IcefallCave_Back_Text_ShutItLadyLeaveUsBe::
-	.string "Aww, shut it, lady, and leave\n"
-	.string "us be.\p"
-	.string "Don't let your glasses get all\n"
-	.string "steamed up!$"
+	.string "Ah, cale a boca, moça, e nos deixe em\n"
+	.string "paz.\p"
+	.string "Não vá embaçar os óculos!$"
 
 FourIsland_IcefallCave_Back_Text_LoreleiPlayerHelpMeKickPoachersOut::
-	.string "LORELEI: {PLAYER}?!\n"
-	.string "What are you doing here?\p"
-	.string "No, we can catch up later.\n"
-	.string "Right now, I need your help.\p"
-	.string "Help me kick these poachers out\n"
-	.string "before they do anything else.\p"
-	.string "They've been catching POKéMON\n"
-	.string "here, then selling them off!\p"
-	.string "Are you ready?\n"
-	.string "You take that one, please!$"
+	.string "LORELEI: {PLAYER}?! O que faz aqui?\p"
+	.string "Não, a gente conversa depois. Agora\n"
+	.string "preciso da sua ajuda.\p"
+	.string "Me ajude a expulsar esses caçadores\n"
+	.string "antes que façam mais estragos.\p"
+	.string "Eles capturam os POKéMON daqui para\n"
+	.string "vender!\p"
+	.string "Pronto? Cuide daquele ali, por favor!$"
 
 FourIsland_IcefallCave_Back_Text_GruntIntro::
-	.string "W-what?!\p"
-	.string "Who says we can't do what we want\n"
-	.string "with the POKéMON we catch?$"
+	.string "O-o quê?!\p"
+	.string "Quem disse que não podemos fazer o que\n"
+	.string "quisermos com os POKéMON que pegamos?$"
 
 FourIsland_IcefallCave_Back_Text_GruntDefeat::
-	.string "We didn't plan on this!$"
+	.string "Isso não estava nos planos!$"
 
 FourIsland_IcefallCave_Back_Text_LoreleiWhereHaveYouTakenMons::
-	.string "LORELEI: Humph.\n"
-	.string "So despicably weak.\p"
-	.string "You!\n"
-	.string "Tell me!\p"
-	.string "Where have you taken the captured\n"
-	.string "POKéMON?\p"
-	.string "I'm smashing your ring once and\n"
-	.string "for all!$"
+	.string "LORELEI: Humpf. Que fraqueza\n"
+	.string "desprezível.\p"
+	.string "Você! Me diga!\p"
+	.string "Para onde levaram os POKéMON\n"
+	.string "capturados?\p"
+	.string "Vou acabar com essa quadrilha de uma\n"
+	.string "vez por todas!$"
 
 FourIsland_IcefallCave_Back_Text_NotTellingYouThat::
-	.string "N-no way!\n"
-	.string "I'm not telling you that!$"
+	.string "N-nem pensar! Não vou contar!$"
 
 FourIsland_IcefallCave_Back_Text_LoreleiWellDeepFreezeYou::
-	.string "LORELEI: If you won't confess,\n"
-	.string "we'll deep-freeze you.\p"
-	.string "My LAPRAS is furious for what\n"
-	.string "you've done to its friends.\p"
-	.string "Go, LAPRAS!\n"
-	.string "ICE BEAM…$"
+	.string "LORELEI: Se não confessar, vamos\n"
+	.string "congelar você.\p"
+	.string "Meu LAPRAS está furioso pelo que\n"
+	.string "fizeram com os amigos dele.\p"
+	.string "Vá, LAPRAS! ICE BEAM…$"
 
 FourIsland_IcefallCave_Back_Text_OkayRocketWareHouseFiveIsland::
-	.string "Wawaah! Okay!\n"
-	.string "I'll talk!\p"
-	.string "The POKéMON are in the ROCKET\n"
-	.string "WAREHOUSE on FIVE ISLAND.\p"
-	.string "There! I said it!\n"
-	.string "We'll be going now!\p"
-	.string "…But I doubt you'll ever make it\n"
-	.string "into the ROCKET WAREHOUSE!\p"
+	.string "Aaah! Tá bom! Eu falo!\p"
+	.string "Os POKéMON estão no DEPÓSITO ROCKET,\n"
+	.string "em FIVE ISLAND.\p"
+	.string "Pronto, falei! Agora vamos embora!\p"
+	.string "…Mas duvido que você consiga entrar no\n"
+	.string "DEPÓSITO ROCKET!\p"
 	.string "Heheheheh!$"
 
 FourIsland_IcefallCave_Back_Text_ThankYouThisIsAwful::
-	.string "{PLAYER}, thank you.\n"
-	.string "But this is awful…\p"
-	.string "I was born and raised here on\n"
-	.string "these islands.\p"
-	.string "I had no idea that those horrible\n"
-	.string "criminals were loose here…$"
+	.string "Obrigada, {PLAYER}. Mas isso é terrível…\p"
+	.string "Eu nasci e cresci nestas ilhas.\p"
+	.string "Não fazia ideia de que esses criminosos\n"
+	.string "estavam à solta aqui…$"
 

@@ -28,15 +28,14 @@ LavenderTown_House1_Text_Cubone::
 	.string "CUBONE: Kyarugoo!$"
 
 LavenderTown_House1_Text_RocketsKilledCubonesMother::
-	.string "Those horrible ROCKETS!\n"
-	.string "They deserve no mercy!\p"
-	.string "That poor CUBONE's mother…\p"
-	.string "It was killed trying to escape from\n"
-	.string "TEAM ROCKET.$"
+	.string "Aqueles ROCKETS horríveis! Não merecem\n"
+	.string "perdão!\p"
+	.string "A mãe deste pobre CUBONE…\p"
+	.string "Foi morta tentando fugir da EQUIPE\n"
+	.string "ROCKET.$"
 
 LavenderTown_House1_Text_GhostOfPokemonTowerIsGone::
-	.string "The ghost of POKéMON TOWER is\n"
-	.string "gone!\p"
-	.string "Someone must have soothed its\n"
-	.string "restless spirit!$"
+	.string "O fantasma da TORRE POKéMON se foi!\p"
+	.string "Alguém deve ter acalmado seu espírito\n"
+	.string "inquieto!$"
 

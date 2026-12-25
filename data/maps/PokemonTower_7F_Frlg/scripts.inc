@@ -231,52 +231,46 @@ PokemonTower_7F_Movement_Grunt3ExitLeft::
 	step_end
 
 PokemonTower_7F_Text_Grunt1Intro::
-	.string "What do you want?\n"
-	.string "Why are you here?$"
+	.string "O que você quer? Por que está aqui?$"
 
 PokemonTower_7F_Text_Grunt1Defeat::
-	.string "I give up!$"
+	.string "Eu desisto!$"
 
 PokemonTower_7F_Text_Grunt1PostBattle::
-	.string "I'm not going to forget this!$"
+	.string "Não vou me esquecer disso!$"
 
 PokemonTower_7F_Text_Grunt2Intro::
-	.string "This old guy marched right up to\n"
-	.string "our HIDEOUT.\p"
-	.string "Then, he starts ranting about how\n"
-	.string "TEAM ROCKET's abusing POKéMON.\p"
-	.string "So, we're just talking it over as\n"
-	.string "adults.$"
+	.string "Esse velho entrou direto no nosso\n"
+	.string "ESCONDERIJO.\p"
+	.string "E começou a gritar que a EQUIPE ROCKET\n"
+	.string "maltrata POKéMON.\p"
+	.string "Então estamos só conversando, como\n"
+	.string "adultos.$"
 
 PokemonTower_7F_Text_Grunt2Defeat::
-	.string "Please!\n"
-	.string "No more!$"
+	.string "Por favor! Chega!$"
 
 PokemonTower_7F_Text_Grunt2PostBattle::
-	.string "POKéMON are only good for making\n"
-	.string "money. Why not use them?\p"
-	.string "You stay out of our business!$"
+	.string "POKéMON só servem para dar dinheiro.\n"
+	.string "Por que não usá-los?\p"
+	.string "Não se meta nos nossos negócios!$"
 
 PokemonTower_7F_Text_Grunt3Intro::
-	.string "You're not saving anyone, kid!$"
+	.string "Você não vai salvar ninguém!$"
 
 PokemonTower_7F_Text_Grunt3Defeat::
-	.string "Don't fight us ROCKETS!$"
+	.string "Não enfrente a EQUIPE ROCKET!$"
 
 PokemonTower_7F_Text_Grunt3PostBattle::
-	.string "You're not getting away with this!$"
+	.string "Você não vai escapar dessa!$"
 
 PokemonTower_7F_Text_MrFujiThankYouFollowMe::
-	.string "MR. FUJI: Heh?\n"
-	.string "You came to save me?\p"
-	.string "Thank you. But, I came here of my\n"
-	.string "own free will.\p"
-	.string "I came to calm the spirit of\n"
-	.string "CUBONE's mother.\p"
-	.string "I think MAROWAK's spirit has\n"
-	.string "finally left us.\p"
-	.string "I must thank you for your kind\n"
-	.string "concern.\p"
-	.string "Follow me to my home, POKéMON\n"
-	.string "HOUSE, at the foot of this tower.$"
+	.string "SR. FUJI: Hein? Veio me salvar?\p"
+	.string "Obrigado. Mas vim por vontade própria.\p"
+	.string "Vim acalmar o espírito da mãe do CUBONE.\p"
+	.string "Acho que o espírito do MAROWAK enfim\n"
+	.string "descansou.\p"
+	.string "Agradeço muito a sua preocupação.\p"
+	.string "Venha comigo até a minha casa, a CASA\n"
+	.string "POKéMON, ao pé desta torre.$"
 

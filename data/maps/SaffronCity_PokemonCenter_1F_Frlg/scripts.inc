@@ -36,22 +36,20 @@ SaffronCity_PokemonCenter_1F_EventScript_YoungsterRocketsGone::
 	end
 
 SaffronCity_PokemonCenter_1F_Text_GrowthRatesDifferBySpecies::
-	.string "POKéMON growth rates differ from\n"
-	.string "species to species.$"
+	.string "Cada espécie de POKéMON cresce num\n"
+	.string "ritmo diferente.$"
 
 SaffronCity_PokemonCenter_1F_Text_SilphCoVictimOfFame::
-	.string "SILPH CO. is widely known to all.\p"
-	.string "It's a victim of its own fame - it\n"
-	.string "attracted TEAM ROCKET.$"
+	.string "A SILPH CO. é conhecida por todos.\p"
+	.string "Foi vítima da própria fama: atraiu a\n"
+	.string "EQUIPE ROCKET.$"
 
 SaffronCity_PokemonCenter_1F_Text_GreatIfEliteFourCameBeatRockets::
-	.string "Sigh…\n"
-	.string "Wouldn't this be great?\p"
-	.string "If the ELITE FOUR came and\n"
-	.string "stomped TEAM ROCKET?$"
+	.string "Ai, ai… Não seria ótimo\p"
+	.string "se a ELITE DOS QUATRO viesse e\n"
+	.string "esmagasse a EQUIPE ROCKET?$"
 
 SaffronCity_PokemonCenter_1F_Text_TeamRocketTookOff::
-	.string "TEAM ROCKET took off!\n"
-	.string "We can go out safely again!\l"
-	.string "That's great!$"
+	.string "A EQUIPE ROCKET foi embora! Podemos\n"
+	.string "sair em segurança! Que ótimo!$"
 

@@ -7,14 +7,14 @@ RocketHideout_B2F_EventScript_Grunt::
 	end
 
 RocketHideout_B2F_Text_GruntIntro::
-	.string "BOSS said you can see ghosts with\n"
-	.string "the SILPH SCOPE.$"
+	.string "O CHEFE disse que o SILPH SCOPE faz ver\n"
+	.string "fantasmas.$"
 
 RocketHideout_B2F_Text_GruntDefeat::
-	.string "I surrender!$"
+	.string "Eu me rendo!$"
 
 RocketHideout_B2F_Text_GruntPostBattle::
-	.string "The TEAM ROCKET HQ has four\n"
-	.string "underground floors.\p"
-	.string "Think you can reach the BOSS?$"
+	.string "O QG da EQUIPE ROCKET tem quatro\n"
+	.string "subsolos.\p"
+	.string "Acha que consegue chegar ao CHEFE?$"
 

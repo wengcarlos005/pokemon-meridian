@@ -51,49 +51,46 @@ Route16_NorthEntrance_2F_EventScript_GetAideRequestInfo::
 	return
 
 Route16_NorthEntrance_2F_Text_OnBikeRideWithGirlfriend::
-	.string "I'm on a relaxing ride on my new\n"
-	.string "bike with my girlfriend.$"
+	.string "Estou passeando de bicicleta nova com\n"
+	.string "minha namorada.$"
 
 Route16_NorthEntrance_2F_Text_RidingTogetherOnNewBikes::
-	.string "We're going riding together on our\n"
-	.string "new bikes.$"
+	.string "Vamos pedalar juntos nas bicicletas\n"
+	.string "novas.$"
 
 Route16_NorthEntrance_2F_Text_ItsCeladonDeptStore::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "It's the CELADON DEPT. STORE!$"
+	.string "Vamos ver o que o binóculo mostra…\p"
+	.string "É a LOJA DE DEPARTAMENTOS de CELADON!$"
 
 Route16_NorthEntrance_2F_Text_LongPathOverWater::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "There's a long path over water far\n"
-	.string "away.$"
+	.string "Vamos ver o que o binóculo mostra…\p"
+	.string "Há um longo caminho sobre a água, bem\n"
+	.string "longe.$"
 
 Route16_NorthEntrance_2F_Text_GiveAmuletCoinIfCaught40::
-	.string "Hi! Remember me?\n"
-	.string "I'm one of PROF. OAK's AIDES.\p"
-	.string "If your POKéDEX has complete data\n"
-	.string "on 40 species, I'm supposed to\l"
-	.string "give you a reward.\p"
-	.string "PROF. OAK entrusted me with an\n"
-	.string "AMULET COIN for you.\p"
-	.string "So, {PLAYER}, let me ask you.\p"
-	.string "Have you gathered data on at least\n"
-	.string "40 kinds of POKéMON?$"
+	.string "Oi! Lembra de mim? Sou um dos AJUDANTES\n"
+	.string "do PROF. OAK.\p"
+	.string "Se a sua POKéDEX tiver dados completos\n"
+	.string "de 40 espécies, devo lhe dar uma\l"
+	.string "recompensa.\p"
+	.string "O PROF. OAK me confiou uma AMULET COIN\n"
+	.string "para você.\p"
+	.string "Então, {PLAYER}, me diga.\p"
+	.string "Já reuniu dados de pelo menos 40 tipos\n"
+	.string "de POKéMON?$"
 
 Route16_NorthEntrance_2F_Text_GreatHereYouGo::
-	.string "Great! You have caught or owned\n"
-	.string "{STR_VAR_3} kinds of POKéMON!\p"
-	.string "Congratulations!\n"
-	.string "Here you go!$"
+	.string "Ótimo! Você já teve {STR_VAR_3} tipos\n"
+	.string "de POKéMON!\p"
+	.string "Parabéns! Aqui está!$"
 
 Route16_NorthEntrance_2F_Text_ReceivedAmuletCoinFromAide::
-	.string "{PLAYER} received the AMULET COIN\n"
-	.string "from the AIDE.$"
+	.string "{PLAYER} recebeu a AMULET COIN do\n"
+	.string "AJUDANTE.$"
 
 Route16_NorthEntrance_2F_Text_ExplainAmuletCoin::
-	.string "An AMULET COIN is an item to be\n"
-	.string "held by a POKéMON.\p"
-	.string "If the POKéMON appears in a winning\n"
-	.string "battle, you will earn more money.$"
+	.string "AMULET COIN é um item para um POKéMON\n"
+	.string "segurar.\p"
+	.string "Se ele participar de uma batalha\n"
+	.string "vencida, você ganha mais dinheiro.$"
 

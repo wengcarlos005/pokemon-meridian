@@ -139,114 +139,99 @@ FuchsiaCity_EventScript_OmanyteSign::
 	end
 
 FuchsiaCity_Text_DidYouTrySafariGame::
-	.string "Did you try the SAFARI GAME?\p"
-	.string "There are some rare POKéMON that\n"
-	.string "can only be caught there.$"
+	.string "Já experimentou o JOGO SAFARI?\p"
+	.string "Alguns POKéMON raros só podem ser\n"
+	.string "capturados lá.$"
 
 FuchsiaCity_Text_SafariZoneZooInFront::
-	.string "The SAFARI ZONE has a zoo in front\n"
-	.string "of the entrance.\p"
-	.string "Out back is the SAFARI GAME for\n"
-	.string "catching POKéMON.$"
+	.string "A SAFARI ZONE tem um zoológico na\n"
+	.string "entrada.\p"
+	.string "Nos fundos fica o JOGO SAFARI, para\n"
+	.string "capturar POKéMON.$"
 
 FuchsiaCity_Text_WheresSara::
-	.string "ERIK: Where's SARA?\n"
-	.string "I said I'd meet her here.$"
+	.string "ERIK: Cadê a SARA? Marquei com ela aqui.$"
 
 FuchsiaCity_Text_ItemBallInThere::
-	.string "That item ball in there…\n"
-	.string "Were you wanting that?\p"
-	.string "Me, too!\n"
-	.string "…Huh? That's a POKéMON?$"
+	.string "Aquela POKé BOLA ali… Você queria\n"
+	.string "pegar?\p"
+	.string "Eu também! …Hein? É um POKéMON?$"
 
 FuchsiaCity_Text_CitySign::
-	.string "FUCHSIA CITY\n"
-	.string "Behold! It's Passion Pink!$"
+	.string "FUCHSIA CITY Contemple! É a Paixão\n"
+	.string "Rosa!$"
 
 FuchsiaCity_Text_SafariZoneSign::
-	.string "POKéMON PARADISE\n"
-	.string "SAFARI ZONE$"
+	.string "PARAÍSO POKéMON SAFARI ZONE$"
 
 FuchsiaCity_Text_SafariGameSign::
-	.string "SAFARI GAME\n"
-	.string "POKéMON-U-CATCH!$"
+	.string "JOGO SAFARI CAPTURE SEU POKéMON!$"
 
 FuchsiaCity_Text_WardensHomeSign::
-	.string "SAFARI ZONE\n"
-	.string "WARDEN'S HOME$"
+	.string "CASA DO GUARDA DA SAFARI ZONE$"
 
 FuchsiaCity_Text_SafariZoneOfficeSign::
-	.string "POKéMON PARADISE!\n"
-	.string "Welcome to the SAFARI ZONE!\l"
-	.string "SAFARI ZONE OFFICE$"
+	.string "PARAÍSO POKéMON! Boas-vindas à SAFARI\n"
+	.string "ZONE! ESCRITÓRIO DA SAFARI ZONE$"
 
 FuchsiaCity_Text_GymSign::
-	.string "FUCHSIA CITY POKéMON GYM\n"
-	.string "LEADER: KOGA\l"
-	.string "The Poisonous Ninja Master$"
+	.string "GINÁSIO POKéMON DE FUCHSIA CITY\n"
+	.string "LÍDER: KOGA O Mestre Ninja Venenoso$"
 
 FuchsiaCity_Text_ChanseySign::
-	.string "Name: CHANSEY\n"
-	.string "Catching one is all up to chance.$"
+	.string "Nome: CHANSEY Capturar uma é questão\n"
+	.string "de sorte.$"
 
 FuchsiaCity_Text_VoltorbSign::
-	.string "Name: VOLTORB\n"
-	.string "The very image of a POKé BALL.$"
+	.string "Nome: VOLTORB A cara de uma POKé BOLA.$"
 
 FuchsiaCity_Text_KangaskhanSign::
-	.string "Name: KANGASKHAN\p"
-	.string "A maternal POKéMON that raises its\n"
-	.string "young in a pouch on its belly.$"
+	.string "Nome: KANGASKHAN\p"
+	.string "Um POKéMON maternal que cria o filhote\n"
+	.string "na bolsa da barriga.$"
 
 FuchsiaCity_Text_SlowpokeSign::
-	.string "Name: SLOWPOKE\n"
-	.string "Friendly and very slow moving.$"
+	.string "Nome: SLOWPOKE Amigável e bem lerdinho.$"
 
 FuchsiaCity_Text_LaprasSign::
-	.string "Name: LAPRAS\n"
-	.string "AKA the king of the seas.$"
+	.string "Nome: LAPRAS O rei dos mares.$"
 
 FuchsiaCity_Text_OmanyteSign::
-	.string "Name: OMANYTE\n"
-	.string "An extremely rare POKéMON that was\l"
-	.string "regenerated from a fossil.$"
+	.string "Nome: OMANYTE Um POKéMON raríssimo,\n"
+	.string "regenerado de um fóssil.$"
 
 FuchsiaCity_Text_KabutoSign::
-	.string "Name: KABUTO\n"
-	.string "An extremely rare POKéMON that was\l"
-	.string "regenerated from a fossil.$"
+	.string "Nome: KABUTO Um POKéMON raríssimo,\n"
+	.string "regenerado de um fóssil.$"
 
 @ Unused. May have been meant to be the placeholder text for the zoo mons, similar to RB's "!" text
 FuchsiaCity_Text_Ellipsis::
 	.string "……$"
 
 Text_SubstituteTeach::
-	.string "Aww, I wish I was a KANGASKHAN\n"
-	.string "baby.\p"
-	.string "I'd love to be a substitute for the\n"
-	.string "baby…\p"
-	.string "And snuggle in the mother\n"
-	.string "KANGASKHAN's belly pouch.\p"
-	.string "But only POKéMON can use the\n"
-	.string "technique SUBSTITUTE…\p"
-	.string "Want me to teach SUBSTITUTE to\n"
-	.string "one of your POKéMON?$"
+	.string "Ai, eu queria ser um bebê KANGASKHAN.\p"
+	.string "Adoraria substituir o bebê…\p"
+	.string "E me aconchegar na bolsa da mamãe\n"
+	.string "KANGASKHAN.\p"
+	.string "Mas só POKéMON podem usar SUBSTITUTE…\p"
+	.string "Quer que eu ensine SUBSTITUTE a um dos\n"
+	.string "seus POKéMON?$"
 
 Text_SubstituteDeclined::
-	.string "Oh, really?\n"
-	.string "SUBSTITUTE seems so fun…$"
+	.string "Ah, não? SUBSTITUTE parece tão\n"
+	.string "divertido…$"
 
 Text_SubstituteWhichMon::
-	.string "Which POKéMON wants to learn\n"
+	.string "Qual POKéMON quer aprender\n"
 	.string "SUBSTITUTE?$"
 
 Text_SubstituteTaught::
-	.string "Boy, what I'd give to crawl inside\n"
-	.string "a KANGASKHAN belly pouch…$"
+	.string "Puxa, o que eu não daria para entrar na\n"
+	.string "bolsa de um KANGASKHAN…$"
 
 FuchsiaCity_Text_MyFatherIsGymLeader::
-	.string "My father is the GYM LEADER of\n"
-	.string "this town.\p"
-	.string "I'm training to use POISON POKéMON\n"
-	.string "as well as my father.$"
+	.string "Meu pai é o LÍDER do GINÁSIO desta\n"
+	.string "cidade.\p"
+	.string "Estou treinando para usar POKéMON de\n"
+	.string "VENENO tão bem quanto ele.$"
 

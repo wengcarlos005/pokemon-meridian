@@ -37,31 +37,29 @@ PokemonTower_1F_EventScript_WorkerF::
 	end
 
 PokemonTower_1F_Text_ErectedInMemoryOfDeadMons::
-	.string "POKéMON TOWER was erected in the\n"
-	.string "memory of POKéMON that died.$"
+	.string "A TORRE POKéMON foi erguida em memória\n"
+	.string "dos POKéMON que morreram.$"
 
 PokemonTower_1F_Text_ComeToPayRespectsSon::
-	.string "Did you come to pay respects?\p"
-	.string "Bless your POKéMON-loving heart,\n"
-	.string "son.$"
+	.string "Veio prestar homenagem?\p"
+	.string "Bendito seja seu coração, que ama os\n"
+	.string "POKéMON.$"
 
 PokemonTower_1F_Text_ComeToPayRespectsGirl::
-	.string "Did you come to pay respects?\p"
-	.string "Bless your POKéMON-loving heart,\n"
-	.string "girl.$"
+	.string "Veio prestar homenagem?\p"
+	.string "Bendito seja seu coração, que ama os\n"
+	.string "POKéMON.$"
 
 PokemonTower_1F_Text_CameToPrayForDepartedClefairy::
-	.string "I came to pray for my dearly\n"
-	.string "departed CLEFAIRY.\p"
-	.string "Sniff!\n"
-	.string "I'm awash in tears…$"
+	.string "Vim rezar pela minha querida CLEFAIRY,\n"
+	.string "que se foi.\p"
+	.string "Snif! Não paro de chorar…$"
 
 PokemonTower_1F_Text_GrowlitheWhyDidYouDie::
-	.string "My GROWLITHE…\n"
-	.string "Why did you die?$"
+	.string "Meu GROWLITHE… Por que você morreu?$"
 
 PokemonTower_1F_Text_SenseSpiritsUpToMischief::
-	.string "I am a CHANNELER.\p"
-	.string "There are spirits up to mischief.\n"
-	.string "I sense them high in the TOWER.$"
+	.string "Sou uma MÉDIUM.\p"
+	.string "Há espíritos travessos por aqui.\n"
+	.string "Sinto-os no alto da TORRE.$"
 

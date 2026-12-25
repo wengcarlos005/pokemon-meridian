@@ -32,6 +32,38 @@ Unova_Icirrus_TorreDragao_EventScript_G2_After::
 	.string "PLASMA: Ele chora quando ninguém vê,\n"
 	.string "sabia? O nosso rei.$"
 
+Unova_Icirrus_TorreDragao_EventScript_Boss::
+	lock
+	faceplayer
+	msgbox Unova_Icirrus_TorreDragao_EventScript_Boss_Text, MSGBOX_DEFAULT
+	msgbox Unova_Icirrus_TorreDragao_EventScript_Boss_After, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject VAR_LAST_TALKED
+	removeobject 1
+	removeobject 2
+	setflag FLAG_UNOVA_TALE_TORREDRAGAO
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+Unova_Icirrus_TorreDragao_EventScript_Boss_Text::
+	.string "N: Você chegou tarde. Ou na hora certa.\p"
+	.string "Eis o POKéMON que caminhou com o herói\n"
+	.string "dos IDEAIS. Ele me escolheu!\p"
+	.string "Agora eu vou vencer o CAMPEÃO e\n"
+	.string "libertar todos os POKéMON do mundo.\p"
+	.string "Quer me deter? Então encontre o OUTRO\n"
+	.string "dragão. O da VERDADE. Que ele escolha\l"
+	.string "você!$"
+
+Unova_Icirrus_TorreDragao_EventScript_Boss_After::
+	.string "Um trovão. Uma sombra negra enorme\n"
+	.string "cobre a torre e leva N para o céu.\p"
+	.string "CHEREN: O outro dragão dorme numa\n"
+	.string "pedra branca... A LENORA! O museu de\l"
+	.string "NACRENE!$"
+
 Unova_Icirrus_TorreDragao_EventScript_LegendZekrom::
 	lock
 	faceplayer

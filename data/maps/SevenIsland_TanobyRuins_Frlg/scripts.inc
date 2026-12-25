@@ -2,54 +2,51 @@ SevenIsland_TanobyRuins_Frlg_MapScripts::
 	.byte 0
 
 SevenIsland_TanobyRuins_Text_BrandonIntro::
-	.string "Do you know anything about this\n"
-	.string "stone chamber?$"
+	.string "Você sabe algo sobre esta câmara de\n"
+	.string "pedra?$"
 
 SevenIsland_TanobyRuins_Text_BrandonDefeat::
-	.string "That was uncalled for.\n"
-	.string "You didn't have to be so rough.$"
+	.string "Não precisava disso. Foi muita\n"
+	.string "brutalidade.$"
 
 SevenIsland_TanobyRuins_Text_BrandonPostBattle::
-	.string "The TANOBY RUINS date back at\n"
-	.string "least 1,500 years.\p"
-	.string "But it's a baffling mystery as to\n"
-	.string "why it was built in the first place.$"
+	.string "As TANOBY RUINS têm pelo menos 1.500\n"
+	.string "anos.\p"
+	.string "Mas é um mistério por que foram\n"
+	.string "construídas.$"
 
 SevenIsland_TanobyRuins_Text_BenjaminIntro::
-	.string "A mystic POKéMON is said to sleep\n"
-	.string "inside here.$"
+	.string "Dizem que um POKéMON místico dorme\n"
+	.string "aqui dentro.$"
 
 SevenIsland_TanobyRuins_Text_BenjaminDefeat::
-	.string "I'm not much good in battle.$"
+	.string "Não sou lá muito bom em batalhas.$"
 
 SevenIsland_TanobyRuins_Text_BenjaminPostBattle::
-	.string "I hear there are other ruins like\n"
-	.string "the one here.\p"
-	.string "Might they be the resting places\n"
-	.string "of other mystic POKéMON?$"
+	.string "Dizem que há outras ruínas como esta.\p"
+	.string "Será que outros POKéMON místicos\n"
+	.string "descansam nelas?$"
 
 SevenIsland_TanobyRuins_Text_EdnaIntro::
-	.string "CLIFFORD is teaching me how to\n"
-	.string "paint.$"
+	.string "O CLIFFORD está me ensinando a pintar.$"
 
 SevenIsland_TanobyRuins_Text_EdnaDefeat::
-	.string "We might get in trouble for being\n"
-	.string "noisy here.$"
+	.string "Podem brigar com a gente por fazer\n"
+	.string "barulho aqui.$"
 
 SevenIsland_TanobyRuins_Text_EdnaPostBattle::
-	.string "I said that I wanted to paint an\n"
-	.string "old building.\p"
-	.string "So CLIFFORD brought me here.$"
+	.string "Eu disse que queria pintar uma\n"
+	.string "construção antiga.\p"
+	.string "Então o CLIFFORD me trouxe aqui.$"
 
 SevenIsland_TanobyRuins_Text_CliffordIntro::
-	.string "Today, in addition to our lesson,\n"
-	.string "we came to see the chamber.$"
+	.string "Hoje, além da aula, viemos ver a câmara.$"
 
 SevenIsland_TanobyRuins_Text_CliffordDefeat::
-	.string "My, how extraordinary.$"
+	.string "Ora, que extraordinário.$"
 
 SevenIsland_TanobyRuins_Text_CliffordPostBattle::
-	.string "Ah, so you are studying POKéMON\n"
-	.string "on your own…\p"
-	.string "Yes, you certainly are quite the\n"
-	.string "extraordinary person, indeed.$"
+	.string "Ah, então você estuda POKéMON por\n"
+	.string "conta própria…\p"
+	.string "Sim, você é mesmo uma pessoa\n"
+	.string "extraordinária.$"

@@ -104,54 +104,54 @@ CeladonCity_Condominiums_RoofRoom_EventScript_ExitBlackboard::
 	end
 
 CeladonCity_Condominiums_RoofRoom_Text_TheresNothingIDontKnow::
-	.string "There is nothing that I don't know,\n"
-	.string "like I wrote on the blackboard.\p"
-	.string "I know about the world of POKéMON\n"
-	.string "in your GAME BOY ADVANCE!\p"
-	.string "Get together with your friends and\n"
-	.string "enjoy trading POKéMON!$"
+	.string "Não há nada que eu não saiba, como\n"
+	.string "escrevi no quadro.\p"
+	.string "Eu conheço o mundo de POKéMON dentro\n"
+	.string "do seu GAME BOY ADVANCE!\p"
+	.string "Junte os amigos e divirta-se trocando\n"
+	.string "POKéMON!$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ObtainedAnEevee::
-	.string "{PLAYER} obtained an EEVEE!$"
+	.string "{PLAYER} recebeu um EEVEE!$"
 
 CeladonCity_Condominiums_RoofRoom_Text_BoxIsFull::
 	.string "ポケモンが　いっぱいだ\n"
 	.string "ボックスを　かえて　きなさい$"
 
 CeladonCity_Condominiums_RoofRoom_Text_WirelessAdapterLecture::
-	.string "POKéMON Lecture\p"
-	.string "Playing with the Wireless Adapter$"
+	.string "Aula de POKéMON\p"
+	.string "Como jogar com o Adaptador Sem Fio$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ReadWhichHeading::
-	.string "Which heading do you want to read?$"
+	.string "Qual tópico você quer ler?$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ExplainWirelessClub::
-	.string "The POKéMON WIRELESS CLUB is\n"
-	.string "upstairs at any POKéMON CENTER.\p"
-	.string "Visit one to link up with friend(s)\n"
-	.string "using your Wireless Adapter.$"
+	.string "O CLUBE SEM FIO POKéMON fica no andar\n"
+	.string "de cima de todo CENTRO POKéMON.\p"
+	.string "Vá até lá para se conectar com amigos\n"
+	.string "usando o Adaptador Sem Fio.$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ExplainDirectCorner::
-	.string "To link only with a friend, go to\n"
-	.string "the DIRECT CORNER.\p"
-	.string "It is the right counter at the\n"
-	.string "POKéMON WIRELESS CLUB.\p"
-	.string "Go into the TRADE CORNER or the\n"
-	.string "COLOSSEUM with your friend.$"
+	.string "Para se conectar só com um amigo, vá ao\n"
+	.string "CANTO DIRETO.\p"
+	.string "É o balcão da direita no CLUBE SEM FIO\n"
+	.string "POKéMON.\p"
+	.string "Entre no CANTO DE TROCAS ou no COLISEU\n"
+	.string "com seu amigo.$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ExplainUnionRoom::
-	.string "To link and communicate with\n"
-	.string "anyone, go to the UNION ROOM.\p"
-	.string "It is the left counter at the\n"
-	.string "POKéMON WIRELESS CLUB.\p"
-	.string "Go to the UNION ROOM and enjoy\n"
-	.string "meeting other TRAINERS.$"
+	.string "Para se conectar com qualquer pessoa,\n"
+	.string "vá à SALA UNIÃO.\p"
+	.string "É o balcão da esquerda no CLUBE SEM FIO\n"
+	.string "POKéMON.\p"
+	.string "Vá à SALA UNIÃO e conheça outros\n"
+	.string "TREINADORES.$"
 
 CeladonCity_Condominiums_RoofRoom_Text_PamphletOnTMs::
-	.string "It's a pamphlet on TMs.\p"
+	.string "É um panfleto sobre TMs.\p"
 	.string "… …\p"
-	.string "There are fifty TMs in all.\p"
-	.string "There are also seven HMs that\n"
-	.string "can be used repeatedly.\p"
+	.string "Existem cinquenta TMs ao todo.\p"
+	.string "Existem também sete HMs que podem ser\n"
+	.string "usados várias vezes.\p"
 	.string "SILPH CO.$"
 

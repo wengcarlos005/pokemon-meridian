@@ -18,20 +18,19 @@ CeladonCity_Hotel_EventScript_BeautyBrother::
 	end
 
 CeladonCity_Hotel_Text_ThisHotelIsForPeople::
-	.string "POKéMON?\n"
-	.string "No, this is a hotel for people.\p"
-	.string "We're full up, unfortunately.$"
+	.string "POKéMON? Não, este é um hotel para\n"
+	.string "pessoas.\p"
+	.string "Infelizmente, estamos lotados.$"
 
 CeladonCity_Hotel_Text_OnVacationWithBrotherAndBoyfriend::
-	.string "I'm on vacation with my brother and\n"
-	.string "boyfriend.\p"
-	.string "CELADON is such a pretty city!$"
+	.string "Estou de férias com meu irmão e meu\n"
+	.string "namorado.\p"
+	.string "CELADON é uma cidade tão bonita!$"
 
 CeladonCity_Hotel_Text_WhyDidSheBringBrother::
-	.string "Why?\n"
-	.string "Why did she bring her brother?$"
+	.string "Por quê? Por que ela trouxe o irmão?$"
 
 CeladonCity_Hotel_Text_SisBroughtMeOnVacation::
-	.string "Yippee! I'm on vacation!\n"
-	.string "My sis brought me along! Awesome!$"
+	.string "Uhul! Estou de férias! Minha irmã me\n"
+	.string "trouxe! Demais!$"
 

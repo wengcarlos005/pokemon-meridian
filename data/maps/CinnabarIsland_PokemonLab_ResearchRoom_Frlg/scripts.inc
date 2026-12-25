@@ -18,21 +18,20 @@ CinnabarIsland_PokemonLab_ResearchRoom_EventScript_AmberPipe::
 	end
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_EeveeCanEvolveIntroThreeMons::
-	.string "EEVEE can evolve into one of three\n"
-	.string "kinds of POKéMON.$"
+	.string "EEVEE pode evoluir para vários tipos de\n"
+	.string "POKéMON.$"
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_LegendaryBirdEmail::
-	.string "There's an e-mail message.\p"
+	.string "Há uma mensagem de e-mail.\p"
 	.string "… … …\p"
-	.string "There are three legendary bird\n"
-	.string "POKéMON.\p"
-	.string "They are ARTICUNO, ZAPDOS, and\n"
-	.string "MOLTRES.\p"
-	.string "Their whereabouts are unknown.\p"
-	.string "We plan to explore the cavern\n"
-	.string "close to CERULEAN.\p"
-	.string "From: POKéMON RESEARCH TEAM…$"
+	.string "Existem três POKéMON pássaros\n"
+	.string "lendários.\p"
+	.string "São ARTICUNO, ZAPDOS e MOLTRES.\p"
+	.string "O paradeiro deles é desconhecido.\p"
+	.string "Planejamos explorar a caverna perto de\n"
+	.string "CERULEAN.\p"
+	.string "De: EQUIPE DE PESQUISA POKéMON…$"
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_AnAmberPipe::
-	.string "An amber pipe!$"
+	.string "Um tubo de âmbar!$"
 

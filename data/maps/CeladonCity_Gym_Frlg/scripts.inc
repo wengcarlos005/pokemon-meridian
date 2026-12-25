@@ -84,154 +84,139 @@ CeladonCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 CeladonCity_Gym_Text_ErikaIntro::
-	.string "Hello…\n"
-	.string "Lovely weather, isn't it?\l"
-	.string "It's so pleasant…\p"
-	.string "…Oh, dear…\n"
-	.string "I must have dozed off. Welcome.\p"
-	.string "My name is ERIKA.\n"
-	.string "I am the LEADER of CELADON GYM.\p"
-	.string "I am a student of the art of\n"
-	.string "flower arranging.\p"
-	.string "My POKéMON are solely of the\n"
-	.string "GRASS type.\p"
-	.string "…Oh, I'm sorry, I had no idea that\n"
-	.string "you wished to challenge me.\p"
-	.string "Very well, but I shall not lose.{PLAY_BGM MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "Olá… Que tempo gostoso, não é? Tão\n"
+	.string "agradável…\p"
+	.string "…Ai, ai… Acho que cochilei. Boas-vindas.\p"
+	.string "Meu nome é ERIKA. Sou a LÍDER do\n"
+	.string "GINÁSIO de CELADON.\p"
+	.string "Estudo a arte dos arranjos de flores.\p"
+	.string "Meus POKéMON são todos do tipo PLANTA.\p"
+	.string "…Ah, perdão, eu não sabia que você\n"
+	.string "queria me desafiar.\p"
+	.string "Muito bem, mas eu não vou perder.{PLAY_BGM MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 CeladonCity_Gym_Text_ErikaDefeat::
-	.string "Oh!\n"
-	.string "I concede defeat.\l"
-	.string "You are remarkably strong.\p"
-	.string "I must confer on you the\n"
-	.string "RAINBOWBADGE.$"
+	.string "Oh! Eu admito a derrota. Sua força é\n"
+	.string "notável.\p"
+	.string "Devo lhe conceder a RAINBOWBADGE.$"
 
 CeladonCity_Gym_Text_ErikaPostBattle::
-	.string "You are cataloging POKéMON?\n"
-	.string "I must say I'm impressed.\p"
-	.string "I would never collect POKéMON if\n"
-	.string "they were unattractive.$"
+	.string "Você está catalogando POKéMON?\n"
+	.string "Confesso que me impressiona.\p"
+	.string "Eu jamais colecionaria POKéMON que não\n"
+	.string "fossem bonitos.$"
 
 CeladonCity_Gym_Text_ExplainRainbowBadgeTakeThis::
-	.string "The RAINBOWBADGE will make\n"
-	.string "POKéMON up to Lv. 50 obey.\p"
-	.string "It also allows POKéMON to use\n"
-	.string "STRENGTH in and out of battle.\p"
-	.string "Please also take this with you.$"
+	.string "Com a RAINBOWBADGE, POKéMON até o\n"
+	.string "nível 50 obedecem.\p"
+	.string "Ela também permite usar STRENGTH\n"
+	.string "dentro e fora de batalha.\p"
+	.string "Leve isto também, por favor.$"
 
 CeladonCity_Gym_Text_ReceivedTM19FromErika::
-	.string "{PLAYER} received TM19\n"
-	.string "from ERIKA.$"
+	.string "{PLAYER} recebeu o TM19 de ERIKA.$"
 
 CeladonCity_Gym_Text_ExplainTM19::
-	.string "TM19 contains GIGA DRAIN.\p"
-	.string "Half the damage it inflicts is\n"
-	.string "drained to heal your POKéMON.\p"
-	.string "Wouldn't you agree that it's a\n"
-	.string "wonderful move?$"
+	.string "O TM19 contém GIGA DRAIN.\p"
+	.string "Metade do dano causado vira cura para o\n"
+	.string "seu POKéMON.\p"
+	.string "Não é um golpe maravilhoso?$"
 
 CeladonCity_Gym_Text_ShouldMakeRoomForThis::
-	.string "You should make room for this.$"
+	.string "É melhor abrir espaço para isto.$"
 
 CeladonCity_Gym_Text_KayIntro::
-	.string "I should tell you about this GYM.\p"
-	.string "Only real ladies are allowed in\n"
-	.string "here!$"
+	.string "Vou contar uma coisa sobre este\n"
+	.string "GINÁSIO.\p"
+	.string "Só damas de verdade podem entrar!$"
 
 CeladonCity_Gym_Text_KayDefeat::
-	.string "You're too rough!$"
+	.string "Que falta de delicadeza!$"
 
 CeladonCity_Gym_Text_KayPostBattle::
-	.string "Bleaah!\n"
-	.string "I hope ERIKA wipes you out!$"
+	.string "Blé! Tomara que a ERIKA acabe com você!$"
 
 CeladonCity_Gym_Text_BridgetIntro::
-	.string "Oh, welcome.\n"
-	.string "I was getting bored.$"
+	.string "Ah, boas-vindas. Eu já estava com tédio.$"
 
 CeladonCity_Gym_Text_BridgetDefeat::
-	.string "My makeup!$"
+	.string "Minha maquiagem!$"
 
 CeladonCity_Gym_Text_BridgetPostBattle::
-	.string "GRASS-type POKéMON are tough\n"
-	.string "against the WATER type.\p"
-	.string "They also have an edge on ROCK-\n"
-	.string "and GROUND-type POKéMON.$"
+	.string "POKéMON do tipo PLANTA são fortes\n"
+	.string "contra o tipo ÁGUA.\p"
+	.string "Também levam vantagem sobre os tipos\n"
+	.string "PEDRA e TERRA.$"
 
 CeladonCity_Gym_Text_TinaIntro::
-	.string "…Weren't you peeking in here\n"
-	.string "earlier?$"
+	.string "…Não era você espiando aqui dentro\n"
+	.string "agora há pouco?$"
 
 CeladonCity_Gym_Text_TinaDefeat::
-	.string "You're an eye-opener!$"
+	.string "Você me abriu os olhos!$"
 
 CeladonCity_Gym_Text_TinaPostBattle::
-	.string "Oh, you were looking at ERIKA…\n"
-	.string "You weren't looking at me…$"
+	.string "Ah, você estava olhando a ERIKA… Não\n"
+	.string "era para mim…$"
 
 CeladonCity_Gym_Text_TamiaIntro::
-	.string "Look, look!\n"
-	.string "See my POKéMON!\p"
-	.string "I like the GRASS type.\n"
-	.string "I like how they're easy to raise.$"
+	.string "Olha, olha! Veja o meu POKéMON!\p"
+	.string "Eu gosto do tipo PLANTA porque é fácil\n"
+	.string "de criar.$"
 
 CeladonCity_Gym_Text_TamiaDefeat::
-	.string "No!$"
+	.string "Não!$"
 
 CeladonCity_Gym_Text_TamiaPostBattle::
-	.string "We only use GRASS-type POKéMON at\n"
-	.string "our GYM.\p"
-	.string "Why? We also use them for making\n"
-	.string "flower arrangements!$"
+	.string "Só usamos POKéMON do tipo PLANTA no\n"
+	.string "nosso GINÁSIO.\p"
+	.string "Por quê? Também usamos nos arranjos de\n"
+	.string "flores!$"
 
 CeladonCity_Gym_Text_LisaIntro::
-	.string "Oh, hey!\p"
-	.string "We don't like BUG- or FIRE-type\n"
-	.string "POKéMON in here!$"
+	.string "Ei, você!\p"
+	.string "Não gostamos de POKéMON dos tipos\n"
+	.string "INSETO ou FOGO aqui!$"
 
 CeladonCity_Gym_Text_LisaDefeat::
-	.string "Oh!\n"
-	.string "You!$"
+	.string "Oh! Ora, ora!$"
 
 CeladonCity_Gym_Text_LisaPostBattle::
-	.string "Our LEADER ERIKA might be quiet,\n"
-	.string "but she's famous around here.$"
+	.string "Nossa LÍDER ERIKA é quietinha, mas é\n"
+	.string "famosa por aqui.$"
 
 CeladonCity_Gym_Text_LoriIntro::
-	.string "Pleased to meet you.\n"
-	.string "My hobby is POKéMON training.$"
+	.string "Muito prazer. Meu passatempo é treinar\n"
+	.string "POKéMON.$"
 
 CeladonCity_Gym_Text_LoriDefeat::
-	.string "Oh!\n"
-	.string "Splendid!$"
+	.string "Oh! Esplêndido!$"
 
 CeladonCity_Gym_Text_LoriPostBattle::
-	.string "I have a blind date coming up.\n"
-	.string "I have to learn to be polite,\l"
-	.string "especially if I have to battle.$"
+	.string "Vou ter um encontro às cegas. Preciso\n"
+	.string "aprender a ser educada, ainda mais se\l"
+	.string "tiver que batalhar.$"
 
 CeladonCity_Gym_Text_MaryIntro::
-	.string "Welcome to CELADON GYM!\p"
-	.string "You'd better not underestimate\n"
-	.string "the nice ladies here.$"
+	.string "Boas-vindas ao GINÁSIO de CELADON!\p"
+	.string "É melhor não subestimar as moças gentis\n"
+	.string "daqui.$"
 
 CeladonCity_Gym_Text_MaryDefeat::
-	.string "Oh!\n"
-	.string "Beaten!$"
+	.string "Ah! Perdi!$"
 
 CeladonCity_Gym_Text_MaryPostBattle::
-	.string "I didn't bring my best POKéMON.\n"
-	.string "Wait until next time!$"
+	.string "Não trouxe meu melhor POKéMON. Espere\n"
+	.string "só a próxima vez!$"
 
 CeladonCity_Gym_Text_GymStatue::
-	.string "CELADON POKéMON GYM\n"
-	.string "LEADER: ERIKA\p"
-	.string "WINNING TRAINERS:\n"
-	.string "{RIVAL}$"
+	.string "GINÁSIO POKéMON DE CELADON LÍDER:\n"
+	.string "ERIKA\p"
+	.string "TREINADORES VENCEDORES: {RIVAL}$"
 
 CeladonCity_Gym_Text_GymStatuePlayerWon::
-	.string "CELADON POKéMON GYM\n"
-	.string "LEADER: ERIKA\p"
-	.string "WINNING TRAINERS:\n"
-	.string "{RIVAL}, {PLAYER}$"
+	.string "GINÁSIO POKéMON DE CELADON LÍDER:\n"
+	.string "ERIKA\p"
+	.string "TREINADORES VENCEDORES: {RIVAL},\n"
+	.string "{PLAYER}$"
 

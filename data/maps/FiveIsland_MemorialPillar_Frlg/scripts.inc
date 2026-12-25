@@ -82,101 +82,89 @@ FiveIsland_MemorialPillar_EventScript_MemorialLemonadeAlreadyPlaced::
 	end
 
 FiveIsland_MemorialPillar_Text_MiloIntro::
-	.string "I'm the eldest of the BIRD\n"
-	.string "BROTHERS.\p"
-	.string "The best thing about birds…\n"
-	.string "It has to be the beak.$"
+	.string "Sou o mais velho dos IRMÃOS PÁSSARO.\p"
+	.string "A melhor coisa dos pássaros… é o bico.$"
 
 FiveIsland_MemorialPillar_Text_MiloDefeat::
-	.string "Oh, so sharp!$"
+	.string "Ui, que afiado!$"
 
 FiveIsland_MemorialPillar_Text_MiloPostBattle::
-	.string "You can fly to FOUR ISLAND from\n"
-	.string "here.$"
+	.string "Daqui dá para voar até FOUR ISLAND.$"
 
 FiveIsland_MemorialPillar_Text_ChazIntro::
-	.string "I'm the middle kid of the BIRD\n"
-	.string "BROTHERS.\p"
-	.string "The best thing about birds…\n"
-	.string "It has to be the wings.$"
+	.string "Sou o do meio dos IRMÃOS PÁSSARO.\p"
+	.string "A melhor coisa dos pássaros… são as\n"
+	.string "asas.$"
 
 FiveIsland_MemorialPillar_Text_ChazDefeat::
 	.string "Flap, flap!$"
 
 FiveIsland_MemorialPillar_Text_ChazPostBattle::
-	.string "There was a really somber guy\n"
-	.string "over that way.$"
+	.string "Tinha um cara bem triste ali adiante.$"
 
 FiveIsland_MemorialPillar_Text_HaroldIntro::
-	.string "I'm the youngest of the BIRD\n"
-	.string "BROTHERS.\p"
-	.string "The best thing about birds…\n"
-	.string "It has to be the down.$"
+	.string "Sou o caçula dos IRMÃOS PÁSSARO.\p"
+	.string "A melhor coisa dos pássaros… são as\n"
+	.string "penas macias.$"
 
 FiveIsland_MemorialPillar_Text_HaroldDefeat::
-	.string "Down is so comfy…\n"
-	.string "It makes me drowsy…$"
+	.string "As penas são tão fofinhas… Dá até\n"
+	.string "sono…$"
 
 FiveIsland_MemorialPillar_Text_HaroldPostBattle::
-	.string "It fills me with happiness when\n"
-	.string "bird POKéMON beg playfully…$"
+	.string "Fico feliz quando os POKéMON pássaros\n"
+	.string "pedem carinho…$"
 
 FiveIsland_MemorialPillar_Text_ScrubScrub::
-	.string "Scrub, scrub…$"
+	.string "Esfrega, esfrega…$"
 
 FiveIsland_MemorialPillar_Text_YourMonsLookHealthy::
-	.string "Hello…\n"
-	.string "Your POKéMON look healthy…$"
+	.string "Olá… Seus POKéMON parecem saudáveis…$"
 
 FiveIsland_MemorialPillar_Text_ThisIsWhereIBuriedMyOnix::
-	.string "This is where I buried my ONIX…\n"
-	.string "It was named TECTONIX…$"
+	.string "Foi aqui que enterrei meu ONIX… O nome\n"
+	.string "dele era TECTONIX…$"
 
 FiveIsland_MemorialPillar_Text_HereLiesTectonixLemonadeOffering::
-	.string "“Here lies TECTONIX” is engraved\n"
-	.string "on a boulder.\p"
-	.string "There is a LEMONADE placed as an\n"
-	.string "offering in front of the grave.$"
+	.string "“Aqui jaz TECTONIX”, diz a pedra.\p"
+	.string "Há uma LEMONADE como oferenda diante\n"
+	.string "do túmulo.$"
 
 FiveIsland_MemorialPillar_Text_LeaveAnotherLemonadeOffering::
-	.string "Would you like to leave another\n"
-	.string "LEMONADE as an offering?$"
+	.string "Quer deixar outra LEMONADE como\n"
+	.string "oferenda?$"
 
 FiveIsland_MemorialPillar_Text_PlacedCanOfLemonade::
-	.string "{PLAYER} placed a can of LEMONADE\n"
-	.string "in front of the grave.$"
+	.string "{PLAYER} colocou uma LEMONADE diante\n"
+	.string "do túmulo.$"
 
 FiveIsland_MemorialPillar_Text_ThankYouPleaseTakeThis::
-	.string "Th-thank you…\p"
-	.string "That was my TECTONIX's favorite\n"
-	.string "drink…\p"
-	.string "I don't even know you, but your\n"
-	.string "act of kindness…\p"
-	.string "It's uplifted me a little.\p"
-	.string "Can you please take this as my\n"
-	.string "thanks?$"
+	.string "O-obrigado…\p"
+	.string "Era a bebida favorita do meu TECTONIX…\p"
+	.string "Eu nem conheço você, mas esse gesto\n"
+	.string "tão gentil…\p"
+	.string "Me animou um pouco.\p"
+	.string "Aceite isto como agradecimento, por\n"
+	.string "favor.$"
 
 FiveIsland_MemorialPillar_Text_BeGoodToYourMonsToo::
-	.string "Please be good to your POKéMON,\n"
-	.string "too.$"
+	.string "Cuide bem dos seus POKéMON também.$"
 
 FiveIsland_MemorialPillar_Text_DontHaveRoomForIt::
-	.string "If you don't have room for it,\n"
-	.string "I'll hold it for you till next time.$"
+	.string "Se não tem espaço, eu guardo para você\n"
+	.string "até a próxima.$"
 
 FiveIsland_MemorialPillar_Text_StillHaveThingAsMyThanks::
-	.string "Oh, it's you from that time…\p"
-	.string "I still have that thing I wanted\n"
-	.string "you to have as my thanks.$"
+	.string "Ah, é você, daquela vez…\p"
+	.string "Ainda tenho aquilo que eu queria lhe dar\n"
+	.string "como agradecimento.$"
 
 FiveIsland_MemorialPillar_Text_ScrubScrubTectonix::
-	.string "Scrub, scrub…\p"
-	.string "… … …\n"
-	.string "TECTONIX…$"
+	.string "Esfrega, esfrega…\p"
+	.string "… … … TECTONIX…$"
 
 FiveIsland_MemorialPillar_Text_HereLiesTectonix::
-	.string "Boulders and rocks are neatly piled\n"
-	.string "up as a cairn.\p"
-	.string "“Here lies TECTONIX” is engraved\n"
-	.string "on a boulder.$"
+	.string "Pedras empilhadas com capricho formam\n"
+	.string "um túmulo.\p"
+	.string "“Aqui jaz TECTONIX”, diz uma delas.$"
 

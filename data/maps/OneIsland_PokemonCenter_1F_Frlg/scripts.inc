@@ -563,359 +563,316 @@ OneIsland_PokemonCenter_1F_Movement_BillExit::
 	step_end
 
 OneIsland_PokemonCenter_1F_Text_BillHeyThereCelio::
-	.string "BILL: Hey, there!\n"
-	.string "CELIO!$"
+	.string "BILL: Ei! CELIO!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioCantBelieveYouCameOut::
-	.string "CELIO: BILL!\n"
-	.string "I can't believe you came out here.$"
+	.string "CELIO: BILL! Não acredito que você veio\n"
+	.string "até aqui.$"
 
 OneIsland_PokemonCenter_1F_Text_BillHowsYourResearchComing::
-	.string "BILL: Well, absolutely!\n"
-	.string "How's your research coming along?\p"
-	.string "…Oh, wait a sec.$"
+	.string "BILL: Mas é claro! Como vai a pesquisa?\p"
+	.string "…Ah, espere um pouco.$"
 
 OneIsland_PokemonCenter_1F_Text_ThisIsMyBuddyCelio::
-	.string "{PLAYER}, this is my buddy CELIO.\n"
-	.string "He's one dedicated PC MANIAC!$"
+	.string "{PLAYER}, este é meu amigo CELIO. É um\n"
+	.string "MANÍACO POR PC dedicado!$"
 
 OneIsland_PokemonCenter_1F_Text_PlayerIsRisingPokemonChamp::
-	.string "CELIO, this is {PLAYER}, a rising\n"
-	.string "contender as the POKéMON CHAMP!$"
+	.string "CELIO, aqui está {PLAYER}, forte\n"
+	.string "candidato a CAMPEÃO POKéMON!$"
 
 OneIsland_PokemonCenter_1F_Text_PlayerIsReigningPokemonChamp::
-	.string "CELIO, this is {PLAYER}, the\n"
-	.string "reigning POKéMON CHAMP!$"
+	.string "CELIO, aqui está {PLAYER}, o atual\n"
+	.string "CAMPEÃO POKéMON!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioThatsReallyImpressive::
-	.string "CELIO: That's really impressive.\p"
-	.string "I hate to say it, but I have zero\n"
-	.string "aptitude for battling.\p"
-	.string "Anyways, I'm glad to meet you.$"
+	.string "CELIO: É mesmo impressionante.\p"
+	.string "Odeio admitir, mas não levo jeito para\n"
+	.string "batalhas.\p"
+	.string "Enfim, prazer em conhecer você.$"
 
 OneIsland_PokemonCenter_1F_Text_BillBringMeUpToSpeed::
-	.string "BILL: So, bring me up to speed.\n"
-	.string "How's your machine running?$"
+	.string "BILL: Então, me atualize. Como está a\n"
+	.string "sua máquina?$"
 
 OneIsland_PokemonCenter_1F_Text_CelioPCsCantLinkWithYours::
-	.string "CELIO: It's running fine, but we're\n"
-	.string "too remote out here.\p"
-	.string "The PCs on this island just can't\n"
-	.string "link with your PC, BILL.$"
+	.string "CELIO: Funciona bem, mas estamos longe\n"
+	.string "demais.\p"
+	.string "Os PCs desta ilha não conseguem se\n"
+	.string "conectar ao seu, BILL.$"
 
 OneIsland_PokemonCenter_1F_Text_BillLetMeHelpYou::
-	.string "BILL: Oh, yeah?\n"
-	.string "Okay, let me take a look-see.\p"
-	.string "…Hang on here…\n"
-	.string "I think we can make it work.\l"
-	.string "Let me help you, okay?$"
+	.string "BILL: É mesmo? Certo, deixe eu dar uma\n"
+	.string "olhada.\p"
+	.string "…Espere aí… Acho que dá para fazer\n"
+	.string "funcionar. Eu ajudo, tá?$"
 
 OneIsland_PokemonCenter_1F_Text_CanYouDeliverThisMeteoritePlayer::
-	.string "{PLAYER}, can I get you to wait for\n"
-	.string "me just a bit?\p"
-	.string "…Actually, can I get you to do\n"
-	.string "me a favor?\p"
-	.string "The island next to this one's\n"
-	.string "called TWO ISLAND.\p"
-	.string "There's a guy there that runs\n"
-	.string "a GAME CORNER.\p"
-	.string "He has this thing for rare rocks\n"
-	.string "and gems.\p"
-	.string "We keep in touch, being fellow\n"
-	.string "maniacs.\p"
-	.string "So, can I get you to deliver this\n"
-	.string "METEORITE to him?$"
+	.string "{PLAYER}, pode me esperar um pouco?\p"
+	.string "…Aliás, pode me fazer um favor?\p"
+	.string "A ilha ao lado se chama TWO ISLAND.\p"
+	.string "Lá tem um cara que cuida de um CASSINO.\p"
+	.string "Ele é louco por pedras e gemas raras.\p"
+	.string "Mantemos contato, já que somos dois\n"
+	.string "maníacos.\p"
+	.string "Então, pode levar este METEORITE para\n"
+	.string "ele?$"
 
 OneIsland_PokemonCenter_1F_Text_AcceptedMeteoriteFromBill::
-	.string "{PLAYER} accepted the METEORITE\n"
-	.string "from BILL.$"
+	.string "{PLAYER} aceitou o METEORITE de BILL.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioPleaseTakeThis::
-	.string "CELIO: {PLAYER}, if you are going\n"
-	.string "to TWO ISLAND, please take this.$"
+	.string "CELIO: {PLAYER}, se vai a TWO ISLAND,\n"
+	.string "leve isto.$"
 
 OneIsland_PokemonCenter_1F_Text_PassLetsYouTravelBetweenIslands::
-	.string "It's a PASS for the ferry service\n"
-	.string "serving the local islands.\p"
-	.string "It will let you travel between the\n"
-	.string "ISLANDS ONE, TWO, and THREE.\p"
-	.string "Oh, you should have this, too.$"
+	.string "É um PASSE para a balsa das ilhas daqui.\p"
+	.string "Com ele, você viaja entre as ILHAS ONE,\n"
+	.string "TWO e THREE.\p"
+	.string "Ah, fique com isto também.$"
 
 OneIsland_PokemonCenter_1F_Text_ReceivedExtraPageForTownMap::
-	.string "{PLAYER} received an extra page\n"
-	.string "for the TOWN MAP!$"
+	.string "{PLAYER} recebeu uma página extra do\n"
+	.string "TOWN MAP!$"
 
 OneIsland_PokemonCenter_1F_Text_ReceivedTownMap::
-	.string "{PLAYER} received\n"
-	.string "a TOWN MAP!$"
+	.string "{PLAYER} recebeu um TOWN MAP!$"
 
 OneIsland_PokemonCenter_1F_Text_BillCatchYouLater::
-	.string "BILL: I'll catch you later!\n"
-	.string "Say hi to the guy for me!$"
+	.string "BILL: Até mais! Mande um oi para o cara\n"
+	.string "por mim!$"
 
 OneIsland_PokemonCenter_1F_Text_HmmHowAboutLikeThis::
 	.string "Hmm…\p"
-	.string "How about we try this like this…$"
+	.string "E se tentarmos assim…$"
 
 OneIsland_PokemonCenter_1F_Text_GotPCWorkingStrollAWhileMore::
-	.string "Oh, hey, {PLAYER}!\p"
-	.string "Did you see?\n"
-	.string "We got the PC working!\p"
-	.string "I've got a few things to show\n"
-	.string "CELIO here.\p"
-	.string "Can you go out on a stroll or\n"
-	.string "something for a while more?$"
+	.string "Ah, oi, {PLAYER}!\p"
+	.string "Viu só? Fizemos o PC funcionar!\p"
+	.string "Tenho umas coisas para mostrar ao\n"
+	.string "CELIO.\p"
+	.string "Pode dar mais uma voltinha por aí?$"
 
 OneIsland_PokemonCenter_1F_Text_SorryForBeingPoorHost::
-	.string "I'm sorry for taking up so much of\n"
-	.string "BILL's time.\p"
-	.string "I'm also sorry for being such a \n"
-	.string "poor host on your visit here.$"
+	.string "Desculpe por tomar tanto tempo do\n"
+	.string "BILL.\p"
+	.string "E desculpe também por ser um anfitrião\n"
+	.string "tão ruim.$"
 
 OneIsland_PokemonCenter_1F_Text_UsualPCServicesUnavailable::
-	.string "The usual PC services aren't\n"
-	.string "available…$"
+	.string "Os serviços normais do PC estão fora do\n"
+	.string "ar…$"
 
 OneIsland_PokemonCenter_1F_Text_BillOhHeyPlayer::
-	.string "BILL: Oh, hey!\n"
-	.string "{PLAYER}!$"
+	.string "BILL: Ah, oi! {PLAYER}!$"
 
 OneIsland_PokemonCenter_1F_Text_BillWeGotItDone::
-	.string "BILL: What kept you so long?\n"
-	.string "Been out having a good time?\p"
-	.string "We got it done.\n"
-	.string "The PCs are up and running!$"
+	.string "BILL: Por que demorou tanto? Estava se\n"
+	.string "divertindo?\p"
+	.string "Terminamos. Os PCs estão funcionando!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioJobWentQuick::
-	.string "CELIO: The job went incredibly\n"
-	.string "quick.\p"
-	.string "BILL is one amazing guy…$"
+	.string "CELIO: Foi incrivelmente rápido.\p"
+	.string "O BILL é um cara incrível…$"
 
 OneIsland_PokemonCenter_1F_Text_BillYouveLearnedALot::
-	.string "BILL: No, no! There was almost\n"
-	.string "nothing left for me to do.\p"
-	.string "CELIO, I have to hand it to you.\n"
-	.string "You've learned a lot.$"
+	.string "BILL: Que nada! Quase não sobrou nada\n"
+	.string "para eu fazer.\p"
+	.string "CELIO, tiro o chapéu. Você aprendeu\n"
+	.string "muito.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioOhReallyEhehe::
-	.string "CELIO: Oh, really?\n"
-	.string "Ehehe…$"
+	.string "CELIO: Ah, é mesmo? Ehehe…$"
 
 OneIsland_PokemonCenter_1F_Text_BillWeShouldHeadBackToKanto::
-	.string "BILL: Well, there you have it.\n"
-	.string "I'm finished with the job.\l"
-	.string "We should head back to KANTO.\p"
-	.string "CELIO, I'll be seeing you again.$"
+	.string "BILL: Bom, é isso. Terminei o serviço.\n"
+	.string "Vamos voltar para KANTO.\p"
+	.string "CELIO, a gente se vê.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioPromiseIllShowYouAroundSometime::
-	.string "CELIO: {PLAYER}, I'm really sorry\n"
-	.string "that we sent you off alone today.\p"
-	.string "I promise, I will show you around\n"
-	.string "these islands sometime.$"
+	.string "CELIO: {PLAYER}, desculpe por termos\n"
+	.string "mandado você sozinho hoje.\p"
+	.string "Prometo que um dia eu lhe mostro estas\n"
+	.string "ilhas.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioImModifyingMyNetworkMachine::
-	.string "CELIO: Hello!\n"
-	.string "You look awfully busy as always.\p"
-	.string "How am I doing?\p"
-	.string "Well, I'm modifying my Network\n"
-	.string "Machine.\p"
-	.string "When I get done with the machine,\n"
-	.string "I hope you'll be first to use it,\l"
-	.string "{PLAYER}.$"
+	.string "CELIO: Olá! Parece que você continua na\n"
+	.string "correria.\p"
+	.string "Como vou?\p"
+	.string "Bom, estou modificando minha Máquina de\n"
+	.string "Rede.\p"
+	.string "Quando ficar pronta, espero que\n"
+	.string "{PLAYER} seja o primeiro a usar.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioCaughtMoreMonMaybeICanBeUseful::
-	.string "CELIO: {PLAYER}, how have things\n"
-	.string "been for you?\p"
-	.string "Oh, is that right?\n"
-	.string "You've caught more POKéMON.\p"
-	.string "Do you know what?\n"
-	.string "Maybe I can be useful to you.$"
+	.string "CELIO: {PLAYER}, como vão as coisas?\p"
+	.string "Ah, é? Capturou mais POKéMON.\p"
+	.string "Quer saber? Talvez eu possa ser útil.$"
 
 OneIsland_PokemonCenter_1F_Text_YoullBeTradingFromTrainersFarAway::
-	.string "I'm modifying the Network Machine\n"
-	.string "right now.\p"
-	.string "I'm changing it so it can handle\n"
-	.string "trades over long distances.\p"
-	.string "When I get finished, you'll be\n"
-	.string "trading for exotic POKéMON from\l"
-	.string "TRAINERS far away.$"
+	.string "Estou modificando a Máquina de Rede.\p"
+	.string "Quero que ela faça trocas a longas\n"
+	.string "distâncias.\p"
+	.string "Quando terminar, você vai trocar\n"
+	.string "POKéMON exóticos com TREINADORES\l"
+	.string "distantes.$"
 
 OneIsland_PokemonCenter_1F_Text_NeedsSpecialGemstone::
-	.string "But, there is a slight catch.\p"
-	.string "For the link to work, the Machine\n"
-	.string "needs a special gemstone.\p"
-	.string "It's supposed to be on ONE ISLAND,\n"
-	.string "but I haven't found one yet.\p"
-	.string "Who knows where it could be.$"
+	.string "Mas há um probleminha.\p"
+	.string "Para a conexão funcionar, a Máquina\n"
+	.string "precisa de uma gema especial.\p"
+	.string "Ela deveria estar em ONE ISLAND, mas\n"
+	.string "ainda não achei.\p"
+	.string "Quem sabe onde pode estar.$"
 
 OneIsland_PokemonCenter_1F_Text_TryingToFindGem::
-	.string "I was trying to find the gem\n"
-	.string "even while I was studying.\p"
-	.string "As a result, I've made no headway\n"
-	.string "in both my search and studies…\p"
-	.string "If I relied on BILL, I'm sure my\n"
-	.string "research would progress.\p"
-	.string "But this time, I want to try to do\n"
-	.string "things by myself.$"
+	.string "Eu procurava a gema enquanto estudava.\p"
+	.string "Resultado: não avancei nem na busca,\n"
+	.string "nem na pesquisa…\p"
+	.string "Com a ajuda do BILL, tenho certeza de\n"
+	.string "que avançaria.\p"
+	.string "Mas desta vez quero tentar por conta\n"
+	.string "própria.$"
 
 OneIsland_PokemonCenter_1F_Text_OhThats::
-	.string "Oh!\n"
-	.string "Th-that's…$"
+	.string "Oh! E-essa é…$"
 
 OneIsland_PokemonCenter_1F_Text_HandedRubyToCelio::
-	.string "{PLAYER} handed the RUBY\n"
-	.string "to CELIO.$"
+	.string "{PLAYER} entregou a RUBY a CELIO.$"
 
 OneIsland_PokemonCenter_1F_Text_MayIAskOneMoreFavor::
-	.string "Thank you!\n"
-	.string "{PLAYER}, you're simply amazing.\p"
-	.string "… … …  … … …\p"
-	.string "Um… May I ask one more giant favor\n"
-	.string "of you?$"
+	.string "Obrigado! {PLAYER}, você é incrível.\p"
+	.string "… … … … … …\p"
+	.string "Hã… Posso pedir mais um favor gigante?$"
 
 OneIsland_PokemonCenter_1F_Text_PleaseINeedYourHelp::
-	.string "It… It's not anything weird.\n"
-	.string "Please, I need your help.$"
+	.string "N-não é nada estranho. Por favor,\n"
+	.string "preciso da sua ajuda.$"
 
 OneIsland_PokemonCenter_1F_Text_AnotherGemstoneInSeviiIslands::
-	.string "While I was studying gemstones,\n"
-	.string "I discovered something important.\p"
-	.string "There is another gem that forms\n"
-	.string "a pair with this RUBY.\p"
-	.string "That other gemstone is supposed to\n"
-	.string "be in the SEVII ISLANDS.\p"
-	.string "{PLAYER}, please, I need you to go\n"
-	.string "find the other gem.\p"
-	.string "{PLAYER}, may I have your ferry\n"
-	.string "PASS and the TOWN MAP?$"
+	.string "Estudando gemas, descobri algo\n"
+	.string "importante.\p"
+	.string "Existe outra gema que forma par com\n"
+	.string "esta RUBY.\p"
+	.string "Ela deve estar nas SEVII ISLANDS.\p"
+	.string "{PLAYER}, por favor, encontre a outra\n"
+	.string "gema.\p"
+	.string "{PLAYER}, pode me dar seu PASSE da balsa\n"
+	.string "e o TOWN MAP?$"
 
 OneIsland_PokemonCenter_1F_Text_ReturnedTriPassForRainbowPass::
-	.string "{PLAYER} returned the TRI-PASS and\n"
-	.string "received the RAINBOW PASS.$"
+	.string "{PLAYER} devolveu o TRI-PASS e recebeu\n"
+	.string "o RAINBOW PASS.$"
 
 OneIsland_PokemonCenter_1F_Text_ObtainedExtraMapPage::
-	.string "Obtained an extra page for the\n"
-	.string "TOWN MAP!$"
+	.string "Você recebeu uma página extra do TOWN\n"
+	.string "MAP!$"
 
 OneIsland_PokemonCenter_1F_Text_PassLetYouGetToAllIslands::
-	.string "This is my own ferry PASS.\p"
-	.string "It will let you get to all the\n"
-	.string "SEVII ISLANDS.\p"
-	.string "{PLAYER}, please, I can't do\n"
-	.string "it without your help.$"
+	.string "Este é o meu próprio PASSE da balsa.\p"
+	.string "Com ele, você chega a todas as SEVII\n"
+	.string "ISLANDS.\p"
+	.string "{PLAYER}, por favor, não consigo sem a\n"
+	.string "sua ajuda.$"
 
 OneIsland_PokemonCenter_1F_Text_HandedSapphireToCelio::
-	.string "{PLAYER} handed the SAPPHIRE\n"
-	.string "to CELIO.$"
+	.string "{PLAYER} entregou a SAPPHIRE a CELIO.$"
 
 OneIsland_PokemonCenter_1F_Text_ThankYouGiveMeTime::
-	.string "CELIO: So this is the gem that\n"
-	.string "forms a pair with the RUBY…\p"
-	.string "{PLAYER}, you've gone through a lot\n"
-	.string "to get this, didn't you?\p"
-	.string "You don't have to tell me. I know\n"
-	.string "it wasn't easy.\p"
-	.string "Thank you so much!\p"
-	.string "Now it's my turn to work for you!\n"
-	.string "Please give me a little time.$"
+	.string "CELIO: Então esta é a gema que forma\n"
+	.string "par com a RUBY…\p"
+	.string "{PLAYER}, você passou por muita coisa\n"
+	.string "para consegui-la, não foi?\p"
+	.string "Nem precisa contar. Sei que não foi\n"
+	.string "fácil.\p"
+	.string "Muito obrigado!\p"
+	.string "Agora é minha vez de trabalhar por\n"
+	.string "você! Me dê um tempinho.$"
 
 OneIsland_PokemonCenter_1F_Text_OkayThisIsGood::
-	.string "Okay, this is good…$"
+	.string "Certo, muito bem…$"
 
 OneIsland_PokemonCenter_1F_Text_LinkedUpWithLanette::
-	.string "I did it!\n"
-	.string "I linked up with LANETTE!$"
+	.string "Consegui! Me conectei com a LANETTE!$"
 
 OneIsland_PokemonCenter_1F_Text_ManagedToLinkWithHoennThankYou::
-	.string "{PLAYER}…\n"
-	.string "{PLAYER}, I did it!\p"
-	.string "I've managed to link up with\n"
-	.string "TRAINERS in the HOENN region!\p"
-	.string "Finally, the Network Machine is\n"
-	.string "fully operational!\p"
-	.string "{PLAYER}, I owe it all to you!\p"
-	.string "Thanks to you, my dream came\n"
-	.string "true…$"
+	.string "{PLAYER}… {PLAYER}, eu consegui!\p"
+	.string "Me conectei com TREINADORES da região\n"
+	.string "de HOENN!\p"
+	.string "Enfim, a Máquina de Rede funciona por\n"
+	.string "completo!\p"
+	.string "{PLAYER}, devo tudo isso a você!\p"
+	.string "Graças a você, meu sonho se realizou…$"
 
 OneIsland_PokemonCenter_1F_Text_WishYouBestOfLuck::
-	.string "I…\n"
-	.string "I'm not crying.\p"
-	.string "That's enough about me!\p"
-	.string "{PLAYER}, you're going to keep\n"
-	.string "looking for exotic POKéMON, right?\p"
-	.string "I wish you the best of luck!$"
+	.string "E-eu não estou chorando.\p"
+	.string "Chega de falar de mim!\p"
+	.string "{PLAYER}, você vai continuar atrás de\n"
+	.string "POKéMON exóticos, certo?\p"
+	.string "Desejo a você toda a sorte!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioHearingRumorsAboutYou::
-	.string "CELIO: Hello!\p"
-	.string "{PLAYER}, I've been hearing rumors\n"
-	.string "about you.$"
+	.string "CELIO: Olá!\p"
+	.string "{PLAYER}, tenho ouvido boatos sobre\n"
+	.string "você.$"
 
 OneIsland_PokemonCenter_1F_Text_BillsFirstMonWasAbra::
-	.string "{PLAYER}, what's your favorite kind\n"
-	.string "of POKéMON?\p"
-	.string "BILL is a POKéMANIAC, so he loves\n"
-	.string "every kind.\p"
-	.string "Apparently, the first one he caught\n"
-	.string "was an ABRA.$"
+	.string "{PLAYER}, qual é o seu tipo favorito de\n"
+	.string "POKéMON?\p"
+	.string "O BILL é POKéMANÍACO, então adora\n"
+	.string "todos.\p"
+	.string "Parece que o primeiro que ele pegou foi\n"
+	.string "um ABRA.$"
 
 OneIsland_PokemonCenter_1F_Text_BillsHometownInGoldenrod::
-	.string "By the way, {PLAYER}, you're from\n"
-	.string "PALLET TOWN, aren't you?\p"
-	.string "I've heard that it's a quiet and\n"
-	.string "pleasant place.\p"
-	.string "BILL's hometown is GOLDENROD CITY,\n"
-	.string "where his folks still live.\p"
-	.string "I've heard that it's quite the\n"
-	.string "festive, bustling city.\p"
-	.string "I'd like to go there one day.$"
+	.string "Aliás, {PLAYER}, você é de PALLET TOWN,\n"
+	.string "não é?\p"
+	.string "Dizem que é um lugar calmo e agradável.\p"
+	.string "O BILL é de GOLDENROD CITY, onde a\n"
+	.string "família dele ainda mora.\p"
+	.string "Dizem que é uma cidade festiva e\n"
+	.string "movimentada.\p"
+	.string "Quero ir lá um dia.$"
 
 OneIsland_PokemonCenter_1F_Text_BillCantStomachMilk::
-	.string "{PLAYER}, is there anything that\n"
-	.string "you can't stand?\p"
-	.string "Apparently, BILL simply can't\n"
-	.string "stomach milk at all.$"
+	.string "{PLAYER}, há algo que você não suporta?\p"
+	.string "Parece que o BILL não aguenta leite de\n"
+	.string "jeito nenhum.$"
 
 OneIsland_PokemonCenter_1F_Text_CameFromPalletDontKnowIt::
-	.string "Oh, you're a stranger here!\n"
-	.string "Hi! Where did you come from?\p"
-	.string "…PALLET TOWN?\n"
-	.string "I don't know it!$"
+	.string "Ah, você é de fora! Oi! De onde veio?\p"
+	.string "…PALLET TOWN? Não conheço!$"
 
 OneIsland_PokemonCenter_1F_Text_EnormousVolcanoOnIsland::
-	.string "On this island, there's an enormous\n"
-	.string "volcano.\p"
-	.string "It hasn't erupted lately, so why\n"
-	.string "not enjoy a hike?$"
+	.string "Nesta ilha há um vulcão enorme.\p"
+	.string "Faz tempo que não entra em erupção. Que\n"
+	.string "tal uma caminhada?$"
 
 OneIsland_PokemonCenter_1F_Text_WishICouldTradeWithBoyfriend::
-	.string "I wish I could trade POKéMON with\n"
-	.string "my boyfriend who lives far away…$"
+	.string "Queria poder trocar POKéMON com meu\n"
+	.string "namorado, que mora longe…$"
 
 OneIsland_PokemonCenter_1F_Text_TradedWithFarAwayBoyfriend::
-	.string "I traded POKéMON with my boyfriend\n"
-	.string "far away!\p"
-	.string "Everyone's saying that we can\n"
-	.string "thank you and CELIO.\p"
-	.string "So, thank you!$"
+	.string "Troquei POKéMON com meu namorado, que\n"
+	.string "mora longe!\p"
+	.string "Todo mundo diz que foi graças a você e\n"
+	.string "ao CELIO.\p"
+	.string "Então, obrigada!$"
 
 OneIsland_PokemonCenter_1F_Text_MachineUnderAdjustment::
-	.string "Network Machine\n"
-	.string "Link Level 0\p"
-	.string "…POKéMON Storage System under\n"
-	.string "adjustment…$"
+	.string "Máquina de Rede Nível de Conexão 0\p"
+	.string "…Sistema de Armazenamento POKéMON em\n"
+	.string "ajuste…$"
 
 OneIsland_PokemonCenter_1F_Text_MachineLinkedWithKanto::
-	.string "Network Machine\n"
-	.string "Link Level 1\p"
-	.string "Link established with the KANTO\n"
-	.string "region.$"
+	.string "Máquina de Rede Nível de Conexão 1\p"
+	.string "Conexão feita com a região de KANTO.$"
 
 OneIsland_PokemonCenter_1F_Text_MachineLinkedWithKantoAndHoenn::
-	.string "Network Machine\n"
-	.string "Link Level 2\p"
-	.string "Link established with the KANTO\n"
-	.string "and HOENN regions.$"
+	.string "Máquina de Rede Nível de Conexão 2\p"
+	.string "Conexão feita com as regiões de KANTO e\n"
+	.string "HOENN.$"
 
 OneIsland_PokemonCenter_1F_Text_ObtainedTriPass::
-	.string "Obtained the TRI-PASS!$"
+	.string "Você recebeu o TRI-PASS!$"
 

@@ -239,26 +239,23 @@ SixIsland_DottedHole_SapphireRoom_EventScript_BrailleMessage::
 	end
 
 SixIsland_DottedHole_SapphireRoom_Text_FoundSapphire::
-	.string "{PLAYER} found a SAPPHIRE!$"
+	.string "{PLAYER} encontrou uma SAPPHIRE!$"
 
 SixIsland_DottedHole_SapphireRoom_Text_IWasRightInTailingYou::
-	.string "Fufu… Fufufufu…\n"
-	.string "I guessed right.\p"
-	.string "I was right in tailing you!$"
+	.string "Fufu… Fufufufu… Acertei em cheio.\p"
+	.string "Fiz bem em seguir você!$"
 
 SixIsland_DottedHole_SapphireRoom_Text_SellToTeamRocketTellPassword::
-	.string "I knew that there was a SAPPHIRE\n"
-	.string "here, so it belongs to me!\p"
-	.string "I'll sell it to TEAM ROCKET for\n"
-	.string "serious money.\p"
-	.string "…D-don't glare at me like that!\p"
-	.string "If you want it back, why don't you\n"
-	.string "go get it after I sell it?\p"
-	.string "I'll even tell you one of the\n"
-	.string "passwords to TEAM ROCKET's\l"
-	.string "WAREHOUSE.\p"
-	.string "The WAREHOUSE password I know is\n"
-	.string "“Yes, nah, CHANSEY.”\p"
-	.string "I'm done.\n"
-	.string "Don't think badly of me!$"
+	.string "Eu sabia que havia uma SAPPHIRE aqui,\n"
+	.string "então ela é minha!\p"
+	.string "Vou vendê-la à EQUIPE ROCKET por uma\n"
+	.string "fortuna.\p"
+	.string "…N-não me olhe assim!\p"
+	.string "Se quer de volta, vá buscar depois que\n"
+	.string "eu vender.\p"
+	.string "Até digo uma das senhas do DEPÓSITO da\n"
+	.string "EQUIPE ROCKET.\p"
+	.string "A senha que eu sei é “Yes, nah,\n"
+	.string "CHANSEY.”\p"
+	.string "Fui. Não me leve a mal!$"
 

@@ -6,10 +6,10 @@ FiveIsland_House2_EventScript_OldMan::
 	end
 
 FiveIsland_House2_Text_MeadowBelongedToFamily::
-	.string "That MEADOW has belonged to our\n"
-	.string "family for generations.\p"
-	.string "I should have had a giant mansion\n"
-	.string "built on it.\p"
-	.string "It would be preferable to having\n"
-	.string "those thugs run wild on it!$"
+	.string "O MEADOW é da nossa família há\n"
+	.string "gerações.\p"
+	.string "Eu devia ter construído uma mansão\n"
+	.string "enorme lá.\p"
+	.string "Seria melhor do que ver aqueles\n"
+	.string "bandidos tomando conta!$"
 

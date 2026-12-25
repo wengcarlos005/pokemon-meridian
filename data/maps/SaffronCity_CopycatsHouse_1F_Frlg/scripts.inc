@@ -20,14 +20,14 @@ SaffronCity_CopycatsHouse_1F_EventScript_Chansey::
 	end
 
 SaffronCity_CopycatsHouse_1F_Text_DaughterIsSelfCentered::
-	.string "My daughter is so self-centered.\n"
-	.string "She has but a few friends.$"
+	.string "Minha filha é muito egocêntrica. Tem\n"
+	.string "poucos amigos.$"
 
 SaffronCity_CopycatsHouse_1F_Text_DaughterLikesToMimicPeople::
-	.string "My daughter likes to mimic people.\n"
-	.string "It's rather vexing.\p"
-	.string "Her mimicry has earned her the\n"
-	.string "nickname COPYCAT around here.$"
+	.string "Minha filha gosta de imitar os outros. É\n"
+	.string "irritante.\p"
+	.string "De tanto imitar, ganhou o apelido de\n"
+	.string "IMITADORA.$"
 
 SaffronCity_CopycatsHouse_1F_Text_Chansey::
 	.string "CHANSEY: Chaan! Sii!$"

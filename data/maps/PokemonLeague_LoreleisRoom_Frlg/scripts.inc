@@ -93,35 +93,31 @@ PokemonLeague_LoreleisRoom_EventScript_DefeatedLorelei::
 	end
 
 PokemonLeague_LoreleisRoom_Text_Intro::
-	.string "Welcome to the POKéMON LEAGUE.\p"
-	.string "I am LORELEI of the ELITE FOUR.\p"
-	.string "No one can best me when it comes\n"
-	.string "to icy POKéMON.\p"
-	.string "Freezing moves are powerful.\p"
-	.string "Your POKéMON will be at my mercy\n"
-	.string "when they are frozen solid.\p"
-	.string "Hahaha!\n"
-	.string "Are you ready?{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "Boas-vindas à LIGA POKéMON.\p"
+	.string "Sou LORELEI, da ELITE DOS QUATRO.\p"
+	.string "Ninguém me supera em POKéMON de gelo.\p"
+	.string "Golpes congelantes são poderosos.\p"
+	.string "Quando congelarem, seus POKéMON\n"
+	.string "estarão à minha mercê.\p"
+	.string "Hahaha! Vamos começar?{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LoreleisRoom_Text_RematchIntro::
-	.string "Welcome to the POKéMON LEAGUE.\p"
-	.string "I, LORELEI of the ELITE FOUR,\n"
-	.string "have returned!\p"
-	.string "You know how it goes.\n"
-	.string "No one can best me when it comes\l"
-	.string "to icy POKéMON.\p"
-	.string "Freezing moves are powerful.\p"
-	.string "Your POKéMON will be at my mercy\n"
-	.string "when they are frozen solid.\p"
-	.string "Hahaha!\n"
-	.string "Are you ready?{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "Boas-vindas à LIGA POKéMON.\p"
+	.string "Eu, LORELEI, da ELITE DOS QUATRO,\n"
+	.string "voltei!\p"
+	.string "Você já sabe. Ninguém me supera em\n"
+	.string "POKéMON de gelo.\p"
+	.string "Golpes congelantes são poderosos.\p"
+	.string "Quando congelarem, seus POKéMON\n"
+	.string "estarão à minha mercê.\p"
+	.string "Hahaha! Vamos começar?{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LoreleisRoom_Text_Defeat::
-	.string "…Things shouldn't be this way!$"
+	.string "…Não era para ser assim!$"
 
 PokemonLeague_LoreleisRoom_Text_PostBattle::
-	.string "You're better than I thought.\n"
-	.string "Go on ahead.\p"
-	.string "You only got a taste of the\n"
-	.string "POKéMON LEAGUE's power.$"
+	.string "Você é melhor do que pensei. Pode\n"
+	.string "seguir.\p"
+	.string "Só provou um gostinho do poder da LIGA\n"
+	.string "POKéMON.$"
 

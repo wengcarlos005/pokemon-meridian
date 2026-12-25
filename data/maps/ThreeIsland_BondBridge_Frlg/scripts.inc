@@ -10,103 +10,91 @@ ThreeIsland_BondBridge_EventScript_BondBridgeSign::
 	end
 
 ThreeIsland_BondBridge_Text_NikkiIntro::
-	.string "The salty tang of the sea…\n"
-	.string "It tickles my heart.$"
+	.string "O cheiro salgado do mar… Faz cócegas no\n"
+	.string "coração.$"
 
 ThreeIsland_BondBridge_Text_NikkiDefeat::
-	.string "…Sniff, sniff…\n"
-	.string "Something smells unpleasant…$"
+	.string "…Snif, snif… Que cheiro desagradável…$"
 
 ThreeIsland_BondBridge_Text_NikkiPostBattle::
-	.string "Perhaps that reek is your sweaty\n"
-	.string "POKéMON's body odor…$"
+	.string "Talvez o fedor seja do suor do seu\n"
+	.string "POKéMON…$"
 
 ThreeIsland_BondBridge_Text_VioletIntro::
-	.string "Where are you off to in such\n"
-	.string "a hurry?$"
+	.string "Aonde vai com tanta pressa?$"
 
 ThreeIsland_BondBridge_Text_VioletDefeat::
-	.string "You're raising some wonderful\n"
-	.string "POKéMON.$"
+	.string "Você cria POKéMON maravilhosos.$"
 
 ThreeIsland_BondBridge_Text_VioletPostBattle::
-	.string "If you keep going this way, you'll\n"
-	.string "eventually reach BERRY FOREST.$"
+	.string "Se seguir por aqui, vai acabar chegando\n"
+	.string "à BERRY FOREST.$"
 
 ThreeIsland_BondBridge_Text_AmiraIntro::
-	.string "My mommy said that I can't swim\n"
-	.string "without my float ring.$"
+	.string "Mamãe disse que não posso nadar sem a\n"
+	.string "boia.$"
 
 ThreeIsland_BondBridge_Text_AmiraDefeat::
-	.string "Waaah!\n"
-	.string "Waaah!$"
+	.string "Buááá! Buááá!$"
 
 ThreeIsland_BondBridge_Text_AmiraPostBattle::
-	.string "This year, I'm going to finally\n"
-	.string "learn how to swim!$"
+	.string "Este ano eu finalmente vou aprender a\n"
+	.string "nadar!$"
 
 ThreeIsland_BondBridge_Text_AlexisIntro::
-	.string "Yay, yay!\n"
-	.string "POKéMON!$"
+	.string "Oba, oba! POKéMON!$"
 
 ThreeIsland_BondBridge_Text_AlexisDefeat::
-	.string "What happens now?$"
+	.string "E agora, o que acontece?$"
 
 ThreeIsland_BondBridge_Text_AlexisPostBattle::
-	.string "Did I just win?\n"
-	.string "Or did I lose?$"
+	.string "Eu ganhei? Ou perdi?$"
 
 ThreeIsland_BondBridge_Text_TishaIntro::
-	.string "Oh, no, don't come here!\n"
-	.string "Please, stay away from me!$"
+	.string "Ah, não, não venha para cá! Fique longe\n"
+	.string "de mim, por favor!$"
 
 ThreeIsland_BondBridge_Text_TishaDefeat::
-	.string "Okay, you've won!\n"
-	.string "Now will you please go away?$"
+	.string "Tá, você ganhou! Agora pode ir embora?$"
 
 ThreeIsland_BondBridge_Text_TishaPostBattle::
-	.string "A POKéMON bit through my \n"
-	.string "swimsuit.\p"
-	.string "I can't get out of the water!$"
+	.string "Um POKéMON mordeu meu maiô.\p"
+	.string "Não posso sair da água!$"
 
 ThreeIsland_BondBridge_Text_JoyIntro::
-	.string "JOY: We'll teach you what our\n"
-	.string "favorite POKéMON is!$"
+	.string "JOY: Vamos mostrar nossos POKéMON\n"
+	.string "favoritos!$"
 
 ThreeIsland_BondBridge_Text_JoyDefeat::
-	.string "JOY: Ohh…\n"
-	.string "MEG!$"
+	.string "JOY: Ahh… MEG!$"
 
 ThreeIsland_BondBridge_Text_JoyPostBattle::
-	.string "JOY: Wasn't that fun?\n"
-	.string "I hope we can battle again!$"
+	.string "JOY: Não foi divertido? Espero batalhar\n"
+	.string "de novo!$"
 
 ThreeIsland_BondBridge_Text_JoyNotEnoughMons::
-	.string "JOY: I really want to battle with\n"
-	.string "MEG.\p"
-	.string "One POKéMON isn't enough.$"
+	.string "JOY: Quero muito batalhar com a MEG.\p"
+	.string "Um POKéMON não basta.$"
 
 ThreeIsland_BondBridge_Text_MegIntro::
-	.string "MEG: We'll show you our favorite\n"
-	.string "POKéMON.$"
+	.string "MEG: Vamos mostrar nossos POKéMON\n"
+	.string "favoritos.$"
 
 ThreeIsland_BondBridge_Text_MegDefeat::
-	.string "MEG: Ohh…\n"
-	.string "JOY!$"
+	.string "MEG: Ahh… JOY!$"
 
 ThreeIsland_BondBridge_Text_MegPostBattle::
-	.string "MEG: JOY, wasn't that fun?$"
+	.string "MEG: JOY, não foi divertido?$"
 
 ThreeIsland_BondBridge_Text_MegNotEnoughMons::
-	.string "MEG: I want to battle together\n"
-	.string "with JOY.\p"
-	.string "One POKéMON isn't enough.$"
+	.string "MEG: Quero batalhar junto com a JOY.\p"
+	.string "Um POKéMON não basta.$"
 
 ThreeIsland_BondBridge_Text_BerryForestAhead::
-	.string "BERRY FOREST AHEAD$"
+	.string "BERRY FOREST LOGO À FRENTE$"
 
 ThreeIsland_BondBridge_Text_BondBridgeSign::
-	.string "BOND BRIDGE\n"
-	.string "Please be quiet when crossing.\p"
-	.string "BERRY FOREST AHEAD$"
+	.string "BOND BRIDGE Faça silêncio ao\n"
+	.string "atravessar.\p"
+	.string "BERRY FOREST LOGO À FRENTE$"
 

@@ -60,45 +60,41 @@ ThreeIsland_BerryForest_EventScript_BewareSign::
 	end
 
 ThreeIsland_BerryForest_Text_HelpScaryPokemon::
-	.string "LOSTELLE: Whimper… Sniff…\n"
-	.string "Oh! Please, help!\p"
-	.string "A scary POKéMON appeared there\n"
-	.string "a little while ago.\p"
-	.string "It kept scaring.\n"
-	.string "It made LOSTELLE scared.\p"
-	.string "I'm too scared to move!\n"
-	.string "But I want to go home…$"
+	.string "LOSTELLE: Snif… Buá… Ah! Socorro, por\n"
+	.string "favor!\p"
+	.string "Um POKéMON assustador apareceu ali\n"
+	.string "agora há pouco.\p"
+	.string "Ele não parava de assustar. A LOSTELLE\n"
+	.string "ficou com medo.\p"
+	.string "Não consigo nem me mexer! Mas quero ir\n"
+	.string "para casa…$"
 
 ThreeIsland_BerryForest_Text_HereItComesAgain::
-	.string "Oh! Here it comes again!\n"
-	.string "No! Go away! It's scaring me!\p"
-	.string "Waaaaaaah!\n"
-	.string "I want my daddy!$"
+	.string "Ah! Lá vem ele de novo! Não! Vá embora!\n"
+	.string "Que medo!\p"
+	.string "Buááááá! Quero meu papai!$"
 
 ThreeIsland_BerryForest_Text_ThankYouHaveThis::
-	.string "Ohh! That was so scary!\n"
-	.string "Thank you!\p"
-	.string "LOSTELLE came to pick some\n"
-	.string "BERRIES.\p"
-	.string "You can have this!$"
+	.string "Ahh! Que susto! Obrigada!\p"
+	.string "A LOSTELLE veio colher umas FRUTAS.\p"
+	.string "Pode ficar com isto!$"
 
 ThreeIsland_BerryForest_Text_LetsGoHome::
-	.string "What's your name?\p"
-	.string "LOSTELLE's scared, so can I go\n"
-	.string "with you to my daddy's house?\p"
-	.string "Okay!\n"
-	.string "Let's go home!$"
+	.string "Qual é o seu nome?\p"
+	.string "A LOSTELLE está com medo. Posso ir com\n"
+	.string "você até a casa do papai?\p"
+	.string "Tá! Vamos para casa!$"
 
 ThreeIsland_BerryForest_Text_BerryPouchIsFull::
-	.string "Your BERRY POUCH is full.\n"
-	.string "I guess you don't want this.$"
+	.string "Sua BERRY POUCH está cheia. Acho que\n"
+	.string "você não quer isto.$"
 
 ThreeIsland_BerryForest_Text_WelcomeToBerryForest::
-	.string "Welcome to the BERRY FOREST\p"
-	.string "Be friendly and share BERRIES with\n"
-	.string "others and POKéMON.$"
+	.string "Boas-vindas à BERRY FOREST\p"
+	.string "Seja gentil e divida as FRUTAS com as\n"
+	.string "pessoas e os POKéMON.$"
 
 ThreeIsland_BerryForest_Text_BewareWildBerryLovingMons::
-	.string "Beware of wild, BERRY-loving\n"
-	.string "POKéMON!$"
+	.string "Cuidado com POKéMON selvagens que\n"
+	.string "adoram FRUTAS!$"
 

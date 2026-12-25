@@ -51,44 +51,40 @@ CeladonCity_Condominiums_3F_EventScript_Computer3::
 	end
 
 CeladonCity_Condominiums_3F_Text_ImTheProgrammer::
-	.string "Me?\n"
-	.string "I'm the programmer!$"
+	.string "Eu? Sou o programador!$"
 
 CeladonCity_Condominiums_3F_Text_ImTheGraphicArtist::
-	.string "I'm the graphic artist!\n"
-	.string "I drew you!$"
+	.string "Sou o artista gráfico! Fui eu que\n"
+	.string "desenhei você!$"
 
 CeladonCity_Condominiums_3F_Text_IWroteTheStory::
-	.string "I wrote the story!\n"
-	.string "Isn't ERIKA cute?\p"
-	.string "I like MISTY a lot, too!\n"
-	.string "Oh, and SABRINA, I like her!$"
+	.string "Eu escrevi a história! A ERIKA não é uma\n"
+	.string "graça?\p"
+	.string "Também gosto muito da MISTY! Ah, e da\n"
+	.string "SABRINA!$"
 
 CeladonCity_Condominiums_3F_Text_ImGameDesignerShowMeFinishedPokedex::
-	.string "Is that right?\p"
-	.string "I'm the game designer!\p"
-	.string "Filling up your POKéDEX is tough,\n"
-	.string "but don't quit!\p"
-	.string "When you finish, come tell me!$"
+	.string "É mesmo?\p"
+	.string "Eu sou o designer do jogo!\p"
+	.string "Completar a POKéDEX é difícil, mas não\n"
+	.string "desista!\p"
+	.string "Quando terminar, venha me contar!$"
 
 CeladonCity_Condominiums_3F_Text_CompletedPokedexCongratulations::
-	.string "Wow! Excellent!\n"
-	.string "You completed your POKéDEX!\l"
-	.string "Congratulations!\l"
-	.string "…$"
+	.string "Uau! Excelente! Você completou a\n"
+	.string "POKéDEX! Parabéns! …$"
 
 CeladonCity_Condominiums_3F_Text_ItsTheGameProgram::
-	.string "It's the game program! Messing with\n"
-	.string "it could bug out the game!$"
+	.string "É o programa do jogo! Mexer nele pode\n"
+	.string "causar bugs!$"
 
 CeladonCity_Condominiums_3F_Text_SomeonesPlayingGame::
-	.string "Someone's playing a game instead of\n"
-	.string "working!$"
+	.string "Alguém está jogando em vez de\n"
+	.string "trabalhar!$"
 
 CeladonCity_Condominiums_3F_Text_ItsScriptBetterNotLookAtEnding::
-	.string "It's the script!\n"
-	.string "Better not look at the ending!$"
+	.string "É o roteiro! Melhor não olhar o final!$"
 
 CeladonCity_Condominiums_3F_Text_GameFreakDevelopmentRoom::
-	.string "GAME FREAK Development Room$"
+	.string "GAME FREAK Sala de Desenvolvimento$"
 

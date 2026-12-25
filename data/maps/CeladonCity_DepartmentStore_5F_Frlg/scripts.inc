@@ -59,25 +59,21 @@ CeladonCity_DepartmentStore_5F_Vitamins::
 	end
 
 CeladonCity_DepartmentStore_5F_Text_ExplainStatEnhancers::
-	.string "POKéMON stat enhancers can be\n"
-	.string "bought only here.\p"
-	.string "HP UP increases the base HP of a\n"
+	.string "Só aqui se compram itens que melhoram\n"
+	.string "os atributos dos POKéMON.\p"
+	.string "HP UP aumenta o HP base de um POKéMON.\p"
+	.string "CALCIUM aumenta o ATQ. ESP. base de um\n"
 	.string "POKéMON.\p"
-	.string "CALCIUM raises the base SP. ATK\n"
-	.string "stat of one POKéMON.\p"
-	.string "ZINC boosts the base SP. DEF stat\n"
-	.string "of one POKéMON.\p"
-	.string "CARBOS enhances the base SPEED\n"
-	.string "stat.$"
+	.string "ZINC aumenta a DEF. ESP. base de um\n"
+	.string "POKéMON.\p"
+	.string "CARBOS aumenta a VELOCIDADE base.$"
 
 CeladonCity_DepartmentStore_5F_Text_HereForStatEnhancers::
-	.string "I'm here for POKéMON stat\n"
-	.string "enhancers.\p"
-	.string "PROTEIN increases the base ATTACK\n"
-	.string "power.\p"
-	.string "IRON increases the base DEFENSE\n"
-	.string "stat.$"
+	.string "Vim atrás de itens que melhoram\n"
+	.string "atributos.\p"
+	.string "PROTEIN aumenta o ATAQUE base.\p"
+	.string "IRON aumenta a DEFESA base.$"
 
 CeladonCity_DepartmentStore_5F_Text_Drugstore::
-	.string "5F: DRUGSTORE$"
+	.string "5A: FARMÁCIA$"
 

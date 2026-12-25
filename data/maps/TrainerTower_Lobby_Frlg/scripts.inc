@@ -222,120 +222,115 @@ TrainerTower_Lobby_EventScript_BaldingMan::
 @ All Trainer Tower text (Lobby and Roof) is interleaved here
 
 TrainerTower_Lobby_Text_WelcomeToTrainerTower::
-	.string "Hello!\p"
-	.string "Welcome to TRAINER TOWER where\n"
-	.string "TRAINERS gather from all over!$"
+	.string "Olá!\p"
+	.string "Boas-vindas à TORRE DOS TREINADORES,\n"
+	.string "onde se reúne gente de todo lugar!$"
 
 TrainerTower_Lobby_Text_TrainersUpToFloorNum::
-	.string "TRAINERS from all over the world\n"
-	.string "gather here to battle.\p"
-	.string "Let me see…\p"
-	.string "Right now, there are TRAINERS only\n"
-	.string "up to Floor {STR_VAR_1}.$"
+	.string "TREINADORES do mundo todo vêm\n"
+	.string "batalhar aqui.\p"
+	.string "Deixe eu ver…\p"
+	.string "No momento, só há TREINADORES até o\n"
+	.string "Andar {STR_VAR_1}.$"
 
 TrainerTower_Lobby_Text_TrainersUpEighthFloor::
-	.string "TRAINERS are awaiting your\n"
-	.string "challenge up to the eighth floor.$"
+	.string "Há TREINADORES à sua espera até o\n"
+	.string "oitavo andar.$"
 
 TrainerTower_Lobby_Text_LikeToChallengeTrainers::
-	.string "Would you like to challenge the\n"
-	.string "waiting TRAINERS?$"
+	.string "Quer desafiar os TREINADORES que\n"
+	.string "esperam?$"
 
 TrainerTower_Lobby_Text_StartClockGetSetGo::
-	.string "Okay, I'll get the clock started,\n"
-	.string "so give it everything you have.\p"
-	.string "On your marks…\p"
-	.string "Get set…\p"
-	.string "Go!$"
+	.string "Certo, vou ligar o cronômetro. Dê tudo\n"
+	.string "de si.\p"
+	.string "Em suas marcas…\p"
+	.string "Preparar…\p"
+	.string "Já!$"
 
 TrainerTower_Lobby_Text_PleaseVisitUsAgain::
-	.string "Please do visit us again!$"
+	.string "Volte sempre!$"
 
 TrainerTower_Lobby_Text_TooBadComeBackTryAgain::
-	.string "That was too bad.\p"
-	.string "I think you put in a tremendous\n"
-	.string "effort in your battling.\p"
-	.string "Please come back and try again!$"
+	.string "Que pena.\p"
+	.string "Acho que você se esforçou demais nas\n"
+	.string "batalhas.\p"
+	.string "Volte e tente de novo!$"
 
 TrainerTower_Lobby_Text_GiveItYourBest::
-	.string "I hope you give it your best.$"
+	.string "Espero que dê o seu melhor.$"
 
 TrainerTower_Lobby_Text_MoveCounterHereWhenTrainersSwitch::
-	.string "When the TRAINERS switch places,\n"
-	.string "the movement can be hectic.\p"
-	.string "To avoid the stampede, we moved\n"
-	.string "the reception counter here.\p"
-	.string "I'm sorry for the inconvenience.$"
+	.string "Quando os TREINADORES trocam de lugar,\n"
+	.string "é uma correria.\p"
+	.string "Para evitar o tumulto, trouxemos o\n"
+	.string "balcão para cá.\p"
+	.string "Desculpe o transtorno.$"
 
 TrainerTower_Roof_Text_ImOwnerBattledPerfectly::
-	.string "Hello…\p"
-	.string "I am the owner of this TOWER…\p"
-	.string "How the sky soars above this\n"
-	.string "rooftop…\p"
-	.string "The caress of the winds up here…\p"
-	.string "It's all so perfect…\p"
-	.string "The way you battled…\n"
-	.string "It, too, was perfection…$"
+	.string "Olá…\p"
+	.string "Sou o dono desta TORRE…\p"
+	.string "Como o céu se estende sobre este\n"
+	.string "terraço…\p"
+	.string "A carícia dos ventos aqui em cima…\p"
+	.string "Tudo é tão perfeito…\p"
+	.string "E o seu jeito de batalhar… também foi a\n"
+	.string "perfeição…$"
 
 TrainerTower_Roof_Text_ThisIsForYou::
-	.string "This is for you…$"
+	.string "Isto é para você…$"
 
 TrainerTower_Roof_Text_DoneItInRecordTime::
-	.string "Oh!\n"
-	.string "Stupendous!\p"
-	.string "It's marvelous how you've come up\n"
-	.string "here so quickly.\p"
-	.string "The fact is, you've done it in\n"
-	.string "record time…\p"
-	.string "I'll have your record posted at\n"
-	.string "the reception counter.$"
+	.string "Oh! Estupendo!\p"
+	.string "É maravilhoso ter chegado aqui tão\n"
+	.string "rápido.\p"
+	.string "Aliás, foi em tempo recorde…\p"
+	.string "Vou mandar anotar seu recorde no\n"
+	.string "balcão.$"
 
 TrainerTower_Roof_Text_TookSweetTimeGettingHere::
-	.string "You seem to have taken your sweet\n"
-	.string "time getting here…$"
+	.string "Parece que você veio sem pressa\n"
+	.string "nenhuma…$"
 
 TrainerTower_Roof_Text_IdLikeToSeeBetterTime::
-	.string "What I would like to see is a\n"
-	.string "better time out of you…\p"
-	.string "I'm counting on you.\p"
-	.string "Until then, farewell…$"
+	.string "Gostaria de ver um tempo melhor…\p"
+	.string "Conto com você.\p"
+	.string "Até lá, adeus…$"
 
 TrainerTower_Text_XMinYZSec::
-	.string "{STR_VAR_1} min. {STR_VAR_2}.{STR_VAR_3} sec.$"
+	.string "{STR_VAR_1} min {STR_VAR_2},{STR_VAR_3}\n"
+	.string "s$"
 
 TrainerTower_Lobby_Text_HereAreTheResults::
 	.string "せいせきひょうです$"
 
 TrainerTower_Lobby_Text_NeedTwoMonsForDouble::
-	.string "This is a two-on-two battle.\p"
-	.string "You may not battle unless you have\n"
-	.string "at least two POKéMON.$"
+	.string "Esta é uma batalha de dois contra dois.\p"
+	.string "Só pode batalhar quem tiver pelo menos\n"
+	.string "dois POKéMON.$"
 
 TrainerTower_Lobby_Text_ExplainTrainerTower::
-	.string "Here at TRAINER TOWER, there is an\n"
-	.string "event called TIME ATTACK.\p"
-	.string "You will be timed on how quickly\n"
-	.string "you can get from the reception\l"
-	.string "counter to the OWNER on the roof.\p"
-	.string "The best times will be recorded on\n"
-	.string "the Time Board.\p"
-	.string "Try competing with friends to see\n"
-	.string "who can beat it the fastest.\p"
-	.string "You will not earn any EXP. Points\n"
-	.string "or money by beating TRAINERS here.$"
+	.string "Na TORRE DOS TREINADORES, há uma prova\n"
+	.string "chamada CONTRA O TEMPO.\p"
+	.string "Marcamos o tempo que você leva do\n"
+	.string "balcão até o DONO, no terraço.\p"
+	.string "Os melhores tempos ficam no Quadro de\n"
+	.string "Tempos.\p"
+	.string "Dispute com os amigos para ver quem é\n"
+	.string "mais rápido.\p"
+	.string "Aqui não se ganha EXP. nem dinheiro ao\n"
+	.string "vencer TREINADORES.$"
 
 TrainerTower_Lobby_Text_ThanksForCompeting::
-	.string "Thank you for competing!$"
+	.string "Obrigado por participar!$"
 
 TrainerTower_Lobby_Text_WonderWhatKindsOfTrainers::
-	.string "I'm here to see how good I am.\p"
-	.string "I wonder what kinds of TRAINERS\n"
-	.string "are waiting for me?\p"
-	.string "It's nerve-racking!$"
+	.string "Vim descobrir se sou bom mesmo.\p"
+	.string "Que TREINADORES será que me esperam?\p"
+	.string "Que nervoso!$"
 
 TrainerTower_Lobby_Text_StairsTougherThanAnyBattle::
-	.string "Gasp, gasp…\n"
-	.string "Gasp…\p"
-	.string "Never mind battling! These stairs…\n"
-	.string "They're tougher than any battle…$"
+	.string "Arf, arf… Arf…\p"
+	.string "Esqueça as batalhas! Estas escadas…\n"
+	.string "São piores que qualquer batalha…$"
 

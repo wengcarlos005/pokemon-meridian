@@ -44,37 +44,34 @@ Route12_NorthEntrance_2F_EventScript_ExplainTM27::
 
 @ Male and female text identical, differ (presumably) in JP
 Route12_NorthEntrance_2F_Text_TakeTMDontNeedAnymoreMale::
-	.string "My POKéMON's ashes are stored in\n"
-	.string "POKéMON TOWER.\p"
-	.string "You can have this TM.\n"
-	.string "I don't need it anymore…$"
+	.string "As cinzas do meu POKéMON estão na\n"
+	.string "TORRE POKéMON.\p"
+	.string "Pode ficar com este TM. Não preciso mais\n"
+	.string "dele…$"
 
 Route12_NorthEntrance_2F_Text_TakeTMDontNeedAnymoreFemale::
-	.string "My POKéMON's ashes are stored in\n"
-	.string "POKéMON TOWER.\p"
-	.string "You can have this TM.\n"
-	.string "I don't need it anymore…$"
+	.string "As cinzas do meu POKéMON estão na\n"
+	.string "TORRE POKéMON.\p"
+	.string "Pode ficar com este TM. Não preciso mais\n"
+	.string "dele…$"
 
 Route12_NorthEntrance_2F_Text_ReceivedTM27FromLittleGirl::
-	.string "{PLAYER} received TM27\n"
-	.string "from the little girl.$"
+	.string "{PLAYER} recebeu o TM27 da garotinha.$"
 
 Route12_NorthEntrance_2F_Text_ExplainTM27::
-	.string "TM27 is a move called RETURN…\p"
-	.string "If you treat your POKéMON good,\n"
-	.string "it will return your love by working\l"
-	.string "its hardest in battle.$"
+	.string "O TM27 é um golpe chamado RETURN…\p"
+	.string "Se você cuidar bem do seu POKéMON, ele\n"
+	.string "retribui o seu amor lutando com toda a\l"
+	.string "força.$"
 
 Route12_NorthEntrance_2F_Text_DontHaveRoomForThis::
-	.string "You don't have room for this.$"
+	.string "Você não tem espaço para isto.$"
 
 Route12_NorthEntrance_2F_Text_TheresManFishing::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "There's a man fishing!$"
+	.string "Vamos ver o que o binóculo mostra…\p"
+	.string "Tem um homem pescando!$"
 
 Route12_NorthEntrance_2F_Text_ItsPokemonTower::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "It's POKéMON TOWER!$"
+	.string "Vamos ver o que o binóculo mostra…\p"
+	.string "É a TORRE POKéMON!$"
 

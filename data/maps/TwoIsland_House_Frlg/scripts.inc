@@ -116,49 +116,47 @@ TwoIsland_House_EventScript_SetHasBothMushrooms::
 	return
 
 TwoIsland_House_Text_TeachMonMoveForMushroom::
-	.string "I'm the POKéMON MOVE MANIAC.\p"
-	.string "I know every single move that\n"
-	.string "POKéMON learn growing up.\p"
-	.string "I'm also a mushroom maniac.\p"
-	.string "Bring me two TINYMUSHROOMS,\n"
-	.string "or one BIG MUSHROOM.\p"
-	.string "If you do that for me, I'll teach\n"
-	.string "a move to one POKéMON.$"
+	.string "Sou o MANÍACO POR GOLPES POKéMON.\p"
+	.string "Conheço cada golpe que os POKéMON\n"
+	.string "aprendem ao crescer.\p"
+	.string "Também sou maníaco por cogumelos.\p"
+	.string "Me traga dois TINYMUSHROOMS ou um BIG\n"
+	.string "MUSHROOM.\p"
+	.string "Em troca, ensino um golpe a um POKéMON.$"
 
 TwoIsland_House_Text_WantMeToTeachMove::
-	.string "Sniff, sniff…\n"
-	.string "Hm! You smell of MUSHROOMS!\p"
-	.string "Do you want me to teach a move\n"
-	.string "to a POKéMON of yours?$"
+	.string "Snif, snif… Hm! Você cheira a COGUMELOS!\p"
+	.string "Quer que eu ensine um golpe a um\n"
+	.string "POKéMON seu?$"
 
 TwoIsland_House_Text_TutorWhichMon::
-	.string "Which POKéMON needs tutoring?$"
+	.string "Qual POKéMON precisa de aula?$"
 
 TwoIsland_House_Text_TeachWhichMove::
-	.string "Which move should I teach?$"
+	.string "Qual golpe devo ensinar?$"
 
 TwoIsland_House_Text_NoMoveICanTeachThatMon::
-	.string "Sorry…\p"
-	.string "It doesn't appear as if I have a\n"
-	.string "move I can teach that POKéMON.$"
+	.string "Desculpe…\p"
+	.string "Parece que não tenho nenhum golpe para\n"
+	.string "ensinar a esse POKéMON.$"
 
 TwoIsland_House_Text_IllNeedMushroomOrTwo::
-	.string "Then, I'll need a MUSHROOM or two.\n"
-	.string "What are you going to give me?$"
+	.string "Então preciso de um ou dois COGUMELOS.\n"
+	.string "O que vai me dar?$"
 
 TwoIsland_House_Text_HandedOverTwoTinyMushrooms::
-	.string "{PLAYER} handed over two\n"
-	.string "TINYMUSHROOMS in exchange.$"
+	.string "{PLAYER} entregou dois TINYMUSHROOMS\n"
+	.string "em troca.$"
 
 TwoIsland_House_Text_HandedOverOneBigMushroom::
-	.string "{PLAYER} handed over one\n"
-	.string "BIG MUSHROOM in exchange.$"
+	.string "{PLAYER} entregou um BIG MUSHROOM em\n"
+	.string "troca.$"
 
 TwoIsland_House_Text_NeedMushroomOrTwoToLearnMove::
-	.string "If your POKéMON need to learn a\n"
-	.string "move, I need a MUSHROOM or two.$"
+	.string "Se seu POKéMON precisa aprender um\n"
+	.string "golpe, quero um ou dois COGUMELOS.$"
 
 TwoIsland_House_Text_CantTeachAnEgg::
-	.string "Hunh? There isn't a single move\n"
-	.string "that I can teach an EGG.$"
+	.string "Hum? Não há golpe nenhum que eu possa\n"
+	.string "ensinar a um OVO.$"
 

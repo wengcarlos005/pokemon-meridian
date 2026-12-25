@@ -19,40 +19,39 @@ SevenIsland_EventScript_Scientist::
 	end
 
 Text_SwordsDanceTeach::
-	.string "Not many people come out here.\p"
-	.string "If I train here, I'm convinced that\n"
-	.string "I'll get stronger and stronger.\p"
-	.string "Yep, stronger and stronger…\p"
-	.string "How would you like to learn a move\n"
-	.string "like that? It's SWORDS DANCE.$"
+	.string "Pouca gente vem até aqui.\p"
+	.string "Se eu treinar neste lugar, vou ficar\n"
+	.string "cada vez mais forte.\p"
+	.string "É, cada vez mais forte…\p"
+	.string "Quer aprender um golpe assim? É SWORDS\n"
+	.string "DANCE.$"
 
 Text_SwordsDanceDeclined::
-	.string "Well, that's fine, too.$"
+	.string "Bom, tudo bem também.$"
 
 Text_SwordsDanceWhichMon::
-	.string "All right, pick which POKéMON\n"
-	.string "I should teach it to.$"
+	.string "Certo, escolha o POKéMON que vai\n"
+	.string "aprender.$"
 
 Text_SwordsDanceTaught::
-	.string "If only we could keep getting\n"
-	.string "stronger and stronger, eh?$"
+	.string "Quem dera pudéssemos ficar cada vez\n"
+	.string "mais fortes, hein?$"
 
 SevenIsland_Text_IslandSign::
-	.string "SEVEN ISLAND\n"
-	.string "Quest Island of Infinity$"
+	.string "SEVEN ISLAND Ilha Quest, da Busca\n"
+	.string "Infinita$"
 
 SevenIsland_Text_IslandsMadeInSevenDays::
-	.string "These islands are called the SEVII\n"
-	.string "ISLANDS because there are seven.\p"
-	.string "…Or at least that's what the young\n"
-	.string "people believe.\p"
-	.string "The truth is, these islands are so\n"
-	.string "named because they are said to\l"
-	.string "have been made in seven days.$"
+	.string "As SEVII ISLANDS têm esse nome porque\n"
+	.string "são sete.\p"
+	.string "…Ou pelo menos é o que os jovens\n"
+	.string "pensam.\p"
+	.string "Na verdade, é porque dizem que foram\n"
+	.string "criadas em sete dias.$"
 
 SevenIsland_Text_IslandVirtuallyUntouched::
-	.string "This island has been left virtually\n"
-	.string "untouched in its natural state.\p"
-	.string "It could be a little difficult to\n"
-	.string "hike around because of that.$"
+	.string "Esta ilha foi deixada quase intocada,\n"
+	.string "ao natural.\p"
+	.string "Por isso pode ser meio difícil andar por\n"
+	.string "aqui.$"
 

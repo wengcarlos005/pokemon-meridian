@@ -18,9 +18,23 @@
   "object_events": [
     {
       "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_1_FRLG",
+      "x": 5,
+      "y": 2,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Alola_Konikoni_ParaisoAether_EventScript_Boss",
+      "flag": "FLAG_ALOLA_TALE_PARAISOAETHER"
+    },
+    {
+      "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_SCIENTIST_2",
-      "x": 4,
-      "y": 3,
+      "x": 5,
+      "y": 4,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 1,

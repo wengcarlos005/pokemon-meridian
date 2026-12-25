@@ -171,139 +171,124 @@ FiveIsland_RocketWarehouse_Movement_AdminWalkToSwitch::
 	step_end
 
 FiveIsland_RocketWarehouse_Text_ManyMonsLockedInPen::
-	.string "There are many POKéMON locked\n"
-	.string "away in the pen…$"
+	.string "Há muitos POKéMON trancados no\n"
+	.string "cercado…$"
 
 FiveIsland_RocketWarehouse_Text_PenUnlockedMonsFled::
-	.string "The pen door is unlocked.\n"
-	.string "The POKéMON appear to have fled.$"
+	.string "A porta do cercado está destrancada.\n"
+	.string "Os POKéMON parecem ter fugido.$"
 
 FiveIsland_RocketWarehouse_Text_Grunt2Intro::
-	.string "Did you come here knowing it's\n"
-	.string "TEAM ROCKET's WAREHOUSE?$"
+	.string "Você veio aqui sabendo que é o\n"
+	.string "DEPÓSITO da EQUIPE ROCKET?$"
 
 FiveIsland_RocketWarehouse_Text_Grunt2Defeat::
-	.string "What do you think you're doing?!$"
+	.string "O que pensa que está fazendo?!$"
 
 FiveIsland_RocketWarehouse_Text_Grunt2PostBattle::
-	.string "TEAM ROCKET broke up?\n"
-	.string "What planet are you from?$"
+	.string "A EQUIPE ROCKET acabou? De que planeta\n"
+	.string "você veio?$"
 
 FiveIsland_RocketWarehouse_Text_Grunt1Intro::
-	.string "Oh, now your POKéMON look strong.\n"
-	.string "You're willing to sell them?\p"
-	.string "Oh?\n"
-	.string "You wanted to battle?$"
+	.string "Ora, seus POKéMON parecem fortes. Quer\n"
+	.string "vendê-los?\p"
+	.string "Hein? Você queria batalhar?$"
 
 FiveIsland_RocketWarehouse_Text_Grunt1Defeat::
-	.string "Oh, but…\n"
-	.string "Too much!$"
+	.string "Ah, mas… É demais!$"
 
 FiveIsland_RocketWarehouse_Text_Grunt1PostBattle::
-	.string "We can give you a great price.\n"
-	.string "Sell us your POKéMON!$"
+	.string "Pagamos muito bem. Venda seus POKéMON!$"
 
 FiveIsland_RocketWarehouse_Text_Grunt3Intro::
-	.string "I got word about you from the\n"
-	.string "others.\p"
-	.string "But there's no way a kid like you'd\n"
-	.string "know our BOSS GIOVANNI!$"
+	.string "Os outros me falaram de você.\p"
+	.string "Mas uma criança como você jamais\n"
+	.string "conheceria o CHEFE GIOVANNI!$"
 
 FiveIsland_RocketWarehouse_Text_Grunt3Defeat::
-	.string "Don't…you…dare…laugh…$"
+	.string "Não… ouse… rir…$"
 
 FiveIsland_RocketWarehouse_Text_Grunt3PostBattle::
-	.string "Don't mess in the doings of adults,\n"
-	.string "you jumped-up pip-squeak!$"
+	.string "Não se meta em assunto de adulto, sua\n"
+	.string "peste!$"
 
 FiveIsland_RocketWarehouse_Text_Admin1Intro::
-	.string "I don't know or care if what I'm\n"
-	.string "doing is right or wrong…\p"
-	.string "I just put my faith in GIOVANNI\n"
-	.string "and do as I am told.$"
+	.string "Não sei nem quero saber se o que faço é\n"
+	.string "certo ou errado…\p"
+	.string "Eu só confio no GIOVANNI e faço o que\n"
+	.string "ele manda.$"
 
 FiveIsland_RocketWarehouse_Text_Admin1Defeat::
-	.string "I…\n"
-	.string "I'm shattered…$"
+	.string "E-eu… Desmoronei…$"
 
 FiveIsland_RocketWarehouse_Text_Admin1PostBattle::
-	.string "You're doing things according to\n"
-	.string "your beliefs and morals.\p"
-	.string "I understand now…$"
+	.string "Você age de acordo com aquilo em que\n"
+	.string "acredita.\p"
+	.string "Agora eu entendo…$"
 
 FiveIsland_RocketWarehouse_Text_MadeItSoYouCanComeBackThrough::
-	.string "I've made it so you can come back\n"
-	.string "in through there.\p"
-	.string "Why don't you go get rested and\n"
-	.string "refreshed for what lies ahead?\p"
-	.string "The ADMIN after me outranks me\n"
-	.string "thoroughly as a TRAINER.\p"
-	.string "You'd better steel yourself for one\n"
-	.string "harsh challenge.$"
+	.string "Agora você pode entrar de novo por ali.\p"
+	.string "Que tal descansar antes do que vem pela\n"
+	.string "frente?\p"
+	.string "O ADMIN depois de mim é um TREINADOR\n"
+	.string "muito superior.\p"
+	.string "Prepare-se para um desafio duro.$"
 
 FiveIsland_RocketWarehouse_Text_Admin2Intro::
-	.string "That's quite enough of you \n"
-	.string "playing the hero, kid.\p"
-	.string "Spreading lies about how TEAM\n"
-	.string "ROCKET has disbanded…\p"
-	.string "It's such an obvious attempt to\n"
-	.string "cause confusion in our ranks.\p"
-	.string "Fortunately, we're not so ignorant\n"
-	.string "to fall for the lies of a child!\p"
-	.string "And now, I'll show you how scary\n"
-	.string "an angry adult can be!$"
+	.string "Já chega de bancar o herói.\p"
+	.string "Espalhando mentiras de que a EQUIPE\n"
+	.string "ROCKET acabou…\p"
+	.string "Está na cara que é para confundir a\n"
+	.string "nossa gente.\p"
+	.string "Mas não somos burros de cair em mentira\n"
+	.string "de criança!\p"
+	.string "Agora vai ver como um adulto com raiva é\n"
+	.string "assustador!$"
 
 FiveIsland_RocketWarehouse_Text_Admin2Defeat::
-	.string "Urgh…\n"
-	.string "You were too strong…\p"
-	.string "…\n"
-	.string "Th-that's GIOVANNI's BADGE!\p"
-	.string "So it's true?\n"
-	.string "TEAM ROCKET really has disbanded?$"
+	.string "Urgh… Forte demais…\p"
+	.string "… E-essa é a INSÍGNIA do GIOVANNI!\p"
+	.string "Então é verdade? A EQUIPE ROCKET\n"
+	.string "acabou mesmo?$"
 
 FiveIsland_RocketWarehouse_Text_Admin2PostBattle::
-	.string "We will abandon this WAREHOUSE…\p"
-	.string "But don't think this is over.\n"
-	.string "I won't let this be the end.\p"
-	.string "I will find GIOVANNI.\n"
-	.string "And I will resurrect TEAM ROCKET!\l"
-	.string "I will…\p"
-	.string "Until then, farewell!$"
+	.string "Vamos abandonar este DEPÓSITO…\p"
+	.string "Mas não pense que acabou. Não vou\n"
+	.string "deixar que seja o fim.\p"
+	.string "Vou encontrar o GIOVANNI. E vou\n"
+	.string "reerguer a EQUIPE ROCKET! Eu vou…\p"
+	.string "Até lá, adeus!$"
 
 FiveIsland_RocketWarehouse_Text_ReportWithGraphsAndText::
-	.string "A report with graphs and text is on\n"
-	.string "the PC monitor.\p"
-	.string "“The Influence of Magnetic Waves\n"
-	.string "on POKéMON Evolution”…\p"
+	.string "A tela do PC mostra um relatório com\n"
+	.string "gráficos e textos.\p"
+	.string "“A Influência das Ondas Magnéticas na\n"
+	.string "Evolução de POKéMON”…\p"
 	.string "… … … … … …\p"
-	.string "It's too difficult to understand…$"
+	.string "É difícil demais para entender…$"
 
 FiveIsland_RocketWarehouse_Text_GideonIntro::
-	.string "I almost managed to sell the\n"
-	.string "SAPPHIRE for huge money…\p"
-	.string "Then, you just had to come along\n"
-	.string "and blow the whole deal apart!\p"
-	.string "Fufu… Fufufufu…\n"
-	.string "There's no forgiveness for you!$"
+	.string "Eu quase vendi a SAPPHIRE por uma\n"
+	.string "fortuna…\p"
+	.string "E você tinha que aparecer e estragar o\n"
+	.string "negócio!\p"
+	.string "Fufu… Fufufufu… Não vai ter perdão!$"
 
 FiveIsland_RocketWarehouse_Text_GideonDefeat::
-	.string "Gah! Darn!\n"
-	.string "Darn! Darn!$"
+	.string "Gah! Droga! Droga! Droga!$"
 
 FiveIsland_RocketWarehouse_Text_GideonPostBattle::
-	.string "If I can't sell it, it's worthless!\n"
-	.string "Go ahead, take it!$"
+	.string "Se não posso vender, não vale nada!\n"
+	.string "Pode levar!$"
 
 FiveIsland_RocketWarehouse_Text_GetLostLeaveMeBe::
-	.string "What do you want now?\n"
-	.string "Go on, get lost, leave me be.$"
+	.string "O que quer agora? Suma, me deixe em paz.$"
 
 FiveIsland_RocketWarehouse_Text_GiovannisKidHasRedHair::
-	.string "What, you again?\p"
-	.string "You… You're not GIOVANNI's kid,\n"
-	.string "are you?\p"
-	.string "No, that can't be right!\n"
-	.string "GIOVANNI's kid has red hair.\p"
-	.string "You don't have any reasons for\n"
-	.string "bugging me. Leave me alone!$"
+	.string "Você de novo?\p"
+	.string "Você… não é filho do GIOVANNI, é?\p"
+	.string "Não, não pode ser! O filho dele tem\n"
+	.string "cabelo vermelho.\p"
+	.string "Então não tem por que me perturbar. Me\n"
+	.string "deixe em paz!$"
 

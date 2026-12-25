@@ -2675,3 +2675,1698 @@ Saga_Test_R_Hisui_Coronet2_FendaCeu::
 	waitstate
 	end
 
+Saga_Test_C_End::
+	end
+
+Saga_Test_T_Orange_Rocket::
+	setflag FLAG_BADGE01_GET
+	release
+	end
+
+Saga_Test_C_Orange_Rocket::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ORANGE_TALE_ROCKET, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Orange_Colecionador::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	release
+	end
+
+Saga_Test_C_Orange_Colecionador::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ORANGE_TALE_COLECIONADOR, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_LagoVerdade::
+	release
+	end
+
+Saga_Test_C_Sinnoh_LagoVerdade::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_LAGOVERDADE, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_Eolica::
+	setflag FLAG_BADGE01_GET
+	release
+	end
+
+Saga_Test_C_Sinnoh_Eolica::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_EOLICA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_PredioEterna::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	release
+	end
+
+Saga_Test_C_Sinnoh_PredioEterna::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_PREDIOETERNA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_OvoCynthia::
+	setflag FLAG_SINNOH_TALE_PREDIOETERNA
+	release
+	end
+
+Saga_Test_C_Sinnoh_OvoCynthia::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_OVOCYNTHIA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_Coronet::
+	setflag FLAG_SINNOH_TALE_PREDIOETERNA
+	release
+	end
+
+Saga_Test_C_Sinnoh_Coronet::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_CORONET, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_Looker::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	release
+	end
+
+Saga_Test_C_Sinnoh_Looker::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_LOOKER, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_Bomba::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_SINNOH_TALE_LOOKER
+	release
+	end
+
+Saga_Test_C_Sinnoh_Bomba::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_BOMBA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_Explosao::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	release
+	end
+
+Saga_Test_C_Sinnoh_Explosao::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_EXPLOSAO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_LagoValor::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_SINNOH_TALE_EXPLOSAO
+	release
+	end
+
+Saga_Test_C_Sinnoh_LagoValor::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_LAGOVALOR, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_LagoVerdade2::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_SINNOH_TALE_LAGOVALOR
+	release
+	end
+
+Saga_Test_C_Sinnoh_LagoVerdade2::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_LAGOVERDADE2, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_LagoAcuidade::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_SINNOH_TALE_LAGOVERDADE2
+	release
+	end
+
+Saga_Test_C_Sinnoh_LagoAcuidade::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_LAGOACUIDADE, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_ColunaLanca::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_SINNOH_VILLAIN_GONE
+	release
+	end
+
+Saga_Test_C_Sinnoh_ColunaLanca::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_COLUNALANCA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_Distorcao::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_SINNOH_TALE_COLUNALANCA
+	release
+	end
+
+Saga_Test_C_Sinnoh_Distorcao::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_DISTORCAO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_Volkner::
+	setflag FLAG_SINNOH_TALE_DISTORCAO
+	release
+	end
+
+Saga_Test_C_Sinnoh_Volkner::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_VOLKNER, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_MonteDuro::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Sinnoh_MonteDuro::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_MONTEDURO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_Spiritomb::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	release
+	end
+
+Saga_Test_C_Sinnoh_Spiritomb::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_SPIRITOMB, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_LuaCheia::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Sinnoh_LuaCheia::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_LUACHEIA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_LuaNova::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	setflag FLAG_SINNOH_TALE_LUACHEIA
+	release
+	end
+
+Saga_Test_C_Sinnoh_LuaNova::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_LUANOVA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_Flores::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Sinnoh_Flores::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_FLORES, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_Museu::
+	additem ITEM_SKULL_FOSSIL, 1
+	release
+	end
+
+Saga_Test_C_Sinnoh_Museu::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_MUSEU, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Sinnoh_Mel::
+	additem ITEM_HONEY, 3
+	release
+	end
+
+Saga_Test_C_Sinnoh_Mel::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_SINNOH_TALE_MEL, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_Discurso::
+	release
+	end
+
+Saga_Test_C_Unova_Discurso::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_DISCURSO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_Bianca::
+	release
+	end
+
+Saga_Test_C_Unova_Bianca::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_BIANCA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_PatioSonhos::
+	setflag FLAG_BADGE01_GET
+	release
+	end
+
+Saga_Test_C_Unova_PatioSonhos::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_PATIOSONHOS, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_CaveiraDragao::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	release
+	end
+
+Saga_Test_C_Unova_CaveiraDragao::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_CAVEIRADRAGAO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_Liberdade::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	release
+	end
+
+Saga_Test_C_Unova_Liberdade::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_LIBERDADE, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_RodaGigante::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	release
+	end
+
+Saga_Test_C_Unova_RodaGigante::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_RODAGIGANTE, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_Frigorifico::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	release
+	end
+
+Saga_Test_C_Unova_Frigorifico::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_FRIGORIFICO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_CherenForca::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	release
+	end
+
+Saga_Test_C_Unova_CherenForca::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_CHERENFORCA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_TorreDragao::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	release
+	end
+
+Saga_Test_C_Unova_TorreDragao::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_TORREDRAGAO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_CasteloAreia::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_UNOVA_TALE_TORREDRAGAO
+	release
+	end
+
+Saga_Test_C_Unova_CasteloAreia::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_CASTELOAREIA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_PedraClara::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_UNOVA_TALE_CASTELOAREIA
+	release
+	end
+
+Saga_Test_C_Unova_PedraClara::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_PEDRACLARA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_CherenFinal::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	release
+	end
+
+Saga_Test_C_Unova_CherenFinal::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_CHERENFINAL, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_CasteloN::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_UNOVA_TALE_CHERENFINAL
+	setflag FLAG_UNOVA_TALE_PEDRACLARA
+	release
+	end
+
+Saga_Test_C_Unova_CasteloN::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_CASTELON, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_AlderVolta::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Unova_AlderVolta::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_ALDERVOLTA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_Santuario::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	release
+	end
+
+Saga_Test_C_Unova_Santuario::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_SANTUARIO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_Musgo::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Unova_Musgo::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_MUSGO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_LabP2::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Unova_LabP2::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_LABP2, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_Melodia::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Unova_Melodia::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_MELODIA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_FossilPena::
+	additem ITEM_PLUME_FOSSIL, 1
+	release
+	end
+
+Saga_Test_C_Unova_FossilPena::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_FOSSILPENA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Unova_FossilTampa::
+	additem ITEM_COVER_FOSSIL, 1
+	release
+	end
+
+Saga_Test_C_Unova_FossilTampa::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_UNOVA_TALE_FOSSILTAMPA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Kalos_Amigos::
+	release
+	end
+
+Saga_Test_C_Kalos_Amigos::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_KALOS_TALE_AMIGOS, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Kalos_LysandreCafe::
+	setflag FLAG_BADGE01_GET
+	release
+	end
+
+Saga_Test_C_Kalos_LysandreCafe::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_KALOS_TALE_LYSANDRECAFE, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Kalos_GrutaBrilho::
+	setflag FLAG_BADGE01_GET
+	release
+	end
+
+Saga_Test_C_Kalos_GrutaBrilho::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_KALOS_TALE_GRUTABRILHO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Kalos_TorreMega::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	release
+	end
+
+Saga_Test_C_Kalos_TorreMega::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_KALOS_TALE_TORREMEGA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Kalos_Usina::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	release
+	end
+
+Saga_Test_C_Kalos_Usina::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_KALOS_TALE_USINA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Kalos_FabricaBolas::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	release
+	end
+
+Saga_Test_C_Kalos_FabricaBolas::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_KALOS_TALE_FABRICABOLAS, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Kalos_Arma::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_KALOS_VILLAIN_GONE
+	release
+	end
+
+Saga_Test_C_Kalos_Arma::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_KALOS_TALE_ARMA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Kalos_AZ::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Kalos_AZ::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_KALOS_TALE_AZ, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Kalos_Diamante::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Kalos_Diamante::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_KALOS_TALE_DIAMANTE, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Kalos_Argola::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Kalos_Argola::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_KALOS_TALE_ARGOLA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Kalos_Vapor::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Kalos_Vapor::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_KALOS_TALE_VAPOR, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Kalos_FossilMand::
+	additem ITEM_JAW_FOSSIL, 1
+	release
+	end
+
+Saga_Test_C_Kalos_FossilMand::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_KALOS_TALE_FOSSILMAND, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Kalos_FossilVela::
+	additem ITEM_SAIL_FOSSIL, 1
+	release
+	end
+
+Saga_Test_C_Kalos_FossilVela::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_KALOS_TALE_FOSSILVELA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_Lillie::
+	release
+	end
+
+Saga_Test_C_Alola_Lillie::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_LILLIE, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_Hala::
+	setflag FLAG_BADGE01_GET
+	release
+	end
+
+Saga_Test_C_Alola_Hala::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_HALA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_Kiawe::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	release
+	end
+
+Saga_Test_C_Alola_Kiawe::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_KIAWE, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_Gladion::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	release
+	end
+
+Saga_Test_C_Alola_Gladion::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_GLADION, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_ParaisoAether::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	release
+	end
+
+Saga_Test_C_Alola_ParaisoAether::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_PARAISOAETHER, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_Nanu::
+	setflag FLAG_ALOLA_VILLAIN_GONE
+	release
+	end
+
+Saga_Test_C_Alola_Nanu::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_NANU, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_Aether::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_ALOLA_VILLAIN_GONE
+	setflag FLAG_ALOLA_TALE_NANU
+	release
+	end
+
+Saga_Test_C_Alola_Aether::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_AETHER, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_Nulo::
+	setflag FLAG_ALOLA_TALE_AETHER
+	release
+	end
+
+Saga_Test_C_Alola_Nulo::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_NULO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_Altar::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_ALOLA_TALE_AETHER
+	release
+	end
+
+Saga_Test_C_Alola_Altar::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_ALTAR, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_CosmogLago::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Alola_CosmogLago::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_COSMOGLAGO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_Ultra::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Alola_Ultra::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_ULTRA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_Fenda::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Alola_Fenda::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_FENDA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_Magearna::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Alola_Magearna::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_MAGEARNA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_Porcas::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Alola_Porcas::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_PORCAS, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_Sombra::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Alola_Sombra::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_SOMBRA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Alola_Trovao::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Alola_Trovao::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_ALOLA_TALE_TROVAO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_FlorestaSono::
+	release
+	end
+
+Saga_Test_C_Galar_FlorestaSono::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_FLORESTASONO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_Bede1::
+	release
+	end
+
+Saga_Test_C_Galar_Bede1::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_BEDE1, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_Marnie1::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	release
+	end
+
+Saga_Test_C_Galar_Marnie1::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_MARNIE1, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_YellPonte::
+	setflag FLAG_BADGE01_GET
+	release
+	end
+
+Saga_Test_C_Galar_YellPonte::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_YELLPONTE, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_Mural::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	release
+	end
+
+Saga_Test_C_Galar_Mural::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_MURAL, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_OpalBede::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	release
+	end
+
+Saga_Test_C_Galar_OpalBede::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_OPALBEDE, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_MarnieYell::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	release
+	end
+
+Saga_Test_C_Galar_MarnieYell::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_MARNIEYELL, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_NoiteNegra::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_GALAR_VILLAIN_GONE
+	release
+	end
+
+Saga_Test_C_Galar_NoiteNegra::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_NOITENEGRA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_Herois::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Galar_Herois::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_HEROIS, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_Mustard::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	release
+	end
+
+Saga_Test_C_Galar_Mustard::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_MUSTARD, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_Peony::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Galar_Peony::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_PEONY, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_RegisCoroa::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Galar_RegisCoroa::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_REGISCOROA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_ReiCoroa::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Galar_ReiCoroa::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_REICOROA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_AvesCoroa::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Galar_AvesCoroa::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_AVESCOROA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_CaraLiss1::
+	additem ITEM_FOSSILIZED_BIRD, 1
+	release
+	end
+
+Saga_Test_C_Galar_CaraLiss1::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_CARALISS1, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Galar_CaraLiss2::
+	additem ITEM_FOSSILIZED_FISH, 1
+	release
+	end
+
+Saga_Test_C_Galar_CaraLiss2::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_GALAR_TALE_CARALISS2, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_Titan1::
+	setflag FLAG_BADGE01_GET
+	release
+	end
+
+Saga_Test_C_Paldea_Titan1::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_TITAN1, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_Titan2::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_PALDEA_TALE_TITAN1
+	release
+	end
+
+Saga_Test_C_Paldea_Titan2::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_TITAN2, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_Titan3::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_PALDEA_TALE_TITAN2
+	release
+	end
+
+Saga_Test_C_Paldea_Titan3::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_TITAN3, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_Titan4::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_PALDEA_TALE_TITAN3
+	release
+	end
+
+Saga_Test_C_Paldea_Titan4::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_TITAN4, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_Titan5::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_PALDEA_TALE_TITAN4
+	release
+	end
+
+Saga_Test_C_Paldea_Titan5::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_TITAN5, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_Giacomo::
+	setflag FLAG_BADGE01_GET
+	release
+	end
+
+Saga_Test_C_Paldea_Giacomo::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_GIACOMO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_Mela::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_PALDEA_TALE_GIACOMO
+	release
+	end
+
+Saga_Test_C_Paldea_Mela::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_MELA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_Ortega::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_PALDEA_TALE_MELA
+	release
+	end
+
+Saga_Test_C_Paldea_Ortega::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_ORTEGA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_Eri::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_PALDEA_VILLAIN_GONE
+	setflag FLAG_PALDEA_TALE_ORTEGA
+	release
+	end
+
+Saga_Test_C_Paldea_Eri::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_ERI, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_Cassiopeia::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_PALDEA_TALE_ERI
+	release
+	end
+
+Saga_Test_C_Paldea_Cassiopeia::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_CASSIOPEIA, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_AreaZero::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_PALDEA_TALE_TITAN5
+	setflag FLAG_PALDEA_TALE_CASSIOPEIA
+	release
+	end
+
+Saga_Test_C_Paldea_AreaZero::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_AREAZERO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_Kieran::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Paldea_Kieran::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_KIERAN, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_Kitakami::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Paldea_Kitakami::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_KITAKAMI, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_Paradoxo::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Paldea_Paradoxo::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_PARADOXO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Paldea_Moedas::
+	release
+	end
+
+Saga_Test_C_Paldea_Moedas::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_PALDEA_TALE_MOEDAS, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Hisui_CaiuDoCeu::
+	release
+	end
+
+Saga_Test_C_Hisui_CaiuDoCeu::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_HISUI_TALE_CAIUDOCEU, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Hisui_Kleavor::
+	setflag FLAG_BADGE01_GET
+	release
+	end
+
+Saga_Test_C_Hisui_Kleavor::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_HISUI_TALE_KLEAVOR, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Hisui_Lilligant::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_HISUI_TALE_KLEAVOR
+	release
+	end
+
+Saga_Test_C_Hisui_Lilligant::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_HISUI_TALE_LILLIGANT, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Hisui_Arcanine::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_HISUI_TALE_LILLIGANT
+	release
+	end
+
+Saga_Test_C_Hisui_Arcanine::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_HISUI_TALE_ARCANINE, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Hisui_Electrode::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_HISUI_TALE_ARCANINE
+	release
+	end
+
+Saga_Test_C_Hisui_Electrode::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_HISUI_TALE_ELECTRODE, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Hisui_Avalugg::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_HISUI_TALE_ELECTRODE
+	release
+	end
+
+Saga_Test_C_Hisui_Avalugg::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_HISUI_TALE_AVALUGG, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Hisui_Exilio::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_HISUI_TALE_AVALUGG
+	release
+	end
+
+Saga_Test_C_Hisui_Exilio::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_HISUI_TALE_EXILIO, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Hisui_FendaCeu::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_HISUI_TALE_EXILIO
+	release
+	end
+
+Saga_Test_C_Hisui_FendaCeu::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_HISUI_TALE_FENDACEU, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+
+Saga_Test_T_Hisui_Amor::
+	setflag FLAG_BADGE01_GET
+	setflag FLAG_BADGE02_GET
+	setflag FLAG_BADGE03_GET
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_SYS_GAME_CLEAR
+	release
+	end
+
+Saga_Test_C_Hisui_Amor::
+	setvar VAR_RESULT, 0
+	goto_if_unset FLAG_HISUI_TALE_AMOR, Saga_Test_C_End
+	setvar VAR_RESULT, 1
+	end
+

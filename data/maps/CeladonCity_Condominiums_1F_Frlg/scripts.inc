@@ -62,31 +62,31 @@ CeladonCity_Condominiums_1F_EventScript_SuiteSign::
 	end
 
 CeladonCity_Condominiums_1F_Text_Meowth::
-	.string "MEOWTH: Meow!$"
+	.string "MEOWTH: Miau!$"
 
 CeladonCity_Condominiums_1F_Text_TryThisDrinkInstead::
-	.string "You shouldn't spend all your money\n"
-	.string "on drinks.\p"
-	.string "Try this instead.$"
+	.string "Não gaste todo o seu dinheiro com\n"
+	.string "bebidas.\p"
+	.string "Experimente isto.$"
 
 CeladonCity_Condominiums_1F_Text_NothingBeatsThirstLikeTea::
-	.string "Nothing beats thirst like some hot\n"
-	.string "TEA.\p"
-	.string "It really is the best.$"
+	.string "Nada mata a sede como um TEA bem\n"
+	.string "quentinho.\p"
+	.string "É mesmo o melhor.$"
 
 CeladonCity_Condominiums_1F_Text_MyDearMonsKeepMeCompany::
-	.string "My dear POKéMON keep me company.\n"
-	.string "MEOWTH even brings money home!$"
+	.string "Meus queridos POKéMON me fazem\n"
+	.string "companhia. O MEOWTH até traz dinheiro\l"
+	.string "para casa!$"
 
 CeladonCity_Condominiums_1F_Text_DaisyComesToBuyTea::
-	.string "Oh, hello, dearie.\n"
-	.string "Did you enjoy my TEA?\p"
-	.string "By the way, dear. Are you, by any\n"
-	.string "chance, from PALLET TOWN?\p"
-	.string "A girl from PALLET TOWN, DAISY,\n"
-	.string "she enjoys TEA every day.\p"
-	.string "She visits the CELADON DEPT. STORE\n"
-	.string "to buy some TEA.$"
+	.string "Ah, olá, meu bem. Gostou do meu TEA?\p"
+	.string "A propósito, por acaso você é de PALLET\n"
+	.string "TOWN?\p"
+	.string "Uma moça de PALLET TOWN, a DAISY, toma\n"
+	.string "TEA todos os dias.\p"
+	.string "Ela vem à LOJA DE DEPARTAMENTOS de\n"
+	.string "CELADON comprar TEA.$"
 
 CeladonCity_Condominiums_1F_Text_Clefairy::
 	.string "CLEFAIRY: Pi pippippi!$"
@@ -95,6 +95,5 @@ CeladonCity_Condominiums_1F_Text_Nidoran::
 	.string "NIDORAN♀: Kya kyaoo!$"
 
 CeladonCity_Condominiums_1F_Text_ManagersSuite::
-	.string "CELADON MANSION\n"
-	.string "Manager's Suite$"
+	.string "MANSÃO DE CELADON Suíte do Gerente$"
 

@@ -123,125 +123,114 @@ MtEmber_Exterior_EventScript_Jocelyn::
 	end
 
 Text_ExplosionTeach::
-	.string "Can you imagine?\n"
-	.string "If this volcano were to erupt?\p"
-	.string "The explosion would be the end of\n"
-	.string "us. How terrifying is that?\p"
-	.string "While we're terrified, would you\n"
-	.string "like me to teach EXPLOSION?$"
+	.string "Já imaginou se este vulcão entrasse em\n"
+	.string "erupção?\p"
+	.string "A explosão seria o nosso fim. Não é\n"
+	.string "aterrorizante?\p"
+	.string "Já que estamos com medo, quer que eu\n"
+	.string "ensine EXPLOSION?$"
 
 Text_ExplosionDeclined::
-	.string "Yeah, you're right.\n"
-	.string "It is too terrifying.$"
+	.string "É, tem razão. É aterrorizante demais.$"
 
 Text_ExplosionWhichMon::
-	.string "You're terribly brave!\p"
-	.string "Which POKéMON should I teach\n"
-	.string "EXPLOSION?$"
+	.string "Que coragem terrível!\p"
+	.string "Qual POKéMON vai aprender EXPLOSION?$"
 
 Text_ExplosionTaught::
-	.string "Using EXPLOSION while on this\n"
-	.string "volcano…\p"
-	.string "What a terrifying thrill!$"
+	.string "Usar EXPLOSION em cima deste vulcão…\p"
+	.string "Que emoção aterrorizante!$"
 
 MtEmber_Exterior_Text_WellTryDiggingHere::
-	.string "Over here.\n"
-	.string "We'll try digging here.\p"
-	.string "That treasure the ADMINS've been\n"
-	.string "talking about should be here.$"
+	.string "Por aqui. Vamos tentar cavar aqui.\p"
+	.string "O tesouro de que os ADMINS falam deve\n"
+	.string "estar neste lugar.$"
 
 MtEmber_Exterior_Text_YoureInTheWayGetLost::
-	.string "What the…?\n"
-	.string "You're in the way. Get lost.$"
+	.string "O que…? Você está atrapalhando. Suma.$"
 
 MtEmber_Exterior_Text_PunchedThroughAtLast::
-	.string "Whew, punched through at last.\n"
-	.string "Let's go treasure hunting!$"
+	.string "Ufa, enfim abrimos caminho. Vamos à\n"
+	.string "caça ao tesouro!$"
 
 MtEmber_Exterior_Text_WhatsPasswordAgain::
-	.string "Any treasure we find, we haul back\n"
-	.string "to the WAREHOUSE, understood?\p"
-	.string "…Oh, and what're the passwords?\n"
-	.string "At the ROCKET WAREHOUSE, I mean.$"
+	.string "Todo tesouro que acharmos vai para o\n"
+	.string "DEPÓSITO, entendido?\p"
+	.string "…Ah, e quais são as senhas? As do\n"
+	.string "DEPÓSITO ROCKET.$"
 
 MtEmber_Exterior_Text_FirstPasswordGoldeen::
-	.string "What, you forgot the password?\n"
-	.string "There're actually two.\p"
-	.string "The first one's “GOLDEEN need\n"
-	.string "log.”\p"
-	.string "And the second one is…$"
+	.string "O quê, esqueceu a senha? Na verdade,\n"
+	.string "são duas.\p"
+	.string "A primeira é “GOLDEEN need log.”\p"
+	.string "E a segunda é…$"
 
 MtEmber_Exterior_Text_SnoopsBeenListeningIn::
-	.string "Hey!\n"
-	.string "This snoop's been listening in!$"
+	.string "Ei! Tem alguém ouvindo a nossa\n"
+	.string "conversa!$"
 
 MtEmber_Exterior_Text_Grunt1Intro::
-	.string "You've been eavesdropping on us,\n"
-	.string "haven't you?$"
+	.string "Você estava escutando a gente, não é?$"
 
 MtEmber_Exterior_Text_Grunt1Defeat::
-	.string "Huh, what?$"
+	.string "Hein, o quê?$"
 
 MtEmber_Exterior_Text_Grunt1PostBattle::
-	.string "Why'd you have to win?$"
+	.string "Por que você tinha que ganhar?$"
 
 MtEmber_Exterior_Text_Grunt2Intro::
-	.string "Trying to horn in on our treasure?\n"
-	.string "Don't bet on it!$"
+	.string "Quer meter a mão no nosso tesouro? Nem\n"
+	.string "sonhe!$"
 
 MtEmber_Exterior_Text_Grunt2Defeat::
-	.string "Wait!\n"
-	.string "But how?$"
+	.string "Espere! Mas como?$"
 
 MtEmber_Exterior_Text_Grunt2PostBattle::
-	.string "Develop amnesia conveniently and\n"
-	.string "forget everything you heard!$"
+	.string "Faça o favor de ter amnésia e esquecer\n"
+	.string "tudo que ouviu!$"
 
 MtEmber_Exterior_Text_WellRegroupDontStepInsideThere::
-	.string "What a setback…\n"
-	.string "We'll have to regroup.\p"
-	.string "You! Don't even think about taking\n"
-	.string "a step inside here!\p"
-	.string "If you know what's good for you,\n"
-	.string "don't even think about this!$"
+	.string "Que prejuízo… Vamos ter que nos\n"
+	.string "reorganizar.\p"
+	.string "Você! Nem pense em pôr o pé aqui dentro!\p"
+	.string "Se tem amor à vida, nem pense nisso!$"
 
 MtEmber_Exterior_Text_LoganIntro::
-	.string "An active volcano is one that's\n"
-	.string "erupting, or about to.$"
+	.string "Vulcão ativo é aquele que está em\n"
+	.string "erupção, ou quase.$"
 
 MtEmber_Exterior_Text_LoganDefeat::
-	.string "Whew… That was hot!\n"
-	.string "Sweat's erupting from me!$"
+	.string "Ufa… Que calor! Meu suor entrou em\n"
+	.string "erupção!$"
 
 MtEmber_Exterior_Text_LoganPostBattle::
-	.string "They say there're over 1,500\n"
-	.string "active volcanoes in the world.\p"
-	.string "Just thinking about them makes me\n"
-	.string "feel all hot and gooey inside!$"
+	.string "Dizem que há mais de 1.500 vulcões\n"
+	.string "ativos no mundo.\p"
+	.string "Só de pensar neles, já fico quente e\n"
+	.string "derretido por dentro!$"
 
 MtEmber_Exterior_Text_BethIntro::
-	.string "Do you know how caves form inside\n"
-	.string "volcanoes?$"
+	.string "Sabe como se formam as cavernas dentro\n"
+	.string "dos vulcões?$"
 
 MtEmber_Exterior_Text_BethDefeat::
-	.string "Atchah!\n"
-	.string "You're shockingly good!$"
+	.string "Atchah! Que habilidade chocante!$"
 
 MtEmber_Exterior_Text_BethPostBattle::
-	.string "When lava at the surface of magma\n"
-	.string "hardens, and the magma inside flows\l"
-	.string "out, caverns are left behind.$"
+	.string "Quando a superfície da lava endurece e\n"
+	.string "o magma escorre lá de dentro, ficam as\l"
+	.string "cavernas.$"
 
 MtEmber_Exterior_Text_JocelynIntro::
-	.string "I've been in training so I can mend\n"
-	.string "my broken heart…\p"
-	.string "It toughened me up physically at\n"
-	.string "least! Hi-yah!$"
+	.string "Estou treinando para curar meu coração\n"
+	.string "partido…\p"
+	.string "Pelo menos o corpo ficou mais forte!\n"
+	.string "Hi-yah!$"
 
 MtEmber_Exterior_Text_JocelynDefeat::
-	.string "I think I tried to overdo it…$"
+	.string "Acho que exagerei…$"
 
 MtEmber_Exterior_Text_JocelynPostBattle::
-	.string "The way you battle, it reminds me\n"
-	.string "of the guy who dumped me…$"
+	.string "Seu jeito de batalhar me lembra o cara\n"
+	.string "que me largou…$"
 

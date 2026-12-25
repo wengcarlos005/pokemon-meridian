@@ -1,5 +1,6 @@
 // Runs every script of every map in the headless emulator and reports the ones that stop the game.
 //   sweep ROM SYMFILE JOBS [all] [MAPGROUP.MAPNUM | GROUP-GROUP] > report
+//   sweep ROM SYMFILE JOBS tales LIST > report   plays every scene of the story when its moment comes (LIST: tales.txt, written by regions.py)
 //   sweep ROM SYMFILE JOBS cross LIST > report   walks over every border and through every door listed by crossings.py, and back
 // For each object, sign and trigger: warps next to it, runs its script twice (answering A, then B) and
 // watches for the engine's crash screen, a CPU lost outside the game, a reboot, or a script that never ends.
@@ -175,6 +176,22 @@ static void shots(const char *list, int job, int jobs) {
     printf("job %d: %d pictures\n", job, good); fflush(stdout);
 }
 
+// LIST: g m x y object prepare check script   makes it the moment of a scene, plays it, and looks whether the story went on
+static void tales(const char *list, int job, int jobs) {
+    char line[600], a[200], b[200], s[200]; FILE *f = fopen(list, "r"); int n = 0, good = 0; uint32_t result = sym("gSpecialVar_Result");
+    while (fgets(line, sizeof line, f)) {
+        int g, m, x, y, id, here = 0; if (sscanf(line, "%d %d %d %d %d %199s %199s %199s", &g, &m, &x, &y, &id, a, b, s) != 8 || n++ % jobs != job) continue;
+        nFlags = setVar = 0; int r = warp(g, m, x, y); if (r) { printf("%s does not start: %d\n", s, r); continue; }
+        start(sym(a)); r = settle(1500, 1); uint8_t w[] = {0x39, g, m, 255, x, x >> 8, y, y >> 8, 0x27, 2}; poke(scratch, w, sizeof w); start(scratch); for (int i = 0; i < 60; i++) frame(0); r |= settle(1500, 1); if (r) { printf("%s cannot be prepared: %d\n", s, r); continue; }
+        core->busWrite16(core, lastTalked, id); for (int i = 0; i < 16; i++) { uint32_t o = objs + i * OESIZE; if (R8(o) & 1 && R8(o + OELOCAL) == id) { core->busWrite8(core, selected, i); here = 1; } }
+        if (!here) { printf("%s nobody came\n", s); continue; }
+        *missing = 0; start(sym(s)); fight = 1; r = settle(20000, 1); fight = 0; if (r) { report(g, m, "tale", id, sym(s), "A", r); continue; }
+        start(sym(b)); settle(300, 0); if (R16(result) != 1) { printf("%s ends, but nothing happened%s\n", s, missing); continue; }
+        good++;
+    }
+    printf("job %d: %d scenes good, %d battles\n", job, good, battles); fflush(stdout);
+}
+
 // LIST: trainer g m   prints the team that trainer brings on that map, for teams.py
 static void teams(const char *list) {
     int id, g, m, lg = -1, lm = -1; FILE *f = fopen(list, "r"); uint32_t t = sym("gSagaTestTeam"), v = sym("gSpecialVar_0x8004");
@@ -208,6 +225,7 @@ int main(int argc, char **argv) {
     int job = 0; for (int j = 1; j < jobs; j++) if (!fork()) { job = j; break; }
     base = VFileMemChunk(st, z);
     if (argc > 5 && !strcmp(argv[4], "shots")) { shots(argv[5], job, jobs); if (!job) while (wait(NULL) > 0) {} return 0; }
+    if (argc > 5 && !strcmp(argv[4], "tales")) { tales(argv[5], job, jobs); if (!job) while (wait(NULL) > 0) {} return 0; }
     if (argc > 5 && !strcmp(argv[4], "cross")) { cross(argv[5], job, jobs); if (!job) while (wait(NULL) > 0) {} return 0; }
     uint32_t groups = sym("gMapGroups"), done[9000]; int nd = 0, n = 0, maps = 0;
     for (int g = 0; g < NGROUPS; g++) { uint32_t grp = R32(groups + g * 4);

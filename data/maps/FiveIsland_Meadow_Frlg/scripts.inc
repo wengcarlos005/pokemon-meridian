@@ -56,56 +56,53 @@ FiveIsland_Meadow_Text_DoorNeedsTwoPasswords::
 	.string "パスワードが　2つ　いるようだ$"
 
 FiveIsland_Meadow_Text_EnteredPasswordAnotherNeeded::
-	.string "{PLAYER} entered a password.\p"
+	.string "{PLAYER} digitou uma senha.\p"
 	.string "“GOLDEEN need log.”\p"
-	.string "… …  … …  … …\p"
-	.string "Another password is needed to\n"
-	.string "open the door…$"
+	.string "… … … … … …\p"
+	.string "Falta outra senha para abrir a porta…$"
 
 FiveIsland_Meadow_Text_EnteredPasswordDoorOpened::
-	.string "{PLAYER} entered two passwords.\p"
-	.string "“GOLDEEN need log.”\n"
-	.string "“Yes, nah, CHANSEY.”\p"
-	.string "… …  … …  … …\p"
-	.string "The WAREHOUSE's door opened!$"
+	.string "{PLAYER} digitou as duas senhas.\p"
+	.string "“GOLDEEN need log.” “Yes, nah,\n"
+	.string "CHANSEY.”\p"
+	.string "… … … … … …\p"
+	.string "A porta do DEPÓSITO se abriu!$"
 
 FiveIsland_Meadow_Text_WarehouseDoorAlreadyOpen::
-	.string "The WAREHOUSE's door is already\n"
-	.string "open.$"
+	.string "A porta do DEPÓSITO já está aberta.$"
 
 FiveIsland_Meadow_Text_Rocket1Intro::
-	.string "This area's strictly off-limits!\n"
-	.string "Out, out!$"
+	.string "Esta área é proibida! Fora, fora!$"
 
 FiveIsland_Meadow_Text_Rocket1Defeat::
-	.string "Is this for real?$"
+	.string "Isso é sério?$"
 
 FiveIsland_Meadow_Text_Rocket1PostBattle::
-	.string "You don't have any business here!\n"
-	.string "Go home!$"
+	.string "Você não tem nada para fazer aqui! Vá\n"
+	.string "para casa!$"
 
 FiveIsland_Meadow_Text_Rocket2Intro::
-	.string "There's nothing past here except\n"
-	.string "our WAREHOUSE.\p"
-	.string "So what brings you here?$"
+	.string "Daqui para a frente só existe o nosso\n"
+	.string "DEPÓSITO.\p"
+	.string "Então o que você veio fazer aqui?$"
 
 FiveIsland_Meadow_Text_Rocket2Defeat::
-	.string "That wasn't supposed to happen…$"
+	.string "Não era para acontecer isso…$"
 
 FiveIsland_Meadow_Text_Rocket2PostBattle::
-	.string "You're wanting to know what's inside\n"
-	.string "this WAREHOUSE?\p"
-	.string "It's better you didn't know.\n"
-	.string "For your own sake, I mean.$"
+	.string "Quer saber o que há dentro do\n"
+	.string "DEPÓSITO?\p"
+	.string "Melhor não saber. Digo isso para o seu\n"
+	.string "bem.$"
 
 FiveIsland_Meadow_Text_Rocket3Intro::
-	.string "You'd be wasting time even if you\n"
-	.string "were to get by me.$"
+	.string "Mesmo que passe por mim, vai perder seu\n"
+	.string "tempo.$"
 
 FiveIsland_Meadow_Text_Rocket3Defeat::
-	.string "Oh, that makes me furious!$"
+	.string "Ah, que raiva!$"
 
 FiveIsland_Meadow_Text_Rocket3PostBattle::
-	.string "You won't be able to get in without\n"
-	.string "the passwords anyway.$"
+	.string "Sem as senhas, você não entra de jeito\n"
+	.string "nenhum.$"
 

@@ -54,17 +54,15 @@ PokemonLeague_HallOfFame_Movement_EnterRoom::
 	step_end
 
 PokemonLeague_HallOfFame_Text_OakCongratulations::
-	.string "OAK: Er-hem!\n"
-	.string "Congratulations, {PLAYER}!\p"
-	.string "This floor is the POKéMON HALL OF\n"
-	.string "FAME.\p"
-	.string "POKéMON LEAGUE CHAMPIONS are\n"
-	.string "honored for their exploits here.\p"
-	.string "Their POKéMON are also recorded in\n"
-	.string "the HALL OF FAME.\p"
+	.string "OAK: A-ham! Parabéns, {PLAYER}!\p"
+	.string "Este andar é o HALL DA FAMA POKéMON.\p"
+	.string "Aqui os CAMPEÕES da LIGA POKéMON são\n"
+	.string "homenageados por seus feitos.\p"
+	.string "Os POKéMON deles também ficam\n"
+	.string "registrados no HALL DA FAMA.\p"
 	.string "{PLAYER}!\p"
-	.string "You have worked hard to become\n"
-	.string "the new LEAGUE CHAMPION.\p"
-	.string "Congratulations, {PLAYER}, you and\n"
-	.string "your POKéMON are HALL OF FAMERS!$"
+	.string "Você trabalhou duro para ser o novo\n"
+	.string "CAMPEÃO da LIGA.\p"
+	.string "Parabéns, {PLAYER}! Você e seus POKéMON\n"
+	.string "estão no HALL DA FAMA!$"
 

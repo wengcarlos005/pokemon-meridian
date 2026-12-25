@@ -10,23 +10,22 @@ SixIsland_GreenPath_EventScript_LeftRouteSign::
 	end
 
 SixIsland_GreenPath_Text_JaclynIntro::
-	.string "…Huh?\p"
-	.string "I was envisioning my house, but\n"
-	.string "this is where I TELEPORT?$"
+	.string "…Hein?\p"
+	.string "Pensei na minha casa, mas o TELEPORT me\n"
+	.string "trouxe para cá?$"
 
 SixIsland_GreenPath_Text_JaclynDefeat::
-	.string "Big boo-boo!$"
+	.string "Que mancada!$"
 
 SixIsland_GreenPath_Text_JaclynPostBattle::
-	.string "I am so scatterbrained!\p"
-	.string "I need to focus so I can TELEPORT\n"
-	.string "properly to my house!$"
+	.string "Sou tão avoada!\p"
+	.string "Preciso me concentrar para o TELEPORT\n"
+	.string "me levar para casa!$"
 
 SixIsland_GreenPath_Text_LeftRouteSign::
-	.string "GREEN PATH\n"
-	.string "PATTERN BUSH AHEAD$"
+	.string "GREEN PATH PATTERN BUSH LOGO À FRENTE$"
 
 SixIsland_GreenPath_Text_RightRouteSign::
-	.string "GREEN PATH\n"
-	.string "Think Green, Keep Nature Clean!$"
+	.string "GREEN PATH Pense Verde, Preserve a\n"
+	.string "Natureza!$"
 

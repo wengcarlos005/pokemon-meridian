@@ -28,22 +28,19 @@ FourIsland_PokemonCenter_1F_EventScript_Gentleman::
 
 @ The 5 texts below are supposed to be in FourIsland_House1
 Text_BodySlamTeach::
-	.string "Ready?\n"
-	.string "Boing!\p"
-	.string "We're having a BODY SLAM match\n"
-	.string "to see who wimps out first.\p"
-	.string "If you were to join us, you'd be\n"
-	.string "squashed like a bug, though…\p"
-	.string "How about I teach BODY SLAM to\n"
-	.string "a POKéMON of yours instead?$"
+	.string "Pronto? Boing!\p"
+	.string "É uma disputa de BODY SLAM para ver\n"
+	.string "quem desiste primeiro.\p"
+	.string "Se você entrasse, seria esmagado feito\n"
+	.string "um inseto…\p"
+	.string "Que tal eu ensinar BODY SLAM a um\n"
+	.string "POKéMON seu?$"
 
 Text_BodySlamDeclined::
-	.string "Come again!\n"
-	.string "Boing!$"
+	.string "Volte sempre! Boing!$"
 
 Text_BodySlamWhichMon::
-	.string "Which POKéMON wants to learn how\n"
-	.string "to BODY SLAM?$"
+	.string "Qual POKéMON quer aprender BODY SLAM?$"
 
 Text_BodySlamTaught::
 	.string "Boioing!$"
@@ -53,21 +50,20 @@ FourIsland_House1_Text_FatMan::
 	.string "おまえ　おもいなあー！$"
 
 FourIsland_PokemonCenter_1F_Text_RareIceMonsInCave::
-	.string "There's a rare kind of ICE POKéMON\n"
-	.string "that lives in the cave.\p"
-	.string "We get a lot of visitors hoping to\n"
-	.string "see that POKéMON.$"
+	.string "Um POKéMON raro do tipo GELO vive na\n"
+	.string "caverna.\p"
+	.string "Muita gente vem aqui na esperança de\n"
+	.string "vê-lo.$"
 
 FourIsland_PokemonCenter_1F_Text_DayCarePeopleFoundEggBefore::
-	.string "Oh? A POKéMON EGG?\n"
-	.string "…I have no idea.\p"
-	.string "…Oh, wait. The DAY-CARE people\n"
-	.string "in town were saying something.\p"
-	.string "They said that they'd found EGGS\n"
-	.string "before on their property.$"
+	.string "Hein? Um OVO POKéMON? …Não faço ideia.\p"
+	.string "…Ah, espere. O pessoal da CRECHE\n"
+	.string "POKéMON comentou alguma coisa.\p"
+	.string "Eles disseram que já encontraram OVOS\n"
+	.string "por lá.$"
 
 FourIsland_PokemonCenter_1F_Text_NewPokemonJournalHasntArrived::
-	.string "What's this?\p"
-	.string "The new POKéMON JOURNAL hasn't\n"
-	.string "arrived on this island?$"
+	.string "O que é isto?\p"
+	.string "O novo JORNAL POKéMON ainda não chegou\n"
+	.string "a esta ilha?$"
 

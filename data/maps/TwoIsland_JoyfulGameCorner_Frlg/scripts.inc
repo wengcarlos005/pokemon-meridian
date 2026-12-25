@@ -189,115 +189,102 @@ TwoIsland_JoyfulGameCorner_EventScript_Lostelle::
 	end
 
 TwoIsland_JoyfulGameCorner_Text_WhereHasLostelleGottenTo::
-	.string "Now, where's LOSTELLE gotten to\n"
-	.string "today?\p"
-	.string "She always brings me lunch every\n"
-	.string "day right about now…$"
+	.string "Ué, aonde a LOSTELLE foi hoje?\p"
+	.string "Ela sempre me traz o almoço mais ou\n"
+	.string "menos a esta hora…$"
 
 TwoIsland_JoyfulGameCorner_Text_PleaseHelpFindLostelle::
-	.string "Hm? You, there!\n"
-	.string "Are you a friend of LOSTELLE's?\p"
-	.string "Have you seen LOSTELLE around?\n"
-	.string "I don't know where she might be.\l"
-	.string "She should've been here long ago.\p"
-	.string "LOSTELLE's a cutie - she got my\n"
-	.string "looks - so what if someone…\p"
-	.string "What if something's happened to\n"
-	.string "my LOSTELLE?!\p"
-	.string "Please, help me find her!\n"
-	.string "Please go search THREE ISLAND!$"
+	.string "Hum? Ei, você! É amigo da LOSTELLE?\p"
+	.string "Viu a LOSTELLE por aí? Não sei onde ela\n"
+	.string "está. Já devia ter chegado faz tempo.\p"
+	.string "A LOSTELLE é uma gracinha, puxou a mim.\n"
+	.string "E se alguém…\p"
+	.string "E se aconteceu alguma coisa com a minha\n"
+	.string "LOSTELLE?!\p"
+	.string "Por favor, me ajude a encontrá-la!\n"
+	.string "Procure em THREE ISLAND!$"
 
 TwoIsland_JoyfulGameCorner_Text_IsThisOnlyThreeIsland::
-	.string "Hah? What is this GAME CORNER?\n"
-	.string "How much sadder can this get?\p"
-	.string "Those clowns…\p"
-	.string "They said they'd be waiting on the\n"
-	.string "island, so where are they?\p"
-	.string "Hey, you! Is this the only THREE\n"
-	.string "ISLAND around here?$"
+	.string "Hã? Que CASSINO é este? Que coisa mais\n"
+	.string "triste.\p"
+	.string "Aqueles palhaços…\p"
+	.string "Disseram que iam esperar na ilha, então\n"
+	.string "cadê eles?\p"
+	.string "Ei, você! Esta é a única THREE ISLAND\n"
+	.string "por aqui?$"
 
 TwoIsland_JoyfulGameCorner_Text_ThisIsTwoIslandMoveIt::
-	.string "Try waking up before you crawl out\n"
-	.string "of bed, you punk.\p"
-	.string "This is TWO ISLAND!\p"
-	.string "Move it! Get your filthy motorbike\n"
-	.string "out of my place!$"
+	.string "Acorde antes de sair da cama, seu\n"
+	.string "moleque.\p"
+	.string "Isto aqui é TWO ISLAND!\p"
+	.string "Anda! Tire essa moto imunda da minha\n"
+	.string "loja!$"
 
 TwoIsland_JoyfulGameCorner_Text_TheseIslandsAreConfusing::
-	.string "Huh…\n"
-	.string "Oh, oh, gotcha.\p"
-	.string "Tch…\n"
-	.string "These islands are confusing…$"
+	.string "Hã… Ah, tá, entendi.\p"
+	.string "Tch… Essas ilhas confundem a gente…$"
 
 TwoIsland_JoyfulGameCorner_Text_PunkScuffedUpMyFloor::
-	.string "Would you look at that?\n"
-	.string "That punk scuffed up my floor.$"
+	.string "Olha só isso! Aquele moleque riscou meu\n"
+	.string "chão.$"
 
 TwoIsland_JoyfulGameCorner_Text_PleaseGoToThreeIsland::
-	.string "Hey, but listen! I'm begging you,\n"
-	.string "you have to go to THREE ISLAND.\p"
-	.string "If anything were to happen to my\n"
+	.string "Ei, escute! Eu imploro, você tem que ir a\n"
+	.string "THREE ISLAND.\p"
+	.string "Se acontecer alguma coisa com a minha\n"
 	.string "LOSTELLE…\p"
-	.string "My place is the house with the red\n"
-	.string "roof on THREE ISLAND.\p"
-	.string "She may just show up late here,\n"
-	.string "so I can't run off anywhere.\p"
-	.string "That's why I have to get you to do\n"
-	.string "me this big favor.$"
+	.string "Minha casa é a de telhado vermelho, em\n"
+	.string "THREE ISLAND.\p"
+	.string "Ela pode só estar atrasada, então não\n"
+	.string "posso sair daqui.\p"
+	.string "Por isso preciso lhe pedir esse grande\n"
+	.string "favor.$"
 
 TwoIsland_JoyfulGameCorner_Text_NotRunningAnyGamesToday::
-	.string "I'm sorry.\n"
-	.string "We're not running any games today.$"
+	.string "Desculpe. Hoje não há jogos.$"
 
 TwoIsland_JoyfulGameCorner_Text_GetGamesGoingSoon::
-	.string "We'll get the games going soon\n"
-	.string "for you!$"
+	.string "Logo os jogos vão funcionar para você!$"
 
 TwoIsland_JoyfulGameCorner_Text_YouRescuedLostelle::
-	.string "So you rescued LOSTELLE?\n"
-	.string "How can I thank you?\p"
-	.string "LOSTELLE, darling, forgive me!\p"
-	.string "Daddy didn't know you were scared\n"
-	.string "and in trouble!$"
+	.string "Então você salvou a LOSTELLE? Como\n"
+	.string "posso agradecer?\p"
+	.string "LOSTELLE, querida, me perdoe!\p"
+	.string "Papai não sabia que você estava com\n"
+	.string "medo e em perigo!$"
 
 TwoIsland_JoyfulGameCorner_Text_LostelleItsOkayDaddy::
-	.string "LOSTELLE: It's okay, Daddy.\n"
-	.string "I got to be friends with {PLAYER}!$"
+	.string "LOSTELLE: Tudo bem, papai. Fiquei amiga\n"
+	.string "de {PLAYER}!$"
 
 TwoIsland_JoyfulGameCorner_Text_ThisIsForMe::
-	.string "Oh, what's that?\n"
-	.string "You're saying that this is for me?\p"
-	.string "How did you know that I love rare\n"
-	.string "rocks and gems?\p"
-	.string "You sure know how to make a guy\n"
-	.string "happy.$"
+	.string "Hein, o que é isso? É para mim?\p"
+	.string "Como sabia que adoro pedras e gemas\n"
+	.string "raras?\p"
+	.string "Você sabe mesmo fazer um homem feliz.$"
 
 TwoIsland_JoyfulGameCorner_Text_HandedMeteoriteToLostellesDaddy::
-	.string "{PLAYER} handed the METEORITE\n"
-	.string "to LOSTELLE's daddy.$"
+	.string "{PLAYER} entregou o METEORITE ao pai da\n"
+	.string "LOSTELLE.$"
 
 TwoIsland_JoyfulGameCorner_Text_OhThisIsFromBill::
-	.string "Oh, I see, this is from BILL!\n"
-	.string "You have to thank him for me!\p"
-	.string "You know, you've been fantastic.\n"
-	.string "I want you to have this.$"
+	.string "Ah, entendi, é do BILL! Agradeça a ele\n"
+	.string "por mim!\p"
+	.string "Sabe, você foi fantástico. Quero que\n"
+	.string "fique com isto.$"
 
 TwoIsland_JoyfulGameCorner_Text_ReceivedMoonStoneFromLostellesDaddy::
-	.string "{PLAYER} received a MOON STONE\n"
-	.string "from LOSTELLE's daddy.$"
+	.string "{PLAYER} recebeu uma MOON STONE do pai\n"
+	.string "da LOSTELLE.$"
 
 TwoIsland_JoyfulGameCorner_Text_NotGoingToFitInBag::
-	.string "Your BAG's not going to fit another\n"
-	.string "thing…$"
+	.string "Não cabe mais nada na sua BOLSA…$"
 
 TwoIsland_JoyfulGameCorner_Text_IllGetGameCornerRunning::
-	.string "All right, I'll get the GAME CORNER\n"
-	.string "running right away.\p"
-	.string "You have to come visit with a\n"
-	.string "friend.$"
+	.string "Certo, vou abrir o CASSINO agora mesmo.\p"
+	.string "Venha visitar com um amigo.$"
 
 TwoIsland_JoyfulGameCorner_Text_PleaseShowMeYouBeingCool::
-	.string "Listen, listen!\p"
-	.string "Please show me you being cool\n"
-	.string "again!$"
+	.string "Escute, escute!\p"
+	.string "Mostre de novo como você é demais!$"
 

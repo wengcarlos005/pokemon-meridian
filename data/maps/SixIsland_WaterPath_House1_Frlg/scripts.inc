@@ -74,52 +74,48 @@ SixIsland_WaterPath_House1_EventScript_SizeRecordNonEmpty::
 	end
 
 SixIsland_WaterPath_House1_Text_LoveItNeedItHeracross::
-	.string "Hera, hera, HERACROSS!\n"
-	.string "Big and shiny, it's the bug boss!\l"
-	.string "Love it, need it, HERACROSS!$"
-
-SixIsland_WaterPath_House1_Text_MayIMeasureHeracross::
-	.string "Eeeeek!\n"
-	.string "That's a HERACROSS!\p"
-	.string "Please, please, may I measure how\n"
-	.string "big it is?$"
-
-SixIsland_WaterPath_House1_Text_ItsXSizeDeserveReward::
-	.string "Eeeek, it's {STR_VAR_2}!\n"
-	.string "I've never seen anything like this!\l"
-	.string "You deserve a reward!$"
-
-SixIsland_WaterPath_House1_Text_WantToSeeBiggerOne::
-	.string "I want to see a much, much bigger\n"
-	.string "HERACROSS than that one.\p"
-	.string "Oh, how I adore them, big\n"
+	.string "Hera, hera, HERACROSS! Grande e\n"
+	.string "brilhante, o rei dos insetos! Amo, quero,\l"
 	.string "HERACROSS!$"
 
+SixIsland_WaterPath_House1_Text_MayIMeasureHeracross::
+	.string "Iiiiih! É um HERACROSS!\p"
+	.string "Por favor, por favor, posso medir o\n"
+	.string "tamanho dele?$"
+
+SixIsland_WaterPath_House1_Text_ItsXSizeDeserveReward::
+	.string "Iiiih, são {STR_VAR_2}! Nunca vi nada\n"
+	.string "igual! Você merece uma recompensa!$"
+
+SixIsland_WaterPath_House1_Text_WantToSeeBiggerOne::
+	.string "Quero ver um HERACROSS bem, bem maior\n"
+	.string "que esse.\p"
+	.string "Ah, como adoro HERACROSS grandes!$"
+
 SixIsland_WaterPath_House1_Text_ItsXSizeSameAsBefore::
-	.string "Huh? This {STR_VAR_2} measurement…\n"
-	.string "Oh, boo! It's the same as before.$"
+	.string "Hein? {STR_VAR_2}… Ah, buu! É igual ao de\n"
+	.string "antes.$"
 
 SixIsland_WaterPath_House1_Text_ItsXSizeYSizeWasBiggest::
-	.string "Oh, it's just {STR_VAR_2}.\n"
-	.string "The HERACROSS before was bigger.\p"
-	.string "It was {STR_VAR_3}, the biggest\n"
-	.string "HERACROSS you've brought me.$"
+	.string "Ah, só {STR_VAR_2}. O HERACROSS de\n"
+	.string "antes era maior.\p"
+	.string "Tinha {STR_VAR_3}, o maior que você já\n"
+	.string "me trouxe.$"
 
 SixIsland_WaterPath_House1_Text_ThisWontDo::
-	.string "Oh, no! This won't do!\p"
-	.string "HERACROSS looks much more macho\n"
-	.string "and cool, and has a lovely horn!$"
+	.string "Ah, não! Assim não dá!\p"
+	.string "HERACROSS é muito mais forte e legal, e\n"
+	.string "tem um chifre lindo!$"
 
 SixIsland_WaterPath_House1_Text_YourBagIsFull::
-	.string "Your BAG is full.\n"
-	.string "My reward won't fit.$"
+	.string "Sua BOLSA está cheia. Minha recompensa\n"
+	.string "não cabe.$"
 
 SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXSize::
-	.string "The biggest HERACROSS that I have\n"
-	.string "ever seen measured so far is:\p"
+	.string "O maior HERACROSS que já medi até hoje:\p"
 	.string "{STR_VAR_3}!$"
 
 SixIsland_WaterPath_House1_Text_BlankChartOfSomeSort::
-	.string "It's a blank chart of some sort.\p"
-	.string "It has spaces for writing in\n"
-	.string "records of some kind.$"
+	.string "É uma tabela em branco.\p"
+	.string "Há espaços para anotar algum tipo de\n"
+	.string "recorde.$"

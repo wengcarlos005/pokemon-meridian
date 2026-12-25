@@ -18,22 +18,20 @@ SafariZone_West_EventScript_AreaSign::
 	end
 
 SafariZone_West_Text_RestHouse::
-	.string "REST HOUSE$"
+	.string "CASA DE DESCANSO$"
 
 SafariZone_West_Text_PleaseFindWardensLostTeeth::
-	.string "REQUEST NOTICE\p"
-	.string "Please find the SAFARI WARDEN's\n"
-	.string "lost GOLD TEETH.\l"
-	.string "They're around here somewhere.\p"
-	.string "Reward offered!\n"
-	.string "Contact: WARDEN$"
+	.string "PEDIDO DE AJUDA\p"
+	.string "Procura-se GOLD TEETH, a dentadura\n"
+	.string "perdida do GUARDA DO SAFÁRI. Está em\l"
+	.string "algum lugar por aqui.\p"
+	.string "Paga-se recompensa! Contato: GUARDA$"
 
 SafariZone_West_Text_SearchForSecretHouse::
-	.string "TRAINER TIPS\p"
-	.string "Zone Exploration Campaign!\n"
-	.string "The Search for the SECRET HOUSE!$"
+	.string "DICAS DE TREINADOR\p"
+	.string "Promoção de Exploração! Em Busca da\n"
+	.string "CASA SECRETA!$"
 
 SafariZone_West_Text_AreaSign::
-	.string "AREA 3\n"
-	.string "EAST: CENTER AREA$"
+	.string "ÁREA 3 LESTE: ÁREA CENTRAL$"
 

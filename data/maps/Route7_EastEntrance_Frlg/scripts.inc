@@ -84,28 +84,19 @@ Route7_EastEntrance_Movement_BlockPlayerEntry::
 	step_end
 
 Route7_EastEntrance_Text_ThirstyOnGuardDuty::
-	.string "I'm on guard duty.\n"
-	.string "Gee, I'm thirsty, though!\p"
-	.string "Oh, wait there, the road's closed.$"
+	.string "Estou de guarda. Puxa, mas que sede!\p"
+	.string "Ah, espere aí, a estrada está fechada.$"
 
 Route7_EastEntrance_Text_ThatTeaLooksTasty::
-	.string "Oh, that TEA…\n"
-	.string "It looks awfully tasty…$"
+	.string "Ah, esse TEA… Parece uma delícia…$"
 
 Route7_EastEntrance_Text_ThanksIllShareTeaWithGuards::
-	.string "Huh? I can have this drink?\n"
-	.string "Gee, thanks!\l"
-	.string "… …\l"
-	.string "Glug, glug…\l"
-	.string "… …\l"
-	.string "Gulp…\l"
-	.string "If you want to go to SAFFRON\l"
-	.string "CITY…\l"
-	.string "… …\l"
-	.string "You can go on through.\p"
-	.string "I'll share this TEA with the other\n"
-	.string "guards!$"
+	.string "Hein? Posso beber? Puxa, obrigado! … …\n"
+	.string "Glup, glup… … … Gole… Se quer ir a\l"
+	.string "SAFFRON CITY… … … Pode passar.\p"
+	.string "Vou dividir este TEA com os outros\n"
+	.string "guardas!$"
 
 Route7_EastEntrance_Text_HiHowsItGoing::
-	.string "Hi, how's it going?$"
+	.string "Oi, tudo bem?$"
 

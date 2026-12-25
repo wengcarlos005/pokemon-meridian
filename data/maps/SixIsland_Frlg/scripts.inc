@@ -19,16 +19,15 @@ SixIsland_EventScript_IslandSign::
 	end
 
 SixIsland_Text_IslandSign::
-	.string "SIX ISLAND\n"
-	.string "Fortune Island of Aged Wisdom$"
+	.string "SIX ISLAND Ilha Fortune, da Sabedoria\n"
+	.string "Antiga$"
 
 SixIsland_Text_ThatWayToWaterPathRuinValley::
-	.string "Keep going this way and you'll get\n"
-	.string "to the WATER PATH.\p"
-	.string "Stay on that and you'll get to\n"
-	.string "the RUIN VALLEY.$"
+	.string "Siga por aqui e vai chegar ao WATER\n"
+	.string "PATH.\p"
+	.string "Continue por ele até o RUIN VALLEY.$"
 
 SixIsland_Text_SkyAtNightIsFantastic::
-	.string "When you're this far away from the\n"
-	.string "city, the sky at night is fantastic.$"
+	.string "Tão longe da cidade, o céu à noite é\n"
+	.string "fantástico.$"
 

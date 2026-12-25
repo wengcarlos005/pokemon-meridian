@@ -6,156 +6,149 @@ Route15_EventScript_RouteSign::
 	end
 
 Route15_Text_KindraIntro::
-	.string "I just got some POKéMON in trades.\n"
-	.string "Can I try them out on you?$"
+	.string "Acabei de receber uns POKéMON em\n"
+	.string "trocas. Posso testá-los em você?$"
 
 Route15_Text_KindraDefeat::
-	.string "Not good enough!$"
+	.string "Não foram bons o bastante!$"
 
 Route15_Text_KindraPostBattle::
-	.string "You can't change the nickname of\n"
-	.string "any POKéMON you get in a trade.\p"
-	.string "Only the Original TRAINER can get\n"
-	.string "the nickname changed.$"
+	.string "Não dá para mudar o apelido de um\n"
+	.string "POKéMON recebido em troca.\p"
+	.string "Só o Treinador Original pode mudar.$"
 
 Route15_Text_BeckyIntro::
-	.string "You look gentle, so I think I can\n"
-	.string "beat you.\p"
-	.string "I'll give it a go!$"
+	.string "Você parece ser gente boa, então acho\n"
+	.string "que ganho.\p"
+	.string "Vou tentar!$"
 
 Route15_Text_BeckyDefeat::
-	.string "No, wrong!$"
+	.string "Não, errei!$"
 
 Route15_Text_BeckyPostBattle::
-	.string "I'm afraid of BIKERS. They look so\n"
-	.string "ugly and mean!$"
+	.string "Tenho medo dos MOTOQUEIROS. São feios\n"
+	.string "e malvados!$"
 
 Route15_Text_EdwinIntro::
-	.string "When I whistle, I can summon bird\n"
-	.string "POKéMON.$"
+	.string "Quando assobio, chamo meus POKéMON\n"
+	.string "pássaros.$"
 
 Route15_Text_EdwinDefeat::
-	.string "Ow!\n"
-	.string "That's tragic!$"
+	.string "Ai! Que tragédia!$"
 
 Route15_Text_EdwinPostBattle::
-	.string "Maybe I'm not cut out for battles.\n"
-	.string "I'm not the right type, I guess.$"
+	.string "Talvez eu não sirva para batalhas. Não\n"
+	.string "faço o tipo.$"
 
 Route15_Text_ChesterIntro::
-	.string "Hmm? My birds are shivering!\n"
-	.string "You're good, aren't you?$"
+	.string "Hum? Meus pássaros estão tremendo!\n"
+	.string "Você é bom, não é?$"
 
 Route15_Text_ChesterDefeat::
-	.string "Just as I thought!$"
+	.string "Como eu pensava!$"
 
 Route15_Text_ChesterPostBattle::
-	.string "This is so obvious, you should know\n"
-	.string "this, but…\p"
-	.string "Moves like EARTHQUAKE and FISSURE\n"
-	.string "have no effect on bird POKéMON.$"
+	.string "É tão óbvio que você já deve saber,\n"
+	.string "mas…\p"
+	.string "Golpes como EARTHQUAKE e FISSURE não\n"
+	.string "afetam POKéMON pássaros.$"
 
 Route15_Text_GraceIntro::
-	.string "Oh, you're a little cutie!\n"
-	.string "So like a darling POKéMON!$"
+	.string "Ah, que gracinha! Parece um POKéMON\n"
+	.string "fofinho!$"
 
 Route15_Text_GraceDefeat::
-	.string "You looked so cute, too!$"
+	.string "E você parecia tão fofo!$"
 
 Route15_Text_GracePostBattle::
-	.string "I forgive you.\n"
-	.string "I can take it.\l"
-	.string "I'm a big girl now.$"
+	.string "Eu perdoo você. Já sou bem grandinha,\n"
+	.string "eu aguento.$"
 
 Route15_Text_OliviaIntro::
-	.string "I raise POKéMON for protection\n"
-	.string "because I live alone.$"
+	.string "Crio POKéMON para me proteger, porque\n"
+	.string "moro sozinha.$"
 
 Route15_Text_OliviaDefeat::
-	.string "POKéMON isn't about winning or\n"
-	.string "losing for me.$"
+	.string "Para mim, POKéMON não é questão de\n"
+	.string "ganhar ou perder.$"
 
 Route15_Text_OliviaPostBattle::
-	.string "I love having my POKéMON greet me\n"
-	.string "when I get home.\p"
-	.string "It's so reassuring.$"
+	.string "Adoro quando meus POKéMON me recebem\n"
+	.string "em casa.\p"
+	.string "É tão reconfortante.$"
 
 Route15_Text_ErnestIntro::
-	.string "Hey, kid! C'mon!\n"
-	.string "I just got these off some loser!$"
+	.string "Ei, você! Vem! Acabei de tomar estes\n"
+	.string "POKéMON de um otário!$"
 
 Route15_Text_ErnestDefeat::
-	.string "Why not?$"
+	.string "Por que não?$"
 
 Route15_Text_ErnestPostBattle::
-	.string "Life's too short.\n"
-	.string "It's cool to live as an outlaw.\l"
-	.string "TEAM ROCKET RULES!$"
+	.string "A vida é curta. Viver fora da lei é que é\n"
+	.string "legal. VIVA A EQUIPE ROCKET!$"
 
 Route15_Text_AlexIntro::
-	.string "Fork over all your cash when you\n"
-	.string "lose to me, kid!$"
+	.string "Quando perder, vai me dar toda a sua\n"
+	.string "grana!$"
 
 Route15_Text_AlexDefeat::
-	.string "That can't be true!$"
+	.string "Não pode ser verdade!$"
 
 Route15_Text_AlexPostBattle::
-	.string "I was just joking about the money.\n"
-	.string "Don't take me all serious.$"
+	.string "Eu estava brincando sobre a grana. Não\n"
+	.string "leve tão a sério.$"
 
 Route15_Text_CeliaIntro::
-	.string "What's cool and happening?\n"
-	.string "Trading POKéMON!$"
+	.string "Sabe o que está na moda? Trocar\n"
+	.string "POKéMON!$"
 
 Route15_Text_CeliaDefeat::
-	.string "I said trade!$"
+	.string "Eu falei trocar!$"
 
 Route15_Text_CeliaPostBattle::
-	.string "I trade POKéMON with my friends\n"
-	.string "all the time.$"
+	.string "Vivo trocando POKéMON com meus amigos.$"
 
 Route15_Text_YazminIntro::
-	.string "Want to play with my POKéMON?$"
+	.string "Quer brincar com meus POKéMON?$"
 
 Route15_Text_YazminDefeat::
-	.string "I was too impatient!$"
+	.string "Tive pressa demais!$"
 
 Route15_Text_YazminPostBattle::
-	.string "I'll go train with weaker people.$"
+	.string "Vou treinar com gente mais fraca.$"
 
 Route15_Text_RouteSign::
-	.string "ROUTE 15\n"
-	.string "West to FUCHSIA CITY$"
+	.string "ROTA 15 Oeste: FUCHSIA CITY$"
 
 Route15_Text_MyaIntro::
-	.string "MYA: You're perfect.\n"
-	.string "Help me train my little brother?$"
+	.string "MYA: Você é perfeito para isso. Me ajuda\n"
+	.string "a treinar meu irmãozinho?$"
 
 Route15_Text_MyaDefeat::
-	.string "MYA: RON, you have to focus!\n"
-	.string "Concentrate on what you're doing!$"
+	.string "MYA: RON, preste atenção! Concentre-se\n"
+	.string "no que está fazendo!$"
 
 Route15_Text_MyaPostBattle::
-	.string "MYA: Okay, we'll turn it up.\n"
-	.string "I'll add to our training menu!$"
+	.string "MYA: Certo, vamos pegar mais pesado.\n"
+	.string "Vou aumentar o treino!$"
 
 Route15_Text_MyaNotEnoughMons::
-	.string "MYA: Do you want to challenge us?\n"
-	.string "You'll need two POKéMON, though.$"
+	.string "MYA: Quer nos desafiar? Mas precisa de\n"
+	.string "dois POKéMON.$"
 
 Route15_Text_RonIntro::
-	.string "RON: My sister gets scary when we\n"
-	.string "lose.$"
+	.string "RON: Minha irmã fica assustadora quando\n"
+	.string "a gente perde.$"
 
 Route15_Text_RonDefeat::
-	.string "RON: Oh, no, no…\n"
-	.string "Sis, I'm sorry!$"
+	.string "RON: Ah, não, não… Mana, desculpa!$"
 
 Route15_Text_RonPostBattle::
-	.string "RON: Oh, bleah…\n"
-	.string "I wish I had a nice sister…$"
+	.string "RON: Ai, ai… Queria ter uma irmã\n"
+	.string "boazinha…$"
 
 Route15_Text_RonNotEnoughMons::
-	.string "RON: Did you want to battle with\n"
-	.string "my sister and me?\p"
-	.string "You need two POKéMON, then.$"
+	.string "RON: Quer batalhar comigo e com a minha\n"
+	.string "irmã?\p"
+	.string "Então precisa de dois POKéMON.$"

@@ -25,30 +25,26 @@ SafariZone_SecretHouse_EventScript_ExplainSurf::
 	end
 
 SafariZone_SecretHouse_Text_CongratsYouveWon::
-	.string "Ah! Finally!\p"
-	.string "You're the first person to reach\n"
-	.string "the SECRET HOUSE!\p"
-	.string "Although I made a campaign\n"
-	.string "for our grand opening,\p"
-	.string "I was getting worried that no one\n"
-	.string "would win our campaign prize.\p"
-	.string "Congratulations!\n"
-	.string "You have won!$"
+	.string "Ah! Finalmente!\p"
+	.string "Você é a primeira pessoa a chegar à\n"
+	.string "CASA SECRETA!\p"
+	.string "Fiz uma promoção de inauguração,\p"
+	.string "mas já temia que ninguém ganhasse o\n"
+	.string "prêmio.\p"
+	.string "Parabéns! Você ganhou!$"
 
 SafariZone_SecretHouse_Text_ReceivedHM03FromAttendant::
-	.string "{PLAYER} received HM03\n"
-	.string "from the attendant!$"
+	.string "{PLAYER} recebeu o HM03 do atendente!$"
 
 SafariZone_SecretHouse_Text_ExplainSurf::
-	.string "HM03 is SURF.\p"
-	.string "POKéMON will be able to ferry you\n"
-	.string "across water using it.\p"
-	.string "And, this HM isn't disposable, so\n"
-	.string "you can use it over and over.\p"
-	.string "You're super lucky for winning this\n"
-	.string "fabulous prize!$"
+	.string "O HM03 é SURF.\p"
+	.string "Com ele, os POKéMON levam você pela\n"
+	.string "água.\p"
+	.string "E este HM não se gasta: use quantas\n"
+	.string "vezes quiser.\p"
+	.string "Que sorte ganhar este prêmio fabuloso!$"
 
 SafariZone_SecretHouse_Text_DontHaveRoomForPrize::
-	.string "You don't have room for this\n"
-	.string "fabulous prize!$"
+	.string "Você não tem espaço para este prêmio\n"
+	.string "fabuloso!$"
 

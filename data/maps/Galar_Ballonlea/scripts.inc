@@ -73,6 +73,18 @@ Galar_Ballonlea_EventScript_TaleOpalBede::
 	msgbox Galar_Ballonlea_EventScript_TaleOpalBede_Text, MSGBOX_DEFAULT
 	giveitem ITEM_PIXIE_PLATE
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	giveitem ITEM_STRAWBERRY_SWEET
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	giveitem ITEM_LOVE_SWEET
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	giveitem ITEM_CLOVER_SWEET
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	giveitem ITEM_FLOWER_SWEET
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	giveitem ITEM_STAR_SWEET
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	giveitem ITEM_RIBBON_SWEET
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	msgbox Galar_Ballonlea_EventScript_TaleOpalBede_After, MSGBOX_DEFAULT
 	closemessage
 	fadescreen FADE_TO_BLACK
