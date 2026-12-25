@@ -35,24 +35,23 @@ OldSeaMap_Obtained:
 	end
 
 sText_MysteryGiftOldSeaMapForYou:
-	.string "Thank you for using the MYSTERY\n"
-	.string "GIFT System.\p"
-	.string "Let me confirm--you are {PLAYER}?\p"
-	.string "We received this OLD SEA MAP\n"
-	.string "addressed to you.$"
+	.string "Obrigado por usar o Sistema PRESENTE\n"
+	.string "MISTERIOSO.\p"
+	.string "Só confirmando: você é {PLAYER}?\p"
+	.string "Recebemos este OLD SEA MAP endereçado\n"
+	.string "a você.$"
 
 sText_MysteryGiftOldSeaMapUseAtPort:
-	.string "It appears to be for use at the\n"
-	.string "LILYCOVE CITY port.\p"
-	.string "Why not give it a try and see what\n"
-	.string "it is about?$"
+	.string "Parece ser para o porto de LILYCOVE\n"
+	.string "CITY.\p"
+	.string "Por que não vai lá ver do que se trata?$"
 
 sText_MysteryGiftOldSeaMapThankYou:
-	.string "Thank you for using the MYSTERY\n"
-	.string "GIFT System.$"
+	.string "Obrigado por usar o Sistema PRESENTE\n"
+	.string "MISTERIOSO.$"
 
 sText_MysteryGiftOldSeaMapBagFull:
-	.string "Oh, I'm sorry, {PLAYER}.\n"
-	.string "Your BAG's KEY ITEMS POCKET is full.\p"
-	.string "Please store something on your PC,\n"
-	.string "then come back for this.$"
+	.string "Oh, desculpe, {PLAYER}. O bolso\n"
+	.string "ITENS-CHAVE da sua BOLSA está cheio.\p"
+	.string "Guarde algo no seu PC e volte para\n"
+	.string "pegar isto.$"

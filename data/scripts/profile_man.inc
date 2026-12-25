@@ -92,75 +92,71 @@ ProfileMan_EventScript_Ret::
 	return
 
 ProfileMan_Text_CollectTrainerProfiles:
-	.string "Hello there, TRAINER!\n"
-	.string "You've got a wonderful smile, there.\p"
-	.string "I have a hobby--collecting the profiles\n"
-	.string "of POKéMON TRAINERS.$"
+	.string "Olá, TREINADOR! Que sorriso maravilhoso\n"
+	.string "o seu.\p"
+	.string "Tenho um hobby: colecionar perfis de\n"
+	.string "TREINADORES POKéMON.$"
 
 ProfileMan_Text_MayISeeYourProfile:
-	.string "So, how about it?\n"
-	.string "May I see your profile?$"
+	.string "E então? Posso ver seu perfil?$"
 
 ProfileMan_Text_EasyChatExplanation:
-	.string "You make your own profile by putting\n"
-	.string "together four words or phrases.\p"
-	.string "Here, I'll show you an example of a\n"
-	.string "profile using four pieces of text.\p"
-	.string "You can switch those four pieces with\n"
-	.string "other text pieces any which way you\l"
-	.string "like to make your own profile.\p"
-	.string "There are a lot of text pieces that\n"
-	.string "you can use.\p"
-	.string "They are arranged in groups like\n"
-	.string "POKéMON, lifestyles, and hobbies so\l"
-	.string "it is easier to look them up.\p"
-	.string "So, first, choose the group of text\n"
-	.string "pieces to display a list of choices.\p"
-	.string "Then, pick the choice you want.\p"
-	.string "Repeat for the remaining text choices,\n"
-	.string "and you'll have your very own profile.$"
+	.string "Você faz seu perfil juntando quatro\n"
+	.string "palavras ou frases.\p"
+	.string "Vou mostrar um exemplo com quatro\n"
+	.string "textos.\p"
+	.string "Dá para trocar esses quatro por outros\n"
+	.string "como quiser e fazer o seu próprio\l"
+	.string "perfil.\p"
+	.string "Há muitos textos para usar.\p"
+	.string "Eles ficam em grupos, como POKéMON,\n"
+	.string "estilos de vida e hobbies, para\l"
+	.string "facilitar.\p"
+	.string "Primeiro escolha o grupo para ver a\n"
+	.string "lista.\p"
+	.string "Depois escolha a opção que quiser.\p"
+	.string "Repita com os outros textos e pronto, é\n"
+	.string "o seu perfil.$"
 
 ProfileMan_Text_LetsSeeItThen:
-	.string "Yes! Thank you!\n"
-	.string "So, let's see it, then.$"
+	.string "Isso! Obrigado! Vamos ver, então.$"
 
 ProfileMan_Text_ImagineYouWouldHaveWonderfulProfile:
-	.string "Oh, no, really?\p"
-	.string "I imagine someone like you would have\n"
-	.string "a wonderful profile…$"
+	.string "Oh, não, é mesmo?\p"
+	.string "Imagino que alguém como você teria um\n"
+	.string "perfil maravilhoso…$"
 
 ProfileMan_Text_NotIntoItRightNow:
-	.string "Oh? You're not into it right now?\p"
-	.string "Well, anytime is good by me!$"
+	.string "Oh? Não está a fim agora?\p"
+	.string "Bem, por mim, qualquer hora serve!$"
 
 ProfileMan_Text_YouHaveWonderfulSmile:
-	.string "Hello there, TRAINER!\n"
-	.string "You've got a wonderful smile.$"
+	.string "Olá, TREINADOR! Que sorriso maravilhoso\n"
+	.string "o seu.$"
 
 ProfileMan_Text_MayISeeYourNewProfile:
-	.string "May I see your new profile?$"
+	.string "Posso ver seu novo perfil?$"
 
 ProfileMan_Text_EvenBetterThanLastProfile:
-	.string "Yes! Thank you!\p"
-	.string "I hope it's even better than the profile\n"
-	.string "you showed me before.$"
+	.string "Isso! Obrigado!\p"
+	.string "Espero que seja ainda melhor do que o\n"
+	.string "outro que você me mostrou.$"
 
 ProfileMan_Text_LikeProfileWayItIs:
-	.string "Oh, you like your profile the way it is.\p"
-	.string "I don't blame you--it's a wonderful\n"
-	.string "profile the way it is now.$"
+	.string "Oh, você gosta do seu perfil como está.\p"
+	.string "Eu entendo: ele é maravilhoso do jeito\n"
+	.string "que está.$"
 
 ProfileMan_Text_FantasticProfile:
-	.string "F-fantastic!\p"
-	.string "Your profile, it's wonderful!\n"
-	.string "It really says what you're about.\p"
-	.string "Why, anyone hearing this profile would\n"
-	.string "be captivated by you!\p"
-	.string "Thank you!$"
+	.string "F-fantástico!\p"
+	.string "Seu perfil é maravilhoso! Diz mesmo como\n"
+	.string "você é.\p"
+	.string "Quem ouvir este perfil vai se encantar\n"
+	.string "com você!\p"
+	.string "Obrigado!$"
 
 @ Unused
 ProfileMan_Text_YouKnowSecretSaying:
-	.string "Oh?\n"
-	.string "You know the secret saying!\p"
-	.string "That means you're now a fellow member\n"
-	.string "of the MYSTERY EVENT CLUB!$"
+	.string "Oh? Você conhece a frase secreta!\p"
+	.string "Então agora você também faz parte do\n"
+	.string "CLUBE DE EVENTOS MISTERIOSOS!$"

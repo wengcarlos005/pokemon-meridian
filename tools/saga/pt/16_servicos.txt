@@ -1,0 +1,1019 @@
+BerryBlender_Text_WantToMakePokeblocks: Oh? Quer fazer uns {POKEBLOCK}S com este velhinho?
+BerryBlender_Text_Excellent: Excelente!
+BerryBlender_Text_MadeOldTimerSad: Oh… Você deixou este velhinho triste…
+BerryBlender_Text_KnowHowToMakePokeblocks: Você sabe fazer um {POKEBLOCK}?
+BerryBlender_Text_LetsBerryBlender: Então vamos começar! / Vamos ao BERRY BLENDER!
+BerryBlender_Text_ExplainBerryBlending: Certo, uma explicaçãozinha, então. / Não se preocupe, é bem simples. / Quando a seta do BLENDER chegar ao seu marcador, é só apertar o Botão A. / É só isso. Você vai ver como é fácil.
+BerryBlender_Text_DontHaveAnyBerries: Oh? Você não tem FRUTAS? / Sem FRUTAS não dá para fazer {POKEBLOCK}S.
+BerryBlender_Text_CanHaveOneOfMyBerries: Ora, assim não dá, não é? / Se não se importa com sobras, fique com uma das minhas FRUTAS. / Assim podemos fazer uns {POKEBLOCK}S juntos no BERRY BLENDER.
+BerryBlender_Text_DontHaveAnyBerriesToSpare: Se me sobrassem FRUTAS, eu daria uma com prazer… / Mas hoje não tenho nenhuma. Vai ter que ficar para outro dia.
+BerryBlender_Text_PokeblockCaseIsFull: Mas seu {POKEBLOCK} CASE está cheio. / Use alguns {POKEBLOCK}S antes de voltar aqui.
+BerryBlender_Text_DontHavePokeblockCase: Mas você não tem um {POKEBLOCK} CASE. / Arranje um {POKEBLOCK} CASE e depois volte aqui.
+BerryBlender_Text_LetsGetBlendingAlready: Vamos logo misturar!
+BerryBlender_Text_WhatKindOfPokeblockWillIGet: Que tipo de {POKEBLOCK} será que vou ganhar? Que emoção!
+BerryBlender_Text_WantToBlendPokeblocksWithUs: Oi! Quer misturar uns {POKEBLOCK}S com a gente?
+BerryBlender_Text_Okay: Certo!
+BerryBlender_Text_ThatsTooBad: Que pena… / Mas estaremos sempre aqui quando der vontade de misturar!
+BerryBlender_Text_KnowHowToMakePokeblocks2: Você sabe misturar {POKEBLOCK}S, é claro, não sabe?
+BerryBlender_Text_LetsBerryBlender2: Então vamos começar! / Vamos ao BERRY BLENDER!
+BerryBlender_Text_ExplainBerryBlending2: Certo! Eu explico! / Quando a seta do BLENDER chegar ao seu marcador, é só apertar o Botão A. / Só isso. Bem fácil, não acha?
+BerryBlender_Text_DontHaveAnyBerries2: Ei, espere aí… Você não tem FRUTAS. / Não dá para fazer {POKEBLOCK}S sem FRUTAS… / Estaremos sempre aqui quando você arranjar FRUTAS para misturar.
+BerryBlender_Text_PokeblockCaseIsFull2: Ei, espere aí… Seu {POKEBLOCK} CASE está cheio. / Use alguns {POKEBLOCK}S e depois volte.
+BerryBlender_Text_DontHavePokeblockCase2: Ei, espere aí… Você não tem um {POKEBLOCK} CASE. / Arranje um {POKEBLOCK} CASE e depois volte.
+BerryBlender_Text_MakePokeblocksWithOurGroup: Oh, olá! Quer fazer uns {POKEBLOCK}S com o nosso grupinho?
+BerryBlender_Text_OhDear: Puxa vida!
+BerryBlender_Text_LeftUsInShock: Puxa vida… / Você nos deixou em choque!
+BerryBlender_Text_KnowHowToMakePokeblocks3: Naturalmente, você sabe fazer {POKEBLOCK}S, não sabe?
+BerryBlender_Text_LetsBerryBlender3: Certo, meu bem! Vamos começar! / Vamos ao BERRY BLENDER!
+BerryBlender_Text_ExplainBerryBlending3: Puxa vida! / Então eu explico direitinho. / Quando a seta do BLENDER chegar ao seu marcador, aperte o Botão A. / É só isso. Não é simples?
+BerryBlender_Text_DontHaveAnyBerries3: Você não tem nenhuma FRUTA, tem? / Sem FRUTAS não dá para fazer {POKEBLOCK}S. / Estaremos sempre fazendo {POKEBLOCK}S aqui. Venha fazer com a gente quando arranjar uma FRUTA ou duas.
+BerryBlender_Text_PokeblockCaseIsFull3: Parece que seu {POKEBLOCK} CASE está cheio. / Use alguns {POKEBLOCK}S e depois volte.
+BerryBlender_Text_DontHavePokeblockCase3: Parece que você ainda não tem um {POKEBLOCK} CASE. / Arranje um {POKEBLOCK} CASE antes de voltar.
+BerryBlender_Text_SetNewBlenderRecord: Certo! Hoje é o dia em que vou bater o recorde de velocidade do BLENDER!
+BerryBlender_Text_LookGoodAtBlendingJoinUs: Puxa! Você tem cara de quem mistura bem. Quer participar?
+BerryBlender_Text_MakeDeliciousPokeblocks: Vou fazer {POKEBLOCK}S deliciosos e deixar meu POKéMON mais fofo.
+BerryBlender_Text_SaveGameBeforeBerryBlenderLink: Você e seus amigos vão fazer {POKEBLOCK}S com FRUTAS no BERRY BLENDER. / Posso salvar o jogo antes de conectar com seus amigos?
+BerryBlender_Text_SearchingForFriends: Procurando seus amigos… … … Botão B: Cancelar
+BerryBlender_Text_Player1Arrived: {STR_VAR_1} chegou.
+BerryBlender_Text_Player1And2Arrived: {STR_VAR_1} e {STR_VAR_2} chegaram.
+BerryBlender_Text_AllPlayersArrived: {STR_VAR_1}, {STR_VAR_2} e {STR_VAR_3} chegaram.
+BerryBlender_Text_NoBerriesLink: Você não tem FRUTAS. Não dá para usar o BERRY BLENDER.
+BerryBlender_Text_PokeblockCaseIsFullLink: Seu {POKEBLOCK} CASE está cheio. Não dá para usar o BERRY BLENDER.
+BerryBlender_Text_DontHavePokeblockCaseLink: Você não tem um {POKEBLOCK} CASE. Não dá para usar o BERRY BLENDER.
+BerryBlender_Text_LoveMakingPokeblocks: Eu adoro fazer {POKEBLOCK}S. / Sempre tenho umas FRUTAS comigo.
+BerryBlender_Text_MakePokeblocksUsingBerryBlender: Se quiser, podemos fazer uns {POKEBLOCK}S juntos no BERRY BLENDER.
+BerryBlender_Text_DontHaveAnyBerriesHaveOne: Oh? Você não tem FRUTAS? / Ora, assim não dá, não é? / Se não se importa com sobras, fique com uma das minhas FRUTAS.
+BerryBlender_Text_UseItToMakePokeblocksTogether: Vamos usá-la para fazer {POKEBLOCK}S juntos no BERRY BLENDER.
+BerryBlender_Text_DontHaveAnyBerriesNoneToSpare: Oh? Você não tem FRUTAS? / Se me sobrasse alguma, eu daria com prazer… / Mas hoje não tenho nenhuma. Desculpe.
+BerryTree_Text_ItsSoftLoamySoil: É terra fofa e fértil.
+BerryTree_Text_WantToPlant: É terra fofa e fértil. Quer plantar uma FRUTA?
+BerryTree_Text_PlantedOneBerry: {PLAYER} plantou {STR_VAR_1} na terra fofa e fértil.
+BerryTree_Text_BerryGrowthStageTrunk: O tronco de {STR_VAR_1} está engrossando!
+BerryTree_Text_BerryGrowthStageBudding: A árvore de {STR_VAR_1} tem botões!
+BerryTree_Text_CareAdverbGreat: com grande beleza
+BerryTree_Text_CareAdverbPoor: com muita graça
+BerryTree_Text_CareAdverbGood: bem bonita
+BerryTree_Text_WantToPick: Você achou {STR_VAR_2} {STR_VAR_1}! / Quer colher?
+BerryTree_Text_PickedTheBerry: {PLAYER} colheu {STR_VAR_2} {STR_VAR_1}.
+BerryTree_Text_PutAwayBerry: {PLAYER} guardou {STR_VAR_1} no bolso FRUTAS da BOLSA. / A terra voltou a ficar fofa e fértil.
+BerryTree_Text_BerryPocketFull: O bolso FRUTAS da BOLSA está cheio. / Não deu para levar {STR_VAR_1}.
+BerryTree_Text_BerryLeftUnpicked: {PLAYER} não colheu {STR_VAR_1}.
+BerryTree_Text_WantToWater: Quer regar {STR_VAR_1} com o WAILMER PAIL?
+BerryTree_Text_WateredTheBerry: {PLAYER} regou {STR_VAR_1}.
+BerryTree_Text_PlantIsDelighted: A planta parece adorar.
+BerryTree_Text_ExclamationPoint: !
+BerryTree_Text_WantToPick_Mutation: Você achou {STR_VAR_2} {STR_VAR_1} e 1 {STR_VAR_3}! / Quer colher tudo?
+BerryTree_Text_BerryLeftUnpicked_Mutation: {PLAYER} não colheu {STR_VAR_1} nem {STR_VAR_3}.
+BerryTree_Text_BerryPocketFull_Mutation: O bolso FRUTAS da BOLSA está cheio. / Não deu para levar {STR_VAR_1} e {STR_VAR_3}.
+BerryTree_Text_PickedTheBerry_Mutation: {PLAYER} colheu {STR_VAR_2} {STR_VAR_1} e {STR_VAR_3}.
+BerryTree_Text_PutAwayBerry_Mutation: {PLAYER} guardou {STR_VAR_1} e {STR_VAR_3} no bolso FRUTAS da BOLSA. / A terra voltou a ficar fofa e fértil.
+BerryTree_Text_WantToMulch: É terra fofa e fértil. Quer pôr adubo?
+BerryTree_Text_ScatteredMulch: {PLAYER} espalhou {STR_VAR_1} na terra fofa e fértil.
+BerryTree_Text_WeedIsGrowing: Cresceu uma erva daninha aqui. Quer arrancar?
+BerryTree_Text_PulledOutTheWeed: {PLAYER} arrancou a erva daninha!
+BerryTree_Text_APokemonAppeared: Um Pokémon apareceu!
+CableClub_Text_WelcomeWhichCableClubService_Frlg: Boas-vindas ao CABLE CLUB POKéMON. / Qual serviço deseja usar?
+CableClub_Text_WhichService_Frlg: Qual serviço deseja usar?
+CableClub_Text_TradeMonsUsingLinkCable_Frlg: Troque POKéMON com outra pessoa usando um cabo Game Link de GBA.
+CableClub_Text_BattleUsingLinkCable_Frlg: Batalhe com outro TREINADOR usando um cabo Game Link de GBA.
+CableClub_Text_NeedTwoMonsForDoubleBattle_Frlg: Para uma BATALHA EM DUPLA, é preciso ter ao menos dois POKéMON.
+CableClub_Text_NeedTwoMonsToTrade_Frlg: Para trocar, é preciso ter ao menos dois POKéMON com você.
+CableClub_Text_CantTradeEnigmaBerry_Frlg: Um POKéMON com a FRUTA {STR_VAR_1} não pode ser trocado.
+CableClub_Text_PleaseWaitBCancel_Frlg: Aguarde. … … Botão B: Cancelar
+CableClub_Text_WhenAllPlayersReadyAConfirmBCancel_Frlg: Quando todos estiverem prontos… Botão A: Confirmar Botão B: Cancelar
+CableClub_Text_StartLinkWithXPlayersAConfirmBCancel_Frlg: Conectar com {STR_VAR_1} jogadores. Botão A: Confirmar Botão B: Cancelar
+CableClub_Text_AwaitingLinkupBCancel_Frlg: Aguardando conexão… … … Botão B: Cancelar
+CableClub_Text_PleaseEnter_Frlg: Entre, por favor.
+CableClub_Text_DirectYouToYourRoom_Frlg: Vou levar você à sua sala agora.
+CableClub_Text_SomeoneIsNotReadyToLink_Frlg: Alguém não está pronto. / Voltem quando todos estiverem preparados.
+CableClub_Text_LinkErrorPleaseReset_Frlg: Desculpe, houve um erro de conexão… Reinicie e tente de novo.
+CableClub_Text_PlayersMadeDifferentSelections_Frlg: Parece que os parceiros fizeram escolhas diferentes.
+CableClub_Text_PleaseVisitAgain_Frlg: Volte sempre.
+CableClub_Text_IncorrectNumberOfParticipants_Frlg: O número de participantes está incorreto.
+CableClub_Text_CantSingleBattleWithXPlayers_Frlg: O modo BATALHA SIMPLES não pode ser jogado por {STR_VAR_1} pessoas.
+CableClub_Text_CantDoubleBattleWithXPlayers_Frlg: O modo BATALHA EM DUPLA não pode ser jogado por {STR_VAR_1} pessoas.
+CableClub_Text_NeedFourPlayers_Frlg: É preciso haver quatro pessoas para jogar este modo.
+CableClub_Text_PleaseConfirmNumberAndRestart_Frlg: Confirme o número de jogadores e comece de novo.
+Text_TerminateLinkIfYouLeaveRoom_Frlg: A conexão será encerrada se você sair da sala. Tudo bem?
+Text_TerminateLinkConfirmation_Frlg: Encerrando a conexão… Você será levado para fora da sala. Aguarde.
+Text_TrainerTooBusyToNotice_Frlg: Este TREINADOR está ocupado demais para notar você…
+Text_LookedAtPlayersTrainerCard_Frlg: Boa! Você viu o CARTÃO DE TREINADOR de {STR_VAR_1}!
+Text_LookedAtPlayersTrainerCardColored_Frlg: Boa! Você viu o CARTÃO DE TREINADOR de {STR_VAR_1}! / É um cartão {STR_VAR_2}!
+Text_TakeSeatStartBattle_Frlg: Sente-se e comece sua batalha.
+Text_TakeSeatStartTrade_Frlg: Sente-se e comece sua troca.
+CableClub_Text_TrainerCardDataOverwritten_Frlg: Os dados do CARTÃO DE TREINADOR serão substituídos.
+CableClub_Text_HopeToSeeYouAgain_Frlg: Espero ver você de novo!
+CableClub_Text_NotSetUpForFarAwayRegion_Frlg: Sinto muito mesmo. / Ainda não podemos fazer trocas com TREINADORES de uma região distante…
+CableClub_Text_OtherTrainerNotReady_Frlg: O outro TREINADOR não está pronto.
+CableClub_Text_YouHaveAMonThatCantBeTaken_Frlg: Você tem ao menos um POKéMON que não pode ser levado.
+CableClub_Text_AdapterNotConnected_Frlg: O Adaptador Sem Fio não está bem conectado.
+CableClub_Text_ParticipantsStepUpToCounter_Frlg: Os participantes devem vir ao balcão.
+CableClub_Text_YouMayTradeHere_Frlg: Aqui você pode trocar POKéMON com outro TREINADOR.
+CableClub_Text_YouMayBattleHere_Frlg: Aqui você pode batalhar com seus amigos.
+CableClub_Text_CanMakeBerryPowder_Frlg: De dois a cinco TREINADORES podem fazer BERRY POWDER juntos.
+CableClub_Text_CancelSelectedItem_Frlg: Cancela o item escolhido do MENU.
+CableClub_Text_NeedBerryForBerryCrush_Frlg: Para usar o BERRY CRUSH, é preciso ter ao menos uma FRUTA.
+CableClub_Text_NeedTwoMonsForUnionRoom_Frlg: Para entrar na UNION ROOM, é preciso ter ao menos dois POKéMON.
+CableClub_Text_NoEnigmaBerryInUnionRoom_Frlg: Nenhum POKéMON com a FRUTA {STR_VAR_1} pode entrar na UNION ROOM.
+CableClub_Text_UnionRoomAdapterNotConnected_Frlg: Esta é a UNION ROOM do CLUBE SEM FIO POKéMON. / Infelizmente, seu Adaptador Sem Fio não está bem conectado. / Volte sempre.
+Text_PlayerIsPlayingRightNowGoForIt_Frlg: Parece que {STR_VAR_1} está jogando agora. Vá lá!
+Text_DescribeWhichGame_Frlg: Posso explicar as regras dos jogos, se quiser. / Qual jogo devo descrever?
+Text_PokemonJumpInfo_Frlg: “PULO POKéMON” / Faça seu POKéMON pular a corda de VINE WHIP com o Botão A. / Só podem participar POKéMON pequenos, de até uns 71 cm. / POKéMON que só nadam, cavam ou voam não pulam bem. / Por isso, esses POKéMON não podem participar. / Coisas boas acontecem se todos pularem no ritmo.
+Text_DodrioBerryPickingInfo_Frlg: “COLHEITA DO DODRIO” / Comande as três cabeças de DODRIO para pegar as FRUTAS que caem. / Aperte direita, cima ou esquerda no {PLUS} Direcional para mover as cabeças. / Para jogar, é preciso ter um DODRIO.
+Text_TalkToManToPlay_Frlg: Se quiser jogar, fale com o homem ao meu lado.
+Text_WelcomeCanYouWait_Frlg: Oi! Aqui dá para jogar pelo Sistema de Comunicação Sem Fio. / Pode esperar um pouquinho?
+CableClub_Text_ComeAgain_Frlg: Certo, volte sempre!
+Text_AdapterNotConnectedMinigame_Frlg: O Adaptador Sem Fio não está conectado. / Volte quando estiver!
+Text_PlayWhichGame_Frlg: Certo, qual jogo você quer jogar?
+Text_EnterWhichPokemon_Frlg: Qual POKéMON você quer inscrever?
+Text_AllGoodToGo_Frlg: Certo, tudo pronto. Não perca para os outros!
+EventScript_ExplainPokemonJumpRequirements_Frlg: Parece que você não tem nenhum POKéMON que possa entrar… / Quer que eu explique quais POKéMON podem entrar?
+Text_ShortJumpingPokemonAllowed_Frlg: O “PULO POKéMON” aceita POKéMON de até uns 71 cm. / Não entram POKéMON que não conseguem pular. / Sabe, os que só nadam, cavam ou voam. / É só isso que precisa saber.
+Text_OnlyDodrioAllowed_Frlg: “COLHEITA DO DODRIO”… O nome já diz tudo. / É preciso ter um DODRIO para jogar.
+CableClub_Text_WelcomeWhichDirectCornerRoom_Frlg: Boas-vindas ao CANTO DIRETO do CLUBE SEM FIO POKéMON. / Aqui você joga diretamente com seus amigos. / Em qual sala deseja entrar?
+CableClub_Text_TradePokemon_Frlg: Deseja trocar POKéMON?
+CableClub_Text_PlayWhichBattleMode_Frlg: Qual modo de batalha deseja jogar?
+CableClub_Text_UseBerryCrush_Frlg: Deseja usar o Sistema BERRY CRUSH?
+CableClub_Text_ExplainBattleModes_Frlg: Há três modos de batalha. / A BATALHA SIMPLES é para dois TREINADORES com um ou mais POKéMON cada. / Cada TREINADOR usa um POKéMON por vez. / A BATALHA EM DUPLA é para dois TREINADORES com dois ou mais POKéMON cada. / Cada TREINADOR usa dois POKéMON por vez. / A BATALHA MULTI é para quatro TREINADORES com um ou mais POKéMON cada. / Cada TREINADOR usa um POKéMON por vez.
+CableClub_Text_ChooseGroupLeaderOfTwo_Frlg: Decidam qual de vocês dois será o LÍDER. / O outro deve escolher “ENTRAR NO GRUPO”.
+CableClub_Text_ChooseGroupLeaderOfFour_Frlg: Decidam qual de vocês quatro será o LÍDER DO GRUPO. / Os outros devem escolher “ENTRAR NO GRUPO”.
+CableClub_Text_ChooseGroupLeader_Frlg: Decidam qual de vocês será o LÍDER DO GRUPO. / Os outros devem escolher “ENTRAR NO GRUPO”.
+CableClub_Text_WelcomeUnionRoomEnter_Frlg: Boas-vindas à UNION ROOM do CLUBE SEM FIO POKéMON. / Aqui você encontra outros TREINADORES, até alguns que não conhece. / Deseja entrar na SALA?
+CableClub_Text_UnionRoomInfo_Frlg: Os TREINADORES da UNION ROOM são as pessoas perto de você que também entraram na SALA. / Aqui dá para fazer de tudo, como trocar cumprimentos. / Pode batalhar um contra um com dois POKéMON de até o Nv. 30. / Pode conversar em grupos de duas a cinco pessoas. / Ou pode registrar um POKéMON para troca. / Deseja entrar na SALA?
+CableClub_Text_EnjoyUnionRoom_Frlg: Espero que se divirta na UNION ROOM.
+CableClub_Text_FirstTimeRightThisWay_Frlg: Olá! Meu nome é TEALA. / Deve ser sua primeira vez aqui em cima. / Vou mostrar como funciona o Sistema de Comunicação Sem Fio. / Primeiro, quero mostrar este andar do nosso CENTRO POKéMON. / Por aqui, por favor.
+CableClub_Text_ExplainWirelessClubFirstTime_Frlg: No último andar há duas salas. / Primeiro, a sala da esquerda. É a UNION ROOM. / Nela você se conecta com TREINADORES por perto que também entraram. / Com eles dá para conversar, batalhar e trocar. / Segundo, a sala da direita é o CANTO DIRETO. / Nela você troca ou batalha com seus amigos. / Se o Adaptador Sem Fio não estiver conectado, ainda dá para usar um cabo Game Link de GBA. / Nesse caso, vá ao CANTO DIRETO. / Espero que goste do Sistema de Comunicação Sem Fio.
+CableClub_Text_AskAboutLinking_Frlg: Olá, {PLAYER}! / Sou eu, TEALA, a atendente do 2.o andar do CENTRO POKéMON. / Quer me perguntar alguma coisa sobre conexões?
+CableClub_Text_ExplainWirelessClub_Frlg: Vou explicar como funciona o CLUBE SEM FIO POKéMON. / Aqui, no último andar, há duas salas. / Primeiro, a sala da esquerda. É a UNION ROOM. / Nela você se conecta com TREINADORES por perto que também entraram. / Com eles dá para conversar, batalhar e trocar. / Segundo, a sala da direita é o CANTO DIRETO. / Nela você troca ou batalha com seus amigos. / Às vezes você pode não achar seus amigos na UNION ROOM ou no CANTO DIRETO. / Nesse caso, chegue mais perto deles. / Se o Adaptador Sem Fio não estiver conectado, ainda dá para usar um cabo Game Link de GBA. / Nesse caso, vá ao CANTO DIRETO. / Espero que goste do Sistema de Comunicação Sem Fio.
+CableClub_Text_HopeYouEnjoyWirelessSystem_Frlg: Espero que goste do Sistema de Comunicação Sem Fio.
+Text_WirelessClubUndergoingAdjustments: Sinto muito mesmo. O CLUBE SEM FIO POKéMON está em manutenção.
+Text_AppearsToBeUndergoingAdjustments: Parece que está em manutenção…
+LilycoveCity_ContestLobby_Text_ReceptionDontHavePokeblockCase: Olá! / Este é o balcão dos CONCURSOS POKéMON. / Oh? Parece que você ainda não tem um {POKEBLOCK} CASE. / Então precisamos lhe dar um!
+LilycoveCity_ContestLobby_Text_NowThatWeveClearedThatUp: Certo, agora que está tudo resolvido… / Olá! / Este é o balcão dos CONCURSOS POKéMON.
+LilycoveCity_ContestLobby_Text_ContestReception: Olá! / Este é o balcão dos CONCURSOS POKéMON.
+LilycoveCity_ContestLobby_Text_CounterOnlyFor4PlayerContests: Olá! / Este balcão é só para CONCURSOS POKéMON de 4 pessoas.
+LilycoveCity_ContestLobby_Text_EnterContest1: Gostaria de inscrever seu POKéMON nos nossos CONCURSOS?
+LilycoveCity_ContestLobby_Text_WhichTopic1: Qual assunto quer ver?
+LilycoveCity_ContestLobby_Text_ExplainContests: Num CONCURSO POKéMON, quatro TREINADORES inscrevem um POKéMON cada para serem julgados. / O CONCURSO tem duas etapas: a primária e a secundária. / A primária é uma votação de popularidade com o público. / Na secundária, os POKéMON fazem apelos com seus golpes. / Planeje os apelos para chamar a atenção do JUIZ e animar o público. Faça de tudo para se destacar. / No fim, as notas das duas etapas são somadas. / O POKéMON com a maior nota é o vencedor.
+LilycoveCity_ContestLobby_Text_ExplainContestTypes: Há cinco tipos de CONCURSO. / ESTILO, BELEZA, FOFURA, INTELIGÊNCIA e FORÇA são as cinco categorias. / Escolha o CONCURSO certo para o POKéMON que vai inscrever.
+LilycoveCity_ContestLobby_Text_ExplainContestRanks: Os CONCURSOS POKéMON têm quatro níveis. / São NORMAL, SUPER, HYPER e MASTER. / No nível NORMAL, qualquer POKéMON pode entrar. / Quem vence um CONCURSO NORMAL pode subir ao nível SUPER da mesma categoria. / Do mesmo jeito, quem vence o SUPER sobe ao HYPER, e quem vence o HYPER chega ao MASTER da mesma categoria. / Quem vence o nível MASTER pode disputá-lo de novo quantas vezes quiser.
+LilycoveCity_ContestLobby_Text_EnterWhichRank: Em qual nível quer entrar?
+LilycoveCity_ContestLobby_Text_EnterWhichContest1: Em qual CONCURSO quer entrar?
+LilycoveCity_ContestLobby_Text_EnterWhichPokemon1: Qual POKéMON você quer inscrever?
+LilycoveCity_ContestLobby_Text_MonNotQualifiedForRank: Sinto muito, mas seu POKéMON ainda não está qualificado para este nível…
+LilycoveCity_ContestLobby_Text_EggCannotTakePart: Desculpe, mas um OVO não pode participar de um CONCURSO POKéMON.
+LilycoveCity_ContestLobby_Text_MonInNoConditionForContest: Seu POKéMON não parece estar em condições de participar de um CONCURSO…
+LilycoveCity_ContestLobby_Text_AlreadyWonEnterAnyway: Oh, mas essa FITA… / Seu POKéMON já venceu este CONCURSO, não é? / Quer inscrevê-lo mesmo assim?
+LilycoveCity_ContestLobby_Text_ConfirmContestMon: É esse o seu POKéMON para o CONCURSO?
+LilycoveCity_ContestLobby_Text_YourMonIsEntryNum4: Certo, seu POKéMON está inscrito neste CONCURSO. / Seu POKéMON é o N.o 4. O CONCURSO já vai começar.
+LilycoveCity_ContestLobby_Text_ComeThroughHere: Entre por aqui. Boa sorte!
+LilycoveCity_ContestLobby_Text_PokemonWonWeHavePrize: Parabéns! Seu POKéMON venceu o CONCURSO! / Seu prêmio está aqui. Por aqui, por favor!
+LilycoveCity_ContestLobby_Text_ComeBackForPrizeLater: Volte mais tarde para pegar seu prêmio.
+ContestHall_Text_GettingStartedParticipantsAsFollows: APRESENTADOR: Olá! Vai começar um {STR_VAR_2} de nível {STR_VAR_3}! / Os TREINADORES e POKéMON participantes são:
+ContestHall_Text_GettingStartedParticipantsAsFollowsLink: APRESENTADOR: Olá! Vai começar um {STR_VAR_2} com 4 jogadores conectados! / Os TREINADORES e POKéMON participantes são:
+ContestHall_Text_EntryXTrainersMon: APRESENTADOR: N.o {STR_VAR_2}! {STR_VAR_3}, de {STR_VAR_1}!
+ContestHall_Text_SeenContestantsAudienceWillVote: APRESENTADOR: Acabamos de ver os quatro POKéMON. / Agora é hora da etapa primária! / O público vai votar nos seus favoritos. / Sem mais demora, que comece a votação!
+ContestHall_Text_VotingUnderWay: Votação em andamento…
+ContestHall_Text_VotingCompleteLetsAppeal: A votação terminou! / Enquanto contamos os votos, vamos à etapa secundária! / É a tão esperada hora dos apelos! / Que os participantes nos encantem com golpes deslumbrantes! / Quero ver entusiasmo! Hora do apelo!
+ContestHall_Text_ThatsItForJudging: APRESENTADOR: O julgamento acabou!
+ContestHall_Text_ThankYouForAppeals: Obrigado a todos por apelos tão maravilhosos! / O julgamento está encerrado! Obrigado pelo esforço!
+ContestHall_Text_JudgeLooksReady: Agora só falta o emocionante anúncio do vencedor. / O JUIZ parece pronto para anunciar!
+ContestHall_Text_WeWillNowDeclareWinner: JUIZ: Vamos declarar o vencedor!
+ContestHall_Text_CongratsTrainerXandMon: APRESENTADOR: N.o {STR_VAR_2}! / {STR_VAR_3} e {STR_VAR_1}, parabéns!
+ContestHall_Text_CongratsPleaseCompeteAgain: APRESENTADOR: Parabéns! Volte a competir!
+ContestHall_Text_AcceptYourPrize: APRESENTADOR: Aqui está! Aceite seu prêmio!
+ContestHall_Text_ConferRibbonAsPrize: Concedemos a você esta FITA como prêmio!
+ContestHall_Text_ReceivedRibbon: {PLAYER} recebeu uma FITA.
+ContestHall_Text_PutRibbonOnMon: {PLAYER} pôs a FITA em {STR_VAR_1}.
+ContestHall_Text_PickUpPrizeAtCounterLater: Pegue seu prêmio no balcão mais tarde. Volte a competir!
+ContestHall_Text_OnlyRegister4Players: Eu só registro quatro jogadores para CONCURSOS POKéMON. / Se outras três pessoas se conectarem, as quatro entram no mesmo CONCURSO. / Gostaria de participar?
+LilycoveCity_ContestLobby_Text_ProgressWillBeSaved: Antes de entrar no CONCURSO, seu jogo será salvo.
+LilycoveCity_ContestLobby_Text_ParticipateAnotherTime: Esperamos você numa próxima vez.
+LilycoveCity_ContestLobby_Text_EnterContest2: Gostaria de entrar num CONCURSO?
+LilycoveCity_ContestLobby_Text_Explain4PlayerContest: Quando os quatro estiverem prontos, conectem-se pelo cabo Game Link e registrem-se comigo. / Escolham todos o mesmo CONCURSO. / O CONCURSO começa assim que todos se registrarem. / Depois disso, valem as regras de sempre.
+LilycoveCity_ContestLobby_Text_EnterWhichContest2: Em qual CONCURSO quer entrar?
+LilycoveCity_ContestLobby_Text_EnterWhichPokemon2: Qual POKéMON você quer inscrever?
+LilycoveCity_ContestLobby_Text_Transmitting: Transmitindo…
+LilycoveCity_ContestLobby_Text_TransmissionError: Erro de transmissão…
+LilycoveCity_ContestLobby_Text_PlayersChoseDifferentContest: Talvez você tenha escolhido um CONCURSO diferente dos outros.
+LilycoveCity_ContestLobby_Text_PlayersMadeDifferentChoice: Talvez você tenha feito uma escolha diferente dos outros.
+LilycoveCity_ContestLobby_Text_PleaseWaitBButtonCancel: Aguarde. … … Botão B: Cancelar
+LilycoveCity_ContestLobby_Text_ParticipateAnotherTime2: Esperamos você numa próxima vez.
+LilycoveCity_ContestLobby_Text_TransmissionErrorTryAgain: Erro de transmissão. Tente de novo.
+LilycoveCity_ContestLobby_Text_YourMonIsEntryNumX: Seu POKéMON está inscrito no CONCURSO. / Seu POKéMON é o N.o {STR_VAR_2}.
+LilycoveCity_ContestLobby_Text_ContestBeginShortly: O CONCURSO já vai começar.
+LilycoveCity_ContestLobby_Text_LinkContestReception: Boas-vindas! Este é o balcão de CONCURSOS POKéMON por conexão. / Você pode participar com um ou mais amigos.
+LilycoveCity_ContestLobby_Text_WhichTopic2: Qual assunto quer ver?
+LilycoveCity_ContestLobby_Text_EnterContest3: Gostaria de entrar num CONCURSO?
+LilycoveCity_ContestLobby_Text_EnterWhichContest3: Em qual CONCURSO quer entrar?
+LilycoveCity_ContestLobby_Text_MonInNoCondition2: Seu POKéMON não parece estar em condições de participar de um CONCURSO…
+LilycoveCity_ContestLobby_Text_EggCannotTakePart2: Desculpe, mas um OVO não pode participar de um CONCURSO POKéMON.
+LilycoveCity_ContestLobby_Text_EnterWhichPokemon3: Qual POKéMON você quer inscrever?
+LilycoveCity_ContestLobby_Text_PleaseDecideLinkLeader: Decidam qual de vocês será o LÍDER DO GRUPO. / Os outros devem escolher “ENTRAR NO GRUPO”.
+LilycoveCity_ContestLobby_Text_PlayerAt4PCounterUseGMode: Ao menos um jogador entrou pelo balcão de 4 pessoas. / É preciso ter quatro jogadores conectados por cabo Game Link de GBA. / Quando os quatro estiverem prontos, escolham o MODO G (GLOBAL) e registrem-se de novo.
+LilycoveCity_ContestLobby_Text_ExplainLinkContest: Este é um CONCURSO para dois a quatro jogadores conectados por Adaptador Sem Fio ou cabo Game Link de GBA. / Primeiro, os participantes escolhem o modo. / Há dois modos diferentes. / O MODO E (EMERALD) é para dois a quatro jogadores, cada um com o POKéMON Emerald. / O MODO G (GLOBAL) é só para quatro jogadores, cada um com POKéMON Emerald, Ruby ou Sapphire. / Conversem sobre o modo e escolham todos o mesmo. / Quando todos escolherem o mesmo CONCURSO no mesmo modo, a inscrição está completa. / Depois disso, o CONCURSO começa como sempre.
+LilycoveCity_ContestLobby_Text_ExplainEMode: No MODO E (EMERALD), o CONCURSO tem de dois a quatro jogadores. Cada um precisa do POKéMON Emerald. / Os jogadores devem estar conectados por Adaptador Sem Fio ou cabo Game Link de GBA. / Se houver menos de quatro, TREINADORES do salão completam o CONCURSO. / Atenção: o MODO E não existe no POKéMON Ruby e no Sapphire.
+LilycoveCity_ContestLobby_Text_ExplainGMode: O MODO G (GLOBAL) é só para quatro jogadores conectados por cabos Game Link de GBA. / Cada um precisa do POKéMON Emerald, Ruby ou Sapphire. / O CONCURSO começa quando todos escolherem o MODO G (POKéMON Emerald) ou entrarem pelo balcão de 4 pessoas (POKéMON Ruby ou Sapphire).
+LilycoveCity_ContestLobby_Text_NoWirelessAdapterInGMode: Sinto muito mesmo. / O MODO G não funciona com Adaptadores Sem Fio. / Escolha o MODO E ou tente de novo com um cabo Game Link de GBA.
+LilycoveCity_ContestLobby_Text_WhichContestMode: Em qual MODO DE CONCURSO quer entrar?
+ContestHall_Text_GettingStartedWireless: APRESENTADOR: Olá! Vai começar um {STR_VAR_2} com 4 jogadores conectados!
+ContestHall_Text_ParticipantsAsFollows: Os TREINADORES e POKéMON participantes são:
+ContestHall_Text_WeveSeenContestants: APRESENTADOR: Acabamos de ver os quatro POKéMON. / Agora é hora da etapa primária!
+ContestHall_Text_AudienceWillVote: O público vai votar nos seus favoritos.
+ContestHall_Text_LetVotingBegin: Sem mais demora, que comece a votação!
+ContestHall_Text_VotingComplete: A votação terminou! / Enquanto contamos os votos, vamos à etapa secundária!
+ContestHall_Text_SecondStageOfJudging: É a tão esperada hora dos apelos! / Que os participantes nos encantem com golpes deslumbrantes!
+ContestHall_Text_LetsAppeal: Quero ver entusiasmo! Hora do apelo!
+Route117_Text_SeeWifeIfYoudLikeMeToRaiseMon: Eu sou o HOMEM DA CRECHE. / Ajudo a cuidar dos preciosos POKéMON dos TREINADORES. / Se quiser que eu crie seu POKéMON, fale com a minha esposa.
+Route117_Text_DoYouWantEgg: Ah, é você! / Estávamos criando seus POKéMON e, minha nossa, que surpresa! / Eles tinham um OVO! / Não sabemos como ele foi parar lá, mas estava com seus POKéMON. / Você quer o OVO, não quer?
+Route117_Text_YourMonIsDoingFine: Ah, é você! Que bom ver você. {STR_VAR_1} está muito bem.
+Route117_Text_IllKeepIt: Então eu fico com ele. Obrigado!
+Route117_Text_YouHaveNoRoomForIt: Você não tem espaço para ele… Volte quando tiver.
+Route117_Text_ReceivedEgg: {PLAYER} recebeu o OVO do HOMEM DA CRECHE.
+Route117_Text_TakeGoodCareOfIt: Cuide bem dele.
+Route117_Text_FriendlyWithOtherTrainersMon: A propósito, {STR_VAR_1} parece ter feito amizade com {STR_VAR_3}, de {STR_VAR_2}. / Acho até que o vi recebendo uma CARTA.
+Route117_Text_SeeWifeIfYouWantToPickUpMon: Se quiser buscar seu POKéMON, fale com a minha esposa.
+Route117_Text_YourMonsAreDoingFine: Ah, é você! {STR_VAR_1} e {STR_VAR_2} estão muito bem.
+Route117_Text_IWillKeepDoYouWantIt: Olhe que eu fico mesmo com ele. Você quer, não quer?
+Route117_PokemonDayCare_Text_WouldYouLikeUsToRaiseAMon: Eu sou a SENHORA DA CRECHE. / Podemos criar POKéMON para você. / Quer que a gente crie um?
+Route117_PokemonDayCare_Text_WhichMonShouldWeRaise: Qual POKéMON vamos criar para você?
+Route117_PokemonDayCare_Text_WellRaiseYourMon: Certo, vamos criar {STR_VAR_1} por um tempo. / Volte mais tarde para buscá-lo.
+Route117_PokemonDayCare_Text_WeCanRaiseOneMore: Podemos criar dois POKéMON seus. Quer que a gente crie mais um?
+Route117_PokemonDayCare_Text_HusbandWasLookingForYou: Meu marido estava procurando você.
+Route117_PokemonDayCare_Text_FineThenComeAgain: Ah, tudo bem. Volte sempre.
+Route117_PokemonDayCare_Text_NotEnoughMoney: Você não tem dinheiro suficiente…
+Route117_PokemonDayCare_Text_TakeOtherOneBackToo: Vai levar o outro também?
+Route117_PokemonDayCare_Text_ComeAgain: Certo. Volte sempre.
+Route117_PokemonDayCare_Text_GoodToSeeYou: Ah, é você! Que bom ver você. Seu POKéMON só pode estar ótimo!
+Route117_PokemonDayCare_Text_YourMonHasGrownXLevels: Em níveis, {STR_VAR_1} cresceu {STR_VAR_2}.
+Route117_PokemonDayCare_Text_YourTeamIsFull: Sua equipe está cheia. Abra espaço e volte aqui.
+Route117_PokemonDayCare_Text_TakeBackWhichMon: Qual POKéMON você vai levar de volta?
+Route117_PokemonDayCare_Text_ItWillCostX: Para levar {STR_VAR_1} de volta, são ¥{STR_VAR_2}.
+Route117_PokemonDayCare_Text_HeresYourMon: Perfeito! Aqui está seu POKéMON.
+Route117_PokemonDayCare_Text_TookBackMon: {PLAYER} pegou {STR_VAR_1} de volta com a SENHORA DA CRECHE.
+Route117_PokemonDayCare_Text_YouHaveJustOneMon: Oh? Mas você só tem um POKéMON. / Volte outra hora.
+Route117_PokemonDayCare_Text_TakeYourMonBack: Vai levar seu POKéMON de volta?
+Route117_PokemonDayCare_Text_WhatWillYouBattleWith: Se deixar esse POKéMON comigo, com o que vai batalhar? / Volte outra hora.
+Text_EggHatchHuh: Hã?
+Route117_PokemonDayCare_Text_YoullBeLeftWithJustOne: Hã? Calma lá. / Se deixar esse POKéMON comigo, você vai ficar com um só. / É melhor capturar mais alguns, isso sim.
+sText_MysteryGiftAlteringCave: Obrigado por usar o Sistema PRESENTE MISTERIOSO. / Corre um boato sobre POKéMON raros. / Dizem que foram vistos na ALTERING CAVE, na ROTA 103. / Talvez valha a pena investigar esse boato.
+sText_AuroraTicketForYou: Obrigado por usar o Sistema PRESENTE MISTERIOSO. / Você deve ser {PLAYER}. Temos uma passagem para você.
+sText_AuroraTicketUseAtPort: Parece ser para o porto de LILYCOVE CITY. / Por que não vai lá ver do que se trata?
+sText_AuroraTicketThankYou: Obrigado por usar o Sistema PRESENTE MISTERIOSO.
+sText_AuroraTicketBagFull: Oh, desculpe, {PLAYER}. O bolso ITENS-CHAVE da sua BOLSA está cheio. / Guarde algo no seu PC e volte para pegar isto.
+sText_MysteryGiftBattleCountCard: Obrigado por usar o Sistema PRESENTE MISTERIOSO. / Seu BATTLE COUNT CARD registra suas batalhas contra TREINADORES com o mesmo CARD. / Procure TREINADORES com o mesmo CARD e batalhe com eles. / Veja o ranking geral lendo as NEWS. / Experimente!
+sText_MysteryGiftBattleCountCard_WonPrize: Obrigado por usar o Sistema PRESENTE MISTERIOSO. / Parabéns! / Você ganhou um prêmio por vencer três batalhas! / Esperamos que isso anime você a batalhar mais.
+sText_MysticTicketForYou: Obrigado por usar o Sistema PRESENTE MISTERIOSO. / Você deve ser {PLAYER}. Temos uma passagem para você.
+sText_MysticTicketUseAtPort: Parece ser para o porto de LILYCOVE CITY. / Por que não vai lá ver do que se trata?
+sText_MysticTicketThankYou: Obrigado por usar o Sistema PRESENTE MISTERIOSO.
+sText_MysticTicketBagFull: Oh, desculpe, {PLAYER}. O bolso ITENS-CHAVE da sua BOLSA está cheio. / Guarde algo no seu PC e volte para pegar isto.
+sText_MysteryGiftOldSeaMapForYou: Obrigado por usar o Sistema PRESENTE MISTERIOSO. / Só confirmando: você é {PLAYER}? / Recebemos este OLD SEA MAP endereçado a você.
+sText_MysteryGiftOldSeaMapUseAtPort: Parece ser para o porto de LILYCOVE CITY. / Por que não vai lá ver do que se trata?
+sText_MysteryGiftOldSeaMapThankYou: Obrigado por usar o Sistema PRESENTE MISTERIOSO.
+sText_MysteryGiftOldSeaMapBagFull: Oh, desculpe, {PLAYER}. O bolso ITENS-CHAVE da sua BOLSA está cheio. / Guarde algo no seu PC e volte para pegar isto.
+sText_MysteryGiftEgg: Obrigado por usar o Sistema PRESENTE MISTERIOSO. / O CENTRO POKéMON tem um presente para você: um OVO POKéMON! / Crie-o com amor e carinho.
+sText_FullParty: Oh, sua equipe parece estar cheia. / Guarde um POKéMON num PC e volte aqui.
+sText_MysteryGiftStampCard: Obrigado por usar o Sistema CARTÃO DE CARIMBOS. / Faltam {STR_VAR_1} para completar seu CARTÃO DE CARIMBOS.
+sText_MysteryGiftVisitingTrainerInstructions: Obrigado por usar o Sistema PRESENTE MISTERIOSO. / Com este WONDER CARD, você pode responder a uma pesquisa num MERCADO POKéMON. / Use essas pesquisas para convidar TREINADORES a SOOTOPOLIS CITY. / …Vou lhe dar uma senha secreta para a pesquisa: / “GIVE ME AWESOME TRAINER” / Escreva isso numa pesquisa e mande ao SISTEMA DE COMUNICAÇÃO SEM FIO.
+sText_MysteryGiftVisitingTrainerArrived: Obrigado por usar o Sistema PRESENTE MISTERIOSO. / Um TREINADOR chegou a SOOTOPOLIS CITY procurando você. / Esperamos que goste de batalhar com esse visitante. / Você pode convidar outros TREINADORES usando outras senhas. / Procure outras senhas que funcionem.
+LilycoveCity_PokemonCenter_1F_Text_ImTheFavorLady: Eu sou a DAMA DOS FAVORES…
+LilycoveCity_PokemonCenter_1F_Text_ObsessedWithThing: Ultimamente tenho obsessão por coisas que sejam “{STR_VAR_1}”…
+LilycoveCity_PokemonCenter_1F_Text_ThankYouForLastTime: Oh… Obrigada pela última vez…
+LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeBadThing: Da outra vez, acho que foi {STR_VAR_3}… / {STR_VAR_3} me deu {STR_VAR_2} dizendo que era “{STR_VAR_1}”. / Mas não era “{STR_VAR_1}”. Nem um pouquinho.
+LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeGreatThing: Da outra vez, {STR_VAR_3} me deu {STR_VAR_2}, bem “{STR_VAR_1}”. / Guardo com carinho até hoje.
+LilycoveCity_PokemonCenter_1F_Text_WillYouShareThing: Escute, se você tiver algo que seja “{STR_VAR_1}”, divide comigo?
+LilycoveCity_PokemonCenter_1F_Text_WhatWillYouGiveMe: …É mesmo? O que vai me dar?
+LilycoveCity_PokemonCenter_1F_Text_IsThatSoGoodbye: É assim? Então, adeus…
+LilycoveCity_PokemonCenter_1F_Text_NotWillingToShare: Oh… Você não quer dividir?
+LilycoveCity_PokemonCenter_1F_Text_IllTryToCherishIt: Oh? {STR_VAR_2} é “{STR_VAR_1}”? / …Oh, é mesmo? / Bem, obrigada de qualquer jeito. Vou tentar gostar…
+LilycoveCity_PokemonCenter_1F_Text_IWillCherishThis: Oh… / {STR_VAR_2} é bem “{STR_VAR_1}”… / Não é lindo? Parece um sonho… / Obrigada… Vou guardar com carinho…
+LilycoveCity_PokemonCenter_1F_Text_IWillTreasureThis: …Oh, oh, oh… / Que incrível! Isto é mesmo “{STR_VAR_1}”! / Eu nunca soube que {STR_VAR_2} podia ser tão “{STR_VAR_1}”! / Obrigada! / Vou guardar como um tesouro pelo resto da vida!
+LilycoveCity_PokemonCenter_1F_Text_IllGiveYouThisInReturn: Em troca do seu presente fabuloso, dou este item maravilhoso. / Espero que você o guarde com carinho…
+LilycoveCity_PokemonCenter_1F_Text_YouDontHaveSpaceForIt: Oh, sem espaço não dá para levar. / Volte quando arrumar sua BOLSA…
+LilycoveCity_PokemonCenter_1F_Text_ImTheQuizLady: Eu sou a DAMA DO QUIZ! Adoro quizzes!
+LilycoveCity_PokemonCenter_1F_Text_WaitingToTakeYourQuiz: Oh? / Estou esperando alguém responder ao quiz que você fez. / Conversamos outra hora, tá?
+LilycoveCity_PokemonCenter_1F_Text_WaitingForChallenger: Estou esperando alguém encarar o quiz que {STR_VAR_1} inventou!
+LilycoveCity_PokemonCenter_1F_Text_TakeQuizChallenge: Se acertar a resposta, ganha prêmios fabulosos! / Quer encarar o desafio do quiz?
+LilycoveCity_PokemonCenter_1F_Text_WaitForAnswer: … … … … … … … … … … … …
+LilycoveCity_PokemonCenter_1F_Text_HowBoringBye: Ai, que tédio! Tchau!
+LilycoveCity_PokemonCenter_1F_Text_YoureGoingToQuit: Aaah! Vai desistir?
+LilycoveCity_PokemonCenter_1F_Text_TakeTheQuizAnotherTime: Encare o quiz outra hora, por favor!
+LilycoveCity_PokemonCenter_1F_Text_YouGotItRight: Incrível! Você acertou! Que cabeça afiada!
+LilycoveCity_PokemonCenter_1F_Text_YouGotItRightYouveWonPersonsPrize: Parabéns! Você acertou o quiz! / Ganhou o prêmio oferecido por {STR_VAR_1}!
+LilycoveCity_PokemonCenter_1F_Text_XReceivedOneY: {STR_VAR_1} recebeu {STR_VAR_2}!
+LilycoveCity_PokemonCenter_1F_Text_YourBagIsFilledUp: Oh? Sua BOLSA está cheia! Volte quando tiver espaço.
+LilycoveCity_PokemonCenter_1F_Text_WrongTheCorrectAnswerIs: Hmm… Errado! A resposta certa é “{STR_VAR_3}”!
+LilycoveCity_PokemonCenter_1F_Text_IGetToKeepPrize: Que pena! / Agora eu fico com o prêmio do quiz: {STR_VAR_1}!
+LilycoveCity_PokemonCenter_1F_Text_MakeYourOwnQuiz: Escute, escute! Quer fazer seu próprio quiz?
+LilycoveCity_PokemonCenter_1F_Text_MaybeNextTime: Ah, entendi… Fica para a próxima!
+LilycoveCity_PokemonCenter_1F_Text_PickYourPrize: Certo, primeiro escolha o prêmio de quem acertar seu quiz. / Mas cuidado: se a pessoa errar, quem fica com o prêmio sou eu!
+LilycoveCity_PokemonCenter_1F_Text_QuitChoosingPrize: Sem prêmio não dá para fazer o quiz. / Vai desistir de fazer o quiz?
+LilycoveCity_PokemonCenter_1F_Text_WriteYourQuiz: Que beleza! É um prêmio maravilhoso! / Agora escreva a pergunta do quiz e a resposta.
+LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizQuestion: Vai desistir de escrever a pergunta?
+LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizAnswer: Vai desistir de escolher a resposta?
+LilycoveCity_PokemonCenter_1F_Text_IllLookForAChallenger: Obrigada! Você montou um belo quiz. / Vou já procurar alguém para encarar seu desafio.
+LilycoveCity_PokemonCenter_1F_Text_ImTheContestLady: Eu sou a DAMA DOS CONCURSOS! Como eu adoro CONCURSOS!
+LilycoveCity_PokemonCenter_1F_Text_ThankForPokeblock: Obrigada pelo {POKEBLOCK} da outra vez!
+LilycoveCity_PokemonCenter_1F_Text_MyFriendDisplaysQuality: Este é meu amigo {STR_VAR_1}! É pura {STR_VAR_2}! / Mas acho que ele pode mostrar ainda mais {STR_VAR_2}!
+LilycoveCity_PokemonCenter_1F_Text_DontHaveAPokeblockCase: Então preciso da sua ajuda! / Por favor, me dá um {POKEBLOCK}? Só peço um! / …Ah, mas… Você não tem um {POKEBLOCK} CASE? Que pena. Fica para a próxima!
+LilycoveCity_PokemonCenter_1F_Text_AskingForOnePokeblock: Então preciso da sua ajuda! / Por favor, me dá um {POKEBLOCK}? Só peço um!
+LilycoveCity_PokemonCenter_1F_Text_ICantHaveOnePokeblock: Aaah! Não posso ter nem um {POKEBLOCK}?!
+LilycoveCity_PokemonCenter_1F_Text_WhatACheapskate: Nossa! Que mão de vaca!
+LilycoveCity_PokemonCenter_1F_Text_IllUseYourPokeblock: Oba! Obrigada! / Vou já dar seu {POKEBLOCK} ao meu POKéMON.
+LilycoveCity_PokemonCenter_1F_Text_NoChangeThanks: …Não parece ter mudado nadinha… / Hmm… / Tudo bem! Muito obrigada!
+LilycoveCity_PokemonCenter_1F_Text_ReallyImprovedThanks: Oba! Ele adorou! / Acho que a {STR_VAR_2} de {STR_VAR_1} melhorou bastante. / Muito obrigada!
+LilycoveCity_PokemonCenter_1F_Text_ReadyToEnterContests: Hmm… / Acho que já podemos entrar em alguns CONCURSOS. / Se nos vir em algum, espero que torça por nós.
+LilycoveCity_PokemonCenter_1F_Text_Zigzagoon: {STR_VAR_1}: Guguuh!
+LilycoveCity_PokemonCenter_1F_Text_Kecleon: {STR_VAR_1}: Igigigiiih!
+LilycoveCity_PokemonCenter_1F_Text_Poochyena: {STR_VAR_1}: Baaarun…
+LilycoveCity_PokemonCenter_1F_Text_Pikachu: {STR_VAR_1}: Pikka!
+LilycoveCity_PokemonCenter_1F_Text_Skitty: {STR_VAR_1}: Umyaaaan!
+MauvilleCity_PokemonCenter_1F_Text_WantToTradeDecor: Oi, eu sou o TROCADOR. Quer trocar enfeites comigo?
+MauvilleCity_PokemonCenter_1F_Text_TraderFeelingTheBlues: Oh… Agora fiquei triste…
+MauvilleCity_PokemonCenter_1F_Text_WeveAlreadyTraded: Mas nós dois já trocamos enfeites.
+MauvilleCity_PokemonCenter_1F_Text_PickADecorItem: Se vir algum enfeite meu que queira, é só falar.
+MauvilleCity_PokemonCenter_1F_Text_YouDontWantAnything: Não quer nada? Eu me sinto rejeitado…
+MauvilleCity_PokemonCenter_1F_Text_OnceBelongedToPlayerDoYouWantIt: Esse enfeite já foi de {STR_VAR_1}. / Você quer?
+MauvilleCity_PokemonCenter_1F_Text_YouDontHaveAnyDecor: Ei… Espere um pouco. Você não tem nenhum enfeite!
+MauvilleCity_PokemonCenter_1F_Text_PickTheDecorToTrade: Certo, escolha o enfeite que vai me dar em troca.
+MauvilleCity_PokemonCenter_1F_Text_YouDontWantToTrade: Não vai trocar comigo? Eu me sinto rejeitado…
+MauvilleCity_PokemonCenter_1F_Text_YouveNoRoomForThis: Você já tem o máximo de {STR_VAR_2}. Não cabe mais.
+MauvilleCity_PokemonCenter_1F_Text_SoWellTradeTheseDecor: Certo, então trocamos meu {STR_VAR_3} pelo seu {STR_VAR_2}?
+MauvilleCity_PokemonCenter_1F_Text_ThatDecorIsInUse: Esse enfeite está em uso. Não dá para trocar.
+MauvilleCity_PokemonCenter_1F_Text_SendDecorToYourPC: Então está trocado! Vou mandar meu enfeite para o seu PC.
+MauvilleCity_PokemonCenter_1F_Text_CantTradeThatOne: Ops! Desculpe! Esse enfeite é raríssimo. Não posso trocar! / Que tal outra coisa?
+MauvilleCity_PokemonCenter_1F_Text_WillYouHearMyTale: Eu sou o CONTADOR DE HISTÓRIAS. Conto lendas de grandes TREINADORES. / Quer ouvir uma história?
+MauvilleCity_PokemonCenter_1F_Text_StorytellerFeelingTheBlues: Oh… Agora fiquei triste…
+MauvilleCity_PokemonCenter_1F_Text_WhichTaleToTell: Conheço estas lendas. Qual história quer que eu conte?
+MauvilleCity_PokemonCenter_1F_Text_IKnowNoTales: Mas não conheço nenhum TREINADOR lendário. Logo, não sei história nenhuma. / Onde se acha um TREINADOR digno de uma lenda?
+MauvilleCity_PokemonCenter_1F_Text_YouDidStatXTimes: O quê?! Você… Você… / {STR_VAR_2}: {STR_VAR_1}?! / É mesmo magnífico! É o nascimento de uma nova lenda!
+MauvilleCity_PokemonCenter_1F_Text_CouldThereBeOtherLegends: Isso me faz pensar: haverá outros TREINADORES com lendas ainda maiores à espera?
+MauvilleCity_PokemonCenter_1F_Text_HaveYouAnyLegendaryTales: Você é TREINADOR? / Então me diga: tem alguma história que seja ao menos um pouco lendária?
+MauvilleCity_PokemonCenter_1F_Text_HearAnotherLegendaryTale: A propósito… Quer ouvir outra lenda?
+MauvilleCity_PokemonCenter_1F_Text_NotWorthyOfLegend: Hmm… Não estou satisfeito… / Queria que você me trouxesse algo digno de uma lenda.
+MauvilleCity_PokemonCenter_1F_Text_IWishMorePeopleWereInterested: Queria que mais gente se interessasse pelas minhas histórias épicas de TREINADORES lendários.
+MauvilleCity_PokemonCenter_1F_Text_SavedGameTitle: A Lenda do Jogo Salvo
+MauvilleCity_PokemonCenter_1F_Text_SavedGameAction: Jogos salvos
+MauvilleCity_PokemonCenter_1F_Text_SavedGameStory: Esta é a lenda de {STR_VAR_3}. / Salvou o jogo {STR_VAR_1} vezes! / Não há TREINADOR mais precavido do que {STR_VAR_3}!
+MauvilleCity_PokemonCenter_1F_Text_TrendsStartedTitle: A Lenda da Moda
+MauvilleCity_PokemonCenter_1F_Text_TrendsStartedAction: Modas lançadas
+MauvilleCity_PokemonCenter_1F_Text_TrendsStartedStory: Esta é a lenda de {STR_VAR_3}. / Lançou novas modas {STR_VAR_1} vezes! / {STR_VAR_3} dita a moda em toda a região de HOENN!
+MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedTitle: A Lenda do Pomar
+MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedAction: FRUTAS plantadas
+MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedStory: Esta é a lenda de {STR_VAR_3}. / Plantou FRUTAS {STR_VAR_1} vezes! / {STR_VAR_3} tem um amor lendário por FRUTAS!
+MauvilleCity_PokemonCenter_1F_Text_BikeTradesTitle: A Lenda da BICICLETA
+MauvilleCity_PokemonCenter_1F_Text_BikeTradesAction: BICICLETAS trocadas
+MauvilleCity_PokemonCenter_1F_Text_BikeTradesStory: Esta é a lenda de {STR_VAR_3}. / Trocou de BICICLETA {STR_VAR_1} vezes! / {STR_VAR_3} deve amar BICICLETAS do fundo do coração!
+MauvilleCity_PokemonCenter_1F_Text_InterviewsTitle: A Lenda da Entrevista
+MauvilleCity_PokemonCenter_1F_Text_InterviewsAction: Entrevistas dadas
+MauvilleCity_PokemonCenter_1F_Text_InterviewsStory: Esta é a lenda de {STR_VAR_3}. / Deu entrevista {STR_VAR_1} vezes! / {STR_VAR_3} deve chamar muita atenção!
+MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesTitle: A Lenda da Batalha
+MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesAction: Batalhas
+MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesStory: Esta é a lenda de {STR_VAR_3}. / Batalhou {STR_VAR_1} vezes! / {STR_VAR_3} nunca deve recusar uma chance de batalhar!
+MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtTitle: A Lenda da Captura
+MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtAction: POKéMON capturados
+MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtStory: Esta é a lenda de {STR_VAR_3}. / Capturou {STR_VAR_1} POKéMON! / {STR_VAR_3} é uma lenda da captura de POKéMON selvagens!
+MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtTitle: A Lenda da Pesca
+MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtAction: POKéMON pescados
+MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtStory: Esta é a lenda de {STR_VAR_3}. / Pescou {STR_VAR_1} POKéMON! / {STR_VAR_3} é uma lenda da pesca!
+MauvilleCity_PokemonCenter_1F_Text_EggsHatchedTitle: A Lenda dos OVOS
+MauvilleCity_PokemonCenter_1F_Text_EggsHatchedAction: OVOS chocados
+MauvilleCity_PokemonCenter_1F_Text_EggsHatchedStory: Esta é a lenda de {STR_VAR_3}. / Chocou {STR_VAR_1} POKéMON de OVOS! / {STR_VAR_3} é uma lenda em aquecer OVOS!
+MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedTitle: A Lenda da Evolução
+MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedAction: POKéMON evoluídos
+MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedStory: Esta é a lenda de {STR_VAR_3}. / Fez {STR_VAR_1} POKéMON evoluírem! / Ninguém entende mais de evolução do que {STR_VAR_3}!
+MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterTitle: A Lenda do CENTRO POKéMON
+MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterAction: Idas ao CENTRO POKéMON
+MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterStory: Esta é a lenda de {STR_VAR_3}. / Curou POKéMON {STR_VAR_1} vezes nos CENTROS POKéMON! / Ninguém ama mais os CENTROS POKéMON do que {STR_VAR_3}!
+MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeTitle: A Lenda do Lar
+MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeAction: Descansos em casa
+MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeStory: Esta é a lenda de {STR_VAR_3}. / Curou POKéMON {STR_VAR_1} vezes em casa! / Ninguém é mais caseiro do que {STR_VAR_3}!
+MauvilleCity_PokemonCenter_1F_Text_SafariGamesTitle: A Lenda do SAFARI
+MauvilleCity_PokemonCenter_1F_Text_SafariGamesAction: Idas à SAFARI ZONE
+MauvilleCity_PokemonCenter_1F_Text_SafariGamesStory: Esta é a lenda de {STR_VAR_3}. / Entrou na SAFARI ZONE {STR_VAR_1} vezes! / O lado selvagem de {STR_VAR_3} deve despertar na SAFARI ZONE!
+MauvilleCity_PokemonCenter_1F_Text_UsedCutTitle: A Lenda do CUT
+MauvilleCity_PokemonCenter_1F_Text_UsedCutAction: Usos de CUT
+MauvilleCity_PokemonCenter_1F_Text_UsedCutStory: Esta é a lenda de {STR_VAR_3}. / Usou CUT {STR_VAR_1} vezes! / {STR_VAR_3} deve adorar cortar coisas!
+MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashTitle: A Lenda do ROCK SMASH
+MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashAction: Rochas quebradas
+MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashStory: Esta é a lenda de {STR_VAR_3}. / Usou ROCK SMASH {STR_VAR_1} vezes! / {STR_VAR_3} não deixa pedra sobre pedra!
+MauvilleCity_PokemonCenter_1F_Text_MovedBasesTitle: A Lenda da Mudança
+MauvilleCity_PokemonCenter_1F_Text_MovedBasesAction: Mudanças de BASE SECRETA
+MauvilleCity_PokemonCenter_1F_Text_MovedBasesStory: Esta é a lenda de {STR_VAR_3}. / Mudou a BASE SECRETA {STR_VAR_1} vezes! / {STR_VAR_3} adora se mudar!
+MauvilleCity_PokemonCenter_1F_Text_UsedSplashTitle: A Lenda do SPLASH
+MauvilleCity_PokemonCenter_1F_Text_UsedSplashAction: Usos de SPLASH
+MauvilleCity_PokemonCenter_1F_Text_UsedSplashStory: Esta é a lenda de {STR_VAR_3}. / Usou SPLASH {STR_VAR_1} vezes! / {STR_VAR_3} deve adorar respingar por aí!
+MauvilleCity_PokemonCenter_1F_Text_UsedStruggleTitle: A Lenda da Persistência
+MauvilleCity_PokemonCenter_1F_Text_UsedStruggleAction: Usos de STRUGGLE
+MauvilleCity_PokemonCenter_1F_Text_UsedStruggleStory: Esta é a lenda de {STR_VAR_3}. / Precisou de STRUGGLE {STR_VAR_1} vezes! / {STR_VAR_3} nunca se rende às dificuldades!
+MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsTitle: A Lenda do CAÇA-NÍQUEIS
+MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsAction: Jackpots no CAÇA-NÍQUEIS
+MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsStory: Esta é a lenda de {STR_VAR_3}. / Ganhou o jackpot no CAÇA-NÍQUEIS {STR_VAR_1} vezes. / {STR_VAR_3} teve muita sorte no CAÇA-NÍQUEIS!
+MauvilleCity_PokemonCenter_1F_Text_RouletteWinsTitle: A Lenda da ROLETA
+MauvilleCity_PokemonCenter_1F_Text_RouletteWinsAction: Vitórias seguidas na ROLETA
+MauvilleCity_PokemonCenter_1F_Text_RouletteWinsStory: Esta é a lenda de {STR_VAR_3}. / Ganhou na ROLETA {STR_VAR_1} vezes seguidas. / A bolinha da ROLETA sorriu para {STR_VAR_3}!
+MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesTitle: A Lenda da TORRE
+MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesAction: Desafios na TORRE DE BATALHA
+MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesStory: Esta é a lenda de {STR_VAR_3}. / Desafiou a TORRE DE BATALHA {STR_VAR_1} vezes! / {STR_VAR_3} busca a excelência na TORRE DE BATALHA!
+MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksTitle: A Lenda da Mistura
+MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksAction: {POKEBLOCK}S feitos
+MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksStory: Esta é a lenda de {STR_VAR_3}. / Fez {POKEBLOCK}S {STR_VAR_1} vezes! / Ninguém usa o BERRY BLENDER melhor do que {STR_VAR_3}!
+MauvilleCity_PokemonCenter_1F_Text_EnteredContestsTitle: A Lenda dos CONCURSOS
+MauvilleCity_PokemonCenter_1F_Text_EnteredContestsAction: CONCURSOS disputados
+MauvilleCity_PokemonCenter_1F_Text_EnteredContestsStory: Esta é a lenda de {STR_VAR_3}. / Entrou em CONCURSOS {STR_VAR_1} vezes! / {STR_VAR_3} deve adorar exibir seus POKéMON!
+MauvilleCity_PokemonCenter_1F_Text_WonContestsTitle: A Lenda das FITAS de Ouro
+MauvilleCity_PokemonCenter_1F_Text_WonContestsAction: CONCURSOS vencidos
+MauvilleCity_PokemonCenter_1F_Text_WonContestsStory: Esta é a lenda de {STR_VAR_3}. / Venceu CONCURSOS {STR_VAR_1} vezes! / {STR_VAR_3} deve dominar os CONCURSOS como ninguém!
+MauvilleCity_PokemonCenter_1F_Text_TimesShoppedTitle: A Lenda das Compras
+MauvilleCity_PokemonCenter_1F_Text_TimesShoppedAction: Compras
+MauvilleCity_PokemonCenter_1F_Text_TimesShoppedStory: Esta é a lenda de {STR_VAR_3}. / Fez compras em lojas {STR_VAR_1} vezes! / {STR_VAR_3} deve ter nascido para comprar.
+MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderTitle: A Lenda do Tesouro
+MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderAction: Usos de ITEMFINDER
+MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderStory: Esta é a lenda de {STR_VAR_3}. / Usou o ITEMFINDER {STR_VAR_1} vezes! / {STR_VAR_3} deve adorar vasculhar o chão atrás de itens!
+MauvilleCity_PokemonCenter_1F_Text_TimesRainedTitle: A Lenda da Chuva
+MauvilleCity_PokemonCenter_1F_Text_TimesRainedAction: Banhos de chuva
+MauvilleCity_PokemonCenter_1F_Text_TimesRainedStory: Esta é a lenda de {STR_VAR_3}. / Tomou chuva {STR_VAR_1} vezes! / O carisma de {STR_VAR_3} deve atrair até a chuva!
+MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexTitle: A Lenda da POKéDEX
+MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexAction: Consultas à POKéDEX
+MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexStory: Esta é a lenda de {STR_VAR_3}. / Abriu a POKéDEX {STR_VAR_1} vezes! / {STR_VAR_3} deve adorar estudar POKéMON na POKéDEX!
+MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsTitle: A Lenda das FITAS
+MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsAction: FITAS recebidas
+MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsStory: Esta é a lenda de {STR_VAR_3}. / Recebeu FITAS {STR_VAR_1} vezes! / {STR_VAR_3} deve adorar colecionar FITAS!
+MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedTitle: A Lenda do Barranco
+MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedAction: Barrancos pulados
+MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedStory: Esta é a lenda de {STR_VAR_3}. / Pulou barrancos {STR_VAR_1} vezes! / Se há um barranco, {STR_VAR_3} não resiste!
+MauvilleCity_PokemonCenter_1F_Text_TVWatchedTitle: A Lenda da TV
+MauvilleCity_PokemonCenter_1F_Text_TVWatchedAction: Vezes vendo TV
+MauvilleCity_PokemonCenter_1F_Text_TVWatchedStory: Esta é a lenda de {STR_VAR_3}. / Viu TV {STR_VAR_1} vezes! / {STR_VAR_3} deve adorar TV!
+MauvilleCity_PokemonCenter_1F_Text_CheckedClockTitle: A Lenda do Relógio
+MauvilleCity_PokemonCenter_1F_Text_CheckedClockAction: Olhadas no relógio
+MauvilleCity_PokemonCenter_1F_Text_CheckedClockStory: Esta é a lenda de {STR_VAR_3}. / Olhou as horas {STR_VAR_1} vezes! / {STR_VAR_3} deve ser um exemplo de pontualidade.
+MauvilleCity_PokemonCenter_1F_Text_WonLotteryTitle: A Lenda da LOTERIA
+MauvilleCity_PokemonCenter_1F_Text_WonLotteryAction: LOTERIAS POKéMON vencidas
+MauvilleCity_PokemonCenter_1F_Text_WonLotteryStory: Esta é a lenda de {STR_VAR_3}. / Ganhou na LOTERIA POKéMON {STR_VAR_1} vezes! / {STR_VAR_3} deve ter muitos amigos para trocar POKéMON!
+MauvilleCity_PokemonCenter_1F_Text_UsedDaycareTitle: A Lenda da CRECHE
+MauvilleCity_PokemonCenter_1F_Text_UsedDaycareAction: POKéMON deixados na CRECHE
+MauvilleCity_PokemonCenter_1F_Text_UsedDaycareStory: Esta é a lenda de {STR_VAR_3}. / Deixou POKéMON na CRECHE {STR_VAR_1} vezes! / {STR_VAR_3} leva a sério a criação de POKéMON!
+MauvilleCity_PokemonCenter_1F_Text_RodeCableCarTitle: A Lenda do TELEFÉRICO
+MauvilleCity_PokemonCenter_1F_Text_RodeCableCarAction: Viagens de TELEFÉRICO
+MauvilleCity_PokemonCenter_1F_Text_RodeCableCarStory: Esta é a lenda de {STR_VAR_3}. / Andou de TELEFÉRICO {STR_VAR_1} vezes! / {STR_VAR_3} vive num sobe e desce!
+MauvilleCity_PokemonCenter_1F_Text_HotSpringsTitle: A Lenda das Termas
+MauvilleCity_PokemonCenter_1F_Text_HotSpringsAction: Banhos nas termas
+MauvilleCity_PokemonCenter_1F_Text_HotSpringsStory: Esta é a lenda de {STR_VAR_3}. / Tomou banho nas termas {STR_VAR_1} vezes! / {STR_VAR_3} deve ter uma pele de bebê!
+MauvilleCity_PokemonCenter_1F_Text_HearMyStory: Eu sou GIDDY! Tenho uma história emocionante para você! / Quer ouvir minha história?
+MauvilleCity_PokemonCenter_1F_Text_GiddyFeelingTheBlues: Oh… Agora fiquei triste…
+MauvilleCity_PokemonCenter_1F_Text_AlsoIWasThinking: E eu também estava pensando…
+MauvilleCity_PokemonCenter_1F_Text_WeShouldChatAgain: Acho que é só isso… / Precisamos conversar de novo! Tchauzinho!
+MauvilleCity_PokemonCenter_1F_Text_WouldYouLikeToHearMySong: Oi, eu sou o BARDO. Quer ouvir minha canção?
+MauvilleCity_PokemonCenter_1F_Text_BardFeelingTheBlues1: Oh… Agora fiquei triste…
+MauvilleCity_PokemonCenter_1F_Text_WishICouldPlaySongForOthers: Oh, que canção comovente… Queria poder tocá-la para mais gente…
+MauvilleCity_PokemonCenter_1F_Text_WouldYouLikeToWriteSomeLyrics: E então? Gostou da minha canção? / Mas não estou nada contente com a letra. / Que tal escrever uma letra nova para mim?
+MauvilleCity_PokemonCenter_1F_Text_BardFeelingTheBlues2: Oh… Agora fiquei triste…
+MauvilleCity_PokemonCenter_1F_Text_LetMeSingItForYou: Muito obrigado! Deixe-me cantá-la para você.
+MauvilleCity_PokemonCenter_1F_Text_ThatHowYouWantedSongToGo: Era assim que você queria a sua canção?
+MauvilleCity_PokemonCenter_1F_Text_IllSingThisSongForAWhile: Certo! Então é isso. Vou cantar esta canção por um tempo.
+MauvilleCity_PokemonCenter_1F_Text_TeachWhatsHipAndHappening: E aí! Me chamam de HIPSTER. Vou lhe ensinar o que está na moda.
+MauvilleCity_PokemonCenter_1F_Text_IAlreadyTaughtYou: Mas, ei, eu já lhe ensinei o que está na moda. / Quero espalhar a novidade para outras pessoas.
+MauvilleCity_PokemonCenter_1F_Text_IveGotNothingNewToTeach: Mas, ei, você já sabe um monte sobre o que está na moda. / Não tenho nada de novo para ensinar!
+MauvilleCity_PokemonCenter_1F_Text_HaveYouHeardOfWord: Ei, já ouviu falar de “{STR_VAR_1}”? / O que quer dizer? Bem… Pergunte ao papai ou à mamãe, tá?
+Text_MoveCanOnlyBeLearnedOnce: Este golpe só pode ser aprendido uma vez. Tudo bem?
+Text_IdLoveToHearYourProfile: Oi, prazer em conhecer! / …Que frieza. Não vai dizer oi também? / Vamos, me conte sobre você. / Eu adoraria ouvir seu perfil!
+Text_TellMeWhatsYourProfile: Conte algo de bom sobre você. Qual é o seu perfil?
+Text_ExplainProfile: Um perfil é escrito com quatro palavras ou frases. / Há muitas palavras para escolher. / Elas ficam em vários grupos práticos. / Primeiro escolha um grupo, depois uma palavra ou frase. / …É mais fácil do que parece. Por que não tenta?
+Text_WhatsYourProfile: Qual é o seu perfil?
+Text_DontBeLikeThat: Aaah… Não faça assim. Pode me contar seu perfil.
+Text_DecidedNotTo: Oh, decidiu não fazer? Que coisa mais volúvel, hein?
+Text_HiWeMeetAgain: Oi! Nos encontramos de novo!
+Text_ChangeYourProfile: Quer mudar seu perfil?
+Text_WhatAreYouLikeNow: Como você é agora? Eu queria muito saber.
+Text_LikeProfileWayItIs: Certo, você gosta do seu perfil como está. / Eu também acho bom.
+Text_ProfileSaysSomethingAboutYou: Hmhm… / Seu perfil diz muito sobre quem você é. / Agora que conheço você melhor, nossa amizade ficou ainda maior!
+Text_HeardThatBefore: Oh, já ouvi isso antes… / Acho que meu primo, que mora longe, sempre dizia isso.
+Text_TellMoreNextTime: Da próxima vez, conte mais sobre você!
+ProfileMan_Text_CollectTrainerProfiles: Olá, TREINADOR! Que sorriso maravilhoso o seu. / Tenho um hobby: colecionar perfis de TREINADORES POKéMON.
+ProfileMan_Text_MayISeeYourProfile: E então? Posso ver seu perfil?
+ProfileMan_Text_EasyChatExplanation: Você faz seu perfil juntando quatro palavras ou frases. / Vou mostrar um exemplo com quatro textos. / Dá para trocar esses quatro por outros como quiser e fazer o seu próprio perfil. / Há muitos textos para usar. / Eles ficam em grupos, como POKéMON, estilos de vida e hobbies, para facilitar. / Primeiro escolha o grupo para ver a lista. / Depois escolha a opção que quiser. / Repita com os outros textos e pronto, é o seu perfil.
+ProfileMan_Text_LetsSeeItThen: Isso! Obrigado! Vamos ver, então.
+ProfileMan_Text_ImagineYouWouldHaveWonderfulProfile: Oh, não, é mesmo? / Imagino que alguém como você teria um perfil maravilhoso…
+ProfileMan_Text_NotIntoItRightNow: Oh? Não está a fim agora? / Bem, por mim, qualquer hora serve!
+ProfileMan_Text_YouHaveWonderfulSmile: Olá, TREINADOR! Que sorriso maravilhoso o seu.
+ProfileMan_Text_MayISeeYourNewProfile: Posso ver seu novo perfil?
+ProfileMan_Text_EvenBetterThanLastProfile: Isso! Obrigado! / Espero que seja ainda melhor do que o outro que você me mostrou.
+ProfileMan_Text_LikeProfileWayItIs: Oh, você gosta do seu perfil como está. / Eu entendo: ele é maravilhoso do jeito que está.
+ProfileMan_Text_FantasticProfile: F-fantástico! / Seu perfil é maravilhoso! Diz mesmo como você é. / Quem ouvir este perfil vai se encantar com você! / Obrigado!
+ProfileMan_Text_YouKnowSecretSaying: Oh? Você conhece a frase secreta! / Então agora você também faz parte do CLUBE DE EVENTOS MISTERIOSOS!
+SafariZone_Text_WouldYouLikeToExit: Quer sair da SAFARI ZONE agora?
+SafariZone_Text_TimesUp: Din-don! O tempo acabou! Seu Jogo do SAFARI terminou.
+SafariZone_Text_OutOfBalls: Suas SAFARI BALLS acabaram. Seu Jogo do SAFARI terminou.
+SafariZone_Text_PlacePokeblockOnFeeder: Quer pôr um {POKEBLOCK} no COMEDOURO DE {POKEBLOCK}S?
+SafariZone_Text_PokeblockStillHere: O {STR_VAR_1} que você deixou ainda está aqui.
+SafariZone_Text_PokeblockWasPlaced: O {STR_VAR_1} foi posto no COMEDOURO DE {POKEBLOCK}S.
+Route121_SafariZoneEntrance_Text_WelcomeToSafariZone: Boas-vindas à SAFARI ZONE! / Aqui você vê muitos tipos de POKéMON raros em HOENN. / E em estado selvagem, no seu habitat natural. / Além disso, abrimos os portões aos TREINADORES POKéMON. / Pode capturar POKéMON e levar para casa! / Entre e divirta-se na SAFARI ZONE!
+Route121_SafariZoneEntrance_Text_WelcomeFirstTime: Boas-vindas à SAFARI ZONE! É a sua primeira vez aqui?
+Route121_SafariZoneEntrance_Text_ComeInAndEnjoy: Entre e divirta-se na SAFARI ZONE!
+Route121_SafariZoneEntrance_Text_FirstTimeInfo: Ao entrar na SAFARI ZONE, você começa com 30 SAFARI BALLS para capturar POKéMON. / O Jogo do SAFARI termina quando as SAFARI BALLS acabam ou depois de 500 passos. / Entre e divirta-se na SAFARI ZONE!
+Route121_SafariZoneEntrance_Text_WouldYouLikeToPlay: Boas-vindas à SAFARI ZONE! / Capture à vontade por só ¥500! Quer jogar o Jogo do SAFARI?
+Route121_SafariZoneEntrance_Text_PlayAnotherTime: Certo. Venha jogar outra hora!
+Route121_SafariZoneEntrance_Text_NotEnoughMoney: Você não tem dinheiro suficiente. Desculpe.
+Route121_SafariZoneEntrance_Text_ThatWillBe500Please: São ¥500, por favor.
+Route121_SafariZoneEntrance_Text_HereAreYourSafariBalls: Aqui estão suas SAFARI BALLS.
+Route121_SafariZoneEntrance_Text_Received30SafariBalls: {PLAYER} recebeu 30 SAFARI BALLS.
+Route121_SafariZoneEntrance_Text_PleaseEnjoyYourself: Avisaremos quando o seu jogo acabar. / Até lá, divirta-se! Boa excursão selvagem!
+Route121_SafariZoneEntrance_Text_PCIsFull: Com licença! A CAIXA do seu PC está cheia.
+Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase: Com licença! Parece que você não tem um {POKEBLOCK} CASE. / O Jogo do SAFARI rende muito mais com {POKEBLOCK}S. / Volte com um {POKEBLOCK} CASE. / Você consegue um no SALÃO DE CONCURSOS de LILYCOVE.
+SafariZone_South_Text_StillHaveTimeExit: Você ainda tem tempo. Quer sair da SAFARI ZONE agora?
+SafariZone_South_Text_EnjoyTheRestOfYourAdventure: Aproveite o resto da sua aventura selvagem!
+SafariZone_South_Text_ExitEarlyThankYouForPlaying: Certo. / Vou recolher as SAFARI BALLS que sobraram. / Obrigado por jogar. Esperamos ver você de novo.
+SafariZone_South_Text_GoodLuck: Boa sorte! / Se precisar de algo, é só me falar!
+SafariZone_South_Text_Boy: Sabia? / Se você põe um {POKEBLOCK} naquela caixa quadrada, os POKéMON se juntam em volta.
+SafariZone_South_Text_Man: Quero ir mais fundo, mas esqueci de trazer uma BICICLETA. / Algo me diz que há POKéMON raros nas áreas mais afastadas.
+SafariZone_Southwest_Text_Woman: Às vezes jogo um {POKEBLOCK} para um POKéMON e ele nem liga. / Será que os POKéMON têm preferências na comida?
+SafariZone_Northwest_Text_Man: Uf… Uf… Eu… cheguei até aqui… mas… / Estou sem fôlego… Não tenho energia para capturar POKéMON…
+SafariZone_North_Text_Fisherman: Minha missão é achar POKéMON de ÁGUA que não se veem em HOENN. / Você sabe onde fica o lago?
+SafariZone_North_Text_Man: Vou capturar muitos POKéMON raros aqui e trocar com meus amigos!
+SafariZone_South_Text_Youngster: Pus um {POKEBLOCK} no COMEDOURO, mas parece que sumiu. / Acho que um POKéMON comeu sem eu perceber.
+Route121_SafariZoneEntrance_Text_TrainerTip: DICA DE TREINADOR DA SAFARI ZONE! / Jogue {POKEBLOCK}S nos POKéMON selvagens para que fujam menos.
+SafariZone_Southwest_Text_RestHouseSign: “Descanse seus pés cansados.” CASA DE REPOUSO
+SafariZone_RestHouse_Text_Youngster: Não tenho {POKEBLOCK}S, mas capturei um bom número de POKéMON. / Sua chance de captura aumenta se chegar mais perto antes de jogar uma SAFARI BALL.
+SafariZone_RestHouse_Text_PsychicM: Com {POKEBLOCK}S, os POKéMON selvagens não fogem tão depressa. / Não adianta muito dar {POKEBLOCK}S aos que já não fogem.
+SafariZone_RestHouse_Text_FatMan: Se puser um {POKEBLOCK} no COMEDOURO, os POKéMON são atraídos. / Acho que POKéMON de natureza parecida gostam do mesmo {POKEBLOCK}.
+SafariZone_South_Text_AreaOffLimits1: Esta área ainda está em obras. Entrada proibida, desculpe!
+SafariZone_Southeast_Text_ExpansionIsFinished: A ampliação da SAFARI ZONE terminou. / Esperamos que goste da área nova.
+SafariZone_South_Text_AreaOffLimits2: Esta área ainda está em obras. Entrada proibida, desculpe!
+SafariZone_Southeast_Text_LittleGirl: Uau! Iupi! Nunca vi nenhum destes POKéMON!
+SafariZone_Southeast_Text_FatMan: Os POKéMON desta área são todos novos para mim. / E ainda posso capturar esses POKéMON raros! Demais!
+SafariZone_Southeast_Text_RichBoy: Os POKéMON daqui parecem vir de fora de HOENN.
+SafariZone_Northeast_Text_Boy: Só me sobraram umas SAFARI BALLS. / Está difícil decidir o que capturar.
+SafariZone_Northeast_Text_Woman: Ouvi dizer que dá para ver PIKACHU aqui. Onde será que ele está?
+SafariZone_Northeast_Text_Girl: Ai, que droga! Não consigo capturar nada! / Se não capturar algo, vou jogar fora o dinheiro da entrada!
+SecretBase_Text_TreeCanBeClimbed: Se descessem uns cipós, daria para subir nesta árvore.
+SecretBase_Text_TreeUseSecretPower: Se descessem uns cipós, daria para subir nesta árvore. / Usar o SECRET POWER?
+SecretBase_Text_VineDroppedDown: Desceu um cipó grosso!
+SecretBase_Text_ClumpOfGrass: Se desse para mover esta moita, talvez desse para entrar.
+SecretBase_Text_ClumpUseSecretPower: Se desse para mover esta moita, talvez desse para entrar. / Usar o SECRET POWER?
+SecretBase_Text_DiscoveredSmallEntrance: Você descobriu uma pequena entrada!
+SecretBase_Text_AllDecorationsWillBeReturned: Todos os enfeites e móveis da sua BASE SECRETA voltarão para o seu PC. / Tudo bem?
+SecretBase_Text_WantToRegisterSecretBase: Quer registrar a BASE SECRETA de {STR_VAR_1}?
+SecretBase_Text_AlreadyRegisteredDelete: Esta base já está registrada. Quer apagá-la?
+SecretBase_Text_TooManyBasesDeleteSome: Dá para registrar até 10 lugares. / Apague um para registrar outro.
+SecretBase_Text_RegistrationCompleted: Registro concluído.
+SecretBase_Text_DataUnregistered: O registro foi apagado.
+SecretBase_Text_BootUpPC: {PLAYER} ligou o PC.
+SecretBase_Text_WhatWouldYouLikeToDo: O que quer fazer?
+SecretBase_Text_RegistryInfo: Uma BASE SECRETA registrada não some, a não ser que o outro TREINADOR se mude. / Se apagar uma BASE SECRETA da lista, outra pode tomar o lugar. / Dá para registrar até dez BASES SECRETAS.
+SecretBase_Text_BattleTowerShield: Um escudo de {STR_VAR_2} por vencer {STR_VAR_1} vezes seguidas na TORRE DE BATALHA.
+SecretBase_Text_ToyTV: Uma TV de brinquedo bem realista. Dá para confundir com uma de verdade.
+SecretBase_Text_SeedotTV: Uma TV de brinquedo com forma de SEEDOT. Parece que vai sair rolando…
+SecretBase_Text_SkittyTV: Uma TV de brinquedo com forma de SKITTY. Parece que vai sair passeando…
+SecretBase_Text_WouldYouLikeToMoveBases: Você só pode ter uma BASE SECRETA. / Quer se mudar da BASE SECRETA perto de {STR_VAR_1}?
+SecretBase_Text_MovingCompletedUseSecretPower: Mudança concluída. / Quer usar o SECRET POWER?
+SecretBase_Text_SmallIndentInWall: Há uma pequena reentrância na parede.
+SecretBase_Text_IndentUseSecretPower: Há uma pequena reentrância na parede. / Usar o SECRET POWER?
+SecretBase_Text_DiscoveredSmallCavern: Você descobriu uma pequena caverna!
+SecretBase_Text_WantToMakeYourSecretBaseHere: Quer fazer sua BASE SECRETA aqui?
+PetalburgCity_Gym_Text_GiveEnigmaBerry: PAPAI: Oi, {PLAYER}! / Acabei de receber uma FRUTA muito rara. Quero que fique com ela.
+Route104_Text_PlantBerriesInSoilTakeThis: Se vir FRUTAS crescendo em terra fértil, pode pegar. / Mas plante uma FRUTA no mesmo lugar. É questão de educação. / Tome, vou dividir esta com você.
+Route104_Text_TrainersOftenMakeMonHoldBerries: Pelo seu jeito, você deve ser TREINADOR, não é? / TREINADORES costumam dar FRUTAS para os POKéMON segurarem. / Você decide se planta ou se usa as FRUTAS.
+Route111_Text_WateredPlantsEveryDayTakeBerry: Reguei as plantas todo dia. Elas deram muitas flores. / E também me deram muitas FRUTAS. / Tome! Pode ficar com esta!
+Route111_Text_GoingToTryToMakeDifferentColorBerries: Vou me esforçar muito e colher FRUTAS de cores diferentes. / Espero que você se esforce também!
+Route111_Text_WhatColorBerriesToLookForToday: FRUTAS de que cor vou procurar hoje?
+Route114_Text_LoveUsingBerryCrushShareBerry: Adoro usar a máquina BERRY CRUSH, então junto FRUTAS. / Divido uma com você, se quiser.
+Route114_Text_TryBerryCrushWithFriends: Experimente a máquina BERRY CRUSH com seus amigos.
+Route114_Text_FunToThinkAboutBerries: Qual FRUTA plantar? Usar ou guardar as FRUTAS? / É divertido pensar nisso.
+Route120_Text_BerriesExpressionOfLoveIsntIt: As FRUTAS crescem tomando sol. / Nós ajudamos regando sempre. / É uma forma de amor, não é?
+Route120_Text_YesYouUnderstand: Sim, sim. Você entende o que eu digo. / Fique com isto.
+Route120_Text_MakeYourOwnImpressions: Oh… Mas é importante ter suas próprias impressões, eu acho… / Pode ficar com isto.
+Route120_Text_BerryIsRareRaiseItWithCare: Acho que essa FRUTA é rara. Espero que cuide dela com carinho.
+Route120_Text_IllGetMoreBerriesFromBerryMaster: Vou pegar mais FRUTAS com o MESTRE DAS FRUTAS.
+LilycoveCity_Text_BerrySuitsYou: No fim das contas… / Assim como ternos combinam comigo, a brisa combina com o mar. / E com você, uma FRUTA combina à perfeição… / Por que será?
+LilycoveCity_Text_BecauseYoureTrainer: No fim das contas… / É porque você é TREINADOR!
+LilycoveCity_Text_PokeblocksSuitPokemon: No fim das contas… / Assim como a simplicidade digna combina comigo, {POKEBLOCK}S combinam com POKéMON.
+Route123_BerryMastersHouse_Text_YoureDeservingOfBerry: Pode me chamar de MESTRE DAS FRUTAS. / Sonho em encher o mundo de flores lindas, então cultivo FRUTAS e dou para todos. / Você merece uma!
+Route123_BerryMastersHouse_Text_WhyBeStingyTakeAnother: Para que ser mesquinho? Leve mais uma!
+Route123_BerryMastersHouse_Text_VisitPrettyPetalFlowerShop: Não deixe de visitar a floricultura PRETTY PETAL, perto de RUSTBORO. / Que as flores encham o mundo!
+Route123_BerryMastersHouse_Text_DoneForToday: Por hoje chega. Volte outro dia. / Que as flores encham o mundo!
+Route123_BerryMastersHouse_Text_HeardAGoodSayingLately: O jeito como meu marido cultiva FRUTAS… ele é o melhor do mundo. / Que orgulho eu tenho dele. / A propósito, ouviu alguma boa frase ultimamente?
+Route123_BerryMastersHouse_Text_InspirationalTakeThis: Ah! Que frase notável! É inspiradora! / Quero que fique com isto.
+Route123_BerryMastersHouse_Text_GoodSayingTakeThis: Oh! É uma boa frase. Você é notável. / Quero que fique com isto.
+Route123_BerryMastersHouse_Text_JoyNeverGoesOutOfMyLife: Nossos quatro netos ainda vão superar meu marido. / A alegria nunca sai da minha vida!
+Route123_BerryMastersHouse_Text_Ah: Ah…
+Route104_PrettyPetalFlowerShop_Text_ThisIsPrettyPetalFlowerShop: Olá! / Esta é a floricultura PRETTY PETAL. Espalhando flores pelo mundo!
+Route104_PrettyPetalFlowerShop_Text_LearnAboutBerries: {PLAYER}, quer aprender sobre FRUTAS?
+Route104_PrettyPetalFlowerShop_Text_IntroLearnAboutBerries: Qual é o seu nome? / {PLAYER}. Que nome bonito. / {PLAYER}, quer aprender sobre FRUTAS?
+Route104_PrettyPetalFlowerShop_Text_BerriesExplanation: As FRUTAS nascem em árvores que só crescem em terra fofa e fértil. / Se colher FRUTAS, plante uma de novo na terra fértil. / A FRUTA plantada logo brota, cresce, dá flores lindas e depois FRUTAS outra vez. / Quero ver o mundo inteiro cheio de flores lindas. É o meu sonho. / Ajude-me, {PLAYER}. Plante FRUTAS e traga mais flores ao mundo.
+Route104_PrettyPetalFlowerShop_Text_FlowersBringHappiness: As flores trazem tanta felicidade às pessoas, não é?
+Route104_PrettyPetalFlowerShop_Text_YouCanHaveThis: Olá! / Quanto mais atenção você dá às flores, mais lindas elas ficam. / Você vai gostar de cuidar de flores, tenho certeza. Pode ficar com isto.
+Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation: Enquanto as FRUTAS crescem, regue com o WAILMER PAIL. / Ah, mais uma coisa. / Se demorar a colher, as FRUTAS caem no chão. Mas brotam de novo. / Não é incrível? É como se tivessem vontade de viver.
+Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers: Quero ser como minhas irmãs mais velhas. Também cultivo flores! / Tome! É para você!
+Route104_PrettyPetalFlowerShop_Text_MachineMixesBerries: Dá para plantar uma FRUTA e fazê-la crescer, ou dar para um POKéMON segurar. / Mas agora há uma máquina que mistura FRUTAS e faz doces para POKéMON. / Eu também quero um doce.
+SootopolisCity_Text_NameIsKiriHaveOneOfThese: Oi, qual é o seu nome? / … … …  … … …  … … … Legal. Que bonito! / Meu nome é KIRI. / Mamãe e papai me deram esse nome para eu crescer com saúde e bom coração. Foi o desejo deles. / Pode ficar com uma destas.
+SootopolisCity_Text_GiveYouThisBerryToo: A KIRI também lhe dá esta FRUTA! Eu gosto muito, muito dela!
+SootopolisCity_Text_WhatKindOfWishInYourName: Que desejo será que está guardado no seu nome?
+SootopolisCity_Text_LikeSeasonBornIn: Primavera, verão, outono e inverno. / Quem nasce na primavera gosta da primavera, e quem nasce no verão gosta do verão?
+SootopolisCity_Text_ThenILoveAutumn: Então a KIRI nasceu no outono, por isso eu amo o outono! / De qual estação você gosta?
+SootopolisCity_Text_OhDoesntMatter: Oh… Não importa… / Há tanta coisa que eu quero saber…
+gText_Birch_Welcome: Oi! Desculpe a demora! / Boas-vindas ao mundo dos POKéMON! / Meu nome é BIRCH. / Mas todos me chamam de PROFESSOR POKéMON. / 
+gText_Birch_Pokemon: Isto é o que chamamos de “POKéMON”. /  
+gText_Birch_MainSpeech: Este mundo é habitado por criaturas chamadas POKéMON. / Nós, humanos, vivemos com os POKéMON, às vezes como amigos, às vezes como colegas de trabalho. / E às vezes nos unimos para batalhar contra outros como nós. / Mas, apesar dessa amizade, não sabemos tudo sobre os POKéMON. / Na verdade, há muitos e muitos segredos em torno deles. / Para desvendar esses mistérios, eu faço pesquisas. É o meu trabalho. / 
+gText_Birch_AndYouAre: E você é?
+gText_Birch_BoyOrGirl: Você é menino? Ou é menina?
+gText_Birch_WhatsYourName: Certo. Qual é o seu nome?
+gText_Birch_SoItsPlayer: Então é {PLAYER}?
+gText_Birch_YourePlayer: Ah, claro! / Você é {PLAYER}, que está de mudança para LITTLEROOT, minha cidade natal. Agora entendi! / 
+gText_Birch_AreYouReady: Certo, tudo pronto? / Sua própria aventura está prestes a começar. / Tenha coragem e mergulhe no mundo dos POKéMON, onde sonhos, aventuras e amizades esperam por você! / Bem, estarei à sua espera. Venha me ver no meu LABORATÓRIO POKéMON. / 
+BerryBlender_Text_BlendWithTheBlendMaster: MESTRE DA MISTURA: Sou eu mesmo! O MESTRE DA MISTURA! / Misture comigo e verá minha maestria!
+BerryBlender_Text_SeeMyMasteryInAction: MESTRE DA MISTURA: Hmmm! Então quer ver minha maestria em ação?
+BerryBlender_Text_TooBusyNowIsee: Hmmm! / Está ocupado demais agora, entendo! / Mas não tema! Estarei aqui o dia todo! Volte logo!
+BerryBlender_Text_BlendMasterNoBerries: Hmmm! / Você não tem uma única FRUTA! / Estarei aqui o dia todo! Volte logo com FRUTAS!
+BerryBlender_Text_BlendMasterKnowHowToMakePokeblocks: É claro! É claro! / A propósito… Você sabe misturar FRUTAS para fazer {POKEBLOCK}S?
+BerryBlender_Text_BlendMasterExplainBerryBlending: Hmmm! / Ah, mas é um processo simples! / Quando a seta do BLENDER chegar ao seu marcador, é só apertar o Botão A. / É só isso. / Quando vir com que precisão eu aperto o Botão A, você vai entender.
+BerryBlender_Text_BlendMasterLetsBerryBlender: Muito bem! / Vamos começar, então! / Todos com o MESTRE DA MISTURA, vamos ao BERRY BLENDER!
+BerryBlender_Text_BlendMasterNoPokeblockCase: Hmmm! / Parece que você não tem o {POKEBLOCK} CASE! / Estarei aqui o dia todo! Arranje o {POKEBLOCK} CASE e volte logo!
+BerryBlender_Text_BlendMasterPokeblockCaseFull: Hmmm! / Seu {POKEBLOCK} CASE parece cheio! / Estarei aqui o dia todo! Use alguns {POKEBLOCK}S e volte logo!
+BerryBlender_Text_WhoaAwesome: Uau! Demais!
+BerryBlender_Text_WickedlyFast: Rápido demais!
+BerryBlender_Text_WhatAnExpert: Que fera!
+BerryBlender_Text_MadeAmazingPokeblocksWithMaster: Quando misturei com o MESTRE, fizemos {POKEBLOCK}S incríveis!
+BerryBlender_Text_QualitiesOfBlendMaster: Olhos que seguem a seta com intensidade de máquina… / Uma mão que toca o Botão A com precisão de relógio… / É isso que faz do MESTRE DA MISTURA alguém grandioso.
+BerryBlender_Text_MasterWorksOnSkillsInMountains: Dizem que o MESTRE DA MISTURA treina no fundo das montanhas. / Às vezes ele vem a LILYCOVE misturar FRUTAS o dia inteiro.
+CableClub_Text_WelcomeWhichCableClubService: Boas-vindas ao CABLE CLUB POKéMON. / Qual serviço deseja usar?
+CableClub_Text_WhichService: Qual serviço deseja usar?
+CableClub_Text_TradeUsingLinkCable: Troque POKéMON com outra pessoa usando um cabo Game Link de GBA.
+CableClub_Text_BattleUsingLinkCable: Batalhe com outro TREINADOR usando um cabo Game Link de GBA.
+CableClub_Text_RecordCornerUsingLinkCable: Use o CANTO DOS RECORDES com outros por um cabo Game Link de GBA.
+CableClub_Text_CloseThisMenu: Fecha este menu.
+CableClub_Text_NeedTwoMonsForDoubleBattle: Para uma BATALHA EM DUPLA, é preciso ter ao menos dois POKéMON.
+CableClub_Text_NeedTwoMonsToTrade: Para trocar, é preciso ter ao menos dois POKéMON com você.
+CableClub_Text_CantTradeEnigmaBerry: Um POKéMON com a FRUTA {STR_VAR_1} não pode ser trocado.
+gText_PleaseWaitForLink: Aguarde. … … Botão B: Cancelar
+gText_ConfirmLinkWhenPlayersReady: Quando todos estiverem prontos… Botão A: Confirmar Botão B: Cancelar
+gText_ConfirmStartLinkWithXPlayers: Conectar com {STR_VAR_1} jogadores. Botão A: Confirmar Botão B: Cancelar
+gText_AwaitingLinkup: Aguardando conexão… … … Botão B: Cancelar
+CableClub_Text_OkayToSaveProgress: É preciso salvar o jogo antes de conectar. Posso salvar?
+CableClub_Text_PleaseEnter: Entre, por favor.
+CableClub_Text_DirectYouToYourRoom: Vou levar você à sua sala agora.
+Text_SomeoneIsNotReadyToLink: Alguém não está pronto. / Voltem quando todos estiverem preparados.
+Text_LinkErrorPleaseReset: Desculpe, houve um erro de conexão… Reinicie e tente de novo.
+Text_PlayersMadeDifferentSelections: Parece que os parceiros fizeram escolhas diferentes.
+CableClub_Text_PleaseVisitAgain: Volte sempre.
+CableClub_Text_IncorrectNumberOfParticipants: O número de participantes está incorreto.
+CableClub_Text_CantSingleBattleWithXPlayers: O modo BATALHA SIMPLES não pode ser jogado por {STR_VAR_1} pessoas.
+CableClub_Text_CantDoubleBattleWithXPlayers: O modo BATALHA EM DUPLA não pode ser jogado por {STR_VAR_1} pessoas.
+CableClub_Text_NeedFourPlayers: É preciso haver quatro pessoas para jogar este modo.
+CableClub_Text_PleaseConfirmNumberAndRestart: Confirme o número de jogadores e comece de novo.
+Text_TerminateLinkConfirmation: A conexão será encerrada se você sair da sala. Tudo bem?
+Text_TerminateLinkPleaseWait: Encerrando a conexão… Você será levado para fora da sala. Aguarde.
+CableClub_Text_TooBusyToNotice: Este TREINADOR está ocupado demais para notar você…
+CableClub_Text_GotToLookAtTrainerCard: Boa! Você viu o CARTÃO DE TREINADOR de {STR_VAR_1}!
+CableClub_Text_GotToLookAtColoredTrainerCard: Boa! Você viu o CARTÃO DE TREINADOR de {STR_VAR_1}! / É um cartão {STR_VAR_2}!
+BattleColosseum_2P_Text_TakePlaceStartBattle: Tome seu lugar e comece a batalha.
+TradeCenter_Text_TakeSeatStartTrade: Sente-se e comece sua troca.
+RecordCorner_Text_ThanksForComing: Obrigado por vir.
+CableClub_Text_TrainerCardDataOverwritten: Os dados do CARTÃO DE TREINADOR serão substituídos.
+CableClub_Text_HopeToSeeYouAgain: Espero ver você de novo!
+CableClub_Text_NotSetUpForFarAwayRegion: Sinto muito mesmo. / Ainda não podemos fazer trocas com TREINADORES de uma região distante…
+CableClub_Text_OtherTrainerNotReady: O outro TREINADOR não está pronto.
+CableClub_Text_YouHaveAMonThatCantBeTaken: Você tem ao menos um POKéMON que não pode ser levado.
+RecordCorner_Text_TakeSeatAndWait: Sente-se e espere, por favor.
+RecordCorner_Text_PlayerSentOverOneX: {STR_VAR_1} enviou {STR_VAR_2}.
+CableClub_Text_CantMixWithJapaneseGame: Desculpe, houve um erro de transmissão. / Não dá para misturar recordes com o Ruby ou o Sapphire japoneses. / Também não dá para misturar com o Emerald japonês e o Ruby ou o Sapphire de fora ao mesmo tempo.
+CableClub_Text_AdapterNotConnected: O Adaptador Sem Fio não está bem conectado.
+CableClub_Text_ParticipantsStepUpToCounter: Os participantes devem vir ao balcão.
+CableClub_Text_Hello: Olá!
+CableClub_Text_PleaseWait: Aguarde, por favor.
+CableClub_Text_YouMayTradeHere: Aqui você pode trocar POKéMON com outro TREINADOR.
+CableClub_Text_YouMayBattleHere: Aqui você pode batalhar com seus amigos.
+CableClub_Text_CanMakeBerryPowder: De dois a cinco TREINADORES podem fazer BERRY POWDER juntos.
+CableClub_Text_CanMixRecords: Dá para misturar os recordes de dois a quatro jogadores.
+CableClub_Text_GuideToVariousServices: Um guia dos vários serviços do CLUBE SEM FIO.
+CableClub_Text_CancelSelectedItem: Cancela o item escolhido do MENU.
+CableClub_Text_WhichBattleMode: Qual modo de batalha deseja?
+CableClub_Text_ReturnsToPreviousStep: Volta à etapa anterior.
+CableClub_Text_NeedBerryForBerryCrush: Para usar o BERRY CRUSH, é preciso ter ao menos uma FRUTA.
+CableClub_Text_NeedTwoMonsForUnionRoom: Para entrar na UNION ROOM, é preciso ter ao menos dois POKéMON.
+CableClub_Text_NoEnigmaBerryInUnionRoom: Nenhum POKéMON com a FRUTA {STR_VAR_1} pode entrar na UNION ROOM.
+CableClub_Text_UnionRoomAdapterNotConnected: Esta é a UNION ROOM do CLUBE SEM FIO POKéMON. / Infelizmente, seu Adaptador Sem Fio não está bem conectado. / Volte sempre.
+CableClub_Text_OhExcuseMe: Oh… Com licença!
+CableClub_Text_PlayerIsWaiting: Parece que {STR_VAR_1} está jogando agora. Vá lá!
+MossdeepCity_GameCorner_1F_Text_DescribeWhichGame: Posso explicar as regras dos jogos, se quiser. / Qual jogo devo descrever?
+MossdeepCity_GameCorner_1F_Text_PokemonJumpInfo: “PULO POKéMON” / Faça seu POKéMON pular a corda de VINE WHIP com o Botão A. / Só podem participar POKéMON pequenos, de até uns 71 cm. / POKéMON que só nadam, cavam ou voam não pulam bem. / Por isso, esses POKéMON não podem participar. / Coisas boas acontecem se todos pularem no ritmo.
+MossdeepCity_GameCorner_1F_Text_DodrioBerryPickingInfo: “COLHEITA DO DODRIO” / Comande as três cabeças de DODRIO para pegar as FRUTAS que caem. / Aperte direita, cima ou esquerda no {PLUS} Direcional para mover as cabeças. / Para jogar, é preciso ter um DODRIO.
+MossdeepCity_GameCorner_1F_Text_TalkToOldManToPlay: Se quiser jogar, fale com o senhor ao meu lado.
+MossdeepCity_GameCorner_1F_Text_WelcomeCanYouWait: Oi! Veio jogar pela Comunicação Sem Fio? / Pode esperar um pouquinho?
+MossdeepCity_GameCorner_1F_Text_ComeAgain: Certo, volte sempre!
+MossdeepCity_GameCorner_1F_Text_AdapterNotConnected: O Adaptador Sem Fio não está conectado. Volte quando estiver!
+MossdeepCity_GameCorner_1F_Text_PlayWhichGame: Certo, qual jogo você quer jogar?
+MossdeepCity_GameCorner_1F_Text_EnterWhichPokemon: Qual POKéMON você quer inscrever?
+MossdeepCity_GameCorner_1F_Text_AllGoodToGo: Certo, tudo pronto. Não perca para os outros!
+MossdeepCity_GameCorner_1F_Text_LeavingDoComeAgain: Já vai? Volte sempre!
+MossdeepCity_GameCorner_1F_Text_ExplainRequiredMon: Parece que você não tem nenhum POKéMON que possa entrar… / Quer que eu explique quais POKéMON podem entrar?
+MossdeepCity_GameCorner_1F_Text_ShortJumpingPokemonAllowed: O “PULO POKéMON” aceita POKéMON de até uns 71 cm. / Não entram POKéMON que não conseguem pular. / Sabe, os que só nadam, cavam ou voam. / É só isso que precisa saber.
+MossdeepCity_GameCorner_1F_Text_OnlyDodrioAllowed: A COLHEITA DO DODRIO é um jogo só para DODRIO.
+MossdeepCity_GameCorner_1F_Text_RetryPlease: Pode tentar de novo desde o começo, por favor?
+CableClub_Text_WelcomeWhichDirectCornerRoom: Boas-vindas ao CANTO DIRETO do CLUBE SEM FIO POKéMON. / Aqui você joga diretamente com seus amigos. / Em qual sala deseja entrar?
+CableClub_Text_TradePokemon: Deseja trocar POKéMON?
+CableClub_Text_PlayWhichBattleMode: Qual modo de batalha deseja jogar?
+CableClub_Text_AccessRecordCorner: Deseja acessar o CANTO DOS RECORDES?
+CableClub_Text_UseBerryCrush: Deseja usar o Sistema BERRY CRUSH?
+CableClub_Text_ExplainBattleModes: Há três modos de batalha. / A BATALHA SIMPLES é para dois TREINADORES com um ou mais POKéMON cada. / Cada TREINADOR usa um POKéMON por vez. / A BATALHA EM DUPLA é para dois TREINADORES com dois ou mais POKéMON cada. / Cada TREINADOR usa dois POKéMON por vez. / A BATALHA MULTI é para quatro TREINADORES com um ou mais POKéMON cada. / Cada TREINADOR usa um POKéMON por vez.
+CableClub_Text_ChooseGroupLeaderOfTwo: Decidam qual de vocês dois será o LÍDER. / O outro deve escolher “ENTRAR NO GRUPO”.
+CableClub_Text_ChooseGroupLeaderOfFour: Decidam qual de vocês quatro será o LÍDER DO GRUPO. / Os outros devem escolher “ENTRAR NO GRUPO”.
+CableClub_Text_ChooseGroupLeader: Decidam qual de vocês será o LÍDER DO GRUPO. / Os outros devem escolher “ENTRAR NO GRUPO”.
+CableClub_Text_WelcomeUnionRoomEnter: Boas-vindas à UNION ROOM do CLUBE SEM FIO POKéMON. / Aqui você encontra outros TREINADORES, até alguns que não conhece. / Deseja entrar na SALA?
+CableClub_Text_UnionRoomInfo: Os TREINADORES da UNION ROOM são as pessoas perto de você que também entraram na SALA. / Aqui dá para fazer de tudo, como trocar cumprimentos. / Pode batalhar um contra um com dois POKéMON de até o Nv. 30. / Pode conversar em grupos de duas a cinco pessoas. / Ou pode registrar um POKéMON para troca. / Deseja entrar na SALA?
+CableClub_Text_EnjoyUnionRoom: Espero que se divirta na UNION ROOM.
+CableClub_Text_FirstTimeRightThisWay: Olá! Meu nome é TEALA. / Deve ser sua primeira vez aqui em cima. / Vou mostrar como funciona o Sistema de Comunicação Sem Fio. / Primeiro, quero mostrar este andar do nosso CENTRO POKéMON. / Por aqui, por favor.
+CableClub_Text_ExplainWirelessClubFirstTime: No último andar há duas salas. / Primeiro, a sala da esquerda. É a UNION ROOM. / Nela você se conecta com TREINADORES por perto que também entraram. / Com eles dá para conversar, batalhar e trocar. / Segundo, a sala da direita é o CANTO DIRETO. / Nela você troca ou batalha com seus amigos. / Se o Adaptador Sem Fio não estiver conectado, ainda dá para usar um cabo Game Link de GBA. / Nesse caso, vá ao CANTO DIRETO. / Espero que goste do Sistema de Comunicação Sem Fio.
+CableClub_Text_AskAboutLinking: Olá, {PLAYER}! / Sou eu, TEALA, a atendente do 2.o andar do CENTRO POKéMON. / Quer me perguntar alguma coisa sobre conexões?
+CableClub_Text_ExplainWirelessClub: Vou explicar como funciona o CLUBE SEM FIO POKéMON. / Aqui, no último andar, há duas salas. / Primeiro, a sala da esquerda. É a UNION ROOM. / Nela você se conecta com TREINADORES por perto que também entraram. / Com eles dá para conversar, batalhar e trocar. / Segundo, a sala da direita é o CANTO DIRETO. / Nela você troca ou batalha com seus amigos. / Às vezes você pode não achar seus amigos na UNION ROOM ou no CANTO DIRETO. / Nesse caso, chegue mais perto deles. / Se o Adaptador Sem Fio não estiver conectado, ainda dá para usar um cabo Game Link de GBA. / Nesse caso, vá ao CANTO DIRETO. / Espero que goste do Sistema de Comunicação Sem Fio.
+CableClub_Text_HopeYouEnjoyWirelessSystem: Espero que goste do Sistema de Comunicação Sem Fio.
+DayCare_Text_ImDaycareManSpeakToMyWife: Eu sou o HOMEM DA CRECHE. / Ajudo a cuidar dos preciosos POKéMON dos TREINADORES. / Se quiser que eu crie seu POKéMON, fale com a minha esposa.
+DayCare_Text_DoYouWantEgg: Ah, é você! / Estávamos criando seus POKéMON e, minha nossa, que surpresa! / Eles tinham um OVO! / Não sabemos como ele foi parar lá, mas estava com seus POKéMON. / Você quer o OVO, não quer?
+DayCare_Text_YourMonIsDoingFine: Ah, é você! Que bom ver você. {STR_VAR_1} está muito bem.
+DayCare_Text_IllKeepIt: Então eu fico com ele. Obrigado!
+DayCare_Text_YouHaveNoRoomForIt: Você não tem espaço para ele… Volte quando tiver.
+DayCare_Text_ReceivedEgg: {PLAYER} recebeu o OVO do HOMEM DA CRECHE.
+DayCare_Text_TakeGoodCareOfIt: Cuide bem dele.
+DayCare_Text_YourMonsAreDoingFine: Ah, é você! {STR_VAR_1} e {STR_VAR_2} estão muito bem.
+DayCare_Text_IWillKeepDoYouWantIt: Olhe que eu fico mesmo com ele. Você quer, não quer?
+DayCare_Text_WouldYouLikeUsToRaiseMon: Eu sou a SENHORA DA CRECHE. / Podemos criar POKéMON para você. / Quer que a gente crie um?
+DayCare_Text_WhichMonShouldWeRaise: Qual POKéMON vamos criar para você?
+DayCare_Text_WellRaiseYourMon: Certo, vamos criar {STR_VAR_1} por um tempo. / Volte mais tarde para buscá-lo.
+DayCare_Text_WeCanRaiseOneMore: Podemos criar dois POKéMON seus. / Quer que a gente crie mais um para você?
+DayCare_Text_HusbandWasLookingForYou: Meu marido estava procurando você.
+DayCare_Text_FineThenComeAgain: Ah, tudo bem. Volte sempre.
+DayCare_Text_NotEnoughMoney: Você não tem dinheiro suficiente…
+DayCare_Text_TakeOtherOneBackToo: Vai levar o outro também?
+DayCare_Text_ComeAgain: Certo. Volte sempre.
+DayCare_Text_GoodToSeeYou: Ah, é você! Que bom ver você. / Seu POKéMON só pode estar ótimo!
+DayCare_Text_YourMonHasGrownXLevels: Em níveis, {STR_VAR_1} cresceu {STR_VAR_2}.
+DayCare_Text_YourPartyIsFull: Sua equipe de POKéMON está cheia. Abra espaço e volte aqui.
+DayCare_Text_ItWillCostX: Para levar {STR_VAR_1} de volta, são ¥{STR_VAR_2}.
+DayCare_Text_HeresYourMon: Perfeito! Aqui está seu POKéMON.
+DayCare_Text_TookBackMon: {PLAYER} pegou {STR_VAR_1} de volta com a SENHORA DA CRECHE.
+DayCare_Text_YouHaveJustOneMon: Oh? Mas você só tem um POKéMON. / Volte outra hora.
+DayCare_Text_TakeYourMonBack: Vai levar seu POKéMON de volta?
+DayCare_Text_WhatWillYouBattleWith: Se deixar esse POKéMON comigo, com o que vai batalhar? / Volte outra hora.
+DayCare_Text_Huh: Hã?
+EventTicket_Text_ShowOldSeaMap: A balsa para SLATEPORT está… / Como? Se podemos navegar até este lugar do mapa? / Conheço alguém que pode ajudar melhor. Espere, por favor.
+EventTicket_Text_ThatPass: A balsa para SLATEPORT está… / Oh? Esse PASSE…
+EventTicket_Text_ShowEonTicket: E aí, marujo, foi você que trouxe aquele PASSE esquisito? / Vou lhe dizer: você quer ir a um pedacinho de ilha lá no sul. / Não se sabe o que vamos encontrar por lá. Até meus ossos tremem! / Todos a bordo!
+EventTicket_Text_SouthernIslandSailBack: E aí, marujo, não há nada para ver nem fazer nesta ilha esquecida. / Que tal voltarmos para LILYCOVE?
+EventTicket_Text_SailHome: Certo, então! Vamos navegar para casa!
+EventTicket_Text_AsYouLike: Certo, como quiser, então.
+SouthernIsland_Interior_Text_Sign: “Todo sonho é apenas outra realidade. Nunca se esqueça…”
+SouthernIsland_Exterior_Text_Sign: “Aqueles cuja memória se apaga buscam gravá-la no coração…”
+EventTicket_Text_OldSeaMapTooFar: E aí, jovem? / O quê, é você que tem um mapa velho e rasgado? / Vamos dar uma olhada. … … … … … … / Puxa, isso é bem longe daqui. Acho que não posso ajudar…
+EventTicket_Text_BrineyHoldOnASecond: BRINEY: Espere um segundo! / Que ideia é essa de recusar alguém a quem devo tanto?
+EventTicket_Text_BrineyLetsSail: {PLAYER}, sinto muito mesmo. / Você veio pedir minha ajuda e quase mandamos você embora. / Deixe-me consertar isso. / Vamos zarpar já, é claro! / Vamos achar a ilha deste OLD SEA MAP!
+EventTicket_Text_OddTicketGetOnBoard: Foi você que trouxe aquela passagem esquisita? / O lugar aonde quer ir é uma ilha muito, muito distante. / Ninguém sabe o que espera por lá… / Só de pensar, meu sangue de marinheiro ferve! / Suba a bordo, jovem!
+FarawayIsland_Entrance_Text_SailorReturn: O CAPITÃO BRINEY sabe ser bem volúvel… / Quer voltar para LILYCOVE?
+BirthIsland_Harbor_Text_SailorReturn: Que ilha de forma esquisita, hein? Quer voltar para LILYCOVE?
+EventTicket_Text_OddTicketsWhereTo: Foi você que trouxe aquelas passagens esquisitas? / … … …Hm. / Elas levam a ilhas muito, muito distantes. / Ninguém sabe o que espera por lá, nem o que pode acontecer. / Só de pensar, meu sangue de marinheiro ferve! / Suba a bordo, jovem! Para onde vamos primeiro?
+NavelRock_Harbor_Text_SailorReturn: Você… Você ouviu isso? Um rosnado baixo vindo lá do fundo. / Tem certeza de que é seguro? Acha melhor irmos embora?
+FarawayIsland_Entrance_Text_Sign: A escrita está sumindo, como se fosse muito antiga… / “…bro, dia 6 Se algum humano…pisar aqui… de novo…que seja uma pessoa bond… …om essa esperança, eu part…”
+FarawayIsland_Interior_Text_Mew: Myuu…
+LilycoveCity_DepartmentStore_1F_Text_LotteryCornerDrawTicket: Este é o CANTO DA LOTERIA POKéMON. / Todos os clientes da LOJA DE DEPARTAMENTOS podem tirar um BILHETE DA LOTERIA. / Se o número do BILHETE for igual ao N.o de ID de algum POKéMON seu, você ganha um prêmio fabuloso. / Quer tirar um BILHETE DA LOTERIA?
+LilycoveCity_DepartmentStore_1F_Text_ComeBackTomorrow: Volte amanhã.
+LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain: Volte sempre.
+LilycoveCity_DepartmentStore_1F_Text_PleasePickTicket: Tire um BILHETE. …{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}…{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}…{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}
+LilycoveCity_DepartmentStore_1F_Text_TicketNumberIsXPleaseWait: O número do BILHETE é {STR_VAR_1}. / Vou conferir se ele bate com o N.o de ID de algum POKéMON seu. Aguarde.
+LilycoveCity_DepartmentStore_1F_Text_TicketMatchesPartyMon: Parabéns! / O N.o de ID de {STR_VAR_1}, da sua equipe, bate com o do BILHETE!
+LilycoveCity_DepartmentStore_1F_Text_TicketMatchesPCMon: Parabéns! / O N.o de ID de {STR_VAR_1}, que está no seu PC, bate com o do BILHETE!
+LilycoveCity_DepartmentStore_1F_Text_NoNumbersMatched: Sinto muito. Nenhum número bateu.
+LilycoveCity_DepartmentStore_1F_Text_TwoDigitsMatched: Dois dígitos bateram: é o terceiro prêmio! Você ganhou {STR_VAR_1}!
+LilycoveCity_DepartmentStore_1F_Text_ThreeDigitsMatched: Três dígitos bateram: é o segundo prêmio! Você ganhou {STR_VAR_1}!
+LilycoveCity_DepartmentStore_1F_Text_FourDigitsMatched: Quatro dígitos bateram: é o primeiro prêmio! Você ganhou {STR_VAR_1}!
+LilycoveCity_DepartmentStore_1F_Text_AllFiveDigitsMatched: Minha nossa, os cinco dígitos bateram! / Você ganhou o prêmio máximo! Você ganhou {STR_VAR_1}!
+LilycoveCity_DepartmentStore_1F_Text_NoRoomForThis: Oh? Parece que não cabe na sua BOLSA. / Abra espaço e me avise.
+LilycoveCity_DepartmentStore_1F_Text_PrizeWeveBeenHolding: {PLAYER}? Sim, eu estava à sua espera. / Este é o prêmio que guardamos para você.
+LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain2: Volte sempre.
+GiddyText_SoPretty:  algo tão lindo!
+GiddyText_SoDarling:  algo tão fofo!
+GiddyText_SoRelaxed:  tão relaxante!
+GiddyText_SoSunny:  tão ensolarado!
+GiddyText_SoDesirable:  algo tão desejável!
+GiddyText_SoExciting:  algo tão emocionante!
+GiddyText_SoAmusing:  tão divertido!
+GiddyText_SoMagical:  tão mágico!
+GiddyText_Is:  é
+GiddyText_DontYouAgree:  Você não acha?
+GiddyText_ISoWantToGoOnAVacation: Quero tanto sair de férias. Você conhece algum lugar bom?
+GiddyText_IBoughtCrayonsWith120Colors: Comprei giz de cera de 120 cores! Não acha legal?
+GiddyText_WouldntItBeNiceIfWeCouldFloat: Não seria bom flutuar por aí numa nuvem de bolhas?
+GiddyText_WhenYouWriteOnASandyBeach: O que se escreve na areia da praia, o mar apaga. Isso me deixa triste.
+GiddyText_WhatsTheBottomOfTheSeaLike: Como será o fundo do mar? Eu queria tanto ir lá só uma vez!
+GiddyText_WhenYouSeeTheSettingSunDoesIt: Quando você vê o pôr do sol, dá vontade de voltar para casa?
+GiddyText_LyingBackInTheGreenGrass: Deitar na grama verdinha… Oh, é tão, tão bom!
+GiddyText_SecretBasesAreSoWonderful: BASES SECRETAS são tão maravilhosas! Não sente a emoção?
+MoveTutor_Text_ThisMoveCanOnlyBeLearnedOnce: Este golpe só pode ser aprendido uma vez. Tudo bem?
+MoveTutor_Text_SwaggerTeach: Heh! Meu POKéMON é o máximo! É o mais legal de todos! / Eu andava por aí me gabando assim até levar uma bronca do PRESIDENTE. / Isso acabou com a minha pose. / Se quiser, ensino o golpe SWAGGER a um POKéMON seu.
+MoveTutor_Text_SwaggerDeclined: O quê, não? Não consegue entrar no clima?
+MoveTutor_Text_SwaggerWhichMon: Certo, qual POKéMON quer aprender SWAGGER?
+MoveTutor_Text_SwaggerTaught: De agora em diante vou só elogiar meu POKéMON, sem pose.
+MoveTutor_Text_RolloutTeach: Sabia que dá para ir daqui até bem longe naquela direção sem virar? / Talvez até dê para ir rolando. / Será que seu POKéMON também quer rolar? / Posso ensinar o golpe ROLLOUT a um deles, se quiser.
+MoveTutor_Text_RolloutDeclined: Não precisa ter vergonha. Vamos rolar!
+MoveTutor_Text_RolloutWhichMon: Ehehe, com certeza! Seria ótimo se o POKéMON se parecesse comigo.
+MoveTutor_Text_RolloutTaught: Rolar na grama me deixa feliz. Venha, vamos rolar!
+MoveTutor_Text_FuryCutterTeach: Existe um golpe que fica mais forte quando é usado seguidas vezes. / É do tipo INSETO e é legal demais. / Chama-se FURY CUTTER. Quer que eu ensine a um POKéMON?
+MoveTutor_Text_FuryCutterDeclined: Não estamos na mesma sintonia.
+MoveTutor_Text_FuryCutterWhichMon: Oba! Mostre a qual POKéMON devo ensinar.
+MoveTutor_Text_FuryCutterTaught: Fico na maior emoção vendo se o golpe continua acertando!
+MoveTutor_MimicTeach: Ah, jovem! / Eu também sou jovem, mas imito o jeito e a fala dos velhinhos desta cidade. / O que me diz, jovem? Aceitaria que eu ensinasse o golpe MIMIC?
+MoveTutor_MimicDeclined: Ai, que droga! Eu queria ensinar MIMIC ao seu POKéMON!
+MoveTutor_Text_MimicWhichMon: Fuofuo! Pois assim farei! Mostre-me o POKéMON a quem devo ensinar.
+MoveTutor_Text_MimicTaught: MIMIC é um golpe muito profundo. / Será que você o faria tão perfeito quanto eu…?
+MoveTutor_Text_MetronomeTeach: Quero tantas coisas! Mas gastei toda a minha mesada… / Não seria bom ter um feitiço que faz aparecer dinheiro ao balançar o dedo? / Se quiser, ensino o golpe METRONOME ao seu POKéMON. / Dinheiro não aparece, mas ele vai balançar o dedo. Quer?
+MoveTutor_Text_MetronomeDeclined: Certo. Estarei aqui se mudar de ideia.
+MoveTutor_Text_MetronomeWhichMon: Certo! Eu ensino! A qual POKéMON?
+MoveTutor_Text_MetronomeTaught: Quando um POKéMON balança o dedo como um METRONOME, acontece todo tipo de coisa boa. / Não seria ótimo se a gente também pudesse?
+MoveTutor_Text_SleepTalkTeach: Hunf! Minha mulher usa HIDDEN POWER para ficar acordada. / Ela devia tirar uma soneca como eu e usar SLEEP TALK. / Posso ensinar SLEEP TALK ao seu POKéMON. Quer?
+MoveTutor_Text_SleepTalkDeclined: Ah, tudo bem. Você também quer ficar acordado com HIDDEN POWER…
+MoveTutor_Text_SleepTalkWhichMon: Ah, que criança agradecida! A qual POKéMON devo ensinar?
+MoveTutor_Text_SleepTalkTaught: Nunca acertei o truque da moeda da minha mulher. / Eu ficaria feliz se acertasse, mesmo em SLEEP TALK…
+MoveTutor_Text_SubstituteTeach: Quando vejo o mundo daqui do telhado… / Penso em como seria bom haver mais de uma de mim, para viver todo tipo de vida. / Claro que não é possível. Hihi… / Já sei! Quer que um POKéMON aprenda SUBSTITUTE?
+MoveTutor_Text_SubstituteDeclined: Ah, não? / Sabe, com ele um POKéMON faz uma cópia de si mesmo.
+MoveTutor_Text_SubstituteWhichMon: Hihi… A qual POKéMON quer que eu ensine SUBSTITUTE?
+MoveTutor_Text_SubstituteTaught: Nós, humanos, devemos aproveitar a vida ao máximo! / Espero que você também seja assim!
+MoveTutor_Text_DynamicPunchTeach: Não aguento mais! / Não tem jeito mesmo! / Sou TREINADOR do tipo LUTADOR, então não venço no GINÁSIO de MOSSDEEP por mais que tente! / Argh! Soco! Soco! Soco! Soco! Soco! Soco! / O quê, não me olhe assim! Só estou batendo no chão! / Ou quer que eu ensine DYNAMICPUNCH ao seu POKéMON?
+MoveTutor_Text_DynamicPunchDeclined: Droga! Até você zomba de mim? Soco! Soco! Soco!
+MoveTutor_Text_DynamicPunchWhichMon: O quê? Quer? Você é uma boa pessoa! A qual POKéMON devo ensinar?
+MoveTutor_Text_DynamicPunchTaught: Quero que você vença no GINÁSIO de MOSSDEEP com esse DYNAMICPUNCH!
+MoveTutor_Text_DoubleEdgeTeach: Ai, ai… / O LÍDER DO GINÁSIO de SOOTOPOLIS é tão adorável, tão admirável. / Mas isso quer dizer que tenho muitas rivais. / O charme dele tem a força de um DOUBLE-EDGE. Nem consegui um olhar dele. / Por favor, deixe-me ensinar DOUBLE-EDGE ao seu POKéMON!
+MoveTutor_Text_DoubleEdgeDeclined: Oh… Até você me rejeitou…
+MoveTutor_Text_DoubleEdgeWhichMon: Certo, a qual POKéMON devo ensinar DOUBLE-EDGE?
+MoveTutor_Text_DoubleEdgeTaught: Não vou mais viver para o amor! Vou ficar forte!
+MoveTutor_Text_ExplosionTeach: Não pretendo ficar parado neste fim de mundo para sempre. / Você vai ver, vou para a cidade grande e serei um sucesso. / Sério, minha popularidade vai ser uma EXPLOSION! / Já que você ouviu, ensino EXPLOSION ao seu POKéMON com prazer!
+MoveTutor_Text_ExplosionDeclined: Gaah! Está me recusando porque eu moro no interior?
+MoveTutor_Text_ExplosionWhichMon: Certo! Que venha a EXPLOSION! Qual POKéMON quer explodir?
+MoveTutor_Text_ExplosionTaught: Há muito tempo ensino EXPLOSION aos POKéMON, mas ainda não acendi a minha própria EXPLOSION… / Talvez, lá no fundo, eu prefira ficar aqui…
+gBirchDexRatingText_AreYouCurious: PROF. BIRCH: Ah, {PLAYER}! / Quer saber como está indo a sua POKéDEX?
+gBirchDexRatingText_Cancel: Hm? Oh, você ainda não capturou POKéMON suficientes para valer a pena.
+gBirchDexRatingText_SoYouveSeenAndCaught: Hmhm… / Então você viu {STR_VAR_1} POKéMON e capturou {STR_VAR_2} POKéMON…
+gBirchDexRatingText_LessThan10: Entre mais na grama e procure POKéMON com mais cuidado.
+gBirchDexRatingText_LessThan20: Acho que você está pegando o jeito. Mas daqui em diante fica mais difícil.
+gBirchDexRatingText_LessThan30: Alguns POKéMON só aparecem em certas áreas. É preciso insistir.
+gBirchDexRatingText_LessThan40: Bem, falta quantidade, mas isto já parece mais uma POKéDEX.
+gBirchDexRatingText_LessThan50: Está indo muito bem. Continue assim.
+gBirchDexRatingText_LessThan60: Está usando as VARAS de pesca? Há muitos POKéMON no mar.
+gBirchDexRatingText_LessThan70: Em vez de só capturar POKéMON, que tal fazê-los evoluir também?
+gBirchDexRatingText_LessThan80: Esta vai ser uma POKéDEX fantástica. É o que estou sentindo.
+gBirchDexRatingText_LessThan90: Você já juntou tantos assim… Seu talento é notável!
+gBirchDexRatingText_LessThan100: Já visitou a SAFARI ZONE? / Dizem que há POKéMON que só podem ser capturados lá.
+gBirchDexRatingText_LessThan110: Você enfim chegou à marca de 100 espécies. / É uma POKéDEX impressionante!
+gBirchDexRatingText_LessThan120: Talvez dê para achar POKéMON usando ROCK SMASH.
+gBirchDexRatingText_LessThan130: Consiga mais POKéMON trocando com outras pessoas.
+gBirchDexRatingText_LessThan140: Ouvi falar de POKéMON que evoluem quando passam a amar seu TREINADOR.
+gBirchDexRatingText_LessThan150: Eu não imaginava que havia tantas espécies de POKéMON na região de HOENN.
+gBirchDexRatingText_LessThan160: De vez em quando, alguns POKéMON aparecem em grande número, como um surto. / Não perca essas oportunidades.
+gBirchDexRatingText_LessThan170: Dá para ter uma ótima ideia dos POKéMON de HOENN olhando a sua POKéDEX.
+gBirchDexRatingText_LessThan180: Eu diria que você já pode ser PROFESSOR POKéMON, e dos bons!
+gBirchDexRatingText_LessThan190: Com uma POKéDEX tão completa, você já é profissional!
+gBirchDexRatingText_LessThan200: Falta muito pouco para completar esta POKéDEX. Sinto isso nos ossos!
+gBirchDexRatingText_DexCompleted: Parabéns! Sua POKéDEX está completa!
+gBirchDexRatingText_OnANationwideBasis: Hmhm… No âmbito nacional… / Você viu {STR_VAR_1} POKéMON e capturou {STR_VAR_2} POKéMON…
+PokedexRating_Text_HowIsPokedexComingAlong: OAK: Que bom ver você! Como está indo a sua POKéDEX? / Deixe-me dar uma olhada.
+PokedexRating_Text_SeenXOwnedY: O progresso da sua POKéDEX é: / {STR_VAR_1} POKéMON vistos e {STR_VAR_2} POKéMON obtidos. / {FONT_NORMAL}Avaliação do PROF. OAK:
+PokedexRating_Text_LessThan10: Você ainda tem muito a fazer. / Entre em toda grama que vir e procure POKéMON!
+PokedexRating_Text_LessThan20: Parece que você está no caminho certo! / Dei o HM FLASH a um dos meus ASSISTENTES. Não deixe de pegar!
+PokedexRating_Text_LessThan30: Sua POKéDEX ainda precisa de mais volume! / Tente capturar outras espécies de POKéMON!
+PokedexRating_Text_LessThan40: Bom, dá para ver seu esforço! / Dei um ITEMFINDER a um dos meus ASSISTENTES. Não deixe de pegar!
+PokedexRating_Text_LessThan50: Sua POKéDEX está indo muito bem! / Dei uma AMULET COIN a um dos meus ASSISTENTES. Não deixe de pegar!
+PokedexRating_Text_LessThan60: Ah, você enfim passou de 50 espécies! / Dei um EXP. SHARE a um dos meus ASSISTENTES. Não deixe de pegar!
+PokedexRating_Text_LessThan70: Hoho! Esta POKéDEX já é bem respeitável!
+PokedexRating_Text_LessThan80: Muito bom! / Acho que você vai juntar ainda mais POKéMON pescando!
+PokedexRating_Text_LessThan90: Maravilha! Deixe-me adivinhar… Você gosta de colecionar coisas, não é?
+PokedexRating_Text_LessThan100: Que impressionante! Deve ter sido difícil!
+PokedexRating_Text_LessThan110: Você enfim chegou a 100 espécies! Nem acredito como você é bom nisso!
+PokedexRating_Text_LessThan120: Você tem até as formas evoluídas dos POKéMON! Super!
+PokedexRating_Text_LessThan130: Excelente! Troque com amigos para conseguir mais!
+PokedexRating_Text_LessThan140: Extraordinário! Você já é profissional nisso!
+PokedexRating_Text_LessThan150: Não tenho mais nada a dizer! Agora quem é PROFESSOR POKéMON é você!
+PokedexRating_Text_Complete: Sua POKéDEX está totalmente completa! Parabéns!!
+PokedexRating_Text_NationalDexSeenXOwnedY: E a sua POKéDEX NACIONAL é: / {STR_VAR_1} POKéMON vistos e {STR_VAR_2} POKéMON obtidos.
+PokedexRating_Text_LookForwardToFilledNationalDex: Vou esperar ansioso para ver você completar a POKéDEX NACIONAL!
+PokedexRating_Text_YouveCompletedDex: Enfim… / Você enfim completou a POKéDEX! / É magnífico! É mesmo uma façanha fantástica!
+PokedexRating_Text_Wroooaaarrr: Uauuuuuuaaaaaauuuuu!
+PokedexRating_Text_ThankYouMadeDreamReality: Obrigado, {PLAYER}! De coração, obrigado! Você realizou o meu sonho!
+PokedexRating_Text_LoveSeeingYourPokedex: OAK: Ah, bem-vindo! / Diga, como está indo a sua POKéDEX? / Uahaha! / Na verdade eu já sei, mas adoro vê-la mesmo assim! / Vamos ver…
+gPokeNewsTextSlateport_Upcoming: Saudações! Está na hora do JORNAL POKéMON. / O sujeito mais popular de SLATEPORT, o GURU DA ENERGIA, é notícia de novo! / Ele promete: “Vou com tudo daqui a este número de dias: {STR_VAR_1}!” / Ele não quis dar detalhes, mas o GURU DA ENERGIA aconselhou: “Economizem dinheiro. Vai ser bom…” / Parece que uma ida a SLATEPORT nesse dia valeria a pena. / Essas foram as notícias do JORNAL POKéMON.
+gPokeNewsTextSlateport_Ongoing: Saudações! Está na hora do JORNAL POKéMON. / É a notícia que todos esperavam! / O GURU DA ENERGIA de SLATEPORT está com tudo no MERCADO! / Ele promete preços imbatíveis de CALCIUM e PROTEIN! / Uma ida a SLATEPORT CITY parece valer a pena. Por que não vai lá fazer compras à vontade? / Essas foram as notícias do JORNAL POKéMON.
+gPokeNewsTextSlateport_Ending: Saudações! Está na hora do JORNAL POKéMON. / É a notícia que todos esperavam! / O GURU DA ENERGIA de SLATEPORT está com tudo no MERCADO! / Ele promete preços imbatíveis de CALCIUM e PROTEIN! / Segundo o GURU DA ENERGIA, ainda há bastante mercadoria. / Por que não vai a SLATEPORT CITY fazer umas boas compras? / Essas foram as notícias do JORNAL POKéMON.
+gPokeNewsTextGameCorner_Upcoming: Saudações! Está na hora do JORNAL POKéMON. / Está chegando! Está enfim chegando! / O dia especial do CASSINO chega daqui a este número de dias: {STR_VAR_1}! / Até quem é azarado pode ter sorte nesse dia! / Essas foram as notícias do JORNAL POKéMON.
+gPokeNewsTextGameCorner_Ongoing: Saudações! Está na hora do JORNAL POKéMON. / Chegou! Enfim chegou! / Chegou o dia especial do CASSINO! / Será que você terá sorte no CAÇA-NÍQUEIS e na ROLETA? / O lugar é MAUVILLE CITY. É lá! / Essas foram as notícias do JORNAL POKéMON.
+gPokeNewsTextGameCorner_Ending: Saudações! Está na hora do JORNAL POKéMON. / Chegou! Enfim chegou! / Chegou o dia especial do CASSINO! / Será que você terá sorte no CAÇA-NÍQUEIS e na ROLETA? / O tempo é curto e está quase acabando. O lugar é MAUVILLE CITY. / Essas foram as notícias do JORNAL POKéMON.
+gPokeNewsTextLilycove_Upcoming: Saudações! Está na hora do JORNAL POKéMON. / Acabamos de receber uma ótima notícia da LOJA DE DEPARTAMENTOS de LILYCOVE. / A liquidação da LOJA DE DEPARTAMENTOS será daqui a este número de dias: {STR_VAR_1}! / Aquele troço ou aquela coisinha que você sempre quis pode ser seu! / Essas foram as notícias do JORNAL POKéMON.
+gPokeNewsTextLilycove_Ongoing: Saudações! Está na hora do JORNAL POKéMON. / É a notícia que todos esperavam! / Chegou a liquidação da LOJA DE DEPARTAMENTOS de LILYCOVE! / Todos os troços e coisinhas com que você sempre sonhou… / Pode ser um encontro do destino! / Essas foram as notícias do JORNAL POKéMON.
+gPokeNewsTextLilycove_Ending: Saudações! Está na hora do JORNAL POKéMON. / É a notícia que todos esperavam! / Chegou a liquidação da LOJA DE DEPARTAMENTOS de LILYCOVE! / Todos os troços e coisinhas com que você sempre sonhou… / Pode ser um encontro do destino! / Essas foram as notícias do JORNAL POKéMON.
+gPokeNewsTextBlendMaster_Upcoming: Saudações! Está na hora do JORNAL POKéMON. / Temos uma grande notícia para quem faz {POKEBLOCK}S. / O lendário MESTRE DA MISTURA vai aparecer em LILYCOVE CITY. Dias de espera: só {STR_VAR_1}! / Dizem que o MESTRE DA MISTURA é o melhor de HOENN no BERRY BLENDER. / Quem quer fazer ótimos {POKEBLOCK}S ou ver o MESTRE em ação deve guardar suas FRUTAS. / Essas foram as notícias do JORNAL POKéMON.
+gPokeNewsTextBlendMaster_Ongoing: Saudações! Está na hora do JORNAL POKéMON. / Temos uma grande notícia para quem faz {POKEBLOCK}S. / O lendário MESTRE DA MISTURA enfim apareceu! / Ele está girando o BERRY BLENDER no SALÃO DE CONCURSOS de LILYCOVE. / Quem quer fazer ótimos {POKEBLOCK}S ou ver o MESTRE em ação deve correr para LILYCOVE. / Essas foram as notícias do JORNAL POKéMON.
+gPokeNewsTextBlendMaster_Ending: Saudações! Está na hora do JORNAL POKéMON. / É incrível! Incrível até demais! / O BERRY BLENDER gira numa velocidade estonteante! / O MESTRE DA MISTURA fez jus à fama! / O MESTRE DA MISTURA logo vai deixar LILYCOVE. / Se ainda não viu o MESTRE em ação, não perca! Vá para LILYCOVE agora mesmo! / Essas foram as notícias do JORNAL POKéMON.
+Questionnaire_Text_FillOut: Há um questionário aqui. Quer preencher?
+Questionnaire_Text_ThankYou: Obrigado por responder ao nosso questionário. / Sua opinião será muito útil.
+Questionnaire_Text_YouKnowThoseWordsGift: Oh, olá! Você conhece essas palavras? / Então deve saber do PRESENTE MISTERIOSO. / De agora em diante, você poderá receber PRESENTES MISTERIOSOS!
+Questionnaire_Text_YouCanAccessMysteryGift: Depois de salvar o jogo, dá para acessar o PRESENTE MISTERIOSO.
+Questionnaire_Text_YouKnowThoseWordsEvent: Oh, olá! Você conhece essas palavras? / Então deve saber do EVENTO MISTERIOSO.
+Questionnaire_Text_YouCanAccessMysteryEvent: Depois de salvar o jogo, dá para acessar o EVENTO MISTERIOSO.
+MysteryGift_Text_TheresATicketForYou: Obrigado por usar o Sistema EVENTO MISTERIOSO. / Você deve ser {PLAYER}. Temos uma passagem para você.
+MysteryGift_Text_TryUsingItAtLilycovePort: Parece ser para o porto de LILYCOVE CITY. / Por que não vai lá ver do que se trata?
+Text_WouldYouLikeToMixRecords: Quer misturar recordes com outros TREINADORES?
+Text_WeHopeToSeeYouAgain: Esperamos ver você de novo!
+SecretBase_Text_Trainer0Intro: Já fez uma BASE SECRETA? / Andei por toda parte antes de escolher este lugar. / Já que está aqui, que tal uma batalha?
+SecretBase_Text_Trainer0AcceptBattle: Certo! Lá vamos nós!
+SecretBase_Text_Trainer0DeclineBattle: Hã? Ah, agora não dá…
+SecretBase_Text_Trainer0Defeated: Uaaargh! Você é forte demais! Sobre a minha derrota… Guarde segredo!
+SecretBase_Text_Trainer0PostBattle: O que achou da minha BASE SECRETA? Venha me visitar de novo amanhã.
+SecretBase_Text_Trainer0PreChampion: Já fez uma BASE SECRETA? / Andei por toda parte antes de escolher este lugar. / Fique à vontade!
+SecretBase_Text_Trainer5Intro: Há muitos lugares onde dá para fazer uma BASE SECRETA. / Mas gosto mais deste. Não acha legal? / Oh, quer batalhar?
+SecretBase_Text_Trainer5AcceptBattle: Certo, lá vai!
+SecretBase_Text_Trainer5DeclineBattle: Oh… Agora não dá, tudo bem.
+SecretBase_Text_Trainer5Defeated: Hmmm… Nós perdemos… Mas não conte a ninguém! É segredo absoluto!
+SecretBase_Text_Trainer5PostBattle: Se passar por aqui de novo, espero sua visita.
+SecretBase_Text_Trainer5PreChampion: Há muitos lugares onde dá para fazer uma BASE SECRETA. / Mas gosto mais deste. Não acha legal?
+SecretBase_Text_Trainer1Intro: Este lugar é concorrido. Vive ocupado. / Oh! Você também queria este lugar? / Vamos fazer assim: ele é seu se você me vencer.
+SecretBase_Text_Trainer1AcceptBattle: Certo! Vou defender minha BASE SECRETA!
+SecretBase_Text_Trainer1DeclineBattle: Hã? É mesmo? Não quer este lugar?
+SecretBase_Text_Trainer1Defeated: Não aguento mais! Eu me rendo!
+SecretBase_Text_Trainer1PostBattle: Certo, quando eu me mudar um dia, este lugar será seu!
+SecretBase_Text_Trainer1PreChampion: Este lugar é concorrido. Vive ocupado. / Esperei muito tempo até vagar. Enfim consegui!
+SecretBase_Text_Trainer6Intro: Boas-vindas ao meu LABORATÓRIO POKéMON. / Pesquiso batalhas em segredo. / Quer ver minha força?
+SecretBase_Text_Trainer6AcceptBattle: Vou com tudo!
+SecretBase_Text_Trainer6DeclineBattle: Oh. Fica para outra hora, então!
+SecretBase_Text_Trainer6Defeated: Hmm… Ainda tenho muito a aprender. Preciso estudar mais.
+SecretBase_Text_Trainer6PostBattle: Obrigado por batalhar comigo. Volte amanhã.
+SecretBase_Text_Trainer6PreChampion: Boas-vindas ao meu LABORATÓRIO POKéMON. / Pesquiso batalhas em segredo.
+SecretBase_Text_Trainer2Intro: Uma mansão é boa, mas prefiro um lugar assim. / Gosto porque todo tipo de gente vem me visitar. / E então, que tal uma batalha?
+SecretBase_Text_Trainer2AcceptBattle: É assim que se fala!
+SecretBase_Text_Trainer2DeclineBattle: Quando quiser, é só me chamar!
+SecretBase_Text_Trainer2Defeated: Aaah! Acabou comigo! Mas batalhar é sempre divertido!
+SecretBase_Text_Trainer2PostBattle: Bem, preciso comprar uns enfeites e móveis. / Quero que minha BASE SECRETA seja um lugar agradável para todos.
+SecretBase_Text_Trainer2PreChampion: Uma mansão é boa, mas prefiro um lugar assim. / Gosto porque todo tipo de gente vem me visitar.
+SecretBase_Text_Trainer7Intro: Eu adoro comprar enfeites e móveis. / E amo criar POKéMON do mesmo jeito. / Por gentileza, quer batalhar com meus POKéMON?
+SecretBase_Text_Trainer7AcceptBattle: Obrigada. Vamos começar?
+SecretBase_Text_Trainer7DeclineBattle: Oh. Que decepção…
+SecretBase_Text_Trainer7Defeated: Eu admito a derrota…
+SecretBase_Text_Trainer7PostBattle: Foi muito divertido! Agora vou às compras.
+SecretBase_Text_Trainer7PreChampion: Eu adoro comprar enfeites e móveis. / E amo criar POKéMON do mesmo jeito.
+SecretBase_Text_Trainer3Intro: Algumas pessoas fazem sua BASE SECRETA em lugares difíceis de achar. Será que querem sossego? / Mas já que você me achou, que tal uma batalha?
+SecretBase_Text_Trainer3AcceptBattle: Não vou cair fácil!
+SecretBase_Text_Trainer3DeclineBattle: Oh… Será que cansou de tanto procurar este lugar?
+SecretBase_Text_Trainer3Defeated: Eu caí…
+SecretBase_Text_Trainer3PostBattle: Onde fica a sua BASE SECRETA? Preciso visitar você lá.
+SecretBase_Text_Trainer3PreChampion: Algumas pessoas fazem sua BASE SECRETA em lugares difíceis de achar. Será que querem sossego?
+SecretBase_Text_Trainer8Intro: Me contaram que há vários jeitos de conseguir enfeites. / Vamos ver quem consegue os melhores enfeites e móveis! / Enquanto isso, quer batalhar?
+SecretBase_Text_Trainer8AcceptBattle: Esta é a minha BASE SECRETA. Não posso perder!
+SecretBase_Text_Trainer8DeclineBattle: Batalho com você a qualquer hora.
+SecretBase_Text_Trainer8Defeated: Hã? Eu perdi mesmo?
+SecretBase_Text_Trainer8PostBattle: Nos enfeites eu não perco! Venha visitar de novo!
+SecretBase_Text_Trainer8PreChampion: Me contaram que há vários jeitos de conseguir enfeites. / Vamos ver quem consegue os melhores enfeites e móveis!
+SecretBase_Text_Trainer4Intro: Achei um lugar de que gostei e pus meus enfeites favoritos. / Crio meu POKéMON favorito e fico mais forte com ele. / É o que eu faço. Quer batalhar comigo?
+SecretBase_Text_Trainer4AcceptBattle: Mostre do que você é capaz!
+SecretBase_Text_Trainer4DeclineBattle: Acho que há horas em que não dá vontade.
+SecretBase_Text_Trainer4Defeated: Agora sei exatamente do que você é capaz.
+SecretBase_Text_Trainer4PostBattle: Nós dois podemos ficar mais fortes. Vamos continuar!
+SecretBase_Text_Trainer4PreChampion: Achei um lugar de que gostei e pus meus enfeites favoritos. / Crio meu POKéMON favorito e fico mais forte com ele. / Todo dia é um grande dia.
+SecretBase_Text_Trainer9Intro: Dá para saber muito sobre o gosto das pessoas pelos enfeites que têm e pelo jeito de arrumá-los. / O que acha do meu gosto? Ficou sem palavras? / Quer ver meu gosto em batalhas?
+SecretBase_Text_Trainer9AcceptBattle: Sem me segurar!
+SecretBase_Text_Trainer9DeclineBattle: Mostro meu estilo a qualquer hora, com prazer.
+SecretBase_Text_Trainer9Defeated: Seu talento é supremo! Sua força parece não ter limites…
+SecretBase_Text_Trainer9PostBattle: O que achou do meu estilo? Vou continuar a melhorá-lo!
+SecretBase_Text_Trainer9PreChampion: Dá para saber muito sobre o gosto das pessoas pelos enfeites que têm e pelo jeito de arrumá-los. / O que acha do meu gosto? Ficou sem palavras?
+ShoalCave_LowTideEntranceRoom_Text_AreYouPlanningOnGoingInThere: Pretende ir até o fundo da caverna? / Que tal me trazer SHOAL SALT e SHOAL SHELLS? / Posso fazer algo bom se me trouxer os ingredientes.
+ShoalCave_LowTideEntranceRoom_Text_BringMe4ShoalSaltAndShells: Se me trouxer quatro SHOAL SALT e quatro SHOAL SHELLS, faço um SHELL BELL para você… / Dá para achar esses ingredientes todo dia.
+ShoalCave_LowTideEntranceRoom_Text_WouldYouLikeShellBell: Oh, ei! SHOAL SALT e SHOAL SHELLS! E em quantidade suficiente! / Quer que eu faça um SHELL BELL com eles?
+ShoalCave_LowTideEntranceRoom_Text_MakeShellBellRightAway: Então está bem! Vou fazer um SHELL BELL agora mesmo. / … … … … … … … … … … … … … … … … / Pronto! Feito!
+ShoalCave_LowTideEntranceRoom_Text_ExplainShellBell: Dê para um POKéMON segurar. Ele vai adorar, com certeza. / O som do SHELL BELL… é simplesmente sublime! / Dá para achar os ingredientes todo dia, então posso fazer mais.
+ShoalCave_LowTideEntranceRoom_Text_WantedToMakeShellBell: Oh… É assim… Eu queria fazer um SHELL BELL…
+ShoalCave_LowTideEntranceRoom_Text_NoSpaceInYourBag: Você não tem espaço na BOLSA para levar o que eu fizer. / Abra espaço e volte para pegar um SHELL BELL.
+ShoalCave_Text_WasShoalSaltNowNothing: Havia SHOAL SALT aqui. Mas agora não há nada.
+ShoalCave_Text_WasShoallShellNowNothing: Havia uma SHOAL SHELL aqui. Mas agora não há nada.
+CeladonCity_GameCorner_Text_TryPokemonPrinter: É uma IMPRESSORA POKéMON! / Ela põe uma foto dos seus POKéMON no verso do seu CARTÃO DE TREINADOR. / Custa só ¥50. Quer experimentar?
+CeladonCity_GameCorner_Text_DontHaveEnoughMoney: Você não tem dinheiro suficiente.
+CeladonCity_GameCorner_Text_ChoosePrintType: Escolha o tipo de impressão.
+CeladonCity_GameCorner_Text_BigSmileForPhoto: Um sorriso para a foto, por favor! Três… Dois… Um… / Flash!
+CeladonCity_GameCorner_Text_PrintIsReadyCheckTrainerCard: Sua foto está pronta! Veja no seu CARTÃO DE TREINADOR.
+FourIsland_House2_Text_WishICouldShowOffStickers: Hihi… Juntei um montão de ADESIVOS. Queria poder exibi-los…
+FourIsland_House2_Text_GiveYouStickerIfYouBrag: Oh, excelente! Você veio ao lugar certo! / Olhe, olhe! Viu? Viu? São meus ADESIVOS! Olhe quantos eu tenho! / Aposto que quer alguns. Aposto que quer! / Dou um ADESIVO se me contar algo incrível sobre você. / Do que vai se gabar?
+FourIsland_House2_Text_BragAboutSomethingForMe: Conte uma vantagem para mim. Eu lhe dou um ADESIVO.
+FourIsland_House2_Text_BragAboutWhatToday: Oh, oi! Lá vem quem adora se gabar. / Do que vai se gabar hoje?
+FourIsland_House2_Text_WowHoFLowest: Oh, uau, você entrou no HALL DA FAMA. / Muito bom, é isso aí! Vou lhe dar um destes.
+FourIsland_House2_Text_WowHoFLow: Oh, uau, você já entrou várias vezes no HALL DA FAMA! / Impressionante, é isso aí! Vou lhe dar um destes.
+FourIsland_House2_Text_WowHoFHigh: Uau! Você entrou tantas vezes assim no HALL DA FAMA? Sério, é incrível! / A LIGA POKéMON é sua! Vou lhe dar um destes.
+FourIsland_House2_Text_WowHoFHighest: Não acredito! Entrou no HALL DA FAMA tantas vezes assim? / É mais do que incrível! Pronto, tenho que lhe dar isto.
+FourIsland_House2_Text_HoFStickerApplied: O ADESIVO HALL DA FAMA foi colado no CARTÃO DE TREINADOR.
+FourIsland_House2_Text_ComeBackWithBetterStoryHoF: Hmm… / Volte com uma história melhor, tá?
+FourIsland_House2_Text_LivingLegendHoF: Oh, não, não dá. / Você já é quase uma lenda viva. Não tenho mais ADESIVOS para dar.
+FourIsland_House2_Text_WowEggsLowest: Oh, uau, existem OVOS POKéMON? Eu não sabia! / Muito bom, é isso aí! Vou lhe dar um destes.
+FourIsland_House2_Text_WowEggsLow: Você chocou tantos OVOS assim? Deve gostar muito deles! / Impressionante, é isso aí! Vou lhe dar um destes.
+FourIsland_House2_Text_WowEggsHigh: Uau! Você chocou um monte de OVOS! / Você é uma máquina de chocar OVOS! Vou lhe dar um destes.
+FourIsland_House2_Text_WowEggsHighest: Q… Quantos OVOS você chocou?! / De onde vem tanto amor por OVOS? É mais do que incrível! / Você é demais. Pronto, tenho que lhe dar isto.
+FourIsland_House2_Text_EggStickerApplied: O ADESIVO OVO foi colado no CARTÃO DE TREINADOR.
+FourIsland_House2_Text_ComeBackWithBetterStoryEggs: Hmm… / Volte com uma história melhor, tá?
+FourIsland_House2_Text_LivingLegendEggs: Oh, não, não dá. / Você já é quase uma lenda viva. Não tenho mais ADESIVOS para dar.
+FourIsland_House2_Text_WowLinkWinsLowest: Oh, uau, você venceu batalhas por conexão? / Que força, é isso aí! Vou lhe dar um destes.
+FourIsland_House2_Text_WowLinkWinsLow: Você já venceu muito seus amigos por conexão, hein? / Uma força impressionante! Vou lhe dar um destes.
+FourIsland_House2_Text_WowLinkWinsHigh: Uau! Você venceu seus amigos um número assustador de vezes. / Será que perdeu amigos por isso? Vou lhe dar um destes.
+FourIsland_House2_Text_WowLinkWinsHighest: Q… Que loucura! Você venceu vezes demais! / Fico sem chão só de pensar na sua força. / Você é um pesadelo! Pronto, tenho que lhe dar isto.
+FourIsland_House2_Text_VictoryStickerApplied: O ADESIVO VITÓRIA foi colado no CARTÃO DE TREINADOR.
+FourIsland_House2_Text_ComeBackWithBetterStoryLinkWins: Hmm… / Volte com uma história melhor, tá?
+FourIsland_House2_Text_LivingLegendLinkWins: Oh, não, não dá. / Você já é quase uma lenda viva. Não tenho mais ADESIVOS para dar.

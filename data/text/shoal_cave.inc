@@ -1,53 +1,51 @@
 ShoalCave_LowTideEntranceRoom_Text_AreYouPlanningOnGoingInThere:
-	.string "Are you planning on going deep\n"
-	.string "in there?\p"
-	.string "How about bringing me back some\n"
-	.string "SHOAL SALT and SHOAL SHELLS?\p"
-	.string "I can make you something good if\n"
-	.string "you bring me the ingredients.$"
+	.string "Pretende ir até o fundo da caverna?\p"
+	.string "Que tal me trazer SHOAL SALT e SHOAL\n"
+	.string "SHELLS?\p"
+	.string "Posso fazer algo bom se me trouxer os\n"
+	.string "ingredientes.$"
 
 ShoalCave_LowTideEntranceRoom_Text_BringMe4ShoalSaltAndShells:
-	.string "If you bring me four each of the\n"
-	.string "SHOAL SALT and SHOAL SHELLS,\l"
-	.string "I can make you a SHELL BELL…\p"
-	.string "You can get those ingredients\n"
-	.string "every day.$"
+	.string "Se me trouxer quatro SHOAL SALT e\n"
+	.string "quatro SHOAL SHELLS, faço um SHELL\l"
+	.string "BELL para você…\p"
+	.string "Dá para achar esses ingredientes todo\n"
+	.string "dia.$"
 
 ShoalCave_LowTideEntranceRoom_Text_WouldYouLikeShellBell:
-	.string "Oh, hey! SHOAL SALT and SHOAL SHELLS!\n"
-	.string "And enough of them, too!\p"
-	.string "Would you like me to make you\n"
-	.string "a SHELL BELL with them?$"
+	.string "Oh, ei! SHOAL SALT e SHOAL SHELLS! E em\n"
+	.string "quantidade suficiente!\p"
+	.string "Quer que eu faça um SHELL BELL com\n"
+	.string "eles?$"
 
 ShoalCave_LowTideEntranceRoom_Text_MakeShellBellRightAway:
-	.string "All righty, then! I'll make you\n"
-	.string "a SHELL BELL right away.\p"
-	.string "… … … … … … … …\n"
-	.string "… … … … … … … …\p"
-	.string "There! Done!$"
+	.string "Então está bem! Vou fazer um SHELL\n"
+	.string "BELL agora mesmo.\p"
+	.string "… … … … … … … … … … … … … … … …\p"
+	.string "Pronto! Feito!$"
 
 ShoalCave_LowTideEntranceRoom_Text_ExplainShellBell:
-	.string "Have a POKéMON hold on to that.\n"
-	.string "It'll love it, that's for certain.\p"
-	.string "Why, the SHELL BELL's chime…\n"
-	.string "It's simply sublime!\p"
-	.string "You can get its ingredients every day,\n"
-	.string "so I can make you more.$"
+	.string "Dê para um POKéMON segurar. Ele vai\n"
+	.string "adorar, com certeza.\p"
+	.string "O som do SHELL BELL… é simplesmente\n"
+	.string "sublime!\p"
+	.string "Dá para achar os ingredientes todo dia,\n"
+	.string "então posso fazer mais.$"
 
 ShoalCave_LowTideEntranceRoom_Text_WantedToMakeShellBell:
-	.string "Oh… Is that so…\n"
-	.string "I wanted to make a SHELL BELL…$"
+	.string "Oh… É assim… Eu queria fazer um SHELL\n"
+	.string "BELL…$"
 
 ShoalCave_LowTideEntranceRoom_Text_NoSpaceInYourBag:
-	.string "You don't have space in your BAG\n"
-	.string "if I were to make it for you.\p"
-	.string "You should make room and come back\n"
-	.string "for a SHELL BELL.$"
+	.string "Você não tem espaço na BOLSA para\n"
+	.string "levar o que eu fizer.\p"
+	.string "Abra espaço e volte para pegar um SHELL\n"
+	.string "BELL.$"
 
 ShoalCave_Text_WasShoalSaltNowNothing:
-	.string "There was some SHOAL SALT here.\n"
-	.string "But, there's nothing here now.$"
+	.string "Havia SHOAL SALT aqui. Mas agora não há\n"
+	.string "nada.$"
 
 ShoalCave_Text_WasShoallShellNowNothing:
-	.string "There was a SHOAL SHELL here.\n"
-	.string "But, there's nothing here now.$"
+	.string "Havia uma SHOAL SHELL aqui. Mas agora\n"
+	.string "não há nada.$"

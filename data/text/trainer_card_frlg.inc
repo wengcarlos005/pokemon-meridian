@@ -1,167 +1,154 @@
 CeladonCity_GameCorner_Text_TryPokemonPrinter::
-	.string "It's a POKéMON PRINTER!\p"
-	.string "It can put a print of your POKéMON\n"
-	.string "on the back of your TRAINER CARD.\p"
-	.string "It costs only ¥50.\n"
-	.string "Would you like to try it?$"
+	.string "É uma IMPRESSORA POKéMON!\p"
+	.string "Ela põe uma foto dos seus POKéMON no\n"
+	.string "verso do seu CARTÃO DE TREINADOR.\p"
+	.string "Custa só ¥50. Quer experimentar?$"
 
 CeladonCity_GameCorner_Text_DontHaveEnoughMoney::
-	.string "You don't have enough money.$"
+	.string "Você não tem dinheiro suficiente.$"
 
 CeladonCity_GameCorner_Text_ChoosePrintType::
-	.string "Please choose the print type.$"
+	.string "Escolha o tipo de impressão.$"
 
 CeladonCity_GameCorner_Text_BigSmileForPhoto::
-	.string "A big smile for the photo, please!\n"
-	.string "Three… Two… One…\p"
+	.string "Um sorriso para a foto, por favor! Três…\n"
+	.string "Dois… Um…\p"
 	.string "Flash!$"
 
 CeladonCity_GameCorner_Text_PrintIsReadyCheckTrainerCard::
-	.string "Your POKéMON print is ready!\n"
-	.string "Check your TRAINER CARD.$"
+	.string "Sua foto está pronta! Veja no seu\n"
+	.string "CARTÃO DE TREINADOR.$"
 
 FourIsland_House2_Text_WishICouldShowOffStickers::
-	.string "Giggle…\n"
-	.string "I collected a ton of STICKERS.\l"
-	.string "I wish I could show them off…$"
+	.string "Hihi… Juntei um montão de ADESIVOS.\n"
+	.string "Queria poder exibi-los…$"
 
 FourIsland_House2_Text_GiveYouStickerIfYouBrag::
-	.string "Oh, excellent!\n"
-	.string "You've come to the right place!\p"
-	.string "Look, look! See? See?\n"
-	.string "These are my STICKERS!\l"
-	.string "Look how many I got!\p"
-	.string "I bet you want some.\n"
-	.string "I bet you do!\p"
-	.string "I'll give a STICKER if you can tell\n"
-	.string "me something awesome about\l"
-	.string "yourself.\p"
-	.string "What will you brag about?$"
+	.string "Oh, excelente! Você veio ao lugar certo!\p"
+	.string "Olhe, olhe! Viu? Viu? São meus ADESIVOS!\n"
+	.string "Olhe quantos eu tenho!\p"
+	.string "Aposto que quer alguns. Aposto que\n"
+	.string "quer!\p"
+	.string "Dou um ADESIVO se me contar algo\n"
+	.string "incrível sobre você.\p"
+	.string "Do que vai se gabar?$"
 
 FourIsland_House2_Text_BragAboutSomethingForMe::
-	.string "Brag about something for me.\n"
-	.string "I'll give you a STICKER.$"
+	.string "Conte uma vantagem para mim. Eu lhe dou\n"
+	.string "um ADESIVO.$"
 
 FourIsland_House2_Text_BragAboutWhatToday::
-	.string "Oh, hi!\n"
-	.string "Here comes the braggart.\p"
-	.string "What are you going to brag about\n"
-	.string "today?$"
+	.string "Oh, oi! Lá vem quem adora se gabar.\p"
+	.string "Do que vai se gabar hoje?$"
 
 FourIsland_House2_Text_WowHoFLowest::
-	.string "Oh, wow, you made it into the\n"
-	.string "HALL OF FAME.\p"
-	.string "That's pretty good, yup!\n"
-	.string "I'll give you one of these.$"
+	.string "Oh, uau, você entrou no HALL DA FAMA.\p"
+	.string "Muito bom, é isso aí! Vou lhe dar um\n"
+	.string "destes.$"
 
 FourIsland_House2_Text_WowHoFLow::
-	.string "Oh, wow, you've entered the\n"
-	.string "HALL OF FAME often!\p"
-	.string "That's impressive, yup!\n"
-	.string "I'll give you one of these.$"
+	.string "Oh, uau, você já entrou várias vezes no\n"
+	.string "HALL DA FAMA!\p"
+	.string "Impressionante, é isso aí! Vou lhe dar\n"
+	.string "um destes.$"
 
 FourIsland_House2_Text_WowHoFHigh::
-	.string "Whoa! You've made it into the\n"
-	.string "HALL OF FAME that often?\l"
-	.string "That's seriously incredible, yup!\p"
-	.string "You own the POKéMON LEAGUE!\n"
-	.string "I'll give you one of these.$"
+	.string "Uau! Você entrou tantas vezes assim no\n"
+	.string "HALL DA FAMA? Sério, é incrível!\p"
+	.string "A LIGA POKéMON é sua! Vou lhe dar um\n"
+	.string "destes.$"
 
 FourIsland_House2_Text_WowHoFHighest::
-	.string "No way! You've gone into the\n"
-	.string "HALL OF FAME that many times?\p"
-	.string "You're beyond incredible, yup!\n"
-	.string "That's it, I have to give you this.$"
+	.string "Não acredito! Entrou no HALL DA FAMA\n"
+	.string "tantas vezes assim?\p"
+	.string "É mais do que incrível! Pronto, tenho\n"
+	.string "que lhe dar isto.$"
 
 FourIsland_House2_Text_HoFStickerApplied::
-	.string "The HALL OF FAME STICKER was\n"
-	.string "applied to the TRAINER CARD.$"
+	.string "O ADESIVO HALL DA FAMA foi colado no\n"
+	.string "CARTÃO DE TREINADOR.$"
 
 FourIsland_House2_Text_ComeBackWithBetterStoryHoF::
 	.string "Hmm…\p"
-	.string "Come back with a better story next\n"
-	.string "time, okay?$"
+	.string "Volte com uma história melhor, tá?$"
 
 FourIsland_House2_Text_LivingLegendHoF::
-	.string "Oh, no, no can do.\p"
-	.string "You're practically a living legend.\n"
-	.string "I have no SITCKERS left to give.$"
+	.string "Oh, não, não dá.\p"
+	.string "Você já é quase uma lenda viva. Não\n"
+	.string "tenho mais ADESIVOS para dar.$"
 
 FourIsland_House2_Text_WowEggsLowest::
-	.string "Oh, wow, there are POKéMON EGGS?\n"
-	.string "I didn't know that!\p"
-	.string "That's pretty good, yup!\n"
-	.string "I'll give you one of these.$"
+	.string "Oh, uau, existem OVOS POKéMON? Eu não\n"
+	.string "sabia!\p"
+	.string "Muito bom, é isso aí! Vou lhe dar um\n"
+	.string "destes.$"
 
 FourIsland_House2_Text_WowEggsLow::
-	.string "You've hatched that many EGGS?\n"
-	.string "You really must like them!\p"
-	.string "That's impressive, yup!\n"
-	.string "I'll give you one of these.$"
+	.string "Você chocou tantos OVOS assim? Deve\n"
+	.string "gostar muito deles!\p"
+	.string "Impressionante, é isso aí! Vou lhe dar\n"
+	.string "um destes.$"
 
 FourIsland_House2_Text_WowEggsHigh::
-	.string "Whoa! You've hatched a whole\n"
-	.string "bunch of EGGS!\p"
-	.string "You're an EGG-hatching machine!\n"
-	.string "I'll give you one of these.$"
+	.string "Uau! Você chocou um monte de OVOS!\p"
+	.string "Você é uma máquina de chocar OVOS! Vou\n"
+	.string "lhe dar um destes.$"
 
 FourIsland_House2_Text_WowEggsHighest::
-	.string "Wh… You hatched that many EGGS?\p"
-	.string "What's behind your love of EGGS?\n"
-	.string "It's beyond incredible, yup!\p"
-	.string "You're too awesome, I tell you.\n"
-	.string "That's it, I have to give you this.$"
+	.string "Q… Quantos OVOS você chocou?!\p"
+	.string "De onde vem tanto amor por OVOS? É mais\n"
+	.string "do que incrível!\p"
+	.string "Você é demais. Pronto, tenho que lhe dar\n"
+	.string "isto.$"
 
 FourIsland_House2_Text_EggStickerApplied::
-	.string "The EGG STICKER was applied\n"
-	.string "to the TRAINER CARD.$"
+	.string "O ADESIVO OVO foi colado no CARTÃO DE\n"
+	.string "TREINADOR.$"
 
 FourIsland_House2_Text_ComeBackWithBetterStoryEggs::
 	.string "Hmm…\p"
-	.string "Come back with a better story next\n"
-	.string "time, okay?$"
+	.string "Volte com uma história melhor, tá?$"
 
 FourIsland_House2_Text_LivingLegendEggs::
-	.string "Oh, no, no can do.\p"
-	.string "You're practically a living legend.\n"
-	.string "I have no SITCKERS left to give.$"
+	.string "Oh, não, não dá.\p"
+	.string "Você já é quase uma lenda viva. Não\n"
+	.string "tenho mais ADESIVOS para dar.$"
 
 FourIsland_House2_Text_WowLinkWinsLowest::
-	.string "Oh, wow, you've had success\n"
-	.string "link battling?\p"
-	.string "You're pretty strong, yup!\n"
-	.string "I'll give you one of these.$"
+	.string "Oh, uau, você venceu batalhas por\n"
+	.string "conexão?\p"
+	.string "Que força, é isso aí! Vou lhe dar um\n"
+	.string "destes.$"
 
 FourIsland_House2_Text_WowLinkWinsLow::
-	.string "You've beaten your friends a lot\n"
-	.string "link battling, huh?\p"
-	.string "You're impressively strong, yup!\n"
-	.string "I'll give you one of these.$"
+	.string "Você já venceu muito seus amigos por\n"
+	.string "conexão, hein?\p"
+	.string "Uma força impressionante! Vou lhe dar\n"
+	.string "um destes.$"
 
 FourIsland_House2_Text_WowLinkWinsHigh::
-	.string "Whoa! You've beaten your friends\n"
-	.string "a frightful number of times.\p"
-	.string "Have you lost friends over this?\n"
-	.string "I'll give you one of these.$"
+	.string "Uau! Você venceu seus amigos um número\n"
+	.string "assustador de vezes.\p"
+	.string "Será que perdeu amigos por isso? Vou\n"
+	.string "lhe dar um destes.$"
 
 FourIsland_House2_Text_WowLinkWinsHighest::
-	.string "Wh… Wickedly whoa!\n"
-	.string "You've won mind-blowingly often!\p"
-	.string "It just knocks me out thinking\n"
-	.string "about how tough you are.\p"
-	.string "You're the stuff of nightmares!\n"
-	.string "That's it, I have to give you this.$"
+	.string "Q… Que loucura! Você venceu vezes\n"
+	.string "demais!\p"
+	.string "Fico sem chão só de pensar na sua\n"
+	.string "força.\p"
+	.string "Você é um pesadelo! Pronto, tenho que\n"
+	.string "lhe dar isto.$"
 
 FourIsland_House2_Text_VictoryStickerApplied::
-	.string "The VICTORY STICKER was applied\n"
-	.string "to the TRAINER CARD.$"
+	.string "O ADESIVO VITÓRIA foi colado no CARTÃO\n"
+	.string "DE TREINADOR.$"
 
 FourIsland_House2_Text_ComeBackWithBetterStoryLinkWins::
 	.string "Hmm…\p"
-	.string "Come back with a better story next\n"
-	.string "time, okay?$"
+	.string "Volte com uma história melhor, tá?$"
 
 FourIsland_House2_Text_LivingLegendLinkWins::
-	.string "Oh, no, no can do.\p"
-	.string "You're practically a living legend.\n"
-	.string "I have no SITCKERS left to give.$"
+	.string "Oh, não, não dá.\p"
+	.string "Você já é quase uma lenda viva. Não\n"
+	.string "tenho mais ADESIVOS para dar.$"

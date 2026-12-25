@@ -13,11 +13,10 @@ MysteryGiftScript_AlteringCave_:
 	end
 
 sText_MysteryGiftAlteringCave:
-	.string "Thank you for using the MYSTERY\n"
-	.string "GIFT System.\p"
-	.string "There appears to be a rumor about\n"
-	.string "rare POKéMON sightings.\p"
-	.string "The sightings reportedly came from\n"
-	.string "the ALTERING CAVE on ROUTE 103.\p"
-	.string "Perhaps it would be worthwhile for\n"
-	.string "you to investigate this rumor.$"
+	.string "Obrigado por usar o Sistema PRESENTE\n"
+	.string "MISTERIOSO.\p"
+	.string "Corre um boato sobre POKéMON raros.\p"
+	.string "Dizem que foram vistos na ALTERING\n"
+	.string "CAVE, na ROTA 103.\p"
+	.string "Talvez valha a pena investigar esse\n"
+	.string "boato.$"
