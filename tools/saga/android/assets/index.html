@@ -22,6 +22,8 @@ h1{margin:0;font-size:28px;line-height:1.1}
 #games .opt{width:60px;background:none;font-size:24px}
 #empty{margin:0;color:var(--soft);max-width:36ch}
 #home footer{margin-top:auto;color:var(--soft);font-size:14px}#home footer a{color:inherit}
+#keep{border-top:1px solid #3d8394;padding-top:18px}#keep p{margin:4px 0 12px;color:var(--soft);max-width:44ch}
+#keep button{min-height:48px;padding:10px 20px;border-radius:24px;background:var(--deep)}
 /* game */
 #game{height:100%;display:grid;grid-template:"screen screen" auto "tools tools" auto "left right" 1fr/1fr 1fr;background:var(--coral);color:var(--ink);touch-action:none;padding-bottom:18px}
 #glass{grid-area:screen;background:var(--dark);display:flex;align-items:center;justify-content:center;padding:26px 0 12px}
@@ -61,8 +63,9 @@ canvas{display:block;width:min(100vw,150vh);aspect-ratio:3/2;image-rendering:pix
 <main id="home" hidden>
   <h1>Meridian GBA</h1>
   <ul id="games"></ul>
-  <p id="empty">Adicione um jogo de GBA que esteja no celular, em arquivo .gba ou .zip.</p>
+  <p id="empty">Adicione qualquer jogo de GBA que esteja no celular, em arquivo .gba ou .zip.</p>
   <div><button class="main" id="add">Adicionar jogo</button></div>
+  <section id="keep"><b id="keepTitle"></b><p id="keepText"></p><button id="folder"></button></section>
   <footer>Nenhum jogo vem com o app. Emulador: <a href="https://mgba.io">mGBA</a>, licença MPL-2.0, <a href="https://github.com/WSeubring/pi-extension-gba">compilado para WebAssembly</a>.</footer>
 </main>
 <main id="game" hidden>

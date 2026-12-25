@@ -35,6 +35,19 @@ function showGames() {
     opt.className = "opt"; opt.textContent = "⋮"; opt.setAttribute("aria-label", "Opções de " + g.name); opt.onclick = () => options(g); li.append(go, opt); return li;
   }));
 }
+function showFolder() {
+  const f = Native.folder();
+  $("keepTitle").textContent = f ? "Saves copiados em “" + f + "”" : "Proteja seus saves";
+  $("keepText").textContent = f ? "Cada save é copiado sozinho. Se trocar de celular ou reinstalar o app, escolha esta pasta de novo." : "Se o app for desinstalado, os saves vão junto. Escolha uma pasta do celular para guardar uma cópia automática.";
+  $("folder").textContent = f ? "Trocar pasta" : "Escolher pasta";
+}
+async function conflict(ids) {
+  for (const x of ids) {
+    const g = games().find(g => g.id === x); if (!g) continue;
+    const pick = await sheet("Dois saves de " + g.name, "A pasta tem um save diferente do que está no app. O que você não usar fica na pasta, com a data no nome.", [["Usar o save da pasta", 1], ["Manter o do app", 2]]);
+    if (pick) Native.settle(x, pick === 1);
+  }
+}
 async function options(g) {
   const pick = await sheet(g.name, "", [["Jogar", "play", "", !g.rom], ["Exportar save", "out", "", !g.files.sav], ["Importar save", "in"], ["Apagar jogo", "del"], ["Fechar"]]);
   if (pick === "play") location.assign("index.html?id=" + g.id);
@@ -44,10 +57,11 @@ async function options(g) {
 }
 const mayReplace = async g => !g.files.sav || await sheet("Trocar o save?", "O save atual de " + g.name + " será substituído pelo arquivo que você escolher.", [["Escolher arquivo", true], ["Cancelar"]]);
 async function incoming(rom) {
-  const same = games().filter(g => g.header === rom.header); let to = "";
+  const plain = s => s.toLowerCase().replace(/[^a-zà-ú]/g, ""), blank = !rom.header.slice(0, 12).trim(); let to = "";
+  const same = games().filter(g => plain(g.name) === plain(rom.name) || !blank && g.header === rom.header), likely = same.some(g => plain(g.name) === plain(rom.name));
   if (same.length) {
-    to = await sheet("Você já tem este jogo", `“${rom.name}” pode ser uma versão nova. Atualizar mantém o save e apaga os pontos salvos.`,
-      [...same.map(g => ["Atualizar " + g.name, g.id]), ["Adicionar como outro jogo", ""], ["Cancelar"]]);
+    to = await sheet("É um jogo novo ou uma atualização?", `“${rom.name}” parece com um jogo da lista. Atualizar troca o jogo, mantém o save e apaga os pontos salvos.`,
+      (b => [...(likely ? b : b.reverse()), ["Cancelar"]])([...same.map(g => ["Atualizar " + g.name, g.id]), ["Adicionar como outro jogo", ""]]));
     if (to === undefined) return Native.discard();
   }
   if (Native.commit(to)) { if (id) location.assign("index.html"); else showGames(); toast(to ? "Jogo atualizado." : "Jogo adicionado."); }
@@ -184,11 +198,14 @@ window.fromPhone = (type, data) => {
   if (type === "copying") toast("Copiando o jogo…");
   if (type === "incoming") { pause(true); incoming(data).then(() => { if (!closeSheet) pause(false); }); }
   if (type === "error") { toast(data); }
+  if (type === "folder") { showFolder(); toast("Pasta escolhida."); }
+  if (type === "conflict") conflict(data);
+  if (type === "restored") { if (id === data) { running = false; location.reload(); } else if (!id) { showGames(); toast("Save recuperado da pasta."); } }
   if (type === "exported") toast("Save exportado.");
   if (type === "imported") { running = false; if (id) location.reload(); else { showGames(); toast("Save importado."); } }
 };
-$("menu").onclick = menu; $("add").onclick = () => Native.pickRom();
+$("menu").onclick = menu; $("add").onclick = () => Native.pickRom(); $("folder").onclick = () => Native.pickFolder();
 window.appStarted = true;
 if (id) play().catch(e => sheet("O jogo não abriu", String(e.message ?? e), [["Voltar", 1]]).then(() => location.replace("index.html")));
-else { $("home").hidden = false; showGames(); }
+else { $("home").hidden = false; showGames(); showFolder(); }
 Native.ready();

@@ -44,11 +44,11 @@ final class Library {
         return "{\"name\":" + quote(incomingName) + ",\"header\":" + quote(header) + "}";
     }
 
-    /** Title and code of the cartridge, or null when the file is not a GBA ROM (0x96 is fixed in every header). */
+    /** Title and code of the cartridge, or null when the file is not a GBA ROM: every official header has 0x96, and homebrew without it still starts with an ARM jump. */
     static String header(File f) throws IOException {
         byte[] h = new byte[0xC0];
         try (DataInputStream in = new DataInputStream(new FileInputStream(f))) { in.readFully(h); } catch (EOFException e) { return null; }
-        if ((h[0xB2] & 255) != 0x96) return null;
+        if ((h[0xB2] & 255) != 0x96 && (h[3] & 255) != 0xEA) return null;
         StringBuilder s = new StringBuilder();
         for (int i = 0xA0; i < 0xB0; i++) s.append(h[i] >= 32 && h[i] < 127 ? (char) h[i] : ' ');
         return s.toString();
@@ -60,11 +60,25 @@ final class Library {
         boolean fresh = id.isEmpty();
         if (fresh) id = "g" + Long.toString(System.currentTimeMillis(), 36) + Integer.toString(new Random().nextInt(1296), 36);
         Properties p = fresh ? new Properties() : info(id);
-        p.setProperty("header", header(incoming)); p.setProperty("name", incomingName);
+        p.setProperty("header", header(incoming)); p.setProperty("name", unique(incomingName, id));
         if (!incoming.renameTo(rom(id))) throw new IOException("O celular não guardou o jogo.");
         if (!fresh) for (File f : files(id)) if (f.getName().contains(".ss")) f.delete(); // states only fit the version that made them
         store(id, p); return id;
     }
+
+    /** Two games never share a name, so their saves never share a file in the folder of copies. */
+    private String unique(String name, String id) {
+        Set<String> used = new HashSet<>();
+        for (String other : ids()) if (!other.equals(id)) try { used.add(info(other).getProperty("name", "").toLowerCase(Locale.ROOT)); } catch (IOException e) { /* broken entry */ }
+        String n = name; for (int i = 2; used.contains(n.toLowerCase(Locale.ROOT)); i++) n = name + " (" + i + ")";
+        return n;
+    }
+    synchronized List<String> ids() {
+        List<String> l = new ArrayList<>(); File[] all = data.listFiles();
+        if (all != null) for (File f : all) if (f.getName().endsWith(".game")) l.add(f.getName().substring(0, f.getName().length() - 5));
+        return l;
+    }
+    synchronized void set(String id, String key, String value) throws IOException { Properties p = info(id); p.setProperty(key, value); store(id, p); }
 
     synchronized void discard() { incoming.delete(); }
 

@@ -16,7 +16,7 @@ import java.util.*;
 public class MainActivity extends Activity {
     // A domain that Android reserves for apps' own files; every request is answered in shouldInterceptRequest.
     static final String HOME = "https://appassets.androidplatform.net/";
-    static final int ROM = 1, SAVE_IN = 2, SAVE_OUT = 3;
+    static final int ROM = 1, SAVE_IN = 2, SAVE_OUT = 3, FOLDER = 4;
     private Library library;
     private WebView web;
     private String target = "";
@@ -73,13 +73,21 @@ public class MainActivity extends Activity {
         @JavascriptInterface public void played(String id) { library.played(id); }
         @JavascriptInterface public void remove(String id) { library.remove(id); }
         @JavascriptInterface public void discard() { library.discard(); }
-        @JavascriptInterface public String commit(String id) { try { return library.commit(id); } catch (IOException e) { tell("error", e.getMessage()); return ""; } }
+        @JavascriptInterface public String commit(String id) { try { String done = library.commit(id); sync(Collections.singletonList(done)); return done; } catch (IOException e) { tell("error", e.getMessage()); return ""; } }
         @JavascriptInterface public boolean write(String id, String kind, String data) {
-            try { library.write(id, kind, Base64.decode(data, Base64.DEFAULT)); return true; } catch (IOException | RuntimeException e) { return false; }
+            try { library.write(id, kind, Base64.decode(data, Base64.DEFAULT)); if (kind.equals("sav")) push(id); return true; } catch (IOException | RuntimeException e) { return false; }
         }
         @JavascriptInterface public void pickRom() { open(new Intent(Intent.ACTION_OPEN_DOCUMENT).setType("*/*"), ROM); }
         @JavascriptInterface public void importSave(String id) { target = id; open(new Intent(Intent.ACTION_OPEN_DOCUMENT).setType("*/*"), SAVE_IN); }
         @JavascriptInterface public void exportSave(String id, String name) { target = id; open(new Intent(Intent.ACTION_CREATE_DOCUMENT).setType("application/octet-stream").putExtra(Intent.EXTRA_TITLE, name + ".sav"), SAVE_OUT); }
+        /** Name of the folder of copies, or empty. */
+        @JavascriptInterface public String folder() { TreeFolder t = tree(); String n = t == null ? null : t.name(); return n == null ? "" : n; }
+        @JavascriptInterface public void pickFolder() { runOnUiThread(new Runnable() { public void run() {
+            try { startActivityForResult(new Intent(Intent.ACTION_OPEN_DOCUMENT_TREE), FOLDER); } catch (ActivityNotFoundException e) { tell("error", "Este celular não tem um seletor de pastas."); }
+        } }); }
+        @JavascriptInterface public void settle(final String id, final boolean useFolder) { copies(new CopyJob() { public void run(Copies c) throws IOException {
+            if (useFolder) { c.pull(id); tell("restored", id); } else c.push(id);
+        } }); }
         @JavascriptInterface public void leave() { runOnUiThread(new Runnable() { public void run() { moveTaskToBack(true); } }); }
     }
 
@@ -93,9 +101,13 @@ public class MainActivity extends Activity {
         if (result != RESULT_OK || data == null || data.getData() == null) return;
         final Uri u = data.getData(); final String id = target;
         if (code == ROM) { if (ready) receive(u); else waiting = u; return; }
+        if (code == FOLDER) {
+            try { getContentResolver().takePersistableUriPermission(u, Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_GRANT_WRITE_URI_PERMISSION); } catch (SecurityException e) { tell("error", "O Android não liberou esta pasta. Escolha outra."); return; }
+            getSharedPreferences("app", 0).edit().putString("folder", u.toString()).apply(); tell("folder", ""); sync(library.ids()); return;
+        }
         if (code == SAVE_IN) work(new Job() { public void run() throws IOException {
             try (InputStream in = getContentResolver().openInputStream(u)) { library.importSave(id, in); }
-            tell("imported", id);
+            push(id); tell("imported", id);
         } });
         if (code == SAVE_OUT) work(new Job() { public void run() throws IOException {
             try (InputStream in = new FileInputStream(library.file(id, "sav")); OutputStream out = getContentResolver().openOutputStream(u)) { out.write(Library.readAll(in, Library.MAX_FILE)); }
@@ -112,6 +124,24 @@ public class MainActivity extends Activity {
             try (InputStream in = getContentResolver().openInputStream(u)) { if (in == null) throw new IOException(); emit("incoming", library.receive(in, name)); }
         } });
     }
+
+    private TreeFolder tree() { String u = getSharedPreferences("app", 0).getString("folder", null); return u == null ? null : new TreeFolder(getContentResolver(), Uri.parse(u)); }
+    private interface CopyJob { void run(Copies c) throws IOException; }
+    // One thread, so that copies of the same save never overlap or swap order
+    private final java.util.concurrent.ExecutorService copier = java.util.concurrent.Executors.newSingleThreadExecutor();
+    private void copies(final CopyJob j) {
+        final TreeFolder t = tree(); if (t == null) return;
+        copier.execute(new Runnable() { public void run() {
+            try { j.run(new Copies(library, t)); } catch (IOException | RuntimeException e) { tell("error", "A cópia do save na pasta falhou. O save do app está guardado; escolha a pasta de novo."); }
+        } });
+    }
+    private void push(final String id) { copies(new CopyJob() { public void run(Copies c) throws IOException { c.push(id); } }); }
+    /** Brings back what only the folder has, copies what only the phone has, and lets the person decide the rest. */
+    private void sync(final List<String> ids) { copies(new CopyJob() { public void run(Copies c) throws IOException {
+        StringBuilder s = new StringBuilder("[");
+        for (String id : ids) { if (c.restore(id)) tell("restored", id); else if (c.conflict(id)) s.append(s.length() > 1 ? "," : "").append(Library.quote(id)); else c.push(id); }
+        if (s.length() > 1) emit("conflict", s.append("]").toString());
+    } }); }
 
     private interface Job { void run() throws IOException; }
     private void work(final Job j) {
@@ -142,7 +172,7 @@ public class MainActivity extends Activity {
     private boolean isResumedNow;
     @Override protected void onResume() { super.onResume(); isResumedNow = true; web.onResume(); emit("resume", "\"\""); hideBars(); }
     @Override protected void onSaveInstanceState(Bundle b) { super.onSaveInstanceState(b); b.putString("target", target); }
-    @Override protected void onDestroy() { WebView w = web; web = null; ((ViewGroup) w.getParent()).removeView(w); w.destroy(); super.onDestroy(); }
+    @Override protected void onDestroy() { WebView w = web; web = null; ((ViewGroup) w.getParent()).removeView(w); w.destroy(); copier.shutdown(); super.onDestroy(); }
     @Override public void onWindowFocusChanged(boolean focus) { super.onWindowFocusChanged(focus); if (focus) hideBars(); }
     private void hideBars() {
         getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY | View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION
