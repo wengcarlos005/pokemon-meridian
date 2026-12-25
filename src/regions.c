@@ -76,6 +76,10 @@ enum Region GetCurrentRegion(void)
     // On the title/continue menus no map is loaded yet, so ask the save data.
     if (gMapHeader.mapLayout == NULL)
     {
+#if IS_SAGA
+        if (gSaveBlock1Ptr->mapLayoutId == 0) // a new game, still in Oak's speech: it begins in Kanto
+            return REGION_KANTO;
+#endif
         const struct MapHeader *header = Overworld_GetMapHeaderByGroupAndId(gSaveBlock1Ptr->location.mapGroup, gSaveBlock1Ptr->location.mapNum);
         return GetRegionForSectionId(header->regionMapSectionId);
     }

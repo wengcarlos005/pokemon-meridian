@@ -104,13 +104,13 @@ Johto_EventScript_Elm::
 	case 2, Johto_EventScript_Totodile
 	goto Johto_EventScript_End
 Johto_EventScript_Chikorita::
-	givemon SPECIES_CHIKORITA, 205
+	givemon SPECIES_CHIKORITA, 205, shinyMode=SHINY_MODE_ALWAYS
 	goto Johto_EventScript_GotStarter
 Johto_EventScript_Cyndaquil::
-	givemon SPECIES_CYNDAQUIL, 205
+	givemon SPECIES_CYNDAQUIL, 205, shinyMode=SHINY_MODE_ALWAYS
 	goto Johto_EventScript_GotStarter
 Johto_EventScript_Totodile::
-	givemon SPECIES_TOTODILE, 205
+	givemon SPECIES_TOTODILE, 205, shinyMode=SHINY_MODE_ALWAYS
 Johto_EventScript_GotStarter::
 	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Johto_EventScript_NoRoom
 	setflag FLAG_SAGA_JOHTO_GOT_STARTER

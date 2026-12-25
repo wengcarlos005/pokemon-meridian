@@ -1018,7 +1018,15 @@ static void CB2_GiveStarter(void)
     *GetVarPointer(VAR_SAGA_HOENN_STARTER_MON) = gSpecialVar_Result;
     FlagSet(FLAG_SAGA_HOENN_STARTER_KEPT);
     starterMon = GetStarterPokemon(gSpecialVar_Result);
+#if IS_SAGA
+    struct Pokemon mon;
+    bool32 isShiny = TRUE; // like every first partner
+    CreateRandomMon(&mon, starterMon, ScaleWildLevel(5));
+    SetMonData(&mon, MON_DATA_IS_SHINY, &isShiny);
+    GiveScriptedMonToPlayer(&mon, PARTY_SIZE);
+#else
     ScriptGiveMon(starterMon, ScaleWildLevel(5), ITEM_NONE);
+#endif
     ResetTasks();
     PlayBattleBGM();
     SetMainCallback2(CB2_StartFirstBattle);

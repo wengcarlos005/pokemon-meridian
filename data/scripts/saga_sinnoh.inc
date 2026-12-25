@@ -37,13 +37,13 @@ Sinnoh_EventScript_Professor::
 	case 2, Sinnoh_EventScript_Starter2
 	goto Regions_EventScript_End
 Sinnoh_EventScript_Starter0::
-	givemon SPECIES_TURTWIG, 308
+	givemon SPECIES_TURTWIG, 308, shinyMode=SHINY_MODE_ALWAYS
 	goto Sinnoh_EventScript_GotStarter
 Sinnoh_EventScript_Starter1::
-	givemon SPECIES_CHIMCHAR, 308
+	givemon SPECIES_CHIMCHAR, 308, shinyMode=SHINY_MODE_ALWAYS
 	goto Sinnoh_EventScript_GotStarter
 Sinnoh_EventScript_Starter2::
-	givemon SPECIES_PIPLUP, 308
+	givemon SPECIES_PIPLUP, 308, shinyMode=SHINY_MODE_ALWAYS
 	goto Sinnoh_EventScript_GotStarter
 Sinnoh_EventScript_GotStarter::
 	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Regions_EventScript_NoRoom

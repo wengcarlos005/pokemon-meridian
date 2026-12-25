@@ -39,13 +39,13 @@ Orange_EventScript_Professor::
 	case 2, Orange_EventScript_Starter2
 	goto Regions_EventScript_End
 Orange_EventScript_Starter0::
-	givemon SPECIES_LAPRAS, 90
+	givemon SPECIES_LAPRAS, 90, shinyMode=SHINY_MODE_ALWAYS
 	goto Orange_EventScript_GotStarter
 Orange_EventScript_Starter1::
-	givemon SPECIES_TROPIUS, 90
+	givemon SPECIES_TROPIUS, 90, shinyMode=SHINY_MODE_ALWAYS
 	goto Orange_EventScript_GotStarter
 Orange_EventScript_Starter2::
-	givemon SPECIES_EXEGGCUTE, 90
+	givemon SPECIES_EXEGGCUTE, 90, shinyMode=SHINY_MODE_ALWAYS
 	goto Orange_EventScript_GotStarter
 Orange_EventScript_GotStarter::
 	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Regions_EventScript_NoRoom

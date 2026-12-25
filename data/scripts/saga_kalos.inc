@@ -37,13 +37,13 @@ Kalos_EventScript_Professor::
 	case 2, Kalos_EventScript_Starter2
 	goto Regions_EventScript_End
 Kalos_EventScript_Starter0::
-	givemon SPECIES_CHESPIN, 508
+	givemon SPECIES_CHESPIN, 508, shinyMode=SHINY_MODE_ALWAYS
 	goto Kalos_EventScript_GotStarter
 Kalos_EventScript_Starter1::
-	givemon SPECIES_FENNEKIN, 508
+	givemon SPECIES_FENNEKIN, 508, shinyMode=SHINY_MODE_ALWAYS
 	goto Kalos_EventScript_GotStarter
 Kalos_EventScript_Starter2::
-	givemon SPECIES_FROAKIE, 508
+	givemon SPECIES_FROAKIE, 508, shinyMode=SHINY_MODE_ALWAYS
 	goto Kalos_EventScript_GotStarter
 Kalos_EventScript_GotStarter::
 	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Regions_EventScript_NoRoom

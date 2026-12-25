@@ -37,13 +37,13 @@ Hisui_EventScript_Professor::
 	case 2, Hisui_EventScript_Starter2
 	goto Regions_EventScript_End
 Hisui_EventScript_Starter0::
-	givemon SPECIES_CYNDAQUIL, 1061
+	givemon SPECIES_CYNDAQUIL, 1061, shinyMode=SHINY_MODE_ALWAYS
 	goto Hisui_EventScript_GotStarter
 Hisui_EventScript_Starter1::
-	givemon SPECIES_OSHAWOTT, 1061
+	givemon SPECIES_OSHAWOTT, 1061, shinyMode=SHINY_MODE_ALWAYS
 	goto Hisui_EventScript_GotStarter
 Hisui_EventScript_Starter2::
-	givemon SPECIES_ROWLET, 1061
+	givemon SPECIES_ROWLET, 1061, shinyMode=SHINY_MODE_ALWAYS
 	goto Hisui_EventScript_GotStarter
 Hisui_EventScript_GotStarter::
 	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Regions_EventScript_NoRoom

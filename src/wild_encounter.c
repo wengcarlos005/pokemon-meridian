@@ -424,7 +424,14 @@ static u16 ChooseWildMonDataLevel(const struct WildPokemon *wildPokemon, u8 wild
 
 u16 ChooseWildMonLevel(const struct WildPokemon *wildPokemon, u8 wildMonIndex, enum WildPokemonArea area)
 {
-    return ScaleWildLevel(ChooseWildMonDataLevel(wildPokemon, wildMonIndex, area));
+    u32 level = ScaleWildLevel(ChooseWildMonDataLevel(wildPokemon, wildMonIndex, area));
+
+#if IS_SAGA && !TESTING
+    // Stronger than what is written, and no two alike: +10%, and a few levels more by chance.
+    level += (level + 9) / 10 + Random() % (3 + level / 12);
+    level = min(level, MAX_LEVEL);
+#endif
+    return level;
 }
 
 u16 GetCurrentMapWildMonHeaderId(void)

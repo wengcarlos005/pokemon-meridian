@@ -18,7 +18,9 @@ Os dados dos treinadores continuam escritos na escala 1–100; `src/saga_progres
 
 - Até o nível 40, curvas oficiais. Depois, o custo de cada nível cresce de forma linear, e não quadrática: subir do 700 ao 701 toma um número de batalhas parecido com o do 100 ao 101.
 - Quem está atrás do oponente alcança rápido: acima do nível 100, a diferença conta em dobro.
-- Quem está à frente ganha 4% a menos por 1% de vantagem, até um piso de 10%.
+- Treinadores dão 150% da experiência da fórmula; selvagens, 200%.
+- Quem está à frente ganha menos: contra treinadores, 4% por 1% de vantagem, até um piso de 10%; contra selvagens, 2%, até um piso de 40%. Até 5 níveis de vantagem não contam contra selvagens nem contra os primeiros treinadores.
+- Selvagens aparecem 10% acima do nível escrito na tabela, mais um sorteio que cresce com o nível (0 a 2 no começo, 0 a 6 perto do 50).
 
 Resultado de `balance_sim.py`, **sem contar Pokémon selvagens** nem rejogar batalhas (experiência média por espécie estimada):
 
@@ -31,7 +33,7 @@ O simulador falha se for preciso repetir batalhas (mais de 30% abaixo) ou se nã
 
 ## Oponentes
 
-- Tudo parte de um **grau de 0 a 5** (`src/saga_challenge.c`), que sobe com o nível da jornada e com quem o treinador é: comum, veterano (+1) ou chefe (+2). *Rough* soma 1, *Gentle* tira 1. Antes do nível 20 o grau para em 2.
+- Tudo parte de um **grau de 0 a 5** (`src/saga_challenge.c`), que sobe com o nível da jornada e com quem o treinador é: comum, veterano (+1) ou chefe (+2). *Rough* soma 1, *Gentle* tira 1. Antes do nível 20 o grau para em 2, e antes do 16 (Brock), em 1.
 
 | Grau | IA | Treino | Itens segurados |
 |---|---|---|---|

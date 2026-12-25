@@ -49,7 +49,7 @@ u32 Saga_GetTrainerTier(u32 trainerId, u32 level)
 
     tier += Saga_GetTrainerStanding(trainerId);
     if (level < 20)
-        tier = min(tier, 2); // the first gym is a lesson, not an exam
+        tier = min(tier, level < 16 ? 1 : 2); // the first gym is a lesson, not an exam
     if (difficulty == DIFFICULTY_HARD)
         tier++;
     else if (difficulty == DIFFICULTY_EASY)

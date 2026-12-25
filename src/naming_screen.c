@@ -1888,6 +1888,16 @@ static void BufferCharacter(u8 ch)
 
 static void SaveInputText(void)
 {
+    u32 i;
+
+    // Nothing written: the name stays as it was, or the caller finds it empty and picks one.
+    for (i = 0; i < sNamingScreen->template->maxChars && sNamingScreen->textBuffer[i] != EOS; i++)
+    {
+        if (sNamingScreen->textBuffer[i] != CHAR_SPACE)
+            break;
+    }
+    if (i == sNamingScreen->template->maxChars || sNamingScreen->textBuffer[i] == EOS)
+        return;
     StringCopyN(sNamingScreen->destBuffer, sNamingScreen->textBuffer, sNamingScreen->template->maxChars + 1);
 }
 

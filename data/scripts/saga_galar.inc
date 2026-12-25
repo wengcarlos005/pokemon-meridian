@@ -37,13 +37,13 @@ Galar_EventScript_Professor::
 	case 2, Galar_EventScript_Starter2
 	goto Regions_EventScript_End
 Galar_EventScript_Starter0::
-	givemon SPECIES_GROOKEY, 711
+	givemon SPECIES_GROOKEY, 711, shinyMode=SHINY_MODE_ALWAYS
 	goto Galar_EventScript_GotStarter
 Galar_EventScript_Starter1::
-	givemon SPECIES_SCORBUNNY, 711
+	givemon SPECIES_SCORBUNNY, 711, shinyMode=SHINY_MODE_ALWAYS
 	goto Galar_EventScript_GotStarter
 Galar_EventScript_Starter2::
-	givemon SPECIES_SOBBLE, 711
+	givemon SPECIES_SOBBLE, 711, shinyMode=SHINY_MODE_ALWAYS
 	goto Galar_EventScript_GotStarter
 Galar_EventScript_GotStarter::
 	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Regions_EventScript_NoRoom

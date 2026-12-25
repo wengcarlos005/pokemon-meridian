@@ -14,8 +14,9 @@
 // Extra chances of a shiny, wild or gift: 40 makes it 41 in 8192, one in 200.
 #define SAGA_SHINY_ROLLS            40
 
-// Experience of every battle, in percent of what the formula gives.
+// Experience in percent of what the formula gives: against trainers and in the wild.
 #define SAGA_EXP_PERCENT            150
+#define SAGA_WILD_EXP_PERCENT       200
 
 // Two against two: one in this many of the trainers on the road (bosses keep their own way).
 #define SAGA_DOUBLE_SKILLED_ONE_IN  2

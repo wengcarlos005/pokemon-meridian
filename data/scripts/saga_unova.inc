@@ -37,13 +37,13 @@ Unova_EventScript_Professor::
 	case 2, Unova_EventScript_Starter2
 	goto Regions_EventScript_End
 Unova_EventScript_Starter0::
-	givemon SPECIES_SNIVY, 408
+	givemon SPECIES_SNIVY, 408, shinyMode=SHINY_MODE_ALWAYS
 	goto Unova_EventScript_GotStarter
 Unova_EventScript_Starter1::
-	givemon SPECIES_TEPIG, 408
+	givemon SPECIES_TEPIG, 408, shinyMode=SHINY_MODE_ALWAYS
 	goto Unova_EventScript_GotStarter
 Unova_EventScript_Starter2::
-	givemon SPECIES_OSHAWOTT, 408
+	givemon SPECIES_OSHAWOTT, 408, shinyMode=SHINY_MODE_ALWAYS
 	goto Unova_EventScript_GotStarter
 Unova_EventScript_GotStarter::
 	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Regions_EventScript_NoRoom

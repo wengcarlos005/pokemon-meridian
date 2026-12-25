@@ -18,6 +18,7 @@
 #include "tv.h"
 #include "constants/heal_locations.h"
 #include "constants/maps.h"
+#include "constants/region_map_sections.h"
 
 // The saga is split in cartridges that share one engine and one save layout.
 // docs/saga/EPISODIOS.md
@@ -150,6 +151,32 @@ void SagaEpisode_CarryOver(u32 episode)
 
     HealPlayerParty();
     RECORD.episode = episode;
+}
+
+static void MakeShinyIfOaksStarter(struct BoxPokemon *mon)
+{
+    bool32 isShiny = TRUE;
+
+    // Pallet Town has nothing else of level 5 to give.
+    if (GetBoxMonData(mon, MON_DATA_SPECIES) == SPECIES_NONE || GetBoxMonData(mon, MON_DATA_IS_SHINY)
+     || GetBoxMonData(mon, MON_DATA_MET_LOCATION) != MAPSEC_PALLET_TOWN || GetBoxMonData(mon, MON_DATA_MET_LEVEL) != 5
+     || GetBoxMonData(mon, MON_DATA_OT_ID) != READ_OTID_FROM_SAVE)
+        return;
+    SetBoxMonData(mon, MON_DATA_IS_SHINY, &isShiny);
+}
+
+// First partners are shiny now. Whoever got theirs before that has it changed on CONTINUE.
+void SagaEpisode_MakeStarterShiny(void)
+{
+#if IS_SAGA && !TESTING
+    u32 i, j;
+
+    for (i = 0; i < PARTY_SIZE; i++)
+        MakeShinyIfOaksStarter(&gParties[B_TRAINER_PLAYER][i].box);
+    for (i = 0; i < TOTAL_BOXES_COUNT; i++)
+        for (j = 0; j < IN_BOX_COUNT; j++)
+            MakeShinyIfOaksStarter(&gPokemonStoragePtr->boxes[i][j]);
+#endif
 }
 
 // The save stores coordinates, which mean nothing once a map is redrawn. Called on CONTINUE.
