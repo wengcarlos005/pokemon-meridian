@@ -20,6 +20,7 @@ Os dados dos treinadores continuam escritos na escala 1–100; `src/saga_progres
 - Quem está atrás do oponente alcança rápido: acima do nível 100, a diferença conta em dobro.
 - Treinadores dão 150% da experiência da fórmula; selvagens, 200%.
 - Quem está à frente ganha menos: contra treinadores, 4% por 1% de vantagem, até um piso de 10%; contra selvagens, 2%, até um piso de 40%. Até 5 níveis de vantagem não contam contra selvagens nem contra os primeiros treinadores.
+- O time inteiro ganha experiência desde a primeira batalha: metade para quem não lutou. Quem segura o Exp. Share ganha inteira.
 - Selvagens aparecem 10% acima do nível escrito na tabela, mais um sorteio que cresce com o nível (0 a 2 no começo, 0 a 6 perto do 50).
 
 Resultado de `balance_sim.py`, **sem contar Pokémon selvagens** nem rejogar batalhas (experiência média por espécie estimada):

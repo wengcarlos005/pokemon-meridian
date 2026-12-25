@@ -9372,9 +9372,9 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_KEY_ITEMS,
     #else
         .description = COMPOUND_STRING(
-            "Quem o segura\n"
-            "também ganha Exp.\n"
-            "das batalhas."),
+            "Quem o segura ganha\n"
+            "a Exp. inteira das\n"
+            "batalhas sem lutar."),
         .price = (I_PRICE == GEN_1) ? 1 : 3000,
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,

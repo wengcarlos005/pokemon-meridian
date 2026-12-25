@@ -9773,6 +9773,9 @@ bool32 MoveEffectIsGuaranteed(enum BattlerId battler, enum Ability battlerAbilit
 
 bool32 IsGen6ExpShareEnabled(void)
 {
+#if IS_SAGA && !TESTING
+    return TRUE; // the whole team learns from every battle: half for who stays in the ball
+#endif
     if (I_EXP_SHARE_FLAG <= TEMP_FLAGS_END)
         return FALSE;
 
